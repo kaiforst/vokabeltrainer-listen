@@ -9524,7 +9524,7 @@
     }
   ],
   "areas": {
-    "version": 23,
+    "version": 24,
     "tree": [
       {
         "name": "Einstieg",
@@ -10310,6 +10310,15 @@
         "areas": [],
         "icon": "hash",
         "section": "wissen"
+      },
+      {
+        "name": "Mathe: Sachaufgaben",
+        "lists": [
+          "wissen-sachaufgaben-k2"
+        ],
+        "areas": [],
+        "icon": "shopping-cart",
+        "section": "wissen"
       }
     ]
   },
@@ -10367,6 +10376,12 @@
       "file": "karten/einmaleins.txt",
       "version": 1,
       "count": 200
+    },
+    {
+      "id": "sachaufgaben",
+      "file": "karten/sachaufgaben.txt",
+      "version": 1,
+      "count": 30
     }
   ],
   "cardLists": [
@@ -12852,6 +12867,49 @@
         "em-0198",
         "em-0199",
         "em-0200"
+      ]
+    },
+    {
+      "id": "wissen-sachaufgaben-k2",
+      "name": "Sachaufgaben Klasse 2",
+      "description": "Kurze Rechengeschichten bis 100: plus, minus, mal, geteilt und Geld",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 30,
+      "version": 1,
+      "ids": [
+        "sa-0001",
+        "sa-0002",
+        "sa-0003",
+        "sa-0004",
+        "sa-0005",
+        "sa-0006",
+        "sa-0007",
+        "sa-0008",
+        "sa-0009",
+        "sa-0010",
+        "sa-0011",
+        "sa-0012",
+        "sa-0013",
+        "sa-0014",
+        "sa-0015",
+        "sa-0016",
+        "sa-0017",
+        "sa-0018",
+        "sa-0019",
+        "sa-0020",
+        "sa-0021",
+        "sa-0022",
+        "sa-0023",
+        "sa-0024",
+        "sa-0025",
+        "sa-0026",
+        "sa-0027",
+        "sa-0028",
+        "sa-0029",
+        "sa-0030"
       ]
     }
   ]

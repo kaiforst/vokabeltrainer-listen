@@ -1,0 +1,33 @@
+# Sachaufgaben Klasse 2: kurze Rechengeschichten zum Vorlesen, Zahlenraum bis 100, Antwort ist eine Zahl.
+# Die Antwort zählt als Ziffern oder ausgeschrieben („12“, „zwölf“), siehe domain/numbers.ts im App-Repo. Der Hinweis zeigt den Rechenweg.
+id; Frage; Antwort; Weitere Antworten; Niveau; Themen; Hinweis
+sa-0001; Mia hat 5 Äpfel. Sie bekommt 3 dazu. Wie viele Äpfel hat sie jetzt?; 8; 8 Äpfel; ; Mathe/Sachaufgaben/Plus; 5 plus 3 ist 8.
+sa-0002; Im Bus sitzen 12 Kinder. 4 steigen aus. Wie viele Kinder sitzen noch im Bus?; 8; 8 Kinder; ; Mathe/Sachaufgaben/Minus; 12 minus 4 ist 8.
+sa-0003; Ein Hund hat 4 Beine. Wie viele Beine haben 3 Hunde?; 12; 12 Beine; ; Mathe/Sachaufgaben/Mal; 3 mal 4 ist 12.
+sa-0004; Ben hat 10 Murmeln. Er verliert 3. Wie viele Murmeln hat er noch?; 7; 7 Murmeln; ; Mathe/Sachaufgaben/Minus; 10 minus 3 ist 7.
+sa-0005; Auf dem Baum sitzen 6 Vögel. 5 weitere fliegen dazu. Wie viele Vögel sitzen jetzt auf dem Baum?; 11; 11 Vögel; ; Mathe/Sachaufgaben/Plus; 6 plus 5 ist 11.
+sa-0006; 20 Bonbons werden gerecht an 4 Kinder verteilt. Wie viele Bonbons bekommt jedes Kind?; 5; 5 Bonbons; ; Mathe/Sachaufgaben/Geteilt; 20 geteilt durch 4 ist 5.
+sa-0007; Lena liest am Montag 7 Seiten und am Dienstag 8 Seiten. Wie viele Seiten hat sie zusammen gelesen?; 15; 15 Seiten; ; Mathe/Sachaufgaben/Plus; 7 plus 8 ist 15.
+sa-0008; In einer Packung sind 6 Eier. Wie viele Eier sind in 2 Packungen?; 12; 12 Eier; ; Mathe/Sachaufgaben/Mal; 2 mal 6 ist 12.
+sa-0009; Tom hat 15 Euro. Er kauft ein Buch für 9 Euro. Wie viel Euro hat er noch?; 6; 6 Euro; ; Mathe/Sachaufgaben/Geld; 15 minus 9 ist 6.
+sa-0010; Eine Katze hat 4 Pfoten. Wie viele Pfoten haben 5 Katzen?; 20; 20 Pfoten; ; Mathe/Sachaufgaben/Mal; 5 mal 4 ist 20.
+sa-0011; Im Korb liegen 18 Kastanien. Paul nimmt 9 heraus. Wie viele Kastanien liegen noch im Korb?; 9; 9 Kastanien; ; Mathe/Sachaufgaben/Minus; 18 minus 9 ist 9.
+sa-0012; In der Klasse sind 11 Mädchen und 12 Jungen. Wie viele Kinder sind in der Klasse?; 23; 23 Kinder; ; Mathe/Sachaufgaben/Plus; 11 plus 12 ist 23.
+sa-0013; 12 Kinder spielen Fußball. Sie bilden 2 gleich große Mannschaften. Wie viele Kinder sind in jeder Mannschaft?; 6; 6 Kinder; ; Mathe/Sachaufgaben/Geteilt; 12 geteilt durch 2 ist 6.
+sa-0014; Ein Fahrrad hat 2 Räder. Wie viele Räder haben 7 Fahrräder?; 14; 14 Räder; ; Mathe/Sachaufgaben/Mal; 7 mal 2 ist 14.
+sa-0015; Oma backt 24 Kekse. Die Kinder essen 10 davon. Wie viele Kekse sind noch übrig?; 14; 14 Kekse; ; Mathe/Sachaufgaben/Minus; 24 minus 10 ist 14.
+sa-0016; Ein Heft kostet 2 Euro. Wie viel Euro kosten 5 Hefte?; 10; 10 Euro; ; Mathe/Sachaufgaben/Geld; 5 mal 2 ist 10.
+sa-0017; Anna sammelt 9 Muscheln, ihr Bruder sammelt 6 Muscheln. Wie viele Muscheln haben sie zusammen?; 15; 15 Muscheln; ; Mathe/Sachaufgaben/Plus; 9 plus 6 ist 15.
+sa-0018; Eine Woche hat 7 Tage. Wie viele Tage haben 2 Wochen?; 14; 14 Tage; ; Mathe/Sachaufgaben/Mal; 2 mal 7 ist 14.
+sa-0019; Im Glas sind 30 Gummibärchen. Max isst 8 davon. Wie viele Gummibärchen sind noch im Glas?; 22; 22 Gummibärchen; ; Mathe/Sachaufgaben/Minus; 30 minus 8 ist 22.
+sa-0020; 16 Stifte werden in 4 Becher verteilt, in jeden gleich viele. Wie viele Stifte kommen in jeden Becher?; 4; 4 Stifte; ; Mathe/Sachaufgaben/Geteilt; 16 geteilt durch 4 ist 4.
+sa-0021; Ein Ball kostet 3 Euro. Lisa kauft 3 Bälle. Wie viel Euro bezahlt sie?; 9; 9 Euro; ; Mathe/Sachaufgaben/Geld; 3 mal 3 ist 9.
+sa-0022; Auf dem Parkplatz stehen 25 Autos. 5 Autos fahren weg. Wie viele Autos stehen noch da?; 20; 20 Autos; ; Mathe/Sachaufgaben/Minus; 25 minus 5 ist 20.
+sa-0023; In einem Beet wachsen 3 Reihen Blumen mit je 5 Blumen. Wie viele Blumen sind es zusammen?; 15; 15 Blumen; ; Mathe/Sachaufgaben/Mal; 3 mal 5 ist 15.
+sa-0024; Jonas ist 8 Jahre alt. Seine Schwester ist 3 Jahre älter. Wie alt ist seine Schwester?; 11; 11 Jahre | 11 Jahre alt; ; Mathe/Sachaufgaben/Plus; 8 plus 3 ist 11.
+sa-0025; Ein Bus hat 40 Plätze. 32 Plätze sind besetzt. Wie viele Plätze sind noch frei?; 8; 8 Plätze; ; Mathe/Sachaufgaben/Minus; 40 minus 32 ist 8.
+sa-0026; Eine Hand hat 5 Finger. Wie viele Finger haben 4 Hände?; 20; 20 Finger; ; Mathe/Sachaufgaben/Mal; 4 mal 5 ist 20.
+sa-0027; Papa kauft 2 Brötchen für je 40 Cent. Wie viel Cent bezahlt er?; 80; 80 Cent; ; Mathe/Sachaufgaben/Geld; 2 mal 40 ist 80.
+sa-0028; Im Zoo sind 14 Affen und 6 Giraffen. Wie viele Tiere sind das zusammen?; 20; 20 Tiere; ; Mathe/Sachaufgaben/Plus; 14 plus 6 ist 20.
+sa-0029; 18 Äpfel werden auf 3 Teller verteilt, auf jeden gleich viele. Wie viele Äpfel liegen auf jedem Teller?; 6; 6 Äpfel; ; Mathe/Sachaufgaben/Geteilt; 18 geteilt durch 3 ist 6.
+sa-0030; Der Film beginnt in 15 Minuten. 7 Minuten sind schon vorbei. Wie viele Minuten dauert es noch?; 8; 8 Minuten; ; Mathe/Sachaufgaben/Minus; 15 minus 7 ist 8.

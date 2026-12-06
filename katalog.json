@@ -247,6 +247,12 @@
       "count": 129
     },
     {
+      "id": "lesen-nachrichten",
+      "file": "woerter/lesen-nachrichten.txt",
+      "version": 1,
+      "count": 21
+    },
+    {
       "id": "fr-business-airport",
       "file": "woerter/fr-business-airport.txt",
       "version": 3,
@@ -3334,7 +3340,11 @@
       },
       "kid": {
         "path": "Deutsch/Vorlesen",
-        "name": "Wörter"
+        "name": "Wörter",
+        "modes": [
+          "listen",
+          "read"
+        ]
       }
     },
     {
@@ -3354,7 +3364,142 @@
       },
       "kid": {
         "path": "Deutsch/Vorlesen",
-        "name": "Sätze"
+        "name": "Sätze",
+        "modes": [
+          "listen",
+          "read"
+        ]
+      }
+    },
+    {
+      "id": "nachrichten-text-2026-12-1-streusalz",
+      "name": "Nachricht: Streusalz",
+      "description": "Kurze Kindernachricht aus der Woche bis 6. Dezember 2026 zum Anhören und Vorlesen, Satz für Satz",
+      "level": "K2",
+      "task": "read",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 5,
+      "version": 1,
+      "ids": [
+        "kn-0001",
+        "kn-0002",
+        "kn-0003",
+        "kn-0004",
+        "kn-0005"
+      ],
+      "kid": {
+        "path": "Sachkunde/Nachrichten/Anfang Dezember 2026",
+        "name": "Streusalz",
+        "modes": [
+          "listen",
+          "read"
+        ],
+        "inOrder": true
+      }
+    },
+    {
+      "id": "nachrichten-text-2026-12-1-rote-liste",
+      "name": "Nachricht: Rote Liste",
+      "description": "Kurze Kindernachricht aus der Woche bis 6. Dezember 2026 zum Anhören und Vorlesen, Satz für Satz",
+      "level": "K2",
+      "task": "read",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 4,
+      "version": 1,
+      "ids": [
+        "kn-0011",
+        "kn-0012",
+        "kn-0013",
+        "kn-0014"
+      ],
+      "kid": {
+        "path": "Sachkunde/Nachrichten/Anfang Dezember 2026",
+        "name": "Rote Liste",
+        "modes": [
+          "listen",
+          "read"
+        ],
+        "inOrder": true
+      }
+    },
+    {
+      "id": "nachrichten-text-2026-12-1-wuensche-in-new-york",
+      "name": "Nachricht: Wünsche in New York",
+      "description": "Kurze Kindernachricht aus der Woche bis 6. Dezember 2026 zum Anhören und Vorlesen, Satz für Satz",
+      "level": "K2",
+      "task": "read",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 4,
+      "version": 1,
+      "ids": [
+        "kn-0021",
+        "kn-0022",
+        "kn-0023",
+        "kn-0024"
+      ],
+      "kid": {
+        "path": "Sachkunde/Nachrichten/Anfang Dezember 2026",
+        "name": "Wünsche in New York",
+        "modes": [
+          "listen",
+          "read"
+        ],
+        "inOrder": true
+      }
+    },
+    {
+      "id": "nachrichten-text-2026-12-1-milchstrasse",
+      "name": "Nachricht: Milchstraße",
+      "description": "Kurze Kindernachricht aus der Woche bis 6. Dezember 2026 zum Anhören und Vorlesen, Satz für Satz",
+      "level": "K2",
+      "task": "read",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 4,
+      "version": 1,
+      "ids": [
+        "kn-0031",
+        "kn-0032",
+        "kn-0033",
+        "kn-0034"
+      ],
+      "kid": {
+        "path": "Sachkunde/Nachrichten/Anfang Dezember 2026",
+        "name": "Milchstraße",
+        "modes": [
+          "listen",
+          "read"
+        ],
+        "inOrder": true
+      }
+    },
+    {
+      "id": "nachrichten-text-2026-12-1-sauberes-klassenzimmer",
+      "name": "Nachricht: Sauberes Klassenzimmer",
+      "description": "Kurze Kindernachricht aus der Woche bis 6. Dezember 2026 zum Anhören und Vorlesen, Satz für Satz",
+      "level": "K2",
+      "task": "read",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 4,
+      "version": 1,
+      "ids": [
+        "kn-0041",
+        "kn-0042",
+        "kn-0043",
+        "kn-0044"
+      ],
+      "kid": {
+        "path": "Sachkunde/Nachrichten/Anfang Dezember 2026",
+        "name": "Sauberes Klassenzimmer",
+        "modes": [
+          "listen",
+          "read"
+        ],
+        "inOrder": true
       }
     },
     {
@@ -9930,7 +10075,7 @@
     }
   ],
   "areas": {
-    "version": 27,
+    "version": 28,
     "tree": [
       {
         "name": "Einstieg",
@@ -10787,7 +10932,12 @@
           {
             "name": "Aktuelle Nachrichten",
             "lists": [
-              "wissen-nachrichten-2026-12-1"
+              "wissen-nachrichten-2026-12-1",
+              "nachrichten-text-2026-12-1-streusalz",
+              "nachrichten-text-2026-12-1-rote-liste",
+              "nachrichten-text-2026-12-1-wuensche-in-new-york",
+              "nachrichten-text-2026-12-1-milchstrasse",
+              "nachrichten-text-2026-12-1-sauberes-klassenzimmer"
             ],
             "areas": []
           },
@@ -10971,7 +11121,12 @@
       ],
       "kid": {
         "path": "Sachkunde/Fragequiz",
-        "name": "Hauptstädte Europas"
+        "name": "Hauptstädte Europas",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -11496,7 +11651,12 @@
       ],
       "kid": {
         "path": "Sachkunde/Fragequiz",
-        "name": "Bundesländer"
+        "name": "Bundesländer",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13510,7 +13670,12 @@
       ],
       "kid": {
         "path": "Sachkunde/Tiere",
-        "name": "Eichhörnchen"
+        "name": "Eichhörnchen",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13541,7 +13706,12 @@
       ],
       "kid": {
         "path": "Sachkunde/Tiere",
-        "name": "Igel"
+        "name": "Igel",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13572,7 +13742,12 @@
       ],
       "kid": {
         "path": "Sachkunde",
-        "name": "Wetter und Jahreszeiten"
+        "name": "Wetter und Jahreszeiten",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13598,8 +13773,13 @@
         "nn-0010"
       ],
       "kid": {
-        "path": "Sachkunde/Fragequiz/Aktuelle Nachrichten",
-        "name": "Anfang Dezember 2026"
+        "path": "Sachkunde/Nachrichten/Anfang Dezember 2026",
+        "name": "Quiz zur Woche",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13630,7 +13810,12 @@
       ],
       "kid": {
         "path": "Deutsch/Reime",
-        "name": "Reime mit Tieren"
+        "name": "Reime mit Tieren",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13661,7 +13846,12 @@
       ],
       "kid": {
         "path": "Deutsch/Reime",
-        "name": "Reime im Haus"
+        "name": "Reime im Haus",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13692,7 +13882,12 @@
       ],
       "kid": {
         "path": "Deutsch/Grammatik",
-        "name": "Der, die, das"
+        "name": "Der, die, das",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13723,7 +13918,12 @@
       ],
       "kid": {
         "path": "Deutsch/Grammatik",
-        "name": "Mehrzahl"
+        "name": "Mehrzahl",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13754,7 +13954,12 @@
       ],
       "kid": {
         "path": "Deutsch/Grammatik",
-        "name": "Vergangenheit"
+        "name": "Vergangenheit",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13784,7 +13989,12 @@
       ],
       "kid": {
         "path": "Deutsch/Rechtschreibung",
-        "name": "d oder t, b oder p"
+        "name": "d oder t, b oder p",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13815,7 +14025,12 @@
       ],
       "kid": {
         "path": "Deutsch/Rechtschreibung",
-        "name": "Groß oder klein"
+        "name": "Groß oder klein",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     },
     {
@@ -13846,7 +14061,12 @@
       ],
       "kid": {
         "path": "Deutsch/Rechtschreibung",
-        "name": "Silben zählen"
+        "name": "Silben zählen",
+        "modes": [
+          "listen",
+          "read",
+          "quiz"
+        ]
       }
     }
   ]

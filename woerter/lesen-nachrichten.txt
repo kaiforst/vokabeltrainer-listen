@@ -1,0 +1,27 @@
+id; Deutsch; Englisch; Weitere Antworten; Niveau; Themen; Beispiel Englisch; Beispiel Deutsch
+# Nachrichten zum Anhören und Vorlesen (Grundschule): je Woche einige kurze Meldungen, jede Zeile ein Satz.
+# Je Meldung eine Liste mit festen IDs in Lesereihenfolge (kid.inOrder) und einem Bild (scripts/bilder.mjs).
+# Die Woche steht im Thema; die Fragen dazu stehen in karten/nachrichten.txt.
+# Satzbau einfach, ohne Ziffern und ohne englische Namen – das Kind liest jeden Satz vor.
+# Woche bis 6. Dezember 2026 (kn-0001 …): Streusalz, Rote Liste, Wünsche in New York, Milchstraße, Klassenzimmer
+kn-0001; Im Winter können Straßen und Wege glatt sein.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Streusalz; ;
+kn-0002; Manche Leute streuen dann Salz, damit Eis und Schnee schmelzen.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Streusalz; ;
+kn-0003; Aber das Salz schadet Bäumen, Pflanzen und Hundepfoten.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Streusalz; ;
+kn-0004; Deshalb ist Streusalz an vielen Orten verboten.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Streusalz; ;
+kn-0005; Sand und Splitt machen den Weg auch sicher.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Streusalz; ;
+kn-0011; Viele Tiere und Pflanzen sind in Gefahr.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Rote Liste; ;
+kn-0012; Sie stehen auf einer Liste, die Rote Liste heißt.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Rote Liste; ;
+kn-0013; Dort stehen sehr viele Arten von Tieren, Pflanzen und Pilzen.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Rote Liste; ;
+kn-0014; Diese Arten brauchen unseren Schutz.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Rote Liste; ;
+kn-0021; In New York gibt es einen berühmten Platz.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Wünsche in New York; ;
+kn-0022; Dort schreiben Menschen ihre Wünsche für das neue Jahr auf bunte Zettel.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Wünsche in New York; ;
+kn-0023; Die Zettel hängen an einer großen Wand.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Wünsche in New York; ;
+kn-0024; In der Silvesternacht fallen die Wünsche als bunter Regen vom Himmel.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Wünsche in New York; ;
+kn-0031; Am Nachthimmel sieht man manchmal ein helles Band.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Milchstraße; ;
+kn-0032; Es besteht aus sehr vielen Sternen.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Milchstraße; ;
+kn-0033; Dieses Band heißt Milchstraße.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Milchstraße; ;
+kn-0034; Auch unsere Sonne ist ein Stern der Milchstraße.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Milchstraße; ;
+kn-0041; In Rheinland-Pfalz sprechen Leute über saubere Schulen.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Sauberes Klassenzimmer; ;
+kn-0042; Es geht darum, wie oft ein Klassenzimmer geputzt werden muss.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Sauberes Klassenzimmer; ;
+kn-0043; Ein sauberes Klassenzimmer hilft, dass weniger Kinder krank werden.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Sauberes Klassenzimmer; ;
+kn-0044; Auch ihr könnt helfen und euren Müll wegräumen.; ; ; ; Lesen/Klasse 2/Nachrichten/Anfang Dezember 2026/Sauberes Klassenzimmer; ;

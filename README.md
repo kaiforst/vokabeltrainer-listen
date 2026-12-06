@@ -18,6 +18,15 @@ Wortschatz und Listen für den Vokabeltrainer. Die App baut diesen Stand mit `no
   Listennamen, `short` (optional, höchstens 5 Zeichen) zeigt die Liste als kleinen Zahlenknopf. Reihenfolge wie in
   dieser Datei. Listen ohne `kid` erscheinen im Grundschulmodus nicht. Neue Kinderlisten hängen in der
   Katalogansicht unter dem Bereich „Grundschule“.
+  `modes` (optional) bietet dem Kind mehrere Wege an: `listen` (Anhören – die App liest Frage und Antwort vor),
+  `read` (Selbst vorlesen – das Kind liest die Fragen bzw. Sätze, ohne Lernstand bei Wissenskarten), `quiz`
+  (Abfrage). Ohne Angabe gibt es nur einen: Vorlesen bei Leselisten, sonst Quiz. Leselisten haben kein `quiz`.
+  `image` (optional) ist ein Bild unter `bilder/` (die Webseite liefert den Ordner mit aus), `inOrder: true` lässt
+  die Karten in der Reihenfolge der Liste statt gemischt – für Texte, die Satz für Satz gelesen werden.
+  **Nachrichten:** Je Woche einige kurze Meldungen in `woerter/lesen-nachrichten.txt` (IDs `kn-`, jede Zeile ein
+  Satz), je Meldung eine Leseliste `nachrichten-text-<Jahr>-<Monat>-<Woche>-<thema>` mit `inOrder` und Bild, dazu
+  das Quiz der Woche aus `karten/nachrichten.txt` – alle unter `Sachkunde/Nachrichten/<Woche>`. Bilder erzeugt
+  `node scripts/bilder.mjs` (Schlüssel in `OPENAI_API_KEY`, nie im Repo).
 - `woerter/<quelle>.txt`: je Quelle die Wörter im Importformat mit Kopfzeile
   `id; Deutsch; Englisch; Weitere Antworten; Niveau; Themen; Beispiel Englisch; Beispiel Deutsch`
 

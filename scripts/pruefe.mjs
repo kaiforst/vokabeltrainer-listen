@@ -251,7 +251,16 @@ for (const l of katalog.cardLists ?? []) {
 // Pfad aus Namen mit „/“ getrennt (oberste Ebene = Kachel), optional Anzeigename und Kurzname für den Zahlenknopf
 for (const l of [...(katalog.lists ?? []), ...(katalog.cardLists ?? [])]) {
   if (l.kid === undefined) continue;
-  const { path, name, short, ...rest } = l.kid;
+  const { path, name, short, modes, image, inOrder, ...rest } = l.kid;
+  // Modi: Anhören, Selbst vorlesen, Quiz – ohne Angabe nur einer (Leselisten Vorlesen, sonst Quiz)
+  if (modes !== undefined && (!Array.isArray(modes) || !modes.length || modes.some((m) => !["listen", "read", "quiz"].includes(m)) || new Set(modes).size !== modes.length))
+    err("katalog.json", `Liste ${l.id}: kid.modes nur aus listen, read, quiz, ohne doppelte`);
+  if (Array.isArray(modes) && modes.includes("quiz") && l.task === "read") err("katalog.json", `Liste ${l.id}: Leseliste ohne Quiz (kid.modes)`);
+  // Bild: Datei im Repo (bilder/…), wird mit der Webseite ausgeliefert
+  if (image !== undefined && (typeof image !== "string" || !/^bilder\/[\w\-./]+\.(png|jpe?g|webp)$/.test(image) || image.includes("..") || !existsSync(join(ROOT, image))))
+    err("katalog.json", `Liste ${l.id}: kid.image „${image}“ fehlt oder ist kein Bild unter bilder/`);
+  if (inOrder !== undefined && inOrder !== true) err("katalog.json", `Liste ${l.id}: kid.inOrder nur true`);
+  if (inOrder && !l.ids) err("katalog.json", `Liste ${l.id}: kid.inOrder braucht feste IDs`);
   const teile = typeof path === "string" ? path.split("/") : [];
   if (!teile.length || teile.some((t) => !t.trim() || t !== t.trim())) err("katalog.json", `Liste ${l.id}: kid.path „${path}“ ungültig`);
   if (name !== undefined && (typeof name !== "string" || !name.trim())) err("katalog.json", `Liste ${l.id}: kid.name leer`);

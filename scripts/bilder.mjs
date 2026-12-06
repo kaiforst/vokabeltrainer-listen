@@ -13,6 +13,7 @@
 //
 // Aufruf: node scripts/bilder.mjs                              Nachrichtenbilder erzeugen
 //         node scripts/bilder.mjs --fragen wissen-igel,…       Bilder zu den Fragen dieser Listen erzeugen
+//         … --neu ig-0004,ig-0005                              diese Fragebilder neu erzeugen (vorhandene ersetzen)
 //         … --probe                                            nur zeigen, welche Bilder mit welcher Beschreibung entstünden
 // Danach: Bilder ansehen, node scripts/pruefe.mjs, committen.
 
@@ -28,6 +29,9 @@ const PARALLEL = 4;
 const probe = process.argv.includes("--probe");
 const fragenArg = process.argv.indexOf("--fragen");
 const fragenListen = fragenArg >= 0 ? (process.argv[fragenArg + 1] ?? "").split(",").filter(Boolean) : null;
+// --neu <karten-id,…>: diese Fragebilder neu erzeugen, auch wenn es sie schon gibt
+const neuArg = process.argv.indexOf("--neu");
+const neuIds = neuArg >= 0 ? (process.argv[neuArg + 1] ?? "").split(",").filter(Boolean) : [];
 
 const KATALOG = join(ROOT, "katalog.json");
 const katalog = JSON.parse(readFileSync(KATALOG, "utf8"));
@@ -57,12 +61,14 @@ function nachrichtPrompt(liste, text) {
   ].join("\n");
 }
 
-function fragePrompt(liste, frage, antwort) {
+function fragePrompt(liste, frage, antwort, hinweis) {
   return [
     "Freundliche Bilderbuch-Illustration für Grundschulkinder zu dieser Quizfrage:",
     `„${frage}“ (Thema: ${liste.kid.name ?? liste.name})`,
-    "Zeige, worum es in der Frage geht – das Tier, den Ort, die Jahreszeit oder die Szene –, aber verrate die Antwort nicht:",
-    `Die Antwort „${antwort}“ darf im Bild weder zu sehen noch zu erraten sein.`,
+    `Richtige Antwort: „${antwort}“.${hinweis ? ` Sachlich dazu: ${hinweis}` : ""}`,
+    "Zeige, worum es in der Frage geht – das Tier, den Ort, die Jahreszeit oder die Szene. Die Antwort soll nicht das Hauptmotiv sein,",
+    "aber nichts im Bild darf ihr widersprechen oder etwas sachlich Falsches zeigen (falsche Tageszeit, falsches Futter, falscher Ort).",
+    "Im Zweifel lieber ein kleiner Hinweis auf die Antwort als etwas Falsches.",
     "Bei Rechenaufgaben nur die Szene zeigen, keine abzählbaren Mengen von Dingen.",
     "Ein klares Motiv in der Mitte, einfacher heller Hintergrund, gut erkennbar auch klein.",
     ...STIL,
@@ -135,10 +141,10 @@ function fragen(ids) {
     }
     const dateien = liste.ids.map((k) => `bilder/fragen/${k}.webp`);
     liste.ids.forEach((k, i) => {
-      if (existsSync(join(ROOT, dateien[i]))) return;
-      const [frage, antwort] = karten.get(k) ?? [];
+      if (existsSync(join(ROOT, dateien[i])) && !neuIds.includes(k)) return;
+      const [frage, antwort, , , , hinweis] = karten.get(k) ?? [];
       if (!frage || !antwort) return console.error(`✗ ${k}: Karte nicht gefunden`);
-      auftraege.push({ datei: dateien[i], size: "1024x1024", prompt: fragePrompt(liste, frage, antwort) });
+      auftraege.push({ datei: dateien[i], size: "1024x1024", prompt: fragePrompt(liste, frage, antwort, hinweis) });
     });
     if (!liste.kid.questionImages) setzen.push({ liste, dateien, setze: () => (liste.kid.questionImages = true) });
   }

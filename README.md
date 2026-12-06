@@ -23,6 +23,8 @@ Wortschatz und Listen für den Vokabeltrainer. Die App baut diesen Stand mit `no
   (Abfrage). Ohne Angabe gibt es nur einen: Vorlesen bei Leselisten, sonst Quiz. Leselisten haben kein `quiz`.
   `image` (optional) ist ein Bild unter `bilder/` (die Webseite liefert den Ordner mit aus), `inOrder: true` lässt
   die Karten in der Reihenfolge der Liste statt gemischt – für Texte, die Satz für Satz gelesen werden.
+  `questionImages: true` zeigt zu jeder Frage ihr Bild `bilder/fragen/<ID>.webp` statt Marta und Bert; erzeugt mit
+  `node scripts/bilder.mjs --fragen <liste,liste,…>` (setzt die Angabe selbst, sobald alle Bilder einer Liste da sind).
   **Nachrichten:** Je Woche einige kurze Meldungen in `woerter/lesen-nachrichten.txt` (IDs `kn-`, jede Zeile ein
   Satz), je Meldung eine Leseliste `nachrichten-text-<Jahr>-<Monat>-<Woche>-<thema>` mit `inOrder` und Bild, dazu
   das Quiz der Woche aus `karten/nachrichten.txt` – alle unter `Sachkunde/Nachrichten/<Woche>`. Bilder erzeugt

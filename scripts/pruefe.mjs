@@ -251,7 +251,14 @@ for (const l of katalog.cardLists ?? []) {
 // Pfad aus Namen mit „/“ getrennt (oberste Ebene = Kachel), optional Anzeigename und Kurzname für den Zahlenknopf
 for (const l of [...(katalog.lists ?? []), ...(katalog.cardLists ?? [])]) {
   if (l.kid === undefined) continue;
-  const { path, name, short, modes, image, inOrder, ...rest } = l.kid;
+  const { path, name, short, modes, image, inOrder, questionImages, ...rest } = l.kid;
+  // Bilder je Frage: bilder/fragen/<ID>.webp für jede Karte der Liste (scripts/bilder.mjs --fragen)
+  if (questionImages !== undefined && questionImages !== true) err("katalog.json", `Liste ${l.id}: kid.questionImages nur true`);
+  if (questionImages === true) {
+    const ohne = (l.ids ?? []).filter((id) => !existsSync(join(ROOT, "bilder", "fragen", `${id}.webp`)));
+    if (!l.ids) err("katalog.json", `Liste ${l.id}: kid.questionImages braucht feste IDs`);
+    else if (ohne.length) err("katalog.json", `Liste ${l.id}: ${ohne.length} Fragen ohne Bild unter bilder/fragen/ (${ohne.slice(0, 3).join(", ")} …)`);
+  }
   // Modi: Anhören, Selbst vorlesen, Quiz – ohne Angabe nur einer (Leselisten Vorlesen, sonst Quiz)
   if (modes !== undefined && (!Array.isArray(modes) || !modes.length || modes.some((m) => !["listen", "read", "quiz"].includes(m)) || new Set(modes).size !== modes.length))
     err("katalog.json", `Liste ${l.id}: kid.modes nur aus listen, read, quiz, ohne doppelte`);

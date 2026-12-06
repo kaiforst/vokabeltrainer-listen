@@ -1,0 +1,44 @@
+# Deutsch Klasse 2: Rechtschreibung zum Sprechen, ohne Buchstabieren. d oder t, b oder p, g oder k am Wortende,
+# groß oder klein, Silben zählen. Buchstaben zählen auch so, wie man sie spricht („de“, „te“). Der Hinweis erklärt die Regel.
+id; Frage; Antwort; Weitere Antworten; Niveau; Themen; Hinweis
+rs-0001; Schreibt man Hund am Ende mit d oder mit t?; d; de|deh|dee|mit de; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Hunde. Jetzt hörst du das d.
+rs-0002; Schreibt man Wald am Ende mit d oder mit t?; d; de|deh|dee|mit de; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Wälder. Jetzt hörst du das d.
+rs-0003; Schreibt man Kind am Ende mit d oder mit t?; d; de|deh|dee|mit de; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Kinder. Jetzt hörst du das d.
+rs-0004; Schreibt man Bild am Ende mit d oder mit t?; d; de|deh|dee|mit de; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Bilder. Jetzt hörst du das d.
+rs-0005; Schreibt man Pferd am Ende mit d oder mit t?; d; de|deh|dee|mit de; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Pferde. Jetzt hörst du das d.
+rs-0006; Schreibt man Brot am Ende mit d oder mit t?; t; te|teh|tee|mit te|mit tee; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Brote. Jetzt hörst du das t.
+rs-0007; Schreibt man Hut am Ende mit d oder mit t?; t; te|teh|tee|mit te|mit tee; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Hüte. Jetzt hörst du das t.
+rs-0008; Schreibt man Zelt am Ende mit d oder mit t?; t; te|teh|tee|mit te|mit tee; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Zelte. Jetzt hörst du das t.
+rs-0009; Schreibt man Korb am Ende mit b oder mit p?; b; be|beh|bee|mit be; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Körbe. Jetzt hörst du das b.
+rs-0010; Schreibt man Dieb am Ende mit b oder mit p?; b; be|beh|bee|mit be; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Diebe. Jetzt hörst du das b.
+rs-0011; Schreibt man Berg am Ende mit g oder mit k?; g; ge|geh|gee|mit ge|mit geh; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Berge. Jetzt hörst du das g.
+rs-0012; Schreibt man Zug am Ende mit g oder mit k?; g; ge|geh|gee|mit ge|mit geh; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Züge. Jetzt hörst du das g.
+rs-0013; Schreibt man Tag am Ende mit g oder mit k?; g; ge|geh|gee|mit ge|mit geh; ; Deutsch/Rechtschreibung/Wortende; Verlängere das Wort: die Tage. Jetzt hörst du das g.
+rs-0014; Ich esse einen Apfel. Schreibt man Apfel groß oder klein?; groß; gross|großgeschrieben|groß geschrieben|großschreiben|groß schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Apfel ist ein Namenwort (Nomen). Namenwörter schreibt man groß.
+rs-0015; Der Ball ist rot. Schreibt man rot groß oder klein?; klein; kleingeschrieben|klein geschrieben|kleinschreiben|klein schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Rot ist ein Wiewort (Adjektiv). Wiewörter schreibt man klein.
+rs-0016; Wir spielen im Garten. Schreibt man spielen groß oder klein?; klein; kleingeschrieben|klein geschrieben|kleinschreiben|klein schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Spielen ist ein Tuwort (Verb). Tuwörter schreibt man klein.
+rs-0017; Der Hund bellt laut. Schreibt man Hund groß oder klein?; groß; gross|großgeschrieben|groß geschrieben|großschreiben|groß schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Hund ist ein Namenwort (Nomen). Namenwörter schreibt man groß.
+rs-0018; Die Sonne scheint. Schreibt man Sonne groß oder klein?; groß; gross|großgeschrieben|groß geschrieben|großschreiben|groß schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Sonne ist ein Namenwort (Nomen). Namenwörter schreibt man groß.
+rs-0019; Das Auto fährt schnell. Schreibt man schnell groß oder klein?; klein; kleingeschrieben|klein geschrieben|kleinschreiben|klein schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Schnell ist ein Wiewort (Adjektiv). Wiewörter schreibt man klein.
+rs-0020; Ich gehe in die Schule. Schreibt man Schule groß oder klein?; groß; gross|großgeschrieben|groß geschrieben|großschreiben|groß schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Schule ist ein Namenwort (Nomen). Namenwörter schreibt man groß.
+rs-0021; Mama singt ein Lied. Schreibt man singt groß oder klein?; klein; kleingeschrieben|klein geschrieben|kleinschreiben|klein schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Singt ist ein Tuwort (Verb). Tuwörter schreibt man klein.
+rs-0022; Ich bin heute müde. Schreibt man müde groß oder klein?; klein; kleingeschrieben|klein geschrieben|kleinschreiben|klein schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Müde ist ein Wiewort (Adjektiv). Wiewörter schreibt man klein.
+rs-0023; Opa hat große Freude. Schreibt man Freude groß oder klein?; groß; gross|großgeschrieben|groß geschrieben|großschreiben|groß schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Freude ist ein Namenwort (Nomen), auch wenn man sie nicht anfassen kann. Namenwörter schreibt man groß.
+rs-0024; Die Katze schläft. Schreibt man schläft groß oder klein?; klein; kleingeschrieben|klein geschrieben|kleinschreiben|klein schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Schläft ist ein Tuwort (Verb). Tuwörter schreibt man klein.
+rs-0025; Lisa malt ein Bild. Schreibt man Bild groß oder klein?; groß; gross|großgeschrieben|groß geschrieben|großschreiben|groß schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Bild ist ein Namenwort (Nomen). Namenwörter schreibt man groß.
+rs-0026; Der Tee ist heiß. Schreibt man heiß groß oder klein?; klein; kleingeschrieben|klein geschrieben|kleinschreiben|klein schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Heiß ist ein Wiewort (Adjektiv). Wiewörter schreibt man klein.
+rs-0027; Im Wald steht ein Baum. Schreibt man Baum groß oder klein?; groß; gross|großgeschrieben|groß geschrieben|großschreiben|groß schreiben; ; Deutsch/Rechtschreibung/Groß und klein; Baum ist ein Namenwort (Nomen). Namenwörter schreibt man groß.
+rs-0028; Klatsch mit: Wie viele Silben hat Banane?; 3; drei|3 Silben|drei Silben; ; Deutsch/Rechtschreibung/Silben; Ba-na-ne – drei Silben.
+rs-0029; Klatsch mit: Wie viele Silben hat Hund?; 1; eins|eine|eine Silbe|1 Silbe; ; Deutsch/Rechtschreibung/Silben; Hund – eine Silbe.
+rs-0030; Klatsch mit: Wie viele Silben hat Katze?; 2; zwei|2 Silben|zwei Silben; ; Deutsch/Rechtschreibung/Silben; Kat-ze – zwei Silben.
+rs-0031; Klatsch mit: Wie viele Silben hat Elefant?; 3; drei|3 Silben|drei Silben; ; Deutsch/Rechtschreibung/Silben; E-le-fant – drei Silben.
+rs-0032; Klatsch mit: Wie viele Silben hat Schokolade?; 4; vier|4 Silben|vier Silben; ; Deutsch/Rechtschreibung/Silben; Scho-ko-la-de – vier Silben.
+rs-0033; Klatsch mit: Wie viele Silben hat Auto?; 2; zwei|2 Silben|zwei Silben; ; Deutsch/Rechtschreibung/Silben; Au-to – zwei Silben.
+rs-0034; Klatsch mit: Wie viele Silben hat Tomate?; 3; drei|3 Silben|drei Silben; ; Deutsch/Rechtschreibung/Silben; To-ma-te – drei Silben.
+rs-0035; Klatsch mit: Wie viele Silben hat Baum?; 1; eins|eine|eine Silbe|1 Silbe; ; Deutsch/Rechtschreibung/Silben; Baum – eine Silbe.
+rs-0036; Klatsch mit: Wie viele Silben hat Krokodil?; 3; drei|3 Silben|drei Silben; ; Deutsch/Rechtschreibung/Silben; Kro-ko-dil – drei Silben.
+rs-0037; Klatsch mit: Wie viele Silben hat Sonne?; 2; zwei|2 Silben|zwei Silben; ; Deutsch/Rechtschreibung/Silben; Son-ne – zwei Silben.
+rs-0038; Klatsch mit: Wie viele Silben hat Schmetterling?; 3; drei|3 Silben|drei Silben; ; Deutsch/Rechtschreibung/Silben; Schmet-ter-ling – drei Silben.
+rs-0039; Klatsch mit: Wie viele Silben hat Kindergarten?; 4; vier|4 Silben|vier Silben; ; Deutsch/Rechtschreibung/Silben; Kin-der-gar-ten – vier Silben.
+rs-0040; Klatsch mit: Wie viele Silben hat Marmelade?; 4; vier|4 Silben|vier Silben; ; Deutsch/Rechtschreibung/Silben; Mar-me-la-de – vier Silben.
+rs-0041; Klatsch mit: Wie viele Silben hat Ball?; 1; eins|eine|eine Silbe|1 Silbe; ; Deutsch/Rechtschreibung/Silben; Ball – eine Silbe.

@@ -1,0 +1,31 @@
+# Deutsch Klasse 2: Reime. Welches Tier oder welches Ding reimt sich auf ein Wort? Kurze Antworten zum Sprechen,
+# weitere passende Reimwörter zählen auch. Der Hinweis zeigt das Reimpaar.
+id; Frage; Antwort; Weitere Antworten; Niveau; Themen; Hinweis
+rm-0001; Welches Tier reimt sich auf Haus?; Maus; Laus|Fledermaus|Spitzmaus; ; Deutsch/Reime/Tiere; Haus – Maus. Auch die Laus reimt sich auf Haus.
+rm-0002; Welches Tier reimt sich auf Tisch?; Fisch; Goldfisch|Tintenfisch; ; Deutsch/Reime/Tiere; Tisch – Fisch. Wörter reimen sich, wenn sie hinten gleich klingen.
+rm-0003; Welches Tier reimt sich auf Mund?; Hund; Seehund; ; Deutsch/Reime/Tiere; Mund – Hund.
+rm-0004; Welches Tier reimt sich auf Tatze?; Katze; Hauskatze; ; Deutsch/Reime/Tiere; Tatze – Katze. Eine Tatze ist eine Pfote.
+rm-0005; Welches Tier reimt sich auf Schuh?; Kuh; Gnu|Uhu|Känguru|Kakadu; ; Deutsch/Reime/Tiere; Schuh – Kuh. Auch Uhu und Känguru reimen sich auf Schuh.
+rm-0006; Welches Tier reimt sich auf Nase?; Hase; Osterhase|Feldhase; ; Deutsch/Reime/Tiere; Nase – Hase.
+rm-0007; Welches Tier reimt sich auf Wiege?; Ziege; Fliege; ; Deutsch/Reime/Tiere; Wiege – Ziege. Auch die Fliege reimt sich auf Wiege.
+rm-0008; Welches Tier reimt sich auf Bein?; Schwein; Wildschwein; ; Deutsch/Reime/Tiere; Bein – Schwein.
+rm-0009; Welches Tier reimt sich auf Zahn?; Hahn; Schwan|Truthahn; ; Deutsch/Reime/Tiere; Zahn – Hahn. Auch der Schwan reimt sich auf Zahn.
+rm-0010; Welches Tier reimt sich auf Beule?; Eule; Schleiereule; ; Deutsch/Reime/Tiere; Beule – Eule.
+rm-0011; Welches Tier reimt sich auf Herd?; Pferd; Rennpferd; ; Deutsch/Reime/Tiere; Herd – Pferd.
+rm-0012; Welches Tier reimt sich auf Stange?; Schlange; Wasserschlange; ; Deutsch/Reime/Tiere; Stange – Schlange.
+rm-0013; Welches Tier reimt sich auf Möwe?; Löwe; ; ; Deutsch/Reime/Tiere; Möwe – Löwe. Die Möwe ist selbst auch ein Tier, ein Vogel am Meer.
+rm-0014; Welches Tier reimt sich auf Giraffe?; Affe; Menschenaffe; ; Deutsch/Reime/Tiere; Giraffe – Affe. Beide leben im Zoo.
+rm-0015; Was reimt sich auf Fisch? An ihm sitzt du beim Essen.; Tisch; Esstisch|Küchentisch|Schreibtisch; ; Deutsch/Reime/Haus; Fisch – Tisch.
+rm-0016; Was reimt sich auf nett? Darin schläfst du.; Bett; Kinderbett|Hochbett; ; Deutsch/Reime/Haus; nett – Bett.
+rm-0017; Was reimt sich auf Kopf? Darin kocht man Suppe.; Topf; Kochtopf|Suppentopf; ; Deutsch/Reime/Haus; Kopf – Topf.
+rm-0018; Was reimt sich auf Gespenster? Dadurch schaust du nach draußen.; Fenster; ; ; Deutsch/Reime/Haus; Gespenster – Fenster.
+rm-0019; Was reimt sich auf Schnecke? Darunter liegst du nachts warm im Bett.; Decke; Bettdecke|Kuscheldecke; ; Deutsch/Reime/Haus; Schnecke – Decke.
+rm-0020; Was reimt sich auf Klasse? Daraus trinkst du Kakao.; Tasse; Kakaotasse|Kaffeetasse; ; Deutsch/Reime/Haus; Klasse – Tasse.
+rm-0021; Was reimt sich auf Kanne? Darin badest du.; Wanne; Badewanne; ; Deutsch/Reime/Haus; Kanne – Wanne.
+rm-0022; Was reimt sich auf Keller? Darauf liegt dein Essen.; Teller; Suppenteller; ; Deutsch/Reime/Haus; Keller – Teller.
+rm-0023; Was reimt sich auf Schnabel? Damit isst du Nudeln.; Gabel; ; ; Deutsch/Reime/Haus; Schnabel – Gabel.
+rm-0024; Was reimt sich auf Hand? Daran hängt ein Bild.; Wand; Zimmerwand; ; Deutsch/Reime/Haus; Hand – Wand.
+rm-0025; Was reimt sich auf Lamm? Damit machst du deine Haare ordentlich.; Kamm; Haarkamm; ; Deutsch/Reime/Haus; Lamm – Kamm.
+rm-0026; Was reimt sich auf Tuch? Darin liest du eine Geschichte.; Buch; Bilderbuch|Kinderbuch|Märchenbuch; ; Deutsch/Reime/Haus; Tuch – Buch.
+rm-0027; Was reimt sich auf Schnur? Sie zeigt dir, wie spät es ist.; Uhr; Wanduhr|Küchenuhr|Armbanduhr; ; Deutsch/Reime/Haus; Schnur – Uhr.
+rm-0028; Was reimt sich auf krank? Darin hängen deine Kleider.; Schrank; Kleiderschrank; ; Deutsch/Reime/Haus; krank – Schrank.

@@ -1,0 +1,45 @@
+# Deutsch Klasse 2: Grammatik. Der, die oder das (nur den Begleiter sagen), Mehrzahl und Vergangenheit.
+# Die App nimmt der/die/das vor einem Wort weg, darum fragen die Artikel-Karten nur nach dem Begleiter allein.
+id; Frage; Antwort; Weitere Antworten; Niveau; Themen; Hinweis
+gk-0001; Der, die oder das? Tisch; der; ; ; Deutsch/Grammatik/Artikel; der Tisch
+gk-0002; Der, die oder das? Sonne; die; ; ; Deutsch/Grammatik/Artikel; die Sonne
+gk-0003; Der, die oder das? Haus; das; dass; ; Deutsch/Grammatik/Artikel; das Haus
+gk-0004; Der, die oder das? Hund; der; ; ; Deutsch/Grammatik/Artikel; der Hund
+gk-0005; Der, die oder das? Katze; die; ; ; Deutsch/Grammatik/Artikel; die Katze
+gk-0006; Der, die oder das? Auto; das; dass; ; Deutsch/Grammatik/Artikel; das Auto
+gk-0007; Der, die oder das? Ball; der; ; ; Deutsch/Grammatik/Artikel; der Ball
+gk-0008; Der, die oder das? Blume; die; ; ; Deutsch/Grammatik/Artikel; die Blume
+gk-0009; Der, die oder das? Buch; das; dass; ; Deutsch/Grammatik/Artikel; das Buch
+gk-0010; Der, die oder das? Baum; der; ; ; Deutsch/Grammatik/Artikel; der Baum
+gk-0011; Der, die oder das? Schule; die; ; ; Deutsch/Grammatik/Artikel; die Schule
+gk-0012; Der, die oder das? Fahrrad; das; dass; ; Deutsch/Grammatik/Artikel; das Fahrrad
+gk-0013; Der, die oder das? Mond; der; ; ; Deutsch/Grammatik/Artikel; der Mond
+gk-0014; Der, die oder das? Tasche; die; ; ; Deutsch/Grammatik/Artikel; die Tasche
+gk-0015; Ein Hund, zwei …?; Hunde; zwei Hunde; ; Deutsch/Grammatik/Mehrzahl; Ein Hund – zwei Hunde
+gk-0016; Ein Kind, zwei …?; Kinder; zwei Kinder; ; Deutsch/Grammatik/Mehrzahl; Ein Kind – zwei Kinder
+gk-0017; Ein Haus, zwei …?; Häuser; zwei Häuser; ; Deutsch/Grammatik/Mehrzahl; Ein Haus – zwei Häuser
+gk-0018; Eine Maus, zwei …?; Mäuse; zwei Mäuse; ; Deutsch/Grammatik/Mehrzahl; Eine Maus – zwei Mäuse
+gk-0019; Ein Buch, zwei …?; Bücher; zwei Bücher; ; Deutsch/Grammatik/Mehrzahl; Ein Buch – zwei Bücher
+gk-0020; Eine Katze, zwei …?; Katzen; zwei Katzen; ; Deutsch/Grammatik/Mehrzahl; Eine Katze – zwei Katzen
+gk-0021; Ein Auto, zwei …?; Autos; zwei Autos; ; Deutsch/Grammatik/Mehrzahl; Ein Auto – zwei Autos
+gk-0022; Eine Blume, zwei …?; Blumen; zwei Blumen; ; Deutsch/Grammatik/Mehrzahl; Eine Blume – zwei Blumen
+gk-0023; Ein Ei, zwei …?; Eier; zwei Eier; ; Deutsch/Grammatik/Mehrzahl; Ein Ei – zwei Eier
+gk-0024; Ein Fuß, zwei …?; Füße; zwei Füße; ; Deutsch/Grammatik/Mehrzahl; Ein Fuß – zwei Füße
+gk-0025; Ein Stuhl, zwei …?; Stühle; zwei Stühle; ; Deutsch/Grammatik/Mehrzahl; Ein Stuhl – zwei Stühle
+gk-0026; Ein Baum, zwei …?; Bäume; zwei Bäume; ; Deutsch/Grammatik/Mehrzahl; Ein Baum – zwei Bäume
+gk-0027; Ein Bett, zwei …?; Betten; zwei Betten; ; Deutsch/Grammatik/Mehrzahl; Ein Bett – zwei Betten
+gk-0028; Eine Tasche, zwei …?; Taschen; zwei Taschen; ; Deutsch/Grammatik/Mehrzahl; Eine Tasche – zwei Taschen
+gk-0029; Heute laufe ich. Gestern …?; lief; ich lief|lief ich|bin gelaufen|ich bin gelaufen; ; Deutsch/Grammatik/Vergangenheit; Heute laufe ich, gestern lief ich. Man kann auch sagen: Ich bin gelaufen.
+gk-0030; Heute gehe ich. Gestern …?; ging; ich ging|ging ich|bin gegangen|ich bin gegangen; ; Deutsch/Grammatik/Vergangenheit; Heute gehe ich, gestern ging ich. Man kann auch sagen: Ich bin gegangen.
+gk-0031; Heute singe ich. Gestern …?; sang; ich sang|sang ich|habe gesungen|ich habe gesungen; ; Deutsch/Grammatik/Vergangenheit; Heute singe ich, gestern sang ich. Man kann auch sagen: Ich habe gesungen.
+gk-0032; Heute trinke ich. Gestern …?; trank; ich trank|trank ich|habe getrunken|ich habe getrunken; ; Deutsch/Grammatik/Vergangenheit; Heute trinke ich, gestern trank ich. Man kann auch sagen: Ich habe getrunken.
+gk-0033; Heute schlafe ich. Gestern …?; schlief; ich schlief|schlief ich|habe geschlafen|ich habe geschlafen; ; Deutsch/Grammatik/Vergangenheit; Heute schlafe ich, gestern schlief ich. Man kann auch sagen: Ich habe geschlafen.
+gk-0034; Heute schreibe ich. Gestern …?; schrieb; ich schrieb|schrieb ich|habe geschrieben|ich habe geschrieben; ; Deutsch/Grammatik/Vergangenheit; Heute schreibe ich, gestern schrieb ich. Man kann auch sagen: Ich habe geschrieben.
+gk-0035; Heute spiele ich. Gestern …?; spielte; ich spielte|spielte ich|habe gespielt|ich habe gespielt; ; Deutsch/Grammatik/Vergangenheit; Heute spiele ich, gestern spielte ich. Man kann auch sagen: Ich habe gespielt.
+gk-0036; Heute male ich. Gestern …?; malte; ich malte|malte ich|habe gemalt|ich habe gemalt; ; Deutsch/Grammatik/Vergangenheit; Heute male ich, gestern malte ich. Man kann auch sagen: Ich habe gemalt.
+gk-0037; Heute fahre ich. Gestern …?; fuhr; ich fuhr|fuhr ich|bin gefahren|ich bin gefahren; ; Deutsch/Grammatik/Vergangenheit; Heute fahre ich, gestern fuhr ich. Man kann auch sagen: Ich bin gefahren.
+gk-0038; Heute springe ich. Gestern …?; sprang; ich sprang|sprang ich|bin gesprungen|ich bin gesprungen; ; Deutsch/Grammatik/Vergangenheit; Heute springe ich, gestern sprang ich. Man kann auch sagen: Ich bin gesprungen.
+gk-0039; Heute rufe ich. Gestern …?; rief; ich rief|rief ich|habe gerufen|ich habe gerufen; ; Deutsch/Grammatik/Vergangenheit; Heute rufe ich, gestern rief ich. Man kann auch sagen: Ich habe gerufen.
+gk-0040; Heute sehe ich. Gestern …?; sah; ich sah|sah ich|habe gesehen|ich habe gesehen; ; Deutsch/Grammatik/Vergangenheit; Heute sehe ich, gestern sah ich. Man kann auch sagen: Ich habe gesehen.
+gk-0041; Heute komme ich. Gestern …?; kam; ich kam|kam ich|bin gekommen|ich bin gekommen; ; Deutsch/Grammatik/Vergangenheit; Heute komme ich, gestern kam ich. Man kann auch sagen: Ich bin gekommen.
+gk-0042; Heute finde ich. Gestern …?; fand; ich fand|fand ich|habe gefunden|ich habe gefunden; ; Deutsch/Grammatik/Vergangenheit; Heute finde ich, gestern fand ich. Man kann auch sagen: Ich habe gefunden.

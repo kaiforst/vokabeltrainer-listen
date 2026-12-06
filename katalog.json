@@ -58,8 +58,8 @@
     {
       "id": "grundwortschatz",
       "file": "woerter/grundwortschatz.txt",
-      "version": 6,
-      "count": 1200
+      "version": 7,
+      "count": 1214
     },
     {
       "id": "kleidung-mode",
@@ -9838,10 +9838,99 @@
         "path": "English",
         "name": "Erste Wörter"
       }
+    },
+    {
+      "id": "kinder-englisch-zahlen",
+      "name": "Englisch für Kinder: Zahlen",
+      "description": "Die Zahlen von one bis twenty",
+      "level": "K2",
+      "count": 20,
+      "version": 1,
+      "ids": [
+        "gw-0181",
+        "gw-0182",
+        "gw-0183",
+        "gw-0184",
+        "gw-0185",
+        "gw-0186",
+        "gw-0187",
+        "gw-0188",
+        "gw-0189",
+        "gw-0190",
+        "gw-1201",
+        "gw-1202",
+        "gw-1203",
+        "gw-1204",
+        "gw-1205",
+        "gw-1206",
+        "gw-1207",
+        "gw-1208",
+        "gw-1209",
+        "gw-1210"
+      ],
+      "kid": {
+        "path": "English",
+        "name": "Zahlen"
+      }
+    },
+    {
+      "id": "kinder-englisch-farben",
+      "name": "Englisch für Kinder: Farben",
+      "description": "Rot, blau, gelb und alle anderen Farben",
+      "level": "K2",
+      "count": 11,
+      "version": 1,
+      "ids": [
+        "ke-0506",
+        "ke-0071",
+        "ke-0993",
+        "ke-0263",
+        "ke-0069",
+        "ke-0971",
+        "ke-0082",
+        "gw-1211",
+        "gw-1212",
+        "gw-1213",
+        "gw-1214"
+      ],
+      "kid": {
+        "path": "English",
+        "name": "Farben"
+      }
+    },
+    {
+      "id": "kinder-englisch-tiere",
+      "name": "Englisch für Kinder: Tiere",
+      "description": "Haustiere, Bauernhof und Zoo",
+      "level": "K2",
+      "count": 16,
+      "version": 1,
+      "ids": [
+        "nt-0001",
+        "nt-0002",
+        "nt-0008",
+        "nt-0003",
+        "nt-0004",
+        "nt-0005",
+        "nt-0006",
+        "nt-0007",
+        "nt-0012",
+        "nt-0011",
+        "nt-0010",
+        "nt-0013",
+        "nt-0035",
+        "nt-0037",
+        "nt-0015",
+        "nt-0038"
+      ],
+      "kid": {
+        "path": "English",
+        "name": "Tiere"
+      }
     }
   ],
   "areas": {
-    "version": 26,
+    "version": 27,
     "tree": [
       {
         "name": "Einstieg",
@@ -10655,9 +10744,43 @@
         "lists": [],
         "areas": [
           {
+            "name": "Deutsch: Reime",
+            "lists": [
+              "deutsch-reime-tiere",
+              "deutsch-reime-haus"
+            ],
+            "areas": []
+          },
+          {
+            "name": "Deutsch: Grammatik",
+            "lists": [
+              "deutsch-grammatik-artikel",
+              "deutsch-grammatik-mehrzahl",
+              "deutsch-grammatik-vergangenheit"
+            ],
+            "areas": []
+          },
+          {
+            "name": "Deutsch: Rechtschreibung",
+            "lists": [
+              "deutsch-rechtschreibung-wortende",
+              "deutsch-rechtschreibung-gross-klein",
+              "deutsch-rechtschreibung-silben"
+            ],
+            "areas": []
+          },
+          {
             "name": "Sachkunde: Tiere",
             "lists": [
-              "wissen-eichhoernchen"
+              "wissen-eichhoernchen",
+              "wissen-igel"
+            ],
+            "areas": []
+          },
+          {
+            "name": "Sachkunde: Wetter und Jahreszeiten",
+            "lists": [
+              "wissen-wetter-jahreszeiten"
             ],
             "areas": []
           },
@@ -10671,7 +10794,10 @@
           {
             "name": "Englisch",
             "lists": [
-              "kinder-englisch-erste-woerter"
+              "kinder-englisch-erste-woerter",
+              "kinder-englisch-zahlen",
+              "kinder-englisch-farben",
+              "kinder-englisch-tiere"
             ],
             "areas": []
           }
@@ -10751,6 +10877,36 @@
       "file": "karten/nachrichten.txt",
       "version": 1,
       "count": 10
+    },
+    {
+      "id": "reime",
+      "file": "karten/reime.txt",
+      "version": 1,
+      "count": 28
+    },
+    {
+      "id": "deutsch-grammatik",
+      "file": "karten/deutsch-grammatik.txt",
+      "version": 1,
+      "count": 42
+    },
+    {
+      "id": "rechtschreibung",
+      "file": "karten/rechtschreibung.txt",
+      "version": 1,
+      "count": 41
+    },
+    {
+      "id": "igel",
+      "file": "karten/igel.txt",
+      "version": 1,
+      "count": 14
+    },
+    {
+      "id": "wetter-jahreszeiten",
+      "file": "karten/wetter-jahreszeiten.txt",
+      "version": 1,
+      "count": 14
     }
   ],
   "cardLists": [
@@ -11299,12 +11455,12 @@
       "id": "wissen-bundeslaender",
       "name": "Bundesländer und Landeshauptstädte",
       "description": "Die 16 Länder Deutschlands, in beide Richtungen",
-      "level": "K4",
+      "level": "K5",
       "task": "ask",
       "promptLang": "de",
       "answerLang": "de",
       "count": 31,
-      "version": 1,
+      "version": 2,
       "ids": [
         "bl-0001",
         "bl-0002",
@@ -13358,6 +13514,68 @@
       }
     },
     {
+      "id": "wissen-igel",
+      "name": "Igel",
+      "description": "Sachkunde Klasse 2: Stacheln, Winterschlaf und mehr rund um den Igel",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "ig-0001",
+        "ig-0002",
+        "ig-0003",
+        "ig-0004",
+        "ig-0005",
+        "ig-0006",
+        "ig-0007",
+        "ig-0008",
+        "ig-0009",
+        "ig-0010",
+        "ig-0011",
+        "ig-0012",
+        "ig-0013",
+        "ig-0014"
+      ],
+      "kid": {
+        "path": "Sachkunde/Tiere",
+        "name": "Igel"
+      }
+    },
+    {
+      "id": "wissen-wetter-jahreszeiten",
+      "name": "Wetter und Jahreszeiten",
+      "description": "Sachkunde Klasse 2: Jahreszeiten, Schnee, Gewitter und Regenbogen",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "wj-0001",
+        "wj-0002",
+        "wj-0003",
+        "wj-0004",
+        "wj-0005",
+        "wj-0006",
+        "wj-0007",
+        "wj-0008",
+        "wj-0009",
+        "wj-0010",
+        "wj-0011",
+        "wj-0012",
+        "wj-0013",
+        "wj-0014"
+      ],
+      "kid": {
+        "path": "Sachkunde",
+        "name": "Wetter und Jahreszeiten"
+      }
+    },
+    {
       "id": "wissen-nachrichten-2026-12-1",
       "name": "Nachrichten: Anfang Dezember 2026",
       "description": "Kindgerechte Fragen zu Themen der Woche bis 6. Dezember 2026 (nach logo!)",
@@ -13382,6 +13600,253 @@
       "kid": {
         "path": "Sachkunde/Fragequiz/Aktuelle Nachrichten",
         "name": "Anfang Dezember 2026"
+      }
+    },
+    {
+      "id": "deutsch-reime-tiere",
+      "name": "Reime mit Tieren",
+      "description": "Deutsch Klasse 2: Welches Tier reimt sich auf Haus, Schuh oder Nase?",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "rm-0001",
+        "rm-0002",
+        "rm-0003",
+        "rm-0004",
+        "rm-0005",
+        "rm-0006",
+        "rm-0007",
+        "rm-0008",
+        "rm-0009",
+        "rm-0010",
+        "rm-0011",
+        "rm-0012",
+        "rm-0013",
+        "rm-0014"
+      ],
+      "kid": {
+        "path": "Deutsch/Reime",
+        "name": "Reime mit Tieren"
+      }
+    },
+    {
+      "id": "deutsch-reime-haus",
+      "name": "Reime im Haus",
+      "description": "Deutsch Klasse 2: Was im Haus reimt sich auf Fisch, Kopf oder Klasse?",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "rm-0015",
+        "rm-0016",
+        "rm-0017",
+        "rm-0018",
+        "rm-0019",
+        "rm-0020",
+        "rm-0021",
+        "rm-0022",
+        "rm-0023",
+        "rm-0024",
+        "rm-0025",
+        "rm-0026",
+        "rm-0027",
+        "rm-0028"
+      ],
+      "kid": {
+        "path": "Deutsch/Reime",
+        "name": "Reime im Haus"
+      }
+    },
+    {
+      "id": "deutsch-grammatik-artikel",
+      "name": "Der, die oder das?",
+      "description": "Deutsch Klasse 2: den richtigen Begleiter (Artikel) sagen",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "gk-0001",
+        "gk-0002",
+        "gk-0003",
+        "gk-0004",
+        "gk-0005",
+        "gk-0006",
+        "gk-0007",
+        "gk-0008",
+        "gk-0009",
+        "gk-0010",
+        "gk-0011",
+        "gk-0012",
+        "gk-0013",
+        "gk-0014"
+      ],
+      "kid": {
+        "path": "Deutsch/Grammatik",
+        "name": "Der, die, das"
+      }
+    },
+    {
+      "id": "deutsch-grammatik-mehrzahl",
+      "name": "Einzahl und Mehrzahl",
+      "description": "Deutsch Klasse 2: ein Hund, zwei Hunde",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "gk-0015",
+        "gk-0016",
+        "gk-0017",
+        "gk-0018",
+        "gk-0019",
+        "gk-0020",
+        "gk-0021",
+        "gk-0022",
+        "gk-0023",
+        "gk-0024",
+        "gk-0025",
+        "gk-0026",
+        "gk-0027",
+        "gk-0028"
+      ],
+      "kid": {
+        "path": "Deutsch/Grammatik",
+        "name": "Mehrzahl"
+      }
+    },
+    {
+      "id": "deutsch-grammatik-vergangenheit",
+      "name": "Gestern: Vergangenheit",
+      "description": "Deutsch Klasse 2: heute laufe ich, gestern lief ich",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "gk-0029",
+        "gk-0030",
+        "gk-0031",
+        "gk-0032",
+        "gk-0033",
+        "gk-0034",
+        "gk-0035",
+        "gk-0036",
+        "gk-0037",
+        "gk-0038",
+        "gk-0039",
+        "gk-0040",
+        "gk-0041",
+        "gk-0042"
+      ],
+      "kid": {
+        "path": "Deutsch/Grammatik",
+        "name": "Vergangenheit"
+      }
+    },
+    {
+      "id": "deutsch-rechtschreibung-wortende",
+      "name": "d oder t, b oder p, g oder k",
+      "description": "Deutsch Klasse 2: Wortende hörbar machen durch Verlängern (Hund – Hunde)",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 13,
+      "version": 1,
+      "ids": [
+        "rs-0001",
+        "rs-0002",
+        "rs-0003",
+        "rs-0004",
+        "rs-0005",
+        "rs-0006",
+        "rs-0007",
+        "rs-0008",
+        "rs-0009",
+        "rs-0010",
+        "rs-0011",
+        "rs-0012",
+        "rs-0013"
+      ],
+      "kid": {
+        "path": "Deutsch/Rechtschreibung",
+        "name": "d oder t, b oder p"
+      }
+    },
+    {
+      "id": "deutsch-rechtschreibung-gross-klein",
+      "name": "Groß oder klein",
+      "description": "Deutsch Klasse 2: Namenwörter groß, Tuwörter und Wiewörter klein",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "rs-0014",
+        "rs-0015",
+        "rs-0016",
+        "rs-0017",
+        "rs-0018",
+        "rs-0019",
+        "rs-0020",
+        "rs-0021",
+        "rs-0022",
+        "rs-0023",
+        "rs-0024",
+        "rs-0025",
+        "rs-0026",
+        "rs-0027"
+      ],
+      "kid": {
+        "path": "Deutsch/Rechtschreibung",
+        "name": "Groß oder klein"
+      }
+    },
+    {
+      "id": "deutsch-rechtschreibung-silben",
+      "name": "Silben zählen",
+      "description": "Deutsch Klasse 2: Wörter in Silben klatschen",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "rs-0028",
+        "rs-0029",
+        "rs-0030",
+        "rs-0031",
+        "rs-0032",
+        "rs-0033",
+        "rs-0034",
+        "rs-0035",
+        "rs-0036",
+        "rs-0037",
+        "rs-0038",
+        "rs-0039",
+        "rs-0040",
+        "rs-0041"
+      ],
+      "kid": {
+        "path": "Deutsch/Rechtschreibung",
+        "name": "Silben zählen"
       }
     }
   ]

@@ -10075,7 +10075,7 @@
     }
   ],
   "areas": {
-    "version": 28,
+    "version": 29,
     "tree": [
       {
         "name": "Einstieg",
@@ -13711,7 +13711,8 @@
           "listen",
           "read",
           "quiz"
-        ]
+        ],
+        "questionImages": true
       }
     },
     {

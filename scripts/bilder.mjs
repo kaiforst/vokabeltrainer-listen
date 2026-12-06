@@ -79,6 +79,7 @@ function fragePrompt(liste, frage, antwort, hinweis, motiv) {
     "aber nichts im Bild darf ihr widersprechen oder etwas sachlich Falsches zeigen (falsche Tageszeit, falsches Futter, falscher Ort).",
     "Im Zweifel lieber ein kleiner Hinweis auf die Antwort als etwas Falsches.",
     "Kommen in der Frage Anzahlen vor, zeige diese Dinge genau in der genannten Anzahl oder nur ein einzelnes davon – nie eine andere Anzahl, die Kinder zählen nach.",
+    "Bei Rechengeschichten die Ausgangslage aus dem ersten Satz zeigen, bevor etwas dazukommt oder weggenommen wird – keine halb erzählte Szene, deren Zahlen nicht zusammenpassen.",
     "Tiere und Menschen anatomisch richtig: keine zusätzlichen Arme, Beine oder Finger.",
     "Alles physikalisch möglich: Äste wachsen sichtbar aus dem Stamm, Tiere sitzen, stehen oder laufen auf festem Grund; wer springt, springt sichtbar von etwas ab.",
     "Keine Landkarten mit Grenzen im Inneren eines Landes, die stimmen meist nicht.",

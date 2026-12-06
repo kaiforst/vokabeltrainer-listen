@@ -3395,7 +3395,8 @@
           "listen",
           "read"
         ],
-        "inOrder": true
+        "inOrder": true,
+        "image": "bilder/nachrichten/nachrichten-text-2026-12-1-streusalz.webp"
       }
     },
     {
@@ -3421,7 +3422,8 @@
           "listen",
           "read"
         ],
-        "inOrder": true
+        "inOrder": true,
+        "image": "bilder/nachrichten/nachrichten-text-2026-12-1-rote-liste.webp"
       }
     },
     {
@@ -3447,7 +3449,8 @@
           "listen",
           "read"
         ],
-        "inOrder": true
+        "inOrder": true,
+        "image": "bilder/nachrichten/nachrichten-text-2026-12-1-wuensche-in-new-york.webp"
       }
     },
     {
@@ -3473,7 +3476,8 @@
           "listen",
           "read"
         ],
-        "inOrder": true
+        "inOrder": true,
+        "image": "bilder/nachrichten/nachrichten-text-2026-12-1-milchstrasse.webp"
       }
     },
     {
@@ -3499,7 +3503,8 @@
           "listen",
           "read"
         ],
-        "inOrder": true
+        "inOrder": true,
+        "image": "bilder/nachrichten/nachrichten-text-2026-12-1-sauberes-klassenzimmer.webp"
       }
     },
     {
@@ -10075,7 +10080,7 @@
     }
   ],
   "areas": {
-    "version": 29,
+    "version": 31,
     "tree": [
       {
         "name": "Einstieg",
@@ -11126,7 +11131,8 @@
           "listen",
           "read",
           "quiz"
-        ]
+        ],
+        "questionImages": true
       }
     },
     {
@@ -11656,7 +11662,8 @@
           "listen",
           "read",
           "quiz"
-        ]
+        ],
+        "questionImages": true
       }
     },
     {
@@ -13610,7 +13617,8 @@
       ],
       "kid": {
         "path": "Mathe/Sachaufgaben",
-        "name": "Gemischte Aufgaben"
+        "name": "Gemischte Aufgaben",
+        "questionImages": true
       }
     },
     {
@@ -13639,7 +13647,8 @@
       ],
       "kid": {
         "path": "Mathe/Sachaufgaben",
-        "name": "Eichhörnchen"
+        "name": "Eichhörnchen",
+        "questionImages": true
       }
     },
     {
@@ -13675,7 +13684,8 @@
           "listen",
           "read",
           "quiz"
-        ]
+        ],
+        "questionImages": true
       }
     },
     {
@@ -13748,7 +13758,8 @@
           "listen",
           "read",
           "quiz"
-        ]
+        ],
+        "questionImages": true
       }
     },
     {

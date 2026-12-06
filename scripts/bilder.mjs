@@ -69,7 +69,9 @@ function fragePrompt(liste, frage, antwort, hinweis) {
     "Zeige, worum es in der Frage geht – das Tier, den Ort, die Jahreszeit oder die Szene. Die Antwort soll nicht das Hauptmotiv sein,",
     "aber nichts im Bild darf ihr widersprechen oder etwas sachlich Falsches zeigen (falsche Tageszeit, falsches Futter, falscher Ort).",
     "Im Zweifel lieber ein kleiner Hinweis auf die Antwort als etwas Falsches.",
-    "Bei Rechenaufgaben nur die Szene zeigen, keine abzählbaren Mengen von Dingen.",
+    "Kommen in der Frage Anzahlen vor, zeige diese Dinge genau in der genannten Anzahl oder nur ein einzelnes davon – nie eine andere Anzahl, die Kinder zählen nach.",
+    "Tiere und Menschen anatomisch richtig: keine zusätzlichen Arme, Beine oder Finger.",
+    "Keine Landkarten mit Grenzen im Inneren eines Landes, die stimmen meist nicht.",
     "Ein klares Motiv in der Mitte, einfacher heller Hintergrund, gut erkennbar auch klein.",
     ...STIL,
   ].join("\n");

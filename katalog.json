@@ -3321,11 +3321,12 @@
       "id": "lesen-klasse-2-woerter",
       "name": "Lesen Klasse 2: Wörter",
       "description": "Wörter nach Rechtschreibmuster (ie, ei, au, sch, ck, Umlaute …) und Verben in verschiedenen Formen",
+      "level": "K2",
       "task": "read",
       "promptLang": "de",
       "answerLang": "de",
       "count": 99,
-      "version": 1,
+      "version": 2,
       "filter": {
         "topics": [
           "Lesen/Klasse 2/Wörter"
@@ -3340,11 +3341,12 @@
       "id": "lesen-klasse-2-saetze",
       "name": "Lesen Klasse 2: Sätze",
       "description": "Kurze Sätze zu Schule, Familie, Tieren, Wetter und Freizeit",
+      "level": "K2",
       "task": "read",
       "promptLang": "de",
       "answerLang": "de",
       "count": 30,
-      "version": 1,
+      "version": 2,
       "filter": {
         "topics": [
           "Lesen/Klasse 2/Sätze"
@@ -9804,7 +9806,7 @@
       "id": "kinder-englisch-erste-woerter",
       "name": "Englisch für Kinder: Erste Wörter",
       "description": "Zahlen von eins bis zehn, Farben und Tiere",
-      "level": "A1",
+      "level": "K2",
       "count": 23,
       "version": 1,
       "ids": [

@@ -13777,7 +13777,6 @@
         "name": "Quiz zur Woche",
         "modes": [
           "listen",
-          "read",
           "quiz"
         ]
       }
@@ -13992,7 +13991,6 @@
         "name": "d oder t, b oder p",
         "modes": [
           "listen",
-          "read",
           "quiz"
         ]
       }

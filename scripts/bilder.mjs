@@ -14,6 +14,7 @@
 // Aufruf: node scripts/bilder.mjs                              Nachrichtenbilder erzeugen
 //         node scripts/bilder.mjs --fragen wissen-igel,…       Bilder zu den Fragen dieser Listen erzeugen
 //         … --neu ig-0004,ig-0005                              diese Fragebilder neu erzeugen (vorhandene ersetzen)
+//         … --motiv "sa-0026=Zwei Kinder winken …"             Motiv eines Fragebilds vorgeben und es neu erzeugen (mehrfach möglich)
 //         … --probe                                            nur zeigen, welche Bilder mit welcher Beschreibung entstünden
 // Danach: Bilder ansehen, node scripts/pruefe.mjs, committen.
 
@@ -31,7 +32,14 @@ const fragenArg = process.argv.indexOf("--fragen");
 const fragenListen = fragenArg >= 0 ? (process.argv[fragenArg + 1] ?? "").split(",").filter(Boolean) : null;
 // --neu <karten-id,…>: diese Fragebilder neu erzeugen, auch wenn es sie schon gibt
 const neuArg = process.argv.indexOf("--neu");
-const neuIds = neuArg >= 0 ? (process.argv[neuArg + 1] ?? "").split(",").filter(Boolean) : [];
+// --motiv "<karten-id>=<Beschreibung>" (mehrfach): Motiv dieses Fragebilds selbst vorgeben; erzeugt es neu
+const motive = new Map(
+  process.argv
+    .flatMap((a, i) => (a === "--motiv" ? [process.argv[i + 1] ?? ""] : []))
+    .map((m) => [m.slice(0, m.indexOf("=")).trim(), m.slice(m.indexOf("=") + 1).trim()])
+    .filter(([id, text]) => id && text),
+);
+const neuIds = [...(neuArg >= 0 ? (process.argv[neuArg + 1] ?? "").split(",").filter(Boolean) : []), ...motive.keys()];
 
 const KATALOG = join(ROOT, "katalog.json");
 const katalog = JSON.parse(readFileSync(KATALOG, "utf8"));
@@ -61,11 +69,12 @@ function nachrichtPrompt(liste, text) {
   ].join("\n");
 }
 
-function fragePrompt(liste, frage, antwort, hinweis) {
+function fragePrompt(liste, frage, antwort, hinweis, motiv) {
   return [
     "Freundliche Bilderbuch-Illustration für Grundschulkinder zu dieser Quizfrage:",
     `„${frage}“ (Thema: ${liste.kid.name ?? liste.name})`,
     `Richtige Antwort: „${antwort}“.${hinweis ? ` Sachlich dazu: ${hinweis}` : ""}`,
+    ...(motiv ? [`Motiv – genau so zeichnen, das geht allem Folgenden vor: ${motiv}`] : []),
     "Zeige, worum es in der Frage geht – das Tier, den Ort, die Jahreszeit oder die Szene. Die Antwort soll nicht das Hauptmotiv sein,",
     "aber nichts im Bild darf ihr widersprechen oder etwas sachlich Falsches zeigen (falsche Tageszeit, falsches Futter, falscher Ort).",
     "Im Zweifel lieber ein kleiner Hinweis auf die Antwort als etwas Falsches.",
@@ -146,7 +155,7 @@ function fragen(ids) {
       if (existsSync(join(ROOT, dateien[i])) && !neuIds.includes(k)) return;
       const [frage, antwort, , , , hinweis] = karten.get(k) ?? [];
       if (!frage || !antwort) return console.error(`✗ ${k}: Karte nicht gefunden`);
-      auftraege.push({ datei: dateien[i], size: "1024x1024", prompt: fragePrompt(liste, frage, antwort, hinweis) });
+      auftraege.push({ datei: dateien[i], size: "1024x1024", prompt: fragePrompt(liste, frage, antwort, hinweis, motive.get(k)) });
     });
     if (!liste.kid.questionImages) setzen.push({ liste, dateien, setze: () => (liste.kid.questionImages = true) });
   }

@@ -1866,7 +1866,11 @@
         "em-0008",
         "em-0009",
         "em-0010"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "1er"
+      }
     },
     {
       "id": "wissen-einmaleins-2er",
@@ -1889,7 +1893,11 @@
         "em-0018",
         "em-0019",
         "em-0020"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "2er"
+      }
     },
     {
       "id": "wissen-einmaleins-3er",
@@ -1912,7 +1920,11 @@
         "em-0028",
         "em-0029",
         "em-0030"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "3er"
+      }
     },
     {
       "id": "wissen-einmaleins-4er",
@@ -1935,7 +1947,11 @@
         "em-0038",
         "em-0039",
         "em-0040"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "4er"
+      }
     },
     {
       "id": "wissen-einmaleins-5er",
@@ -1958,7 +1974,11 @@
         "em-0048",
         "em-0049",
         "em-0050"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "5er"
+      }
     },
     {
       "id": "wissen-einmaleins-6er",
@@ -1981,7 +2001,11 @@
         "em-0058",
         "em-0059",
         "em-0060"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "6er"
+      }
     },
     {
       "id": "wissen-einmaleins-7er",
@@ -2004,7 +2028,11 @@
         "em-0068",
         "em-0069",
         "em-0070"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "7er"
+      }
     },
     {
       "id": "wissen-einmaleins-8er",
@@ -2027,7 +2055,11 @@
         "em-0078",
         "em-0079",
         "em-0080"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "8er"
+      }
     },
     {
       "id": "wissen-einmaleins-9er",
@@ -2050,7 +2082,11 @@
         "em-0088",
         "em-0089",
         "em-0090"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "9er"
+      }
     },
     {
       "id": "wissen-einmaleins-10er",
@@ -2073,7 +2109,11 @@
         "em-0098",
         "em-0099",
         "em-0100"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "short": "10er"
+      }
     },
     {
       "id": "grundwortschatz-start",
@@ -3290,6 +3330,10 @@
         "topics": [
           "Lesen/Klasse 2/Wörter"
         ]
+      },
+      "kid": {
+        "path": "Deutsch/Vorlesen",
+        "name": "Wörter"
       }
     },
     {
@@ -3305,6 +3349,10 @@
         "topics": [
           "Lesen/Klasse 2/Sätze"
         ]
+      },
+      "kid": {
+        "path": "Deutsch/Vorlesen",
+        "name": "Sätze"
       }
     },
     {
@@ -9751,10 +9799,47 @@
           "Grundwortschatz/Abstrakte Begriffe"
         ]
       }
+    },
+    {
+      "id": "kinder-englisch-erste-woerter",
+      "name": "Englisch für Kinder: Erste Wörter",
+      "description": "Zahlen von eins bis zehn, Farben und Tiere",
+      "level": "A1",
+      "count": 23,
+      "version": 1,
+      "ids": [
+        "gw-0181",
+        "gw-0182",
+        "gw-0183",
+        "gw-0184",
+        "gw-0185",
+        "gw-0186",
+        "gw-0187",
+        "gw-0188",
+        "gw-0189",
+        "gw-0190",
+        "ke-0506",
+        "ke-0071",
+        "ke-0993",
+        "ke-0263",
+        "ke-0069",
+        "ke-0971",
+        "nt-0001",
+        "nt-0002",
+        "nt-0003",
+        "nt-0004",
+        "nt-0005",
+        "nt-0006",
+        "nt-0008"
+      ],
+      "kid": {
+        "path": "English",
+        "name": "Erste Wörter"
+      }
     }
   ],
   "areas": {
-    "version": 25,
+    "version": 26,
     "tree": [
       {
         "name": "Einstieg",
@@ -10554,11 +10639,41 @@
       {
         "name": "Mathe: Sachaufgaben",
         "lists": [
-          "wissen-sachaufgaben-k2"
+          "wissen-sachaufgaben-k2",
+          "wissen-sachaufgaben-eichhoernchen"
         ],
         "areas": [],
         "icon": "shopping-cart",
         "section": "wissen"
+      },
+      {
+        "name": "Grundschule",
+        "icon": "smile",
+        "section": "wissen",
+        "lists": [],
+        "areas": [
+          {
+            "name": "Sachkunde: Tiere",
+            "lists": [
+              "wissen-eichhoernchen"
+            ],
+            "areas": []
+          },
+          {
+            "name": "Aktuelle Nachrichten",
+            "lists": [
+              "wissen-nachrichten-2026-12-1"
+            ],
+            "areas": []
+          },
+          {
+            "name": "Englisch",
+            "lists": [
+              "kinder-englisch-erste-woerter"
+            ],
+            "areas": []
+          }
+        ]
       }
     ]
   },
@@ -10620,8 +10735,20 @@
     {
       "id": "sachaufgaben",
       "file": "karten/sachaufgaben.txt",
+      "version": 2,
+      "count": 42
+    },
+    {
+      "id": "eichhoernchen",
+      "file": "karten/eichhoernchen.txt",
       "version": 1,
-      "count": 30
+      "count": 14
+    },
+    {
+      "id": "nachrichten",
+      "file": "karten/nachrichten.txt",
+      "version": 1,
+      "count": 10
     }
   ],
   "cardLists": [
@@ -10683,7 +10810,11 @@
         "hs-0045",
         "hs-0046",
         "hs-0047"
-      ]
+      ],
+      "kid": {
+        "path": "Sachkunde/Fragequiz",
+        "name": "Hauptstädte Europas"
+      }
     },
     {
       "id": "wissen-hauptstaedte-bekannt",
@@ -11204,7 +11335,11 @@
         "bl-0029",
         "bl-0030",
         "bl-0031"
-      ]
+      ],
+      "kid": {
+        "path": "Sachkunde/Fragequiz",
+        "name": "Bundesländer"
+      }
     },
     {
       "id": "en-grammatik-verben-a1",
@@ -12994,7 +13129,11 @@
         "em-0098",
         "em-0099",
         "em-0100"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/1×1",
+        "name": "Gemischt – alle Reihen"
+      }
     },
     {
       "id": "wissen-einmaleins-gross",
@@ -13150,7 +13289,98 @@
         "sa-0028",
         "sa-0029",
         "sa-0030"
-      ]
+      ],
+      "kid": {
+        "path": "Mathe/Sachaufgaben",
+        "name": "Gemischte Aufgaben"
+      }
+    },
+    {
+      "id": "wissen-sachaufgaben-eichhoernchen",
+      "name": "Sachaufgaben: Eichhörnchen",
+      "description": "Rechengeschichten rund ums Eichhörnchen: plus, minus, mal und geteilt bis 100",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 12,
+      "version": 1,
+      "ids": [
+        "sa-0031",
+        "sa-0032",
+        "sa-0033",
+        "sa-0034",
+        "sa-0035",
+        "sa-0036",
+        "sa-0037",
+        "sa-0038",
+        "sa-0039",
+        "sa-0040",
+        "sa-0041",
+        "sa-0042"
+      ],
+      "kid": {
+        "path": "Mathe/Sachaufgaben",
+        "name": "Eichhörnchen"
+      }
+    },
+    {
+      "id": "wissen-eichhoernchen",
+      "name": "Eichhörnchen",
+      "description": "Sachkunde Klasse 2: Kobel, Vorrat, Winterruhe und mehr rund ums Eichhörnchen",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 14,
+      "version": 1,
+      "ids": [
+        "eh-0001",
+        "eh-0002",
+        "eh-0003",
+        "eh-0004",
+        "eh-0005",
+        "eh-0006",
+        "eh-0007",
+        "eh-0008",
+        "eh-0009",
+        "eh-0010",
+        "eh-0011",
+        "eh-0012",
+        "eh-0013",
+        "eh-0014"
+      ],
+      "kid": {
+        "path": "Sachkunde/Tiere",
+        "name": "Eichhörnchen"
+      }
+    },
+    {
+      "id": "wissen-nachrichten-2026-12-1",
+      "name": "Nachrichten: Anfang Dezember 2026",
+      "description": "Kindgerechte Fragen zu Themen der Woche bis 6. Dezember 2026 (nach logo!)",
+      "level": "K2",
+      "task": "ask",
+      "promptLang": "de",
+      "answerLang": "de",
+      "count": 10,
+      "version": 1,
+      "ids": [
+        "nn-0001",
+        "nn-0002",
+        "nn-0003",
+        "nn-0004",
+        "nn-0005",
+        "nn-0006",
+        "nn-0007",
+        "nn-0008",
+        "nn-0009",
+        "nn-0010"
+      ],
+      "kid": {
+        "path": "Sachkunde/Fragequiz/Aktuelle Nachrichten",
+        "name": "Anfang Dezember 2026"
+      }
     }
   ]
 }

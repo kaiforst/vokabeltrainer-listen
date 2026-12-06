@@ -12,11 +12,17 @@ Wortschatz und Listen für den Vokabeltrainer. Die App baut diesen Stand mit `no
   zeigt sie unter diesen vier Rubriken, in dieser Reihenfolge.
   Eine Liste kann unter `media` ein Video tragen (`{ "title": …, "url": "https://…" }`, nur https), etwa die Rede
   auf YouTube; die App zeigt dafür einen Knopf auf der Listenseite, in der Übung und im Ergebnis.
+  **Grundschulmodus:** Eine Liste mit `"kid": { "path": "Mathe/1×1", "name": "…", "short": "7er" }` erscheint auf
+  der Kinder-Startseite. Der erste Teil des Pfads ist die Kachel (Mathe, Deutsch, Sachkunde, English; eine neue
+  erscheint mit Standardbild), jeder weitere eine Auswahlebene darunter. `name` (optional) ersetzt dort den
+  Listennamen, `short` (optional, höchstens 5 Zeichen) zeigt die Liste als kleinen Zahlenknopf. Reihenfolge wie in
+  dieser Datei. Listen ohne `kid` erscheinen im Grundschulmodus nicht. Neue Kinderlisten hängen in der
+  Katalogansicht unter dem Bereich „Grundschule“.
 - `woerter/<quelle>.txt`: je Quelle die Wörter im Importformat mit Kopfzeile
   `id; Deutsch; Englisch; Weitere Antworten; Niveau; Themen; Beispiel Englisch; Beispiel Deutsch`
 
 Ändert sich eine Wortdatei, steigt ihre `version` in `katalog.json`; ändert sich eine Liste, deren `version`;
-ändert sich der Baum, `areas.version`.
+ändert sich der Baum oder ein `kid` (Grundschulmodus), `areas.version` – nur dann übernimmt die App geänderte `kid`-Angaben.
 IDs bleiben stabil, denn an ihnen hängt der Lernstand. Andere Lernsprachen bekommen eine eigene Quelle mit
 `"lang": "fr"` (bzw. `es`, `it`, `no`, `nl`) und eigene IDs (`fr-…`).
 
@@ -43,7 +49,7 @@ mit `|` getrennt, weil eine Antwort ein Komma enthalten kann („went, gone“).
 In `katalog.json` stehen die Dateien unter `cards` (mit `"kind": "form"` und `"lang"` für Grammatik) und die Listen
 unter `cardLists` (`"task": "ask"` für Wissen, `"task": "form"` für Grammatik, `"strict": true` für Artikel-Listen,
 bei denen der Artikel stimmen muss). So lesen ältere App-Stände sie nicht als Vokabeln. IDs: `hs-` Hauptstädte, `bl-`
-Bundesländer, `bk-` Bundeskanzler, `bp-` Bundespräsidenten, `em-` Einmaleins, `sa-` Sachaufgaben, `gv-en-` englische Verben, `gp-es-`/`gp-it-` Präsens.
+Bundesländer, `bk-` Bundeskanzler, `bp-` Bundespräsidenten, `em-` Einmaleins, `sa-` Sachaufgaben, `eh-` Eichhörnchen, `nn-` Nachrichten für Kinder (je Woche eine Liste), `gv-en-` englische Verben, `gp-es-`/`gp-it-` Präsens.
 Hauptstädte sind gegen Wikidata (P36) geprüft. Kartenlisten tragen als Klasse höchstens `K5` („ab Klasse 5“), mehr kennt die App nicht.
 
 **Quiz (Entwurf):** In `quiz/` stehen Probefragen für das Quiz „Die Wissensleiter“ (Konzept:

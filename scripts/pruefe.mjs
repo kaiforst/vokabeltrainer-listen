@@ -247,6 +247,18 @@ for (const l of katalog.cardLists ?? []) {
   if (l.count !== (l.ids ?? []).length) err("katalog.json", `Liste ${l.id}: count ${l.count}, IDs ${(l.ids ?? []).length}`);
 }
 
+// ---------- Grundschulmodus: `kid` an Listen ----------
+// Pfad aus Namen mit „/“ getrennt (oberste Ebene = Kachel), optional Anzeigename und Kurzname für den Zahlenknopf
+for (const l of [...(katalog.lists ?? []), ...(katalog.cardLists ?? [])]) {
+  if (l.kid === undefined) continue;
+  const { path, name, short, ...rest } = l.kid;
+  const teile = typeof path === "string" ? path.split("/") : [];
+  if (!teile.length || teile.some((t) => !t.trim() || t !== t.trim())) err("katalog.json", `Liste ${l.id}: kid.path „${path}“ ungültig`);
+  if (name !== undefined && (typeof name !== "string" || !name.trim())) err("katalog.json", `Liste ${l.id}: kid.name leer`);
+  if (short !== undefined && (typeof short !== "string" || !short.trim() || short.length > 5)) err("katalog.json", `Liste ${l.id}: kid.short höchstens 5 Zeichen`);
+  if (Object.keys(rest).length) err("katalog.json", `Liste ${l.id}: kid kennt ${Object.keys(rest).join(", ")} nicht`);
+}
+
 console.log(
   `\n${dateien.length} Wortdateien, ${woerter} Wörter, ${mehrfach.length} Wortpaare in mehreren Dateien` +
     (nurDateien.length ? `, davon ${neueDubletten} in den geprüften Dateien` : "") +

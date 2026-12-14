@@ -17,13 +17,13 @@ es-sf-0014; tanzen; bailar; ; A1; Freizeit/Sport/Sportarten; Baila todos los vie
 es-sf-0015; Fahrrad; la bicicleta; la bici; A1; Freizeit/Sport/Ausrüstung; Mi bicicleta nueva es ligera y rápida.; Mein neues Fahrrad ist leicht und schnell.
 es-sf-0016; Rad fahren; montar en bicicleta; ir en bici, andar en bicicleta; A1; Freizeit/Sport/Sportarten; En verano vamos al lago montando en bicicleta.; Im Sommer fahren wir mit dem Rad zum See.
 es-sf-0017; Schwimmbad; la piscina; la alberca, la pileta; A1; Freizeit/Sport/Sportarten; La piscina abre a las siete de la mañana.; Das Schwimmbad öffnet morgens um sieben.
-es-sf-0018; schnell; rápido; veloz; A1; Freizeit/Sport/Training; Es muy rápido en distancias cortas.; Er ist auf kurzen Strecken sehr schnell.
+es-sf-0018; schnell; rápido; veloz, rápidamente, deprisa; A1; Freizeit/Sport/Training; Es muy rápido en distancias cortas.; Er ist auf kurzen Strecken sehr schnell.
 es-sf-0019; langsam; lento; despacio; A1; Freizeit/Sport/Training; Empieza lento y luego ve más rápido.; Beginne langsam und werde später schneller.
-es-sf-0020; stark; fuerte; ; A1; Freizeit/Sport/Training; Tiene los brazos fuertes de tanto nadar.; Ihre Arme sind vom Schwimmen stark.
+es-sf-0020; stark; fuerte; robusto; A1; Freizeit/Sport/Training; Tiene los brazos fuertes de tanto nadar.; Ihre Arme sind vom Schwimmen stark.
 es-sf-0021; Trainer; el entrenador; la entrenadora; A1; Freizeit/Sport/Verein; Nuestro entrenador explica muy bien cada ejercicio.; Unser Trainer erklärt jede Übung sehr gut.
 es-sf-0022; Training; el entrenamiento; ; A1; Freizeit/Sport/Training; El entrenamiento empieza a las seis de la tarde.; Das Training beginnt um sechs Uhr abends.
 es-sf-0023; Punkt; el punto; ; A1; Freizeit/Sport/Wettkampf; Necesitamos un punto más para ganar.; Wir brauchen noch einen Punkt zum Sieg.
-es-sf-0024; werfen; lanzar; tirar; A1; Freizeit/Sport/Training; Puede lanzar el balón muy lejos.; Er kann den Ball sehr weit werfen.
+es-sf-0024; werfen; lanzar; tirar, echar, arrojar; A1; Freizeit/Sport/Training; Puede lanzar el balón muy lejos.; Er kann den Ball sehr weit werfen.
 es-sf-0025; Basketball; el baloncesto; el básquet, el básquetbol; A1; Freizeit/Sport/Sportarten; Juegan al baloncesto en el gimnasio del colegio.; Sie spielen Basketball in der Schulturnhalle.
 es-sf-0026; Handball; el balonmano; ; A2; Freizeit/Sport/Sportarten; El balonmano es muy popular en Alemania.; Handball ist in Deutschland sehr beliebt.
 es-sf-0027; Volleyball; el voleibol; el vóley; A2; Freizeit/Sport/Sportarten; Ayer jugamos al voleibol en la playa.; Wir haben gestern am Strand Volleyball gespielt.
@@ -35,18 +35,18 @@ es-sf-0032; wandern; hacer senderismo; caminar, ir de excursión; A2; Freizeit/S
 es-sf-0033; reiten; montar a caballo; cabalgar; A2; Freizeit/Sport/Sportarten; Aprendió a montar a caballo a los seis años.; Sie lernte mit sechs Jahren reiten.
 es-sf-0034; Ski fahren; esquiar; ; A2; Freizeit/Sport/Sportarten; Esquiamos en Austria todos los inviernos.; Wir fahren jeden Winter in Österreich Ski.
 es-sf-0035; Schlittschuh laufen; patinar sobre hielo; patinar; A2; Freizeit/Sport/Sportarten; Los niños patinan sobre hielo en el lago helado.; Die Kinder laufen auf dem zugefrorenen See Schlittschuh.
-es-sf-0036; klettern; escalar; trepar; A2; Freizeit/Sport/Sportarten; Escala todos los martes en el nuevo rocódromo.; Er klettert jeden Dienstag in der neuen Halle.
+es-sf-0036; klettern; escalar; trepar, subir; A2; Freizeit/Sport/Sportarten; Escala todos los martes en el nuevo rocódromo.; Er klettert jeden Dienstag in der neuen Halle.
 es-sf-0037; trainieren; entrenar; entrenarse; A2; Freizeit/Sport/Training; El equipo entrena duro para la nueva temporada.; Die Mannschaft trainiert hart für die neue Saison.
 es-sf-0038; sich aufwärmen; calentar; hacer calentamiento; A2; Freizeit/Sport/Training; Calienta siempre antes de empezar a correr.; Wärm dich immer auf, bevor du läufst.
 es-sf-0039; sich dehnen; estirar; estirarse; A2; Freizeit/Sport/Training; Estira bien las piernas después de correr.; Dehne nach dem Lauf deine Beine gut.
 es-sf-0040; Übung; el ejercicio; ; A2; Freizeit/Sport/Training; Este ejercicio es bueno para la espalda.; Diese Übung ist gut für deinen Rücken.
-es-sf-0041; Verein; el club; ; A2; Freizeit/Sport/Verein; Nuestro club tiene más de quinientos socios.; Unser Verein hat mehr als fünfhundert Mitglieder.
-es-sf-0042; Mitglied; el socio; la socia, el miembro; A2; Freizeit/Sport/Verein; Es socio del club desde hace diez años.; Er ist seit zehn Jahren Vereinsmitglied.
+es-sf-0041; Verein; el club; la asociación; A2; Freizeit/Sport/Verein; Nuestro club tiene más de quinientos socios.; Unser Verein hat mehr als fünfhundert Mitglieder.
+es-sf-0042; Mitglied; el socio; la socia, el miembro, la miembro; A2; Freizeit/Sport/Verein; Es socio del club desde hace diez años.; Er ist seit zehn Jahren Vereinsmitglied.
 es-sf-0043; Turnhalle; el pabellón deportivo; el polideportivo, el gimnasio; A2; Freizeit/Sport/Verein; El pabellón deportivo está cerrado durante las vacaciones.; Die Turnhalle ist in den Ferien geschlossen.
 es-sf-0044; Fitnessstudio; el gimnasio; el gym; A2; Freizeit/Sport/Fitnessstudio; Voy al gimnasio antes del trabajo.; Ich gehe vor der Arbeit ins Fitnessstudio.
 es-sf-0045; Spieler; el jugador; la jugadora; A2; Freizeit/Sport/Wettkampf; El mejor jugador recibió un pequeño premio.; Der beste Spieler bekam einen kleinen Preis.
 es-sf-0046; Schiedsrichter; el árbitro; la árbitra; A2; Freizeit/Sport/Wettkampf; El árbitro le sacó tarjeta amarilla al jugador.; Der Schiedsrichter zeigte dem Spieler eine Gelbe Karte.
-es-sf-0047; Zuschauer; el espectador; la espectadora; A2; Freizeit/Sport/Wettkampf; Miles de espectadores vieron el último partido.; Tausende Zuschauer sahen das letzte Spiel.
+es-sf-0047; Zuschauer; el espectador; la espectadora, los espectadores, el público, la audiencia, el telespectador; A2; Freizeit/Sport/Wettkampf; Miles de espectadores vieron el último partido.; Tausende Zuschauer sahen das letzte Spiel.
 es-sf-0048; Wettkampf; la competición; la competencia; A2; Freizeit/Sport/Wettkampf; Ganó su primera competición a los doce años.; Sie gewann ihren ersten Wettkampf mit zwölf.
 es-sf-0049; Rennen; la carrera; ; A2; Freizeit/Sport/Wettkampf; La carrera empieza temprano el domingo por la mañana.; Das Rennen startet früh am Sonntagmorgen.
 es-sf-0050; Sieg; la victoria; el triunfo; A2; Freizeit/Sport/Wettkampf; El equipo celebró la victoria toda la noche.; Die Mannschaft feierte den Sieg die ganze Nacht.
@@ -95,12 +95,12 @@ es-sf-0092; Schläger; la raqueta; la pala; B1; Freizeit/Sport/Ausrüstung; Mi r
 es-sf-0093; Netz; la red; ; B1; Freizeit/Sport/Ausrüstung; La pelota tocó la red y volvió atrás.; Der Ball berührte das Netz und fiel zurück.
 es-sf-0094; Pfeife; el silbato; el pito; B1; Freizeit/Sport/Ausrüstung; El entrenador tocó el silbato dos veces con fuerza.; Der Trainer blies zweimal laut in seine Pfeife.
 es-sf-0095; Matte; la colchoneta; la esterilla; B1; Freizeit/Sport/Ausrüstung; Recoged las colchonetas después de la clase.; Räumt die Matten nach der Stunde weg.
-es-sf-0096; Leistung; el rendimiento; ; B2; Freizeit/Sport/Training; Su rendimiento mejoró claramente durante el invierno.; Ihre Leistung verbesserte sich über den Winter deutlich.
+es-sf-0096; Leistung; el rendimiento; el desempeño, el logro, la actuación; B2; Freizeit/Sport/Training; Su rendimiento mejoró claramente durante el invierno.; Ihre Leistung verbesserte sich über den Winter deutlich.
 es-sf-0097; Ehrgeiz; la ambición; ; B2; Freizeit/Sport/Training; Su ambición le lleva a entrenar cada día.; Sein Ehrgeiz treibt ihn zu täglichem Training.
 es-sf-0098; Disziplin; la disciplina; ; B2; Freizeit/Sport/Training; El éxito en el deporte requiere disciplina y paciencia.; Erfolg im Sport braucht Disziplin und Geduld.
 es-sf-0099; Taktik; la táctica; ; B2; Freizeit/Sport/Wettkampf; El entrenador cambió la táctica en el descanso.; Der Trainer änderte zur Halbzeit die Taktik.
 es-sf-0100; Strategie; la estrategia; ; B2; Freizeit/Sport/Wettkampf; Su estrategia era sencilla, pero muy eficaz.; Ihre Strategie war einfach, aber sehr wirkungsvoll.
-es-sf-0101; Gegner; el adversario; la adversaria, el contrincante, el oponente; B2; Freizeit/Sport/Wettkampf; Nunca hay que subestimar a un adversario desconocido.; Man sollte einen unbekannten Gegner nie unterschätzen.
+es-sf-0101; Gegner; el adversario; la adversaria, el contrincante, el oponente, el rival, la rival; B2; Freizeit/Sport/Wettkampf; Nunca hay que subestimar a un adversario desconocido.; Man sollte einen unbekannten Gegner nie unterschätzen.
 es-sf-0102; Rivale; el rival; la rival; B2; Freizeit/Sport/Wettkampf; Los dos rivales vuelven a enfrentarse en la final.; Die beiden Rivalen treffen im Finale wieder aufeinander.
 es-sf-0103; Favorit; el favorito; la favorita; B2; Freizeit/Sport/Wettkampf; El favorito perdió por sorpresa en la primera ronda.; Der Favorit verlor überraschend in der ersten Runde.
 es-sf-0104; Außenseiter; el equipo modesto; el no favorito, la cenicienta, el outsider; B2; Freizeit/Sport/Wettkampf; El equipo modesto sorprendió a todos con una clara victoria.; Der Außenseiter überraschte alle mit einem klaren Sieg.
@@ -132,11 +132,11 @@ es-sf-0129; Doping; el dopaje; el doping; C1; Freizeit/Sport/Wettkampf; El dopaj
 es-sf-0130; Dopingkontrolle; el control antidopaje; el control antidoping; C1; Freizeit/Sport/Wettkampf; El ganador tuvo que pasar el control antidopaje.; Der Sieger musste zur Dopingkontrolle gehen.
 es-sf-0131; Sportsgeist; la deportividad; el juego limpio; C1; Freizeit/Sport/Wettkampf; Tras la amarga derrota mostró una auténtica deportividad.; Nach der bitteren Niederlage zeigte er wahren Sportsgeist.
 es-sf-0132; Ehrenamt; el voluntariado; el trabajo voluntario; C1; Freizeit/Sport/Verein; El club solo funciona gracias al voluntariado.; Der Verein funktioniert nur dank des Ehrenamts.
-es-sf-0133; Vorstand; la junta directiva; la directiva; C1; Freizeit/Sport/Verein; La junta directiva decidió renovar el pabellón.; Der Vorstand beschloss, die Turnhalle zu renovieren.
+es-sf-0133; Vorstand; la junta directiva; la directiva, el consejo de administración, la dirección; C1; Freizeit/Sport/Verein; La junta directiva decidió renovar el pabellón.; Der Vorstand beschloss, die Turnhalle zu renovieren.
 es-sf-0134; Satzung; los estatutos; ; C1; Freizeit/Sport/Verein; Los estatutos establecen la finalidad del club.; Die Satzung legt den Zweck des Vereins fest.
 es-sf-0135; Jahreshauptversammlung; la asamblea general anual; la asamblea anual, la asamblea general; C1; Freizeit/Sport/Verein; La asamblea general anual elige a una nueva junta directiva.; Die Jahreshauptversammlung wählt einen neuen Vorstand.
 es-sf-0136; Nachwuchsförderung; la formación de jóvenes talentos; el fomento de la cantera, el trabajo de cantera; C1; Freizeit/Sport/Verein; El club invierte mucho en la formación de jóvenes talentos.; Der Verein investiert stark in die Nachwuchsförderung.
-es-sf-0137; Sponsoring; el patrocinio; ; C1; Freizeit/Sport/Verein; Sin patrocinio el torneo no podría celebrarse.; Ohne Sponsoring könnte das Turnier nicht stattfinden.
+es-sf-0137; Sponsoring; el patrocinio; el sponsoring; C1; Freizeit/Sport/Verein; Sin patrocinio el torneo no podría celebrarse.; Ohne Sponsoring könnte das Turnier nicht stattfinden.
 es-sf-0138; Übertragung; la retransmisión; la transmisión; C1; Freizeit/Sport/Wettkampf; Millones de personas vieron la retransmisión en directo de la final.; Millionen sahen die Live-Übertragung des Endspiels.
 es-sf-0139; Zerrung; la distensión muscular; el tirón, la distensión; C1; Freizeit/Sport/Training; Se perdió dos partidos por una distensión muscular.; Er verpasste wegen einer Zerrung zwei Spiele.
 es-sf-0140; Verstauchung; el esguince; la torcedura; C1; Freizeit/Sport/Training; El esguince la mantuvo semanas fuera de la pista.; Die Verstauchung hielt sie wochenlang vom Platz fern.

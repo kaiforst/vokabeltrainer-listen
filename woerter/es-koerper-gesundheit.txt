@@ -41,9 +41,9 @@ es-kg-0038; Zahnschmerzen; el dolor de muelas; el dolor de dientes; A2; Gesundhe
 es-kg-0039; Bauchschmerzen; el dolor de barriga; el dolor de tripa, el dolor de estómago; A2; Gesundheit/Symptome; La niña tiene dolor de barriga antes de cada examen.; Das Mädchen hat vor jedem Test Bauchschmerzen.
 es-kg-0040; Halsschmerzen; el dolor de garganta; ; A2; Gesundheit/Symptome; El té caliente ayuda contra el dolor de garganta.; Warmer Tee hilft gegen Halsschmerzen.
 es-kg-0041; Grippe; la gripe; la gripa; A2; Gesundheit/Krankheiten; Mucha gente coge la gripe en enero.; Viele Menschen bekommen im Januar die Grippe.
-es-kg-0042; Medikament; el medicamento; la medicina; A2; Gesundheit/Apotheke & Medikamente; Este medicamento alivia el dolor rápidamente.; Dieses Medikament hilft schnell gegen die Schmerzen.
+es-kg-0042; Medikament; el medicamento; la medicina, el fármaco; A2; Gesundheit/Apotheke & Medikamente; Este medicamento alivia el dolor rápidamente.; Dieses Medikament hilft schnell gegen die Schmerzen.
 es-kg-0043; Rezept (ein Rezept vom Arzt); la receta; ; A2; Gesundheit/Apotheke & Medikamente; Para estas pastillas necesita una receta.; Für diese Tabletten brauchen Sie ein Rezept.
-es-kg-0044; Termin; la cita; ; A2; Gesundheit/Beim Arzt; He pedido cita para el viernes por la mañana.; Ich habe einen Termin für Freitagmorgen gemacht.
+es-kg-0044; Termin; la cita; la fecha, la hora; A2; Gesundheit/Beim Arzt; He pedido cita para el viernes por la mañana.; Ich habe einen Termin für Freitagmorgen gemacht.
 es-kg-0045; Krankenschwester; la enfermera; el enfermero; A2; Gesundheit/Krankenhaus; La enfermera ve a los pacientes cada hora.; Die Krankenschwester sieht jede Stunde nach den Patienten.
 es-kg-0046; Patient; el paciente; la paciente; A2; Gesundheit/Krankenhaus; Hoy el paciente se encuentra mucho mejor.; Dem Patienten geht es heute viel besser.
 es-kg-0047; Wartezimmer; la sala de espera; ; A2; Gesundheit/Beim Arzt; Esta mañana la sala de espera estaba llena.; Das Wartezimmer war heute Morgen voll.
@@ -58,8 +58,8 @@ es-kg-0055; zittern; temblar; tiritar; A2; Gesundheit/Symptome; Temblaba con el 
 es-kg-0056; niesen; estornudar; ; A2; Gesundheit/Symptome; Estornuda cada vez que se le acerca un gato.; Sie niest jedes Mal, wenn eine Katze in die Nähe kommt.
 es-kg-0057; sich erkälten; resfriarse; constiparse, coger frío; A2; Gesundheit/Krankheiten; Sin chaqueta te vas a resfriar.; Ohne Jacke wirst du dich noch erkälten.
 es-kg-0058; sich ausruhen; descansar; ; A2; Gesundheit/Gesunde Lebensweise; Deberías descansar unos días.; Du solltest dich ein paar Tage ausruhen.
-es-kg-0059; untersuchen; examinar; explorar, revisar; A2; Gesundheit/Beim Arzt; El médico examinó al niño con mucho cuidado.; Der Arzt untersuchte den Jungen sehr gründlich.
-es-kg-0060; Zahnarzt; el dentista; la dentista; A2; Gesundheit/Beim Arzt; Voy al dentista dos veces al año.; Ich gehe zweimal im Jahr zu meinem Zahnarzt.
+es-kg-0059; untersuchen; examinar; explorar, revisar, analizar, investigar; A2; Gesundheit/Beim Arzt; El médico examinó al niño con mucho cuidado.; Der Arzt untersuchte den Jungen sehr gründlich.
+es-kg-0060; Zahnarzt; el dentista; la dentista, el odontólogo; A2; Gesundheit/Beim Arzt; Voy al dentista dos veces al año.; Ich gehe zweimal im Jahr zu meinem Zahnarzt.
 es-kg-0061; Gehirn; el cerebro; ; B1; Gesundheit/Körper; El cerebro necesita oxígeno y dormir lo suficiente.; Das Gehirn braucht Sauerstoff und genug Schlaf.
 es-kg-0062; Lunge; el pulmón; los pulmones; B1; Gesundheit/Körper; Con los años, fumar daña los pulmones.; Rauchen schädigt die Lunge über die Jahre.
 es-kg-0063; Leber; el hígado; ; B1; Gesundheit/Körper; Demasiado alcohol perjudica el hígado.; Zu viel Alkohol schadet der Leber.
@@ -96,7 +96,7 @@ es-kg-0093; Krankenversicherung; el seguro médico; el seguro de salud; B1; Gesu
 es-kg-0094; Überweisung (zum Facharzt); el volante; la derivación, la remisión; B1; Gesundheit/Beim Arzt; Necesito un volante para el especialista.; Ich brauche eine Überweisung zum Facharzt.
 es-kg-0095; Notaufnahme; la sala de urgencias; urgencias, las urgencias; B1; Gesundheit/Krankenhaus; Fueron directamente a la sala de urgencias.; Sie fuhren direkt in die Notaufnahme.
 es-kg-0096; Diagnose; el diagnóstico; ; B2; Gesundheit/Beim Arzt; El diagnóstico fue una sorpresa total.; Die Diagnose kam völlig überraschend.
-es-kg-0097; Behandlung; el tratamiento; ; B2; Gesundheit/Beim Arzt; El tratamiento dura unos tres meses en total.; Die Behandlung dauert insgesamt etwa drei Monate.
+es-kg-0097; Behandlung; el tratamiento; la terapia; B2; Gesundheit/Beim Arzt; El tratamiento dura unos tres meses en total.; Die Behandlung dauert insgesamt etwa drei Monate.
 es-kg-0098; Therapie; la terapia; ; B2; Gesundheit/Krankenhaus; La nueva terapia muestra muy buenos resultados.; Die neue Therapie zeigt sehr gute Ergebnisse.
 es-kg-0099; Operation; la operación; la cirugía, la intervención; B2; Gesundheit/Krankenhaus; La operación duró más de lo previsto.; Die Operation dauerte länger als erwartet.
 es-kg-0100; Chirurg; el cirujano; la cirujana; B2; Gesundheit/Krankenhaus; El cirujano explicó cada paso de la intervención.; Der Chirurg erklärte jeden Schritt des Eingriffs.
@@ -106,7 +106,7 @@ es-kg-0103; Ultraschall; la ecografía; el ultrasonido; B2; Gesundheit/Beim Arzt
 es-kg-0104; Blutdruck; la tensión; la tensión arterial, la presión arterial; B2; Gesundheit/Symptome; Tiene la tensión un poco alta.; Sein Blutdruck ist etwas zu hoch.
 es-kg-0105; Puls; el pulso; ; B2; Gesundheit/Symptome; La enfermera le tomaba el pulso cada hora.; Die Schwester maß stündlich seinen Puls.
 es-kg-0106; Kreislauf; la circulación; ; B2; Gesundheit/Körper; Las duchas frías son buenas para la circulación.; Kalte Duschen sind gut für den Kreislauf.
-es-kg-0107; Immunsystem; el sistema inmunitario; el sistema inmunológico; B2; Gesundheit/Gesunde Lebensweise; Dormir lo suficiente refuerza el sistema inmunitario.; Genug Schlaf stärkt das Immunsystem.
+es-kg-0107; Immunsystem; el sistema inmunitario; el sistema inmunológico, el sistema inmune; B2; Gesundheit/Gesunde Lebensweise; Dormir lo suficiente refuerza el sistema inmunitario.; Genug Schlaf stärkt das Immunsystem.
 es-kg-0108; Stoffwechsel; el metabolismo; ; B2; Gesundheit/Gesunde Lebensweise; Las comidas regulares mantienen el metabolismo activo.; Regelmäßige Mahlzeiten halten den Stoffwechsel in Schwung.
 es-kg-0109; Erreger; el patógeno; el agente patógeno, el germen; B2; Gesundheit/Krankheiten; El patógeno se propaga rápido en espacios cerrados.; Der Erreger verbreitet sich schnell in geschlossenen Räumen.
 es-kg-0110; Infektion; la infección; ; B2; Gesundheit/Krankheiten; La infección se trató con antibióticos.; Die Infektion wurde mit Antibiotika behandelt.
@@ -114,12 +114,12 @@ es-kg-0111; ansteckend; contagioso; ; B2; Gesundheit/Krankheiten; Esta enfermeda
 es-kg-0112; chronisch; crónico; ; B2; Gesundheit/Krankheiten; Desde hace años sufre dolores crónicos.; Er leidet seit Jahren unter chronischen Schmerzen.
 es-kg-0113; Nebenwirkung; el efecto secundario; ; B2; Gesundheit/Apotheke & Medikamente; Este medicamento tiene muy pocos efectos secundarios.; Dieses Medikament hat sehr wenige Nebenwirkungen.
 es-kg-0114; Dosierung; la dosis; la posología; B2; Gesundheit/Apotheke & Medikamente; Por favor, respete exactamente la dosis recomendada.; Bitte halten Sie sich genau an die empfohlene Dosierung.
-es-kg-0115; Wirkstoff; el principio activo; ; B2; Gesundheit/Apotheke & Medikamente; Las dos pastillas contienen el mismo principio activo.; Beide Tabletten enthalten den gleichen Wirkstoff.
+es-kg-0115; Wirkstoff; el principio activo; la sustancia activa; B2; Gesundheit/Apotheke & Medikamente; Las dos pastillas contienen el mismo principio activo.; Beide Tabletten enthalten den gleichen Wirkstoff.
 es-kg-0116; verschreiben; recetar; ; B2; Gesundheit/Beim Arzt; El médico le recetó un analgésico suave.; Der Arzt verschrieb ein leichtes Schmerzmittel.
 es-kg-0117; sich erholen; recuperarse; ; B2; Gesundheit/Gesunde Lebensweise; Se recuperó rápido después de la operación.; Sie erholte sich nach der Operation schnell.
 es-kg-0118; vorbeugen; prevenir; ; B2; Gesundheit/Gesunde Lebensweise; El ejercicio ayuda a prevenir muchas enfermedades comunes.; Bewegung hilft, vielen häufigen Krankheiten vorzubeugen.
 es-kg-0119; Vorsorgeuntersuchung; el chequeo; la revisión médica, el reconocimiento médico; B2; Gesundheit/Beim Arzt; Un chequeo periódico puede salvarte la vida.; Eine regelmäßige Vorsorgeuntersuchung kann Leben retten.
-es-kg-0120; Ernährung; la alimentación; la nutrición; B2; Gesundheit/Gesunde Lebensweise; Una buena alimentación es la base de la salud.; Gute Ernährung ist die Grundlage der Gesundheit.
+es-kg-0120; Ernährung; la alimentación; la nutrición, la dieta; B2; Gesundheit/Gesunde Lebensweise; Una buena alimentación es la base de la salud.; Gute Ernährung ist die Grundlage der Gesundheit.
 es-kg-0121; ausgewogen; equilibrado; ; B2; Gesundheit/Gesunde Lebensweise; Una dieta equilibrada incluye fruta y verdura.; Eine ausgewogene Ernährung enthält Obst und Gemüse.
 es-kg-0122; Sucht; la adicción; ; B2; Gesundheit/Krankheiten; Con el tiempo, su adicción destruyó su salud.; Seine Sucht zerstörte mit der Zeit seine Gesundheit.
 es-kg-0123; Erschöpfung; el agotamiento; ; B2; Gesundheit/Symptome; La trataron por agotamiento total.; Sie wurde wegen völliger Erschöpfung behandelt.

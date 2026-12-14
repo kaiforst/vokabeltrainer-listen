@@ -49,7 +49,7 @@ xe-0046; interessieren; to interest; ; B1; Allgemein/Verben; Politics does not i
 xe-0047; ausreichen; to be enough; to be sufficient; B1; Allgemein/Verben; The money will not be enough for a new car.; Das Geld wird für ein neues Auto nicht ausreichen.
 xe-0048; beschädigen; to damage; ; B1; Allgemein/Verben; The storm damaged the roof of our house.; Der Sturm hat das Dach unseres Hauses beschädigt.
 xe-0049; biegen; to bend; ; B1; Allgemein/Verben; He bent the wire with his bare hands.; Er bog den Draht mit bloßen Händen.
-xe-0050; erledigen; to get done; to deal with; B1; Allgemein/Verben; I still have to get a few things done today.; Ich muss heute noch ein paar Sachen erledigen.
+xe-0050; erledigen; to get done; to deal with, to do something, to do; B1; Allgemein/Verben; I still have to get a few things done today.; Ich muss heute noch ein paar Sachen erledigen.
 xe-0051; ergänzen; to add; to complete; B1; Allgemein/Verben; Do you want to add anything to the list?; Möchtest du noch etwas auf der Liste ergänzen?
 xe-0052; festhalten; to hold on; to hold tight; B1; Allgemein/Verben; Hold on tight, the bus is about to start.; Halt dich gut fest, der Bus fährt gleich los.
 xe-0053; lehnen; to lean; ; B1; Allgemein/Verben; He leaned his bike against the wall.; Er lehnte sein Fahrrad an die Wand.
@@ -134,7 +134,7 @@ xe-0131; negativ; negative; ; B1; Allgemein/Adjektive; Don't always think about 
 xe-0132; ideal; ideal; ; B1; Allgemein/Adjektive; The weather was ideal for a bike ride.; Das Wetter war ideal für eine Radtour.
 xe-0133; fein; fine; ; B1; Allgemein/Adjektive; The sand on this beach is very fine.; Der Sand an diesem Strand ist sehr fein.
 xe-0134; gemischt; mixed; ; B1; Allgemein/Adjektive; The reactions to the film were mixed.; Die Reaktionen auf den Film waren gemischt.
-xe-0135; vollständig; complete; ; B1; Allgemein/Adjektive; Please bring a complete list of your books.; Bitte bring eine vollständige Liste deiner Bücher mit.
+xe-0135; vollständig; complete; entire, whole; B1; Allgemein/Adjektive; Please bring a complete list of your books.; Bitte bring eine vollständige Liste deiner Bücher mit.
 xe-0136; hervorragend; outstanding; excellent; B2; Allgemein/Adjektive; She gave an outstanding performance in the play.; Sie hat in dem Theaterstück eine hervorragende Leistung gezeigt.
 xe-0137; gewaltig; enormous; huge; B2; Allgemein/Adjektive; An enormous wave hit the small boat.; Eine gewaltige Welle traf das kleine Boot.
 xe-0138; eindeutig; clear; definite; B2; Allgemein/Adjektive; The result of the vote was clear.; Das Ergebnis der Abstimmung war eindeutig.
@@ -176,7 +176,7 @@ xe-0173; entweder; either; ; B1; Allgemein/Kleine Wörter; We can either go by b
 xe-0174; weder; neither; ; B1; Allgemein/Kleine Wörter; I like neither fish nor meat.; Ich mag weder Fisch noch Fleisch.
 xe-0175; allerdings; however; though; B1; Allgemein/Kleine Wörter; The hotel was nice. The food, however, was terrible.; Das Hotel war schön, das Essen war allerdings schrecklich.
 xe-0176; außerdem; besides; in addition; B1; Allgemein/Kleine Wörter; It is too late, and besides, I am tired.; Es ist zu spät, und außerdem bin ich müde.
-xe-0177; genauso; just as; in the same way; B1; Allgemein/Kleine Wörter; My new phone is just as good as the old one.; Mein neues Handy ist genauso gut wie das alte.
+xe-0177; genauso; just as; in the same way, as; B1; Allgemein/Kleine Wörter; My new phone is just as good as the old one.; Mein neues Handy ist genauso gut wie das alte.
 xe-0178; bloß; only; just; B1; Allgemein/Kleine Wörter; I only wanted to help you.; Ich wollte dir bloß helfen.
 xe-0179; eher; rather; sooner; B1; Allgemein/Kleine Wörter; I would rather stay at home tonight.; Ich bleibe heute Abend eher zu Hause.
 xe-0180; höchstens; at most; ; B1; Allgemein/Kleine Wörter; The film lasts an hour and a half at most.; Der Film dauert höchstens eineinhalb Stunden.
@@ -199,7 +199,7 @@ xe-0196; sodass; so that; ; B2; Allgemein/Kleine Wörter; It was very foggy, so 
 xe-0197; indem; by; ; B2; Allgemein/Kleine Wörter; You can save money by cooking at home.; Du kannst Geld sparen, indem du zu Hause kochst.
 xe-0198; ebenfalls; also; likewise; B2; Allgemein/Kleine Wörter; My brother is also studying medicine.; Mein Bruder studiert ebenfalls Medizin.
 xe-0199; möglicherweise; possibly; ; B2; Allgemein/Kleine Wörter; The train will possibly be a little late.; Der Zug wird möglicherweise etwas Verspätung haben.
-xe-0200; offenbar; apparently; evidently; B2; Allgemein/Kleine Wörter; Apparently nobody had told him about the meeting.; Offenbar hatte ihm niemand von dem Treffen erzählt.
+xe-0200; offenbar; apparently; evidently, obviously; B2; Allgemein/Kleine Wörter; Apparently nobody had told him about the meeting.; Offenbar hatte ihm niemand von dem Treffen erzählt.
 xe-0201; jedenfalls; anyway; in any case; B2; Allgemein/Kleine Wörter; I don't know about the others, but I'm coming anyway.; Ich weiß nicht, was die anderen machen, ich komme jedenfalls.
 xe-0202; nämlich; namely; ; B2; Allgemein/Kleine Wörter; Two pupils were missing, namely Anna and Tim.; Zwei Schüler fehlten, nämlich Anna und Tim.
 xe-0203; beispielsweise; for example; for instance; B2; Allgemein/Kleine Wörter; Many fruits, for example apples, grow here.; Viele Obstsorten, beispielsweise Äpfel, wachsen hier.
@@ -221,8 +221,8 @@ xe-0218; Vormittag; morning; ; A2; Allgemein/Zeit; I have two hours of maths on 
 xe-0219; Nachmittag; afternoon; ; A2; Allgemein/Zeit; We spent the whole afternoon in the park.; Wir haben den ganzen Nachmittag im Park verbracht.
 xe-0220; Viertelstunde; quarter of an hour; ; A2; Allgemein/Zeit; The bus comes every quarter of an hour.; Der Bus kommt jede Viertelstunde.
 xe-0221; früher (früher war alles anders); in the past; formerly; A2; Allgemein/Zeit; In the past there was a cinema in our street.; Früher gab es in unserer Straße ein Kino.
-xe-0222; damals; at that time; back then; A2; Allgemein/Zeit; Back then we didn't have mobile phones.; Damals hatten wir keine Handys.
-xe-0223; danach; afterwards; after that; A2; Allgemein/Zeit; We went shopping and afterwards we had lunch.; Wir waren einkaufen und haben danach zu Mittag gegessen.
+xe-0222; damals; at that time; back then, then; A2; Allgemein/Zeit; Back then we didn't have mobile phones.; Damals hatten wir keine Handys.
+xe-0223; danach; afterwards; after that, then; A2; Allgemein/Zeit; We went shopping and afterwards we had lunch.; Wir waren einkaufen und haben danach zu Mittag gegessen.
 xe-0224; täglich; daily; every day; A2; Allgemein/Zeit; I practise the piano for half an hour daily.; Ich übe täglich eine halbe Stunde Klavier.
 xe-0225; mittags; at midday; at lunchtime; A2; Allgemein/Zeit; At midday we eat in the school canteen.; Mittags essen wir in der Schulkantine.
 xe-0226; nachmittags; in the afternoon; ; A2; Allgemein/Zeit; In the afternoon I usually do my homework.; Nachmittags mache ich meistens meine Hausaufgaben.
@@ -268,7 +268,7 @@ xe-0265; neben; next to; beside; A1; Allgemein/Raum; Come and sit next to me.; K
 xe-0266; vor (vor dem Haus); in front of; ; A1; Allgemein/Raum; There is a big tree in front of our house.; Vor unserem Haus steht ein großer Baum.
 xe-0267; nach (nach Berlin fahren); to; ; A1; Allgemein/Raum; Tomorrow we are flying to Spain.; Morgen fliegen wir nach Spanien.
 xe-0268; oben; at the top; upstairs; A2; Allgemein/Raum; The bathroom is upstairs on the left.; Das Badezimmer ist oben links.
-xe-0269; unten; at the bottom; downstairs; A2; Allgemein/Raum; The kitchen is downstairs next to the living room.; Die Küche ist unten neben dem Wohnzimmer.
+xe-0269; unten; at the bottom; downstairs, down; A2; Allgemein/Raum; The kitchen is downstairs next to the living room.; Die Küche ist unten neben dem Wohnzimmer.
 xe-0270; vorne; at the front; ; A2; Allgemein/Raum; I like to sit at the front of the bus.; Ich sitze im Bus gern vorne.
 xe-0271; hinten; at the back; ; A2; Allgemein/Raum; The students at the back can't hear the teacher.; Die Schüler hinten können die Lehrerin nicht hören.
 xe-0272; drinnen; inside; indoors; A2; Allgemein/Raum; When it rains we play inside.; Wenn es regnet, spielen wir drinnen.
@@ -288,15 +288,15 @@ xe-0285; Rechteck; rectangle; ; A2; Allgemein/Raum; Draw a rectangle and a circl
 xe-0286; Breite; width; ; B1; Allgemein/Raum; Measure the width of the window first.; Miss zuerst die Breite des Fensters.
 xe-0287; Tiefe; depth; ; B1; Allgemein/Raum; The pool has a depth of three metres.; Das Becken hat eine Tiefe von drei Metern.
 xe-0288; entfernt; away; distant; B1; Allgemein/Raum; The village is ten kilometres away.; Das Dorf ist zehn Kilometer entfernt.
-xe-0289; außen; outside; on the outside; B1; Allgemein/Raum; The house is painted white on the outside.; Das Haus ist außen weiß gestrichen.
+xe-0289; außen; outside; on the outside, out; B1; Allgemein/Raum; The house is painted white on the outside.; Das Haus ist außen weiß gestrichen.
 xe-0290; außerhalb; outside; ; B1; Allgemein/Raum; We live just outside the city.; Wir wohnen knapp außerhalb der Stadt.
 xe-0291; nirgends; nowhere; ; B1; Allgemein/Raum; My key was nowhere to be found.; Mein Schlüssel war nirgends zu finden.
 xe-0292; woanders; somewhere else; elsewhere; B1; Allgemein/Raum; Let's go somewhere else, it's too full here.; Lass uns woanders hingehen, hier ist es zu voll.
 xe-0293; unterwegs; on the way; ; B1; Allgemein/Raum; I will call you when I'm on the way.; Ich rufe dich an, wenn ich unterwegs bin.
 xe-0294; rückwärts; backwards; ; B1; Allgemein/Raum; She parked the car backwards in the garage.; Sie parkte das Auto rückwärts in die Garage.
-xe-0295; Zentrum; centre; ; B1; Allgemein/Raum; Our hotel is right in the centre of the town.; Unser Hotel liegt direkt im Zentrum der Stadt.
+xe-0295; Zentrum; centre; middle; B1; Allgemein/Raum; Our hotel is right in the centre of the town.; Unser Hotel liegt direkt im Zentrum der Stadt.
 xe-0296; Abstand; distance; gap; B1; Allgemein/Raum; Please keep your distance from the car in front.; Bitte halte Abstand zum vorderen Auto.
-xe-0297; Umgebung; surroundings; area; B1; Allgemein/Raum; There are many nice walks in the area.; In der Umgebung gibt es viele schöne Spazierwege.
+xe-0297; Umgebung; surroundings; area, environment; B1; Allgemein/Raum; There are many nice walks in the area.; In der Umgebung gibt es viele schöne Spazierwege.
 xe-0298; Lage (eine ruhige Lage); location; position; B1; Allgemein/Raum; The hotel is in a perfect location by the sea.; Das Hotel hat eine perfekte Lage am Meer.
 xe-0299; Kurve; bend; curve; B1; Allgemein/Raum; Drive slowly, there is a sharp bend ahead.; Fahr langsam, vorne kommt eine scharfe Kurve.
 xe-0300; Hintergrund; background; ; B1; Allgemein/Raum; You can see the mountains in the background of the photo.; Im Hintergrund des Fotos sieht man die Berge.
@@ -311,7 +311,7 @@ xe-0308; Nähe; proximity; vicinity; B2; Allgemein/Raum; The proximity to the ai
 xe-0309; umgeben; to surround; ; B2; Allgemein/Raum; The castle is surrounded by a deep moat.; Das Schloss ist von einem tiefen Graben umgeben.
 xe-0310; hohl; hollow; ; B2; Allgemein/Raum; The old tree is completely hollow inside.; Der alte Baum ist innen völlig hohl.
 xe-0311; gebogen; curved; bent; B2; Allgemein/Raum; The bridge has a gently curved shape.; Die Brücke hat eine leicht gebogene Form.
-xe-0312; schräg; sloping; slanting; B2; Allgemein/Raum; Our attic room has a sloping ceiling.; Unser Dachzimmer hat eine schräge Decke.
+xe-0312; schräg; sloping; slanting, crooked; B2; Allgemein/Raum; Our attic room has a sloping ceiling.; Unser Dachzimmer hat eine schräge Decke.
 xe-0313; senkrecht; vertical; ; B2; Allgemein/Raum; Draw a vertical line down the middle.; Zieh eine senkrechte Linie in der Mitte nach unten.
 xe-0314; waagerecht; horizontal; ; B2; Allgemein/Raum; The shelf must be completely horizontal.; Das Regal muss ganz waagerecht sein.
 xe-0315; unterhalb; below; beneath; B2; Allgemein/Raum; The lake lies below the castle.; Der See liegt unterhalb der Burg.
@@ -327,7 +327,7 @@ xe-0324; Gramm; gram; ; A2; Allgemein/Mengen; You need two hundred grams of flou
 xe-0325; Kilo; kilo; ; A2; Allgemein/Mengen; A kilo of apples costs two euros at the market.; Ein Kilo Äpfel kostet auf dem Markt zwei Euro.
 xe-0326; Kilogramm; kilogram; ; A2; Allgemein/Mengen; The suitcase must not weigh more than twenty kilograms.; Der Koffer darf nicht mehr als zwanzig Kilogramm wiegen.
 xe-0327; Liter; litre; ; A2; Allgemein/Mengen; We drink about two litres of water a day.; Wir trinken etwa zwei Liter Wasser am Tag.
-xe-0328; Reihe; row; ; A2; Allgemein/Mengen; We sat in the third row of the cinema.; Wir saßen im Kino in der dritten Reihe.
+xe-0328; Reihe; row; series; A2; Allgemein/Mengen; We sat in the third row of the cinema.; Wir saßen im Kino in der dritten Reihe.
 xe-0329; doppelt; double; twice; A2; Allgemein/Mengen; This shirt costs double the price online.; Online kostet dieses Hemd den doppelten Preis.
 xe-0330; mehrere; several; ; A2; Allgemein/Mengen; I have tried to call you several times.; Ich habe mehrere Male versucht, dich anzurufen.
 xe-0331; weniger; less; fewer; A2; Allgemein/Mengen; I want to spend less time on my phone.; Ich will weniger Zeit am Handy verbringen.
@@ -346,9 +346,9 @@ xe-0343; Auswahl; selection; choice, range; B1; Allgemein/Mengen; The shop has a
 xe-0344; mehrmals; several times; repeatedly; B1; Allgemein/Mengen; I have read the letter several times.; Ich habe den Brief mehrmals gelesen.
 xe-0345; pro; per; ; B1; Allgemein/Mengen; The tickets cost ten euros per person.; Die Karten kosten zehn Euro pro Person.
 xe-0346; teilweise; partly; partially; B1; Allgemein/Mengen; The road was partly blocked by snow.; Die Straße war teilweise durch Schnee blockiert.
-xe-0347; Ziffer; digit; ; B1; Allgemein/Mengen; The secret code for the door has four digits.; Der Geheimcode für die Tür hat vier Ziffern.
+xe-0347; Ziffer; digit; figure; B1; Allgemein/Mengen; The secret code for the door has four digits.; Der Geheimcode für die Tür hat vier Ziffern.
 xe-0348; verdoppeln; to double; ; B1; Allgemein/Mengen; The number of visitors has doubled this year.; Die Zahl der Besucher hat sich dieses Jahr verdoppelt.
-xe-0349; gesamt; entire; whole; B1; Allgemein/Mengen; The entire class went on the trip.; Die gesamte Klasse ist mit auf den Ausflug gefahren.
+xe-0349; gesamt; entire; whole, total; B1; Allgemein/Mengen; The entire class went on the trip.; Die gesamte Klasse ist mit auf den Ausflug gefahren.
 xe-0350; Stapel; stack; pile; B2; Allgemein/Mengen; A stack of books lay on the teacher's desk.; Auf dem Lehrerpult lag ein Stapel Bücher.
 xe-0351; Maximum; maximum; ; B2; Allgemein/Mengen; The temperature reached a maximum of 35 degrees.; Die Temperatur erreichte ein Maximum von 35 Grad.
 xe-0352; Minimum; minimum; ; B2; Allgemein/Mengen; We need a minimum of ten players for the game.; Für das Spiel brauchen wir ein Minimum von zehn Spielern.
@@ -374,13 +374,13 @@ xe-0371; erraten; to guess; ; B1; Allgemein/Denken & Sprechen; You will never gu
 xe-0372; vermuten; to suppose; to assume; B1; Allgemein/Denken & Sprechen; I suppose he has missed the bus again.; Ich vermute, er hat wieder den Bus verpasst.
 xe-0373; sich irren; to be wrong; to be mistaken; B1; Allgemein/Denken & Sprechen; I think you are wrong about that.; Ich glaube, da irrst du dich.
 xe-0374; sich merken; to remember; to memorise; B1; Allgemein/Denken & Sprechen; Can you remember my new phone number?; Kannst du dir meine neue Telefonnummer merken?
-xe-0375; sich konzentrieren; to concentrate; ; B1; Allgemein/Denken & Sprechen; I can't concentrate when it is so loud.; Ich kann mich nicht konzentrieren, wenn es so laut ist.
+xe-0375; sich konzentrieren; to concentrate; to focus; B1; Allgemein/Denken & Sprechen; I can't concentrate when it is so loud.; Ich kann mich nicht konzentrieren, wenn es so laut ist.
 xe-0376; missverstehen; to misunderstand; ; B1; Allgemein/Denken & Sprechen; Sorry, I think you misunderstood me.; Entschuldigung, ich glaube, du hast mich missverstanden.
 xe-0377; besprechen; to discuss; to talk about; B1; Allgemein/Denken & Sprechen; Let's discuss the plan after lunch.; Lass uns den Plan nach dem Mittagessen besprechen.
 xe-0378; ansprechen; to speak to; to address; B1; Allgemein/Denken & Sprechen; A stranger spoke to me at the bus stop.; An der Bushaltestelle hat mich ein Fremder angesprochen.
 xe-0379; zweifeln; to doubt; ; B1; Allgemein/Denken & Sprechen; I never doubted you for a moment.; Ich habe keinen Moment an dir gezweifelt.
 xe-0380; nennen; to name; to call; B1; Allgemein/Denken & Sprechen; They named their son after his grandfather.; Sie nannten ihren Sohn nach seinem Großvater.
-xe-0381; mitteilen; to inform; to tell; B1; Allgemein/Denken & Sprechen; Please inform us of your new address.; Bitte teilen Sie uns Ihre neue Adresse mit.
+xe-0381; mitteilen; to inform; to tell, to tell someone something; B1; Allgemein/Denken & Sprechen; Please inform us of your new address.; Bitte teilen Sie uns Ihre neue Adresse mit.
 xe-0382; schweigen; to be silent; to keep quiet; B1; Allgemein/Denken & Sprechen; She said nothing and was silent for a long time.; Sie sagte nichts und schwieg lange.
 xe-0383; loben; to praise; ; B1; Allgemein/Denken & Sprechen; The teacher praised her for her good work.; Die Lehrerin lobte sie für ihre gute Arbeit.
 xe-0384; schimpfen; to tell off; to scold; B1; Allgemein/Denken & Sprechen; My mum told me off for coming home late.; Meine Mama hat geschimpft, weil ich zu spät nach Hause kam.
@@ -401,7 +401,7 @@ xe-0398; Erlaubnis; permission; ; B1; Allgemein/Denken & Sprechen; You need your
 xe-0399; sich erkundigen; to enquire; to ask; B2; Allgemein/Denken & Sprechen; I enquired about the times of the trains.; Ich habe mich nach den Abfahrtszeiten der Züge erkundigt.
 xe-0400; sich täuschen; to be mistaken; ; B2; Allgemein/Denken & Sprechen; If I'm not mistaken, the shop closes at six.; Wenn ich mich nicht täusche, schließt der Laden um sechs.
 xe-0401; feststellen; to notice; to discover; B2; Allgemein/Denken & Sprechen; We noticed that the window was open.; Wir stellten fest, dass das Fenster offen war.
-xe-0402; zitieren; to quote; ; B2; Allgemein/Denken & Sprechen; He likes to quote famous writers.; Er zitiert gern berühmte Schriftsteller.
+xe-0402; zitieren; to quote; to cite; B2; Allgemein/Denken & Sprechen; He likes to quote famous writers.; Er zitiert gern berühmte Schriftsteller.
 xe-0403; schwören; to swear; ; B2; Allgemein/Denken & Sprechen; I swear I didn't take your money.; Ich schwöre, dass ich dein Geld nicht genommen habe.
 xe-0404; äußern; to express; to voice; B2; Allgemein/Denken & Sprechen; She expressed her doubts about the plan.; Sie äußerte ihre Zweifel an dem Plan.
 xe-0405; begründen; to justify; to give reasons for; B2; Allgemein/Denken & Sprechen; You have to justify your opinion in the essay.; Du musst deine Meinung im Aufsatz begründen.
@@ -450,7 +450,7 @@ xe-0447; Trost; comfort; consolation; C1; Mensch/Gefühle; Her kind words were a
 xe-0448; Reue; remorse; regret; C1; Mensch/Gefühle; The thief showed no remorse at all.; Der Dieb zeigte überhaupt keine Reue.
 xe-0449; Kummer; sorrow; grief; C1; Mensch/Gefühle; She tried to hide her sorrow from the children.; Sie versuchte, ihren Kummer vor den Kindern zu verbergen.
 xe-0450; gerührt; moved; touched; C1; Mensch/Gefühle; We were deeply moved by his speech.; Wir waren von seiner Rede tief gerührt.
-xe-0451; frech; cheeky; ; A2; Mensch/Charakter; Don't be so cheeky to your grandmother!; Sei nicht so frech zu deiner Oma!
+xe-0451; frech; cheeky; bold; A2; Mensch/Charakter; Don't be so cheeky to your grandmother!; Sei nicht so frech zu deiner Oma!
 xe-0452; unordentlich; untidy; messy; A2; Mensch/Charakter; My brother's room is always very untidy.; Das Zimmer meines Bruders ist immer sehr unordentlich.
 xe-0453; gemein; mean; nasty; A2; Mensch/Charakter; It was really mean of you to laugh at him.; Es war echt gemein von dir, ihn auszulachen.
 xe-0454; unfreundlich; unfriendly; rude; A2; Mensch/Charakter; The waiter in the café was very unfriendly.; Der Kellner im Café war sehr unfreundlich.
@@ -483,7 +483,7 @@ xe-0480; sparsam; thrifty; economical; B1; Mensch/Charakter; My grandmother is v
 xe-0481; nachdenklich; thoughtful; ; B2; Mensch/Charakter; After the film he was quiet and thoughtful.; Nach dem Film war er still und nachdenklich.
 xe-0482; Fleiß; hard work; diligence; B2; Mensch/Charakter; She passed the exam thanks to her hard work.; Sie hat die Prüfung dank ihres Fleißes bestanden.
 xe-0483; ausgeglichen; balanced; even-tempered; C1; Mensch/Charakter; Yoga helps me to stay calm and balanced.; Yoga hilft mir, ruhig und ausgeglichen zu bleiben.
-xe-0484; aufrichtig; sincere; ; C1; Mensch/Charakter; Please accept my sincere apologies for the delay.; Bitte nehmen Sie meine aufrichtige Entschuldigung für die Verspätung an.
+xe-0484; aufrichtig; sincere; candid; C1; Mensch/Charakter; Please accept my sincere apologies for the delay.; Bitte nehmen Sie meine aufrichtige Entschuldigung für die Verspätung an.
 xe-0485; taktvoll; tactful; ; C1; Mensch/Charakter; She gave him a tactful answer.; Sie gab ihm eine taktvolle Antwort.
 xe-0486; Tugend; virtue; ; C1; Mensch/Charakter; Patience is not one of my virtues.; Geduld gehört nicht zu meinen Tugenden.
 xe-0487; gutmütig; good-natured; ; C1; Mensch/Charakter; Our old dog is lazy but very good-natured.; Unser alter Hund ist faul, aber sehr gutmütig.

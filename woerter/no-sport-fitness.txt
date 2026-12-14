@@ -17,9 +17,9 @@ no-sf-0014; tanzen; å danse; ; A1; Freizeit/Sport/Sportarten; Hun danser hver f
 no-sf-0015; Fahrrad; en sykkel; ; A1; Freizeit/Sport/Ausrüstung; Den nye sykkelen min er lett og rask.; Mein neues Fahrrad ist leicht und schnell.
 no-sf-0016; Rad fahren; å sykle; ; A1; Freizeit/Sport/Sportarten; Om sommeren sykler vi til sjøen.; Im Sommer fahren wir mit dem Rad zum See.
 no-sf-0017; Schwimmbad; en svømmehall; et svømmebasseng; A1; Freizeit/Sport/Sportarten; Svømmehallen åpner klokka sju om morgenen.; Das Schwimmbad öffnet morgens um sieben.
-no-sf-0018; schnell; rask; kjapp; A1; Freizeit/Sport/Training; Han er veldig rask på korte distanser.; Er ist auf kurzen Strecken sehr schnell.
+no-sf-0018; schnell; rask; kjapp, hurtig, fort, raskt; A1; Freizeit/Sport/Training; Han er veldig rask på korte distanser.; Er ist auf kurzen Strecken sehr schnell.
 no-sf-0019; langsam; langsom; ; A1; Freizeit/Sport/Training; Begynn langsomt og bli raskere etterpå.; Beginne langsam und werde später schneller.
-no-sf-0020; stark; sterk; ; A1; Freizeit/Sport/Training; Armene hennes er sterke etter all svømmingen.; Ihre Arme sind vom Schwimmen stark.
+no-sf-0020; stark; sterk; kraftig, solid; A1; Freizeit/Sport/Training; Armene hennes er sterke etter all svømmingen.; Ihre Arme sind vom Schwimmen stark.
 no-sf-0021; Trainer; en trener; ; A1; Freizeit/Sport/Verein; Treneren vår forklarer hver øvelse veldig godt.; Unser Trainer erklärt jede Übung sehr gut.
 no-sf-0022; Training; en trening; ; A1; Freizeit/Sport/Training; Treningen begynner klokka seks om kvelden.; Das Training beginnt um sechs Uhr abends.
 no-sf-0023; Punkt; et poeng; ; A1; Freizeit/Sport/Wettkampf; Vi trenger ett poeng til for å vinne.; Wir brauchen noch einen Punkt zum Sieg.
@@ -46,7 +46,7 @@ no-sf-0043; Turnhalle; en gymsal; ; A2; Freizeit/Sport/Verein; Gymsalen er steng
 no-sf-0044; Fitnessstudio; et treningssenter; et fitnesssenter; A2; Freizeit/Sport/Fitnessstudio; Jeg går på treningssenteret før jeg skal på jobb.; Ich gehe vor der Arbeit ins Fitnessstudio.
 no-sf-0045; Spieler; en spiller; ; A2; Freizeit/Sport/Wettkampf; Den beste spilleren fikk en liten premie.; Der beste Spieler bekam einen kleinen Preis.
 no-sf-0046; Schiedsrichter; en dommer; ; A2; Freizeit/Sport/Wettkampf; Dommeren viste spilleren et gult kort.; Der Schiedsrichter zeigte dem Spieler eine Gelbe Karte.
-no-sf-0047; Zuschauer; en tilskuer; ; A2; Freizeit/Sport/Wettkampf; Tusenvis av tilskuere så den siste kampen.; Tausende Zuschauer sahen das letzte Spiel.
+no-sf-0047; Zuschauer; en tilskuer; et publikum, tilskuere, en seer, en tv-seer; A2; Freizeit/Sport/Wettkampf; Tusenvis av tilskuere så den siste kampen.; Tausende Zuschauer sahen das letzte Spiel.
 no-sf-0048; Wettkampf; en konkurranse; ; A2; Freizeit/Sport/Wettkampf; Hun vant sin første konkurranse da hun var tolv.; Sie gewann ihren ersten Wettkampf mit zwölf.
 no-sf-0049; Rennen; et løp; ; A2; Freizeit/Sport/Wettkampf; Løpet starter veldig tidlig søndag morgen.; Das Rennen startet früh am Sonntagmorgen.
 no-sf-0050; Sieg; en seier; ; A2; Freizeit/Sport/Wettkampf; Laget feiret seieren hele natten lang.; Die Mannschaft feierte den Sieg die ganze Nacht.
@@ -132,7 +132,7 @@ no-sf-0129; Doping; en doping; ; C1; Freizeit/Sport/Wettkampf; Doping ødelegger
 no-sf-0130; Dopingkontrolle; en dopingkontroll; ; C1; Freizeit/Sport/Wettkampf; Vinneren måtte rett etter løpet til dopingkontroll.; Der Sieger musste zur Dopingkontrolle gehen.
 no-sf-0131; Sportsgeist; en sportsånd; ; C1; Freizeit/Sport/Wettkampf; Etter det bitre nederlaget viste han ekte sportsånd.; Nach der bitteren Niederlage zeigte er wahren Sportsgeist.
 no-sf-0132; Ehrenamt; frivillig arbeid; en frivillighet; C1; Freizeit/Sport/Verein; Klubben fungerer bare takket være frivillig arbeid.; Der Verein funktioniert nur dank des Ehrenamts.
-no-sf-0133; Vorstand; et styre; ; C1; Freizeit/Sport/Verein; Styret besluttet å pusse opp gymsalen.; Der Vorstand beschloss, die Turnhalle zu renovieren.
+no-sf-0133; Vorstand; et styre; en konsernledelse, en toppledelse; C1; Freizeit/Sport/Verein; Styret besluttet å pusse opp gymsalen.; Der Vorstand beschloss, die Turnhalle zu renovieren.
 no-sf-0134; Satzung; vedtekter; ; C1; Freizeit/Sport/Verein; Vedtektene fastsetter tydelig formålet med denne klubben.; Die Satzung legt den Zweck des Vereins fest.
 no-sf-0135; Jahreshauptversammlung; et årsmøte; ; C1; Freizeit/Sport/Verein; På årsmøtet velger medlemmene et nytt styre.; Die Jahreshauptversammlung wählt einen neuen Vorstand.
 no-sf-0136; Nachwuchsförderung; en talentutvikling; en ungdomssatsing; C1; Freizeit/Sport/Verein; Klubben investerer mye penger i talentutvikling hvert år.; Der Verein investiert stark in die Nachwuchsförderung.

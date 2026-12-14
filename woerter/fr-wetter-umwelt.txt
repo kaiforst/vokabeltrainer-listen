@@ -7,7 +7,7 @@ fr-wu-0004; Wind; le vent; ; A1; Natur/Umwelt/Wetter; Le vent est très fort auj
 fr-wu-0005; Wolke; le nuage; ; A1; Natur/Umwelt/Wetter; Il y a un gros nuage au-dessus de la maison.; Über dem Haus ist eine große Wolke.
 fr-wu-0006; Himmel (der blaue Himmel); le ciel; ; A1; Natur/Umwelt/Wetter; Le ciel est bleu ce matin.; Der Himmel ist heute Morgen blau.
 fr-wu-0007; Wetter; le temps; la météo; A1; Natur/Umwelt/Wetter; Le temps est beau cette semaine.; Das Wetter ist diese Woche schön.
-fr-wu-0008; warm; chaud; doux, bon; A1; Natur/Umwelt/Wetter; Il fait chaud dans le jardin aujourd'hui.; Es ist heute warm im Garten.
+fr-wu-0008; warm; chaud; doux, bon, tiède; A1; Natur/Umwelt/Wetter; Il fait chaud dans le jardin aujourd'hui.; Es ist heute warm im Garten.
 fr-wu-0009; kalt; froid; ; A1; Natur/Umwelt/Wetter; En janvier, il fait très froid dehors.; Draußen ist es im Januar sehr kalt.
 fr-wu-0010; heiß; chaud; très chaud, brûlant, caniculaire; A1; Natur/Umwelt/Wetter; L'été a été très chaud et long.; Der Sommer war heiß und lang.
 fr-wu-0011; Sommer; l'été; ; A1; Natur/Umwelt/Jahreszeiten; En été, nous nous baignons dans le lac.; Im Sommer schwimmen wir im See.
@@ -41,10 +41,10 @@ fr-wu-0038; Regenbogen; l'arc-en-ciel; ; A2; Natur/Umwelt/Wetter; Après la plui
 fr-wu-0039; Schauer; l'averse; ; A2; Natur/Umwelt/Wetter; Une courte averse est possible dans l'après-midi.; Am Nachmittag ist ein kurzer Schauer möglich.
 fr-wu-0040; wehen; souffler; ; A2; Natur/Umwelt/Wetter; Un vent froid souffle du nord.; Ein kalter Wind weht aus dem Norden.
 fr-wu-0041; frieren; avoir froid; geler; A2; Natur/Umwelt/Wetter; Sans veste, tu vas avoir froid dehors.; Ohne Jacke wirst du draußen frieren.
-fr-wu-0042; Umwelt; l'environnement; ; A2; Natur/Umwelt/Umweltschutz; Nous devons protéger l'environnement pour nos enfants.; Wir müssen die Umwelt für unsere Kinder schützen.
+fr-wu-0042; Umwelt; l'environnement; le milieu, les alentours; A2; Natur/Umwelt/Umweltschutz; Nous devons protéger l'environnement pour nos enfants.; Wir müssen die Umwelt für unsere Kinder schützen.
 fr-wu-0043; Klima; le climat; ; A2; Natur/Umwelt/Klima & Klimawandel; Le climat sur la côte est doux.; Das Klima an der Küste ist mild.
 fr-wu-0044; Energie; l'énergie; ; A2; Natur/Umwelt/Energie; Notre maison consomme beaucoup d'énergie en hiver.; Unser Haus verbraucht im Winter viel Energie.
-fr-wu-0045; Strom; l'électricité; le courant; A2; Natur/Umwelt/Energie; Pendant la tempête, l'électricité a été coupée.; Während des Sturms fiel der Strom aus.
+fr-wu-0045; Strom; l'électricité; le courant, le courant électrique; A2; Natur/Umwelt/Energie; Pendant la tempête, l'électricité a été coupée.; Während des Sturms fiel der Strom aus.
 fr-wu-0046; Mülltonne; la poubelle; le bac à ordures; A2; Natur/Umwelt/Recycling; La poubelle derrière la maison est pleine.; Die Mülltonne hinter dem Haus ist voll.
 fr-wu-0047; Plastik; le plastique; ; A2; Natur/Umwelt/Recycling; Il y a trop de plastique dans la mer.; Es gibt zu viel Plastik im Meer.
 fr-wu-0048; Glas (aus Glas gemacht); le verre; ; A2; Natur/Umwelt/Recycling; Le vieux verre va dans le conteneur à verre.; Altes Glas gehört in den Glascontainer.
@@ -54,11 +54,11 @@ fr-wu-0051; Flasche; la bouteille; ; A2; Natur/Umwelt/Recycling; Rapporte les bo
 fr-wu-0052; Plastiktüte; le sac en plastique; le sac plastique; A2; Natur/Umwelt/Recycling; Au supermarché, je ne prends jamais de sac en plastique.; Im Supermarkt nehme ich nie eine Plastiktüte.
 fr-wu-0053; recyceln; recycler; ; A2; Natur/Umwelt/Recycling; À la maison, nous recyclons le verre, le papier et le plastique.; Zu Hause recyceln wir Glas, Papier und Plastik.
 fr-wu-0054; wegwerfen; jeter; ; A2; Natur/Umwelt/Recycling; Ne jette pas de nourriture qui est encore bonne.; Wirf kein Essen weg, das noch gut ist.
-fr-wu-0055; sparen; économiser; ; A2; Natur/Umwelt/Energie; Nous essayons d'économiser l'eau et l'électricité.; Wir versuchen, Wasser und Strom zu sparen.
+fr-wu-0055; sparen; économiser; épargner, mettre de côté; A2; Natur/Umwelt/Energie; Nous essayons d'économiser l'eau et l'électricité.; Wir versuchen, Wasser und Strom zu sparen.
 fr-wu-0056; trennen; trier; séparer; A2; Natur/Umwelt/Recycling; En Allemagne, les gens trient soigneusement leurs déchets.; In Deutschland trennen die Leute ihren Müll sorgfältig.
 fr-wu-0057; schützen; protéger; ; A2; Natur/Umwelt/Umweltschutz; Nous voulons protéger les forêts et les rivières.; Wir wollen die Wälder und Flüsse schützen.
 fr-wu-0058; trocken; sec; ; A2; Natur/Umwelt/Wetter; L'été a été trop sec pour les agriculteurs.; Der Sommer war zu trocken für die Bauern.
-fr-wu-0059; nass; mouillé; trempé; A2; Natur/Umwelt/Wetter; Mes chaussures sont mouillées à cause de la pluie.; Meine Schuhe sind nass vom Regen.
+fr-wu-0059; nass; mouillé; trempé, humide; A2; Natur/Umwelt/Wetter; Mes chaussures sont mouillées à cause de la pluie.; Meine Schuhe sind nass vom Regen.
 fr-wu-0060; windig; venteux; il y a du vent; A2; Natur/Umwelt/Wetter; Aujourd'hui, le temps est trop venteux pour un pique-nique.; Heute ist es zu windig für ein Picknick.
 fr-wu-0061; Klimawandel; le changement climatique; le dérèglement climatique; B1; Natur/Umwelt/Klima & Klimawandel; Le changement climatique touche tous les pays de la Terre.; Der Klimawandel betrifft jedes Land der Erde.
 fr-wu-0062; Erderwärmung; le réchauffement climatique; le réchauffement de la planète; B1; Natur/Umwelt/Klima & Klimawandel; Le réchauffement climatique rend les étés plus chauds chaque année.; Die Erderwärmung macht die Sommer jedes Jahr heißer.
@@ -80,7 +80,7 @@ fr-wu-0077; Naturschutzgebiet; la réserve naturelle; ; B1; Natur/Umwelt/Umwelts
 fr-wu-0078; Mülltrennung; le tri des déchets; le tri sélectif; B1; Natur/Umwelt/Recycling; Le tri des déchets facilite beaucoup le recyclage.; Mülltrennung macht das Recycling viel einfacher.
 fr-wu-0079; Recyclinghof; la déchetterie; la déchèterie; B1; Natur/Umwelt/Recycling; Tu peux apporter tes vieux appareils électriques à la déchetterie.; Alte Elektrogeräte kannst du zum Recyclinghof bringen.
 fr-wu-0080; Pfand; la consigne; ; B1; Natur/Umwelt/Recycling; Pour chaque bouteille, on te rend la consigne.; Für jede Flasche bekommst du das Pfand zurück.
-fr-wu-0081; Verpackung; l'emballage; ; B1; Natur/Umwelt/Recycling; Ce produit utilise beaucoup trop d'emballage.; Dieses Produkt verwendet viel zu viel Verpackung.
+fr-wu-0081; Verpackung; l'emballage; le packaging, le conditionnement; B1; Natur/Umwelt/Recycling; Ce produit utilise beaucoup trop d'emballage.; Dieses Produkt verwendet viel zu viel Verpackung.
 fr-wu-0082; verschmutzen; polluer; ; B1; Natur/Umwelt/Umweltschutz; Les usines ne doivent plus polluer les rivières.; Fabriken dürfen die Flüsse nicht mehr verschmutzen.
 fr-wu-0083; vermeiden; éviter; ; B1; Natur/Umwelt/Umweltschutz; En faisant les courses, nous essayons d'éviter les déchets plastiques.; Beim Einkaufen versuchen wir, Plastikmüll zu vermeiden.
 fr-wu-0084; verbrauchen; consommer; ; B1; Natur/Umwelt/Energie; Les nouveaux réfrigérateurs consomment beaucoup moins d'électricité.; Neue Kühlschränke verbrauchen viel weniger Strom.

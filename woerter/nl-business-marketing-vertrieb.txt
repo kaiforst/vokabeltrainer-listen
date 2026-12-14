@@ -13,7 +13,7 @@ nl-mv-0010; Prospekt; de folder; de brochure; A2; Business/Marketing & Vertrieb/
 nl-mv-0011; Preisliste; de prijslijst; ; A2; Business/Marketing & Vertrieb/Preis; Wij sturen u onze actuele prijslijst.; Wir schicken Ihnen unsere aktuelle Preisliste.
 nl-mv-0012; Kundenservice; de klantenservice; ; A2; Business/Marketing & Vertrieb/Kundenbindung; Onze klantenservice antwoordt binnen één dag.; Unser Kundenservice antwortet innerhalb eines Tages.
 nl-mv-0013; Verkäufer; de verkoper; ; A2; Business/Marketing & Vertrieb/Vertrieb & Akquise; De verkoper legde het product heel goed uit.; Der Verkäufer erklärte das Produkt sehr gut.
-nl-mv-0014; Bestellung; de bestelling; ; A2; Business/Marketing & Vertrieb/Vertrieb & Akquise; Uw bestelling komt donderdag aan.; Ihre Bestellung kommt am Donnerstag an.
+nl-mv-0014; Bestellung; de bestelling; de order, de inkooporder; A2; Business/Marketing & Vertrieb/Vertrieb & Akquise; Uw bestelling komt donderdag aan.; Ihre Bestellung kommt am Donnerstag an.
 nl-mv-0015; bestellen; bestellen; ; A2; Business/Marketing & Vertrieb/Vertrieb & Akquise; U kunt het product op onze website bestellen.; Sie können das Produkt auf unserer Website bestellen.
 nl-mv-0016; liefern; leveren; bezorgen; A2; Business/Marketing & Vertrieb/Vertrieb & Akquise; Wij leveren binnen twee werkdagen.; Wir liefern innerhalb von zwei Werktagen.
 nl-mv-0017; Qualität; de kwaliteit; ; A2; Business/Marketing & Vertrieb/Marke; Onze klanten waarderen de hoge kwaliteit.; Unsere Kunden schätzen die hohe Qualität.
@@ -24,14 +24,14 @@ nl-mv-0021; Webseite; de website; de webpagina; A2; Business/Marketing & Vertrie
 nl-mv-0022; Anzeige (eine Anzeige in der Zeitung); de advertentie; ; A2; Business/Marketing & Vertrieb/Kampagne & Werbung; Wij plaatsten een advertentie in de lokale krant.; Wir schalteten eine Anzeige in der Lokalzeitung.
 nl-mv-0023; Logo; het logo; ; A2; Business/Marketing & Vertrieb/Marke; Iedereen herkent het logo van dit bedrijf.; Jeder erkennt das Logo dieser Firma.
 nl-mv-0024; Slogan; de slogan; ; A2; Business/Marketing & Vertrieb/Marke; Een goede slogan is kort en makkelijk te onthouden.; Ein guter Slogan ist kurz und leicht zu merken.
-nl-mv-0025; Umfrage; de enquête; ; A2; Business/Marketing & Vertrieb/Marktforschung; Wij hielden een enquête onder onze klanten.; Wir machten eine Umfrage unter unseren Kunden.
+nl-mv-0025; Umfrage; de enquête; de peiling, de opiniepeiling; A2; Business/Marketing & Vertrieb/Marktforschung; Wij hielden een enquête onder onze klanten.; Wir machten eine Umfrage unter unseren Kunden.
 nl-mv-0026; Zielgruppe; de doelgroep; ; B1; Business/Marketing & Vertrieb/Marktforschung; Jonge gezinnen zijn onze belangrijkste doelgroep.; Junge Familien sind unsere wichtigste Zielgruppe.
 nl-mv-0027; Kampagne; de campagne; ; B1; Business/Marketing & Vertrieb/Kampagne & Werbung; De nieuwe campagne start over twee weken.; Die neue Kampagne startet in zwei Wochen.
 nl-mv-0028; Marktforschung; het marktonderzoek; ; B1; Business/Marketing & Vertrieb/Marktforschung; Marktonderzoek helpt ons onze klanten te begrijpen.; Marktforschung hilft uns, unsere Kunden zu verstehen.
-nl-mv-0029; Werbespot; de reclamespot; de commercial; B1; Business/Marketing & Vertrieb/Kampagne & Werbung; De grappige reclamespot is elke avond op tv te zien.; Der lustige Werbespot läuft jeden Abend im Fernsehen.
+nl-mv-0029; Werbespot; de reclamespot; de commercial, de reclame; B1; Business/Marketing & Vertrieb/Kampagne & Werbung; De grappige reclamespot is elke avond op tv te zien.; Der lustige Werbespot läuft jeden Abend im Fernsehen.
 nl-mv-0030; Kundenzufriedenheit; de klanttevredenheid; ; B1; Business/Marketing & Vertrieb/Kundenbindung; Wij meten de klanttevredenheid twee keer per jaar.; Wir messen die Kundenzufriedenheit zweimal im Jahr.
-nl-mv-0031; Wettbewerb (zwischen Firmen); de concurrentie; ; B1; Business/Marketing & Vertrieb/Marktforschung; De concurrentie in deze markt is heel sterk.; Der Wettbewerb in diesem Markt ist sehr stark.
-nl-mv-0032; Wettbewerber; de concurrent; ; B1; Business/Marketing & Vertrieb/Marktforschung; Onze grootste concurrent verlaagde opnieuw de prijzen.; Unser größter Wettbewerber senkte erneut die Preise.
+nl-mv-0031; Wettbewerb (zwischen Firmen); de concurrentie; de mededinging; B1; Business/Marketing & Vertrieb/Marktforschung; De concurrentie in deze markt is heel sterk.; Der Wettbewerb in diesem Markt ist sehr stark.
+nl-mv-0032; Wettbewerber; de concurrent; de mededinger; B1; Business/Marketing & Vertrieb/Marktforschung; Onze grootste concurrent verlaagde opnieuw de prijzen.; Unser größter Wettbewerber senkte erneut die Preise.
 nl-mv-0033; Marktanteil; het marktaandeel; ; B1; Business/Marketing & Vertrieb/Marktforschung; Wij vergrootten ons marktaandeel met vijf procent.; Wir steigerten unseren Marktanteil um fünf Prozent.
 nl-mv-0034; Umsatz; de omzet; ; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Onze omzet groeide vorig jaar sterk.; Unser Umsatz wuchs letztes Jahr stark.
 nl-mv-0035; Gewinn; de winst; ; B1; Business/Marketing & Vertrieb/Preis; Het bedrijf maakte dit kwartaal een goede winst.; Das Unternehmen machte in diesem Quartal guten Gewinn.
@@ -39,16 +39,16 @@ nl-mv-0036; Verlust; het verlies; ; B1; Business/Marketing & Vertrieb/Preis; De 
 nl-mv-0037; Preisvergleich; de prijsvergelijking; ; B1; Business/Marketing & Vertrieb/Preis; Veel klanten maken eerst online een prijsvergelijking.; Viele Kunden machen zuerst online einen Preisvergleich.
 nl-mv-0038; Vertrieb; de verkoop; de sales; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Hij werkt in de verkoop bij een softwarebedrijf.; Er arbeitet im Vertrieb eines Softwareunternehmens.
 nl-mv-0039; Vertriebskanal; het verkoopkanaal; het distributiekanaal; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; De onlinehandel is ons belangrijkste verkoopkanaal.; Der Onlinehandel ist unser wichtigster Vertriebskanal.
-nl-mv-0040; Einzelhandel; de detailhandel; ; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; De detailhandel verandert door het online winkelen.; Der Einzelhandel verändert sich durch das Online-Shopping.
+nl-mv-0040; Einzelhandel; de detailhandel; de kleinhandel, de retail; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; De detailhandel verandert door het online winkelen.; Der Einzelhandel verändert sich durch das Online-Shopping.
 nl-mv-0041; Großhandel; de groothandel; ; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Wij verkopen onze goederen vooral via de groothandel.; Wir verkaufen unsere Waren hauptsächlich im Großhandel.
-nl-mv-0042; Verbraucher; de consument; ; B1; Business/Marketing & Vertrieb/Marktforschung; Consumenten vergelijken prijzen meer dan ooit.; Verbraucher vergleichen Preise mehr als je zuvor.
+nl-mv-0042; Verbraucher; de consument; de verbruiker; B1; Business/Marketing & Vertrieb/Marktforschung; Consumenten vergelijken prijzen meer dan ooit.; Verbraucher vergleichen Preise mehr als je zuvor.
 nl-mv-0043; Nachfrage; de vraag; ; B1; Business/Marketing & Vertrieb/Marktforschung; De vraag naar dit product stijgt.; Die Nachfrage nach diesem Produkt steigt.
 nl-mv-0044; Angebot und Nachfrage; vraag en aanbod; ; B1; Business/Marketing & Vertrieb/Preis; Prijzen volgen de wet van vraag en aanbod.; Preise folgen dem Gesetz von Angebot und Nachfrage.
 nl-mv-0045; Newsletter; de nieuwsbrief; ; B1; Business/Marketing & Vertrieb/Online-Marketing; Onze nieuwsbrief informeert klanten over nieuwe aanbiedingen.; Unser Newsletter informiert Kunden über neue Angebote.
 nl-mv-0046; Soziale Medien; de sociale media; de social media; B1; Business/Marketing & Vertrieb/Online-Marketing; Via sociale media bereiken wij jonge klanten.; Über soziale Medien erreichen wir junge Kunden.
 nl-mv-0047; Online-Shop; de webshop; de webwinkel, de onlineshop; B1; Business/Marketing & Vertrieb/Online-Marketing; Onze webshop is dag en nacht open.; Unser Online-Shop ist rund um die Uhr geöffnet.
 nl-mv-0048; Suchmaschine; de zoekmachine; ; B1; Business/Marketing & Vertrieb/Online-Marketing; De meeste klanten vinden ons via een zoekmachine.; Die meisten Kunden finden uns über eine Suchmaschine.
-nl-mv-0049; Muster (ein kostenloses Muster); het monster; het proefmonster, de sample; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Wij kunnen u een gratis monster sturen.; Wir können Ihnen ein kostenloses Muster schicken.
+nl-mv-0049; Muster (ein kostenloses Muster); het monster; het proefmonster, de sample, het proefexemplaar; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Wij kunnen u een gratis monster sturen.; Wir können Ihnen ein kostenloses Muster schicken.
 nl-mv-0050; Stammkunde; de vaste klant; ; B1; Business/Marketing & Vertrieb/Kundenbindung; Vaste klanten krijgen een speciale korting.; Stammkunden erhalten einen besonderen Rabatt.
 nl-mv-0051; Neukunde; de nieuwe klant; ; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Elke nieuwe klant krijgt een welkomstgeschenk.; Jeder Neukunde bekommt ein Willkommensgeschenk.
 nl-mv-0052; Beschwerde; de klacht; ; B1; Business/Marketing & Vertrieb/Kundenbindung; Wij nemen elke klacht heel serieus.; Wir nehmen jede Beschwerde sehr ernst.
@@ -86,7 +86,7 @@ nl-mv-0083; Treueprogramm; het loyaliteitsprogramma; het spaarprogramma; B2; Bus
 nl-mv-0084; Produkteinführung; de productintroductie; de productlancering; B2; Business/Marketing & Vertrieb/Kampagne & Werbung; De productintroductie is gepland voor begin maart.; Die Produkteinführung ist für Anfang März geplant.
 nl-mv-0085; Werbebudget; het reclamebudget; het advertentiebudget; B2; Business/Marketing & Vertrieb/Kampagne & Werbung; Voor de start verdubbelden wij het reclamebudget.; Für den Start verdoppelten wir das Werbebudget.
 nl-mv-0086; Reichweite (die Reichweite einer Anzeige); het bereik; ; B2; Business/Marketing & Vertrieb/Online-Marketing; Onze berichten haalden deze maand een veel groter bereik.; Unsere Beiträge erzielten diesen Monat eine viel höhere Reichweite.
-nl-mv-0087; Öffentlichkeitsarbeit; de public relations; de pr; B2; Business/Marketing & Vertrieb/Kampagne & Werbung; Goede public relations bouwen met de tijd vertrouwen op.; Gute Öffentlichkeitsarbeit schafft mit der Zeit Vertrauen.
+nl-mv-0087; Öffentlichkeitsarbeit; de public relations; de pr, de voorlichting, de externe communicatie; B2; Business/Marketing & Vertrieb/Kampagne & Werbung; Goede public relations bouwen met de tijd vertrouwen op.; Gute Öffentlichkeitsarbeit schafft mit der Zeit Vertrauen.
 nl-mv-0088; Pressemitteilung; het persbericht; ; B2; Business/Marketing & Vertrieb/Kampagne & Werbung; Wij publiceerden een persbericht over de fusie.; Wir veröffentlichten eine Pressemitteilung zur Fusion.
 nl-mv-0089; Sponsoring; de sponsoring; ; B2; Business/Marketing & Vertrieb/Kampagne & Werbung; De sponsoring van de plaatselijke vereniging betaalt zich terug.; Das Sponsoring des örtlichen Vereins zahlt sich aus.
 nl-mv-0090; Messe (auf einer Messe ausstellen); de beurs; de vakbeurs; B2; Business/Marketing & Vertrieb/Vertrieb & Akquise; Op de beurs presenteren wij onze nieuwe producten.; Auf der Messe präsentieren wir unsere neuen Produkte.
@@ -131,7 +131,7 @@ nl-mv-0128; Markteintritt; de markttoetreding; de marktintroductie; C1; Business
 nl-mv-0129; Marktsättigung; de marktverzadiging; ; C1; Business/Marketing & Vertrieb/Marktforschung; De marktverzadiging dwingt ons nieuwe producten te ontwikkelen.; Die Marktsättigung zwingt uns, neue Produkte zu entwickeln.
 nl-mv-0130; Preiselastizität; de prijselasticiteit; ; C1; Business/Marketing & Vertrieb/Preis; De prijselasticiteit van luxegoederen is gering.; Die Preiselastizität von Luxusgütern ist gering.
 nl-mv-0131; Preiskrieg; de prijzenoorlog; de prijsoorlog; C1; Business/Marketing & Vertrieb/Preis; Een prijzenoorlog zou alle aanbieders in de markt schaden.; Ein Preiskrieg würde allen Anbietern im Markt schaden.
-nl-mv-0132; Lockangebot; het lokkertje; het lokaanbod, de stuntaanbieding; C1; Business/Marketing & Vertrieb/Preis; De goedkope printer is een klassiek lokkertje.; Der billige Drucker ist ein klassisches Lockangebot.
+nl-mv-0132; Lockangebot; het lokkertje; het lokaanbod, de stuntaanbieding, de lokaanbieding; C1; Business/Marketing & Vertrieb/Preis; De goedkope printer is een klassiek lokkertje.; Der billige Drucker ist ein klassisches Lockangebot.
 nl-mv-0133; Querverkauf; de cross-selling; de kruisverkoop; C1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Cross-selling verhoogt de waarde van elke afzonderlijke bestelling.; Querverkauf steigert den Wert jeder einzelnen Bestellung.
 nl-mv-0134; Zusatzverkauf; de upselling; de bijverkoop; C1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Upselling overtuigt klanten om het betere model te kiezen.; Zusatzverkauf überzeugt Kunden, das bessere Modell zu wählen.
 nl-mv-0135; Markenbotschafter; de merkambassadeur; ; C1; Business/Marketing & Vertrieb/Marke; De beroemde sporter werd onze merkambassadeur.; Der berühmte Sportler wurde unser Markenbotschafter.

@@ -9,17 +9,17 @@ nl-tc-0006; Bildschirm; het beeldscherm; de monitor, het scherm; A1; Technik/Com
 nl-tc-0007; Tastatur; het toetsenbord; ; A1; Technik/Computer/Geräte; Ik heb een nieuw toetsenbord voor mijn computer nodig.; Ich brauche eine neue Tastatur für meinen Computer.
 nl-tc-0008; Maus (die Maus am Computer); de muis; ; A1; Technik/Computer/Geräte; De muis werkt niet zonder batterij.; Die Maus funktioniert nicht ohne Batterie.
 nl-tc-0009; Drucker; de printer; ; A1; Technik/Computer/Geräte; De printer op kantoor is alweer kapot.; Der Drucker im Büro ist schon wieder kaputt.
-nl-tc-0010; Kamera; de camera; ; A1; Technik/Computer/Geräte; Deze camera maakt heel goede foto's.; Diese Kamera macht sehr gute Fotos.
+nl-tc-0010; Kamera; de camera; het fototoestel; A1; Technik/Computer/Geräte; Deze camera maakt heel goede foto's.; Diese Kamera macht sehr gute Fotos.
 nl-tc-0011; Laptop; de laptop; ; A1; Technik/Computer/Geräte; Zij neemt haar laptop elke ochtend mee naar het werk.; Sie nimmt ihren Laptop jeden Morgen mit zur Arbeit.
 nl-tc-0012; Foto; de foto; ; A1; Technik/Computer/Smartphone; Hij liet me een foto van zijn hond zien.; Er zeigte mir ein Foto von seinem Hund.
 nl-tc-0013; E-Mail; de e-mail; de mail; A1; Technik/Computer/Internet, Arbeit/Beruf/Arbeitsalltag; Stuur me alsjeblieft een e-mail met de details.; Bitte schick mir eine E-Mail mit den Details.
 nl-tc-0014; Kabel; de kabel; het snoer; A1; Technik/Computer/Hardware; De kabel is te kort voor mijn bureau.; Das Kabel ist zu kurz für meinen Schreibtisch.
-nl-tc-0015; Batterie; de batterij; ; A1; Technik/Computer/Hardware; De batterij in mijn camera is leeg.; Die Batterie in meiner Kamera ist leer.
+nl-tc-0015; Batterie; de batterij; de accu; A1; Technik/Computer/Hardware; De batterij in mijn camera is leeg.; Die Batterie in meiner Kamera ist leer.
 nl-tc-0016; Taste; de toets; de knop; A1; Technik/Computer/Geräte; Druk op de groene toets om het spel te starten.; Drück die grüne Taste, um das Spiel zu starten.
 nl-tc-0017; Spiel; het spel; de game; A1; Technik/Computer/Software; We hebben een leuk spel op de computer gespeeld.; Wir haben ein lustiges Spiel am Computer gespielt.
 nl-tc-0018; anmachen; aanzetten; aandoen; A1; Technik/Computer/Geräte; Kun je alsjeblieft de televisie aanzetten?; Kannst du bitte den Fernseher anmachen?
 nl-tc-0019; ausmachen; uitzetten; uitdoen; A1; Technik/Computer/Geräte; Zet alsjeblieft de computer uit voordat je weggaat.; Bitte mach den Computer aus, bevor du gehst.
-nl-tc-0020; Fehler; de fout; ; A1; Technik/Computer/Software; Er zit een fout in het nieuwe programma.; Es gibt einen Fehler im neuen Programm.
+nl-tc-0020; Fehler; de fout; de vergissing; A1; Technik/Computer/Software; Er zit een fout in het nieuwe programma.; Es gibt einen Fehler im neuen Programm.
 nl-tc-0021; Passwort; het wachtwoord; ; A2; Technik/Computer/Sicherheit; Je mag je wachtwoord aan niemand vertellen.; Du solltest niemandem dein Passwort verraten.
 nl-tc-0022; Datei; het bestand; ; A2; Technik/Computer/Dateien; Ik heb het bestand op mijn laptop opgeslagen.; Ich habe die Datei auf meinem Laptop gespeichert.
 nl-tc-0023; Ordner (ein Ordner auf dem Computer); de map; ; A2; Technik/Computer/Dateien; Zet alle foto's in één map.; Leg alle Fotos in einen Ordner.
@@ -32,17 +32,17 @@ nl-tc-0029; klicken; klikken; ; A2; Technik/Computer/Internet; Klik op de link o
 nl-tc-0030; Webseite; de website; de webpagina; A2; Technik/Computer/Internet; Onze school heeft nu een nieuwe website.; Unsere Schule hat jetzt eine neue Webseite.
 nl-tc-0031; App; de app; ; A2; Technik/Computer/Smartphone; Deze app helpt me Engelse woorden te leren.; Diese App hilft mir, englische Wörter zu lernen.
 nl-tc-0032; Programm; het programma; ; A2; Technik/Computer/Software; Het programma start als je de laptop opent.; Das Programm startet, wenn du den Laptop öffnest.
-nl-tc-0033; aufladen; opladen; ; A2; Technik/Computer/Smartphone; Ik moet mijn mobiel elke nacht opladen.; Ich muss mein Handy jede Nacht aufladen.
+nl-tc-0033; aufladen; opladen; laden; A2; Technik/Computer/Smartphone; Ik moet mijn mobiel elke nacht opladen.; Ich muss mein Handy jede Nacht aufladen.
 nl-tc-0034; Ladegerät; de oplader; de lader; A2; Technik/Computer/Smartphone; Ik heb mijn oplader in de trein verloren.; Ich habe mein Ladegerät im Zug verloren.
 nl-tc-0035; Kopfhörer; de koptelefoon; de hoofdtelefoon, de oortjes; A2; Technik/Computer/Geräte; Hij luistert naar muziek met zijn koptelefoon.; Er hört Musik mit seinen Kopfhörern.
 nl-tc-0036; Lautsprecher; de luidspreker; de speaker, de box; A2; Technik/Computer/Geräte; De luidspreker is hard genoeg voor het feest.; Der Lautsprecher ist laut genug für die Party.
 nl-tc-0037; Smartphone; de smartphone; ; A2; Technik/Computer/Smartphone; Bijna iedereen heeft tegenwoordig een smartphone.; Fast jeder hat heutzutage ein Smartphone.
-nl-tc-0038; Nachricht (eine Nachricht schicken); het bericht; het berichtje; A2; Technik/Computer/Smartphone; Zij heeft me vanochtend een bericht gestuurd.; Sie hat mir heute Morgen eine Nachricht geschickt.
+nl-tc-0038; Nachricht (eine Nachricht schicken); het bericht; het berichtje, de boodschap; A2; Technik/Computer/Smartphone; Zij heeft me vanochtend een bericht gestuurd.; Sie hat mir heute Morgen eine Nachricht geschickt.
 nl-tc-0039; Benutzer; de gebruiker; ; A2; Technik/Computer/Software; De nieuwe gebruiker heeft eerst een wachtwoord nodig.; Der neue Benutzer braucht zuerst ein Passwort.
 nl-tc-0040; Benutzername; de gebruikersnaam; ; A2; Technik/Computer/Sicherheit; Voer alsjeblieft je gebruikersnaam en je wachtwoord in.; Bitte gib deinen Benutzernamen und dein Passwort ein.
 nl-tc-0041; Suchmaschine; de zoekmachine; ; A2; Technik/Computer/Internet; Ik heb het antwoord met een zoekmachine gevonden.; Ich habe die Antwort mit einer Suchmaschine gefunden.
 nl-tc-0042; suchen; zoeken; ; A2; Technik/Computer/Internet; Ik heb op internet naar goedkope vluchten gezocht.; Ich habe im Internet nach günstigen Flügen gesucht.
-nl-tc-0043; senden; sturen; versturen, verzenden; A2; Technik/Computer/Internet; Hij stuurt op zijn werk elke dag veel e-mails.; Er sendet bei der Arbeit jeden Tag viele E-Mails.
+nl-tc-0043; senden; sturen; versturen, verzenden, zenden, opsturen; A2; Technik/Computer/Internet; Hij stuurt op zijn werk elke dag veel e-mails.; Er sendet bei der Arbeit jeden Tag viele E-Mails.
 nl-tc-0044; empfangen; ontvangen; ; A2; Technik/Computer/Internet; Heb je gisteravond mijn bericht ontvangen?; Hast du gestern Abend meine Nachricht empfangen?
 nl-tc-0045; Verbindung (keine Verbindung zum Internet); de verbinding; ; A2; Technik/Computer/Internet; De internetverbinding is vandaag erg langzaam.; Die Internetverbindung ist heute sehr langsam.
 nl-tc-0046; verbinden; verbinden; koppelen, aansluiten; A2; Technik/Computer/Internet; Je moet de laptop met de printer verbinden.; Du musst den Laptop mit dem Drucker verbinden.
@@ -92,7 +92,7 @@ nl-tc-0089; entwickeln; ontwikkelen; ; B1; Technik/Computer/Software; Het team o
 nl-tc-0090; kopieren; kopiëren; ; B1; Technik/Computer/Dateien; Kopieer de bestanden alsjeblieft naar de usb-stick.; Kopiere bitte die Dateien auf den USB-Stick.
 nl-tc-0091; Verschlüsselung; de versleuteling; de encryptie; B2; Technik/Computer/Sicherheit; Sterke versleuteling beschermt je privéberichten goed.; Starke Verschlüsselung schützt deine privaten Nachrichten gut.
 nl-tc-0092; verschlüsseln; versleutelen; encrypten; B2; Technik/Computer/Sicherheit; De app versleutelt alle berichten automatisch.; Die App verschlüsselt alle Nachrichten automatisch.
-nl-tc-0093; Datenschutz; de gegevensbescherming; de privacy, de databescherming; B2; Technik/Computer/Sicherheit; Gegevensbescherming wordt in Europa heel serieus genomen.; Datenschutz wird in Europa sehr ernst genommen.
+nl-tc-0093; Datenschutz; de gegevensbescherming; de privacy, de databescherming, de privacybescherming; B2; Technik/Computer/Sicherheit; Gegevensbescherming wordt in Europa heel serieus genomen.; Datenschutz wird in Europa sehr ernst genommen.
 nl-tc-0094; Sicherheitslücke; het beveiligingslek; het veiligheidslek; B2; Technik/Computer/Sicherheit; De update dicht een gevaarlijk beveiligingslek.; Das Update schließt eine gefährliche Sicherheitslücke.
 nl-tc-0095; Hacker; de hacker; ; B2; Technik/Computer/Sicherheit; Een hacker stal duizenden klantwachtwoorden.; Ein Hacker stahl Tausende von Kundenpasswörtern.
 nl-tc-0096; hacken; hacken; ; B2; Technik/Computer/Sicherheit; Criminelen probeerden het computersysteem van de bank te hacken.; Kriminelle versuchten, das Computersystem der Bank zu hacken.

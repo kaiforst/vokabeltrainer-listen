@@ -41,10 +41,10 @@ it-wu-0038; Regenbogen; l'arcobaleno; ; A2; Natur/Umwelt/Wetter; Dopo la pioggia
 it-wu-0039; Schauer; l'acquazzone; il rovescio; A2; Natur/Umwelt/Wetter; Nel pomeriggio è possibile un breve acquazzone.; Am Nachmittag ist ein kurzer Schauer möglich.
 it-wu-0040; wehen; soffiare; ; A2; Natur/Umwelt/Wetter; Un vento freddo soffia da nord.; Ein kalter Wind weht aus dem Norden.
 it-wu-0041; frieren; avere freddo; gelare; A2; Natur/Umwelt/Wetter; Senza giacca fuori avrai freddo.; Ohne Jacke wirst du draußen frieren.
-it-wu-0042; Umwelt; l'ambiente; ; A2; Natur/Umwelt/Umweltschutz; Dobbiamo proteggere l'ambiente per i nostri figli.; Wir müssen die Umwelt für unsere Kinder schützen.
+it-wu-0042; Umwelt; l'ambiente; i dintorni; A2; Natur/Umwelt/Umweltschutz; Dobbiamo proteggere l'ambiente per i nostri figli.; Wir müssen die Umwelt für unsere Kinder schützen.
 it-wu-0043; Klima; il clima; ; A2; Natur/Umwelt/Klima & Klimawandel; Sulla costa il clima è mite.; Das Klima an der Küste ist mild.
 it-wu-0044; Energie; l'energia; ; A2; Natur/Umwelt/Energie; D'inverno la nostra casa consuma molta energia.; Unser Haus verbraucht im Winter viel Energie.
-it-wu-0045; Strom; l'elettricità; la corrente; A2; Natur/Umwelt/Energie; Durante la tempesta è mancata l'elettricità.; Während des Sturms fiel der Strom aus.
+it-wu-0045; Strom; l'elettricità; la corrente, la corrente elettrica; A2; Natur/Umwelt/Energie; Durante la tempesta è mancata l'elettricità.; Während des Sturms fiel der Strom aus.
 it-wu-0046; Mülltonne; il bidone della spazzatura; il cassonetto, il bidone; A2; Natur/Umwelt/Recycling; Il bidone della spazzatura dietro casa è pieno.; Die Mülltonne hinter dem Haus ist voll.
 it-wu-0047; Plastik; la plastica; ; A2; Natur/Umwelt/Recycling; Nel mare c'è troppa plastica.; Es gibt zu viel Plastik im Meer.
 it-wu-0048; Glas (aus Glas gemacht); il vetro; ; A2; Natur/Umwelt/Recycling; Il vetro usato va nella campana del vetro.; Altes Glas gehört in den Glascontainer.
@@ -80,11 +80,11 @@ it-wu-0077; Naturschutzgebiet; la riserva naturale; l'area protetta; B1; Natur/U
 it-wu-0078; Mülltrennung; la raccolta differenziata; la differenziata, la separazione dei rifiuti; B1; Natur/Umwelt/Recycling; La raccolta differenziata rende il riciclo molto più facile.; Mülltrennung macht das Recycling viel einfacher.
 it-wu-0079; Recyclinghof; l'isola ecologica; l'ecocentro, il centro di raccolta; B1; Natur/Umwelt/Recycling; I vecchi apparecchi elettronici puoi portarli all'isola ecologica.; Alte Elektrogeräte kannst du zum Recyclinghof bringen.
 it-wu-0080; Pfand; la cauzione; il vuoto a rendere, il deposito cauzionale; B1; Natur/Umwelt/Recycling; Per ogni bottiglia ti restituiscono la cauzione.; Für jede Flasche bekommst du das Pfand zurück.
-it-wu-0081; Verpackung; l'imballaggio; la confezione; B1; Natur/Umwelt/Recycling; Questo prodotto usa troppo imballaggio.; Dieses Produkt verwendet viel zu viel Verpackung.
+it-wu-0081; Verpackung; l'imballaggio; la confezione, il packaging; B1; Natur/Umwelt/Recycling; Questo prodotto usa troppo imballaggio.; Dieses Produkt verwendet viel zu viel Verpackung.
 it-wu-0082; verschmutzen; inquinare; contaminare; B1; Natur/Umwelt/Umweltschutz; Le fabbriche non devono più inquinare i fiumi.; Fabriken dürfen die Flüsse nicht mehr verschmutzen.
 it-wu-0083; vermeiden; evitare; ; B1; Natur/Umwelt/Umweltschutz; Quando facciamo la spesa cerchiamo di evitare i rifiuti di plastica.; Beim Einkaufen versuchen wir, Plastikmüll zu vermeiden.
 it-wu-0084; verbrauchen; consumare; ; B1; Natur/Umwelt/Energie; I frigoriferi nuovi consumano molta meno elettricità.; Neue Kühlschränke verbrauchen viel weniger Strom.
-it-wu-0085; Verbrauch; il consumo; ; B1; Natur/Umwelt/Energie; Quest'anno il consumo è sceso del dieci per cento.; Der Verbrauch ist dieses Jahr um zehn Prozent gesunken.
+it-wu-0085; Verbrauch; il consumo; i consumi; B1; Natur/Umwelt/Energie; Quest'anno il consumo è sceso del dieci per cento.; Der Verbrauch ist dieses Jahr um zehn Prozent gesunken.
 it-wu-0086; Niederschlag; le precipitazioni; la precipitazione; B1; Natur/Umwelt/Wetter; Al sud sono previste forti precipitazioni.; Im Süden wird starker Niederschlag erwartet.
 it-wu-0087; Luftfeuchtigkeit; l'umidità; l'umidità dell'aria; B1; Natur/Umwelt/Wetter; Prima di un temporale l'umidità è molto alta.; Vor einem Gewitter ist die Luftfeuchtigkeit sehr hoch.
 it-wu-0088; Klimaanlage; l'aria condizionata; il condizionatore, il climatizzatore; B1; Natur/Umwelt/Energie; L'aria condizionata consuma moltissima elettricità.; Die Klimaanlage verbraucht sehr viel Strom.
@@ -96,7 +96,7 @@ it-wu-0093; Regenwald; la foresta pluviale; ; B1; Natur/Umwelt/Natur; La foresta
 it-wu-0094; aussterben; estinguersi; scomparire; B1; Natur/Umwelt/Natur; Molti animali potrebbero estinguersi in questo secolo.; Viele Tiere könnten in diesem Jahrhundert aussterben.
 it-wu-0095; bedroht; minacciato; in pericolo, a rischio; B1; Natur/Umwelt/Natur; Oggi la tigre è una specie minacciata.; Der Tiger ist heute eine bedrohte Art.
 it-wu-0096; Nachhaltigkeit; la sostenibilità; ; B2; Natur/Umwelt/Umweltschutz; La sostenibilità ha un ruolo sempre più importante nell'economia.; Nachhaltigkeit spielt in der Wirtschaft eine wachsende Rolle.
-it-wu-0097; nachhaltig; sostenibile; ; B2; Natur/Umwelt/Umweltschutz; Dovremmo passare a prodotti più sostenibili.; Wir sollten auf nachhaltigere Produkte umsteigen.
+it-wu-0097; nachhaltig; sostenibile; duraturo; B2; Natur/Umwelt/Umweltschutz; Dovremmo passare a prodotti più sostenibili.; Wir sollten auf nachhaltigere Produkte umsteigen.
 it-wu-0098; Treibhausgas; il gas serra; ; B2; Natur/Umwelt/Klima & Klimawandel; Il metano è un gas serra molto potente.; Methan ist ein sehr starkes Treibhausgas.
 it-wu-0099; Kohlendioxid; l'anidride carbonica; il biossido di carbonio, la CO2; B2; Natur/Umwelt/Klima & Klimawandel; Le auto emettono grandi quantità di anidride carbonica.; Autos stoßen große Mengen Kohlendioxid aus.
 it-wu-0100; Emission; l'emissione; le emissioni; B2; Natur/Umwelt/Klima & Klimawandel; La fabbrica ha dimezzato le sue emissioni.; Die Fabrik hat ihre Emissionen um die Hälfte reduziert.
@@ -133,7 +133,7 @@ it-wu-0130; Ozeanversauerung; l'acidificazione degli oceani; ; C1; Natur/Umwelt/
 it-wu-0131; Kipppunkt; il punto di non ritorno; il punto critico; C1; Natur/Umwelt/Klima & Klimawandel; Gli scienziati avvertono che ci stiamo avvicinando a un punto di non ritorno.; Wissenschaftler warnen, dass wir uns einem Kipppunkt nähern.
 it-wu-0132; Umweltverträglichkeitsprüfung; la valutazione di impatto ambientale; la VIA; C1; Natur/Umwelt/Umweltschutz; Il progetto richiede una valutazione di impatto ambientale dettagliata.; Das Projekt erfordert eine detaillierte Umweltverträglichkeitsprüfung.
 it-wu-0133; Versorgungssicherheit; la sicurezza dell'approvvigionamento; la sicurezza energetica; C1; Natur/Umwelt/Energie; La sicurezza dell'approvvigionamento è diventata una questione politica centrale.; Versorgungssicherheit wurde zu einem zentralen politischen Thema.
-it-wu-0134; Artensterben; l'estinzione delle specie; la scomparsa delle specie; C1; Natur/Umwelt/Natur; L'estinzione delle specie sta accelerando a un ritmo allarmante.; Das Artensterben beschleunigt sich in alarmierendem Tempo.
+it-wu-0134; Artensterben; l'estinzione delle specie; la scomparsa delle specie, l'estinzione di massa; C1; Natur/Umwelt/Natur; L'estinzione delle specie sta accelerando a un ritmo allarmante.; Das Artensterben beschleunigt sich in alarmierendem Tempo.
 it-wu-0135; Überfischung; la pesca eccessiva; il sovrasfruttamento ittico; C1; Natur/Umwelt/Natur; La pesca eccessiva ha svuotato gran parte degli oceani.; Die Überfischung hat große Teile der Meere geleert.
 it-wu-0136; Wüstenbildung; la desertificazione; ; C1; Natur/Umwelt/Klima & Klimawandel; La desertificazione trasforma la terra fertile in suolo arido.; Die Wüstenbildung verwandelt fruchtbares Land in kargen Boden.
 it-wu-0137; Klimaanpassung; l'adattamento climatico; l'adattamento ai cambiamenti climatici; C1; Natur/Umwelt/Klima & Klimawandel; Le città investono nell'adattamento climatico contro il caldo e le alluvioni.; Städte investieren in Klimaanpassung gegen Hitze und Hochwasser.

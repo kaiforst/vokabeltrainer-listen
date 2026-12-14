@@ -26,7 +26,7 @@ fr-xe-0023; belohnen; récompenser; ; B1; Allgemein/Verben; Le chien a été ré
 fr-xe-0024; verwenden; utiliser; employer; B1; Allgemein/Verben; Pour cette soupe, nous utilisons seulement des légumes frais.; Für diese Suppe verwenden wir nur frisches Gemüse.
 fr-xe-0025; nutzen; utiliser; profiter de; B1; Allgemein/Verben; Utilise ton temps libre pour te détendre un peu.; Nutze deine freie Zeit, um dich ein bisschen zu entspannen.
 fr-xe-0026; beobachten; observer; ; B1; Allgemein/Verben; Nous avons observé les oiseaux depuis la fenêtre de la cuisine.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
-fr-xe-0027; bestimmen; décider; déterminer; B1; Allgemein/Verben; Qui décide de ce qu'on fait ce week-end ?; Wer bestimmt, was wir am Wochenende machen?
+fr-xe-0027; bestimmen; décider; déterminer, fixer; B1; Allgemein/Verben; Qui décide de ce qu'on fait ce week-end ?; Wer bestimmt, was wir am Wochenende machen?
 fr-xe-0028; bieten; offrir; proposer; B1; Allgemein/Verben; L'hôtel offre une vue magnifique sur la mer.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
 fr-xe-0029; erstellen; créer; établir; B1; Allgemein/Verben; Crée une liste de tous les participants, s'il te plaît.; Bitte erstelle eine Liste aller Teilnehmer.
 fr-xe-0030; garantieren; garantir; ; B1; Allgemein/Verben; Je ne peux pas garantir que ça va marcher.; Ich kann nicht garantieren, dass es funktioniert.
@@ -49,7 +49,7 @@ fr-xe-0046; interessieren; intéresser; ; B1; Allgemein/Verben; La politique ne 
 fr-xe-0047; ausreichen; suffire; être suffisant; B1; Allgemein/Verben; L'argent ne suffira pas pour une nouvelle voiture.; Das Geld wird für ein neues Auto nicht ausreichen.
 fr-xe-0048; beschädigen; endommager; abîmer; B1; Allgemein/Verben; La tempête a endommagé le toit de notre maison.; Der Sturm hat das Dach unseres Hauses beschädigt.
 fr-xe-0049; biegen; plier; tordre; B1; Allgemein/Verben; Il a plié le fil de fer à mains nues.; Er bog den Draht mit bloßen Händen.
-fr-xe-0050; erledigen; régler; s'occuper de; B1; Allgemein/Verben; Je dois encore régler quelques petites choses aujourd'hui.; Ich muss heute noch ein paar Sachen erledigen.
+fr-xe-0050; erledigen; régler; s'occuper de, faire; B1; Allgemein/Verben; Je dois encore régler quelques petites choses aujourd'hui.; Ich muss heute noch ein paar Sachen erledigen.
 fr-xe-0051; ergänzen; compléter; ajouter; B1; Allgemein/Verben; Complète la liste avec les mots qui manquent.; Ergänze die Liste mit den fehlenden Wörtern.
 fr-xe-0052; festhalten; se tenir; tenir; B1; Allgemein/Verben; Tiens-toi bien, le bus va bientôt démarrer.; Halt dich gut fest, der Bus fährt gleich los.
 fr-xe-0053; lehnen; appuyer; adosser; B1; Allgemein/Verben; Il a appuyé son vélo contre le mur.; Er lehnte sein Fahrrad an die Wand.
@@ -64,7 +64,7 @@ fr-xe-0061; klappen; marcher; fonctionner; B1; Allgemein/Verben; J'espère que t
 fr-xe-0062; sich kümmern; s'occuper de; prendre soin de; B1; Allgemein/Verben; Qui s'occupe de ton chat quand tu n'es pas là ?; Wer kümmert sich um deine Katze, wenn du weg bist?
 fr-xe-0063; sich anstrengen; faire des efforts; s'efforcer; B1; Allgemein/Verben; Si tu fais des efforts, tu réussiras le contrôle.; Wenn du dich anstrengst, bestehst du den Test.
 fr-xe-0064; sich trauen; oser; ; B1; Allgemein/Verben; Je n'ai pas osé poser la question à la professeure.; Ich habe mich nicht getraut, die Lehrerin zu fragen.
-fr-xe-0065; sich wundern; s'étonner; être surpris; B1; Allgemein/Verben; Je me suis étonné que personne ne vienne à la fête.; Ich habe mich gewundert, dass niemand zur Party kam.
+fr-xe-0065; sich wundern; s'étonner; être surpris, se demander; B1; Allgemein/Verben; Je me suis étonné que personne ne vienne à la fête.; Ich habe mich gewundert, dass niemand zur Party kam.
 fr-xe-0066; betreffen; concerner; toucher; B2; Allgemein/Verben; Les nouvelles règles concernent tous les élèves de l'école.; Die neuen Regeln betreffen alle Schüler der Schule.
 fr-xe-0067; darstellen; représenter; ; B2; Allgemein/Verben; Le tableau représente un village tranquille au bord d'un lac.; Das Gemälde stellt ein ruhiges Dorf an einem See dar.
 fr-xe-0068; entsprechen; correspondre à; ; B2; Allgemein/Verben; Le résultat correspond exactement à nos attentes.; Das Ergebnis entspricht genau unseren Erwartungen.
@@ -99,7 +99,7 @@ fr-xe-0096; wach; réveillé; éveillé; A2; Allgemein/Adjektive; Je suis resté
 fr-xe-0097; wild; sauvage; ; A2; Allgemein/Adjektive; Ce cheval sauvage ne laisse personne s'approcher.; Dieses wilde Pferd lässt niemanden an sich heran.
 fr-xe-0098; normal; normal; ; A2; Allgemein/Adjektive; C'est normal d'être nerveux avant un examen.; Es ist normal, vor einer Prüfung nervös zu sein.
 fr-xe-0099; schlimm; grave; terrible; A2; Allgemein/Adjektive; Ce n'est pas grave, ça peut arriver à tout le monde.; Das ist nicht schlimm, das kann jedem passieren.
-fr-xe-0100; echt; vrai; authentique; A2; Allgemein/Adjektive; C'est un vrai diamant ou un faux ?; Ist das ein echter Diamant oder eine Fälschung?
+fr-xe-0100; echt; vrai; authentique, véritable; A2; Allgemein/Adjektive; C'est un vrai diamant ou un faux ?; Ist das ein echter Diamant oder eine Fälschung?
 fr-xe-0101; nötig; nécessaire; ; A2; Allgemein/Adjektive; C'est vraiment nécessaire de l'appeler maintenant ?; Ist es wirklich nötig, ihn jetzt anzurufen?
 fr-xe-0102; witzig; drôle; amusant; A2; Allgemein/Adjektive; Il nous a raconté une histoire très drôle.; Er hat uns eine sehr witzige Geschichte erzählt.
 fr-xe-0103; unfair; injuste; ; A2; Allgemein/Adjektive; C'est injuste que je doive toujours faire la vaisselle.; Es ist unfair, dass ich immer abwaschen muss.
@@ -134,7 +134,7 @@ fr-xe-0131; negativ; négatif; ; B1; Allgemein/Adjektive; Ne pense pas toujours 
 fr-xe-0132; ideal; idéal; ; B1; Allgemein/Adjektive; Le temps était idéal pour une balade à vélo.; Das Wetter war ideal für eine Radtour.
 fr-xe-0133; fein; fin; ; B1; Allgemein/Adjektive; Le sable de cette plage est très fin.; Der Sand an diesem Strand ist sehr fein.
 fr-xe-0134; gemischt; mélangé; mixte; B1; Allgemein/Adjektive; Je prends une salade mélangée avec du pain.; Ich nehme einen gemischten Salat mit Brot.
-fr-xe-0135; vollständig; complet; ; B1; Allgemein/Adjektive; Apporte une liste complète de tes livres, s'il te plaît.; Bitte bring eine vollständige Liste deiner Bücher mit.
+fr-xe-0135; vollständig; complet; entier, tout; B1; Allgemein/Adjektive; Apporte une liste complète de tes livres, s'il te plaît.; Bitte bring eine vollständige Liste deiner Bücher mit.
 fr-xe-0136; hervorragend; remarquable; excellent; B2; Allgemein/Adjektive; Elle a fait une prestation remarquable dans la pièce.; Sie hat in dem Theaterstück eine hervorragende Leistung gezeigt.
 fr-xe-0137; gewaltig; énorme; gigantesque; B2; Allgemein/Adjektive; Une vague énorme a frappé le petit bateau.; Eine gewaltige Welle traf das kleine Boot.
 fr-xe-0138; eindeutig; clair; net; B2; Allgemein/Adjektive; Le résultat du vote était tout à fait clair.; Das Ergebnis der Abstimmung war völlig eindeutig.
@@ -143,10 +143,10 @@ fr-xe-0140; ausreichend; suffisant; ; B2; Allgemein/Adjektive; Le temps n'était
 fr-xe-0141; indirekt; indirect; ; B2; Allgemein/Adjektive; Sa réponse était une critique indirecte du projet.; Seine Antwort war eine indirekte Kritik am Plan.
 fr-xe-0142; konkret; concret; précis; B2; Allgemein/Adjektive; Tu peux me donner un exemple concret ?; Kannst du mir ein konkretes Beispiel geben?
 fr-xe-0143; sinnlos; inutile; vain; B2; Allgemein/Adjektive; C'est inutile de discuter avec lui.; Es ist sinnlos, mit ihm zu streiten.
-fr-xe-0144; sanft; doux; ; B2; Allgemein/Adjektive; Elle a réveillé le bébé d'une voix douce.; Sie weckte das Baby mit sanfter Stimme.
+fr-xe-0144; sanft; doux; mou; B2; Allgemein/Adjektive; Elle a réveillé le bébé d'une voix douce.; Sie weckte das Baby mit sanfter Stimme.
 fr-xe-0145; gleichmäßig; régulier; uniforme; B2; Allgemein/Adjektive; Le coureur garde un rythme régulier jusqu'à l'arrivée.; Der Läufer hält bis zum Ziel ein gleichmäßiges Tempo.
 fr-xe-0146; in; dans; en; A1; Allgemein/Kleine Wörter; Les clés sont dans mon cartable.; Die Schlüssel sind in meiner Schultasche.
-fr-xe-0147; an; à; ; A1; Allgemein/Kleine Wörter; Il y a quelqu'un à la porte d'entrée.; Jemand steht an der Haustür.
+fr-xe-0147; an; à; sur, dans; A1; Allgemein/Kleine Wörter; Il y a quelqu'un à la porte d'entrée.; Jemand steht an der Haustür.
 fr-xe-0148; bei; chez; ; A1; Allgemein/Kleine Wörter; Je suis chez ma tante ce week-end.; Ich bin dieses Wochenende bei meiner Tante.
 fr-xe-0149; so; si; tellement; A1; Allgemein/Kleine Wörter; Je suis si fatigué après cette longue journée.; Ich bin nach dem langen Tag so müde.
 fr-xe-0150; denn; car; ; A1; Allgemein/Kleine Wörter; Je reste à la maison, car je suis malade.; Ich bleibe zu Hause, denn ich bin krank.
@@ -176,7 +176,7 @@ fr-xe-0173; entweder; soit; ; B1; Allgemein/Kleine Wörter; On peut soit prendre
 fr-xe-0174; weder; ni; ; B1; Allgemein/Kleine Wörter; Je n'aime ni le poisson ni la viande.; Ich mag weder Fisch noch Fleisch.
 fr-xe-0175; allerdings; cependant; toutefois; B1; Allgemein/Kleine Wörter; L'hôtel était beau. La cuisine, cependant, était horrible.; Das Hotel war schön, das Essen war allerdings schrecklich.
 fr-xe-0176; außerdem; en plus; de plus, par ailleurs; B1; Allgemein/Kleine Wörter; Il est trop tard, et en plus je suis fatigué.; Es ist zu spät, und außerdem bin ich müde.
-fr-xe-0177; genauso; tout aussi; de la même façon; B1; Allgemein/Kleine Wörter; Mon nouveau portable est tout aussi bon que l'ancien.; Mein neues Handy ist genauso gut wie das alte.
+fr-xe-0177; genauso; tout aussi; de la même façon, si, aussi, comme, autant; B1; Allgemein/Kleine Wörter; Mon nouveau portable est tout aussi bon que l'ancien.; Mein neues Handy ist genauso gut wie das alte.
 fr-xe-0178; bloß; juste; seulement; B1; Allgemein/Kleine Wörter; Je voulais juste t'aider avec tes devoirs.; Ich wollte dir bloß bei den Hausaufgaben helfen.
 fr-xe-0179; eher; plutôt; ; B1; Allgemein/Kleine Wörter; Ce soir, je vais plutôt rester à la maison.; Ich bleibe heute Abend eher zu Hause.
 fr-xe-0180; höchstens; au maximum; tout au plus; B1; Allgemein/Kleine Wörter; Le film dure une heure et demie au maximum.; Der Film dauert höchstens eineinhalb Stunden.
@@ -198,7 +198,7 @@ fr-xe-0195; dank; grâce à; ; B2; Allgemein/Kleine Wörter; Grâce à ton aide,
 fr-xe-0196; sodass; si bien que; de sorte que; B2; Allgemein/Kleine Wörter; Le brouillard était épais, si bien qu'on ne voyait rien.; Der Nebel war dicht, sodass wir nichts sehen konnten.
 fr-xe-0198; ebenfalls; également; aussi; B2; Allgemein/Kleine Wörter; Mon frère étudie également la médecine.; Mein Bruder studiert ebenfalls Medizin.
 fr-xe-0199; möglicherweise; peut-être; éventuellement; B2; Allgemein/Kleine Wörter; Le train aura peut-être un peu de retard.; Der Zug wird möglicherweise etwas Verspätung haben.
-fr-xe-0200; offenbar; apparemment; ; B2; Allgemein/Kleine Wörter; Apparemment, personne ne lui avait parlé de la réunion.; Offenbar hatte ihm niemand von dem Treffen erzählt.
+fr-xe-0200; offenbar; apparemment; évidemment, manifestement; B2; Allgemein/Kleine Wörter; Apparemment, personne ne lui avait parlé de la réunion.; Offenbar hatte ihm niemand von dem Treffen erzählt.
 fr-xe-0201; jedenfalls; en tout cas; de toute façon; B2; Allgemein/Kleine Wörter; J'ignore ce que font les autres, en tout cas je viens.; Ich weiß nicht, was die anderen machen, ich komme jedenfalls.
 fr-xe-0202; nämlich; à savoir; ; B2; Allgemein/Kleine Wörter; Deux élèves manquaient, à savoir Anna et Tim.; Zwei Schüler fehlten, nämlich Anna und Tim.
 fr-xe-0203; beispielsweise; par exemple; ; B2; Allgemein/Kleine Wörter; Beaucoup de fruits, par exemple les pommes, poussent ici.; Viele Obstsorten, beispielsweise Äpfel, wachsen hier.
@@ -220,8 +220,8 @@ fr-xe-0218; Vormittag; la matinée; ; A2; Allgemein/Zeit; Lundi, j'ai deux heure
 fr-xe-0219; Nachmittag; l'après-midi; ; A2; Allgemein/Zeit; Nous avons passé tout l'après-midi au parc.; Wir haben den ganzen Nachmittag im Park verbracht.
 fr-xe-0220; Viertelstunde; le quart d'heure; ; A2; Allgemein/Zeit; Le bus passe tous les quarts d'heure.; Der Bus kommt jede Viertelstunde.
 fr-xe-0221; früher (früher war alles anders); autrefois; avant, dans le temps; A2; Allgemein/Zeit; Autrefois, il y avait un cinéma dans notre rue.; Früher gab es in unserer Straße ein Kino.
-fr-xe-0222; damals; à l'époque; ; A2; Allgemein/Zeit; À l'époque, nous n'avions pas de portables.; Damals hatten wir keine Handys.
-fr-xe-0223; danach; ensuite; après; A2; Allgemein/Zeit; Nous avons fait les courses, et ensuite nous avons déjeuné.; Wir waren einkaufen und haben danach zu Mittag gegessen.
+fr-xe-0222; damals; à l'époque; alors; A2; Allgemein/Zeit; À l'époque, nous n'avions pas de portables.; Damals hatten wir keine Handys.
+fr-xe-0223; danach; ensuite; après, puis; A2; Allgemein/Zeit; Nous avons fait les courses, et ensuite nous avons déjeuné.; Wir waren einkaufen und haben danach zu Mittag gegessen.
 fr-xe-0224; täglich; tous les jours; quotidiennement; A2; Allgemein/Zeit; Je fais du piano une demi-heure tous les jours.; Ich übe täglich eine halbe Stunde Klavier.
 fr-xe-0225; mittags; à midi; ; A2; Allgemein/Zeit; À midi, nous mangeons à la cantine de l'école.; Mittags essen wir in der Schulkantine.
 fr-xe-0226; nachmittags; l'après-midi; ; A2; Allgemein/Zeit; L'après-midi, je fais généralement mes devoirs.; Nachmittags mache ich meistens meine Hausaufgaben.
@@ -267,7 +267,7 @@ fr-xe-0265; neben; à côté de; ; A1; Allgemein/Raum; Viens t'asseoir à côté
 fr-xe-0266; vor (vor dem Haus); devant; ; A1; Allgemein/Raum; Il y a un grand arbre devant notre maison.; Vor unserem Haus steht ein großer Baum.
 fr-xe-0267; nach (nach Berlin fahren); à; en; A1; Allgemein/Raum; Demain, nous allons à Madrid en avion.; Morgen fliegen wir nach Madrid.
 fr-xe-0268; oben; en haut; ; A2; Allgemein/Raum; La salle de bains est en haut à gauche.; Das Badezimmer ist oben links.
-fr-xe-0269; unten; en bas; ; A2; Allgemein/Raum; La cuisine est en bas, à côté du salon.; Die Küche ist unten neben dem Wohnzimmer.
+fr-xe-0269; unten; en bas; vers le bas; A2; Allgemein/Raum; La cuisine est en bas, à côté du salon.; Die Küche ist unten neben dem Wohnzimmer.
 fr-xe-0270; vorne; devant; à l'avant; A2; Allgemein/Raum; Dans le bus, j'aime bien m'asseoir devant.; Ich sitze im Bus gern vorne.
 fr-xe-0271; hinten; derrière; au fond, à l'arrière; A2; Allgemein/Raum; Les élèves assis derrière n'entendent pas la professeure.; Die Schüler hinten können die Lehrerin nicht hören.
 fr-xe-0272; drinnen; à l'intérieur; dedans; A2; Allgemein/Raum; Quand il pleut, nous jouons à l'intérieur.; Wenn es regnet, spielen wir drinnen.
@@ -287,15 +287,15 @@ fr-xe-0285; Rechteck; le rectangle; ; A2; Allgemein/Raum; Dessine un rectangle e
 fr-xe-0286; Breite; la largeur; ; B1; Allgemein/Raum; Mesure d'abord la largeur de la fenêtre.; Miss zuerst die Breite des Fensters.
 fr-xe-0287; Tiefe; la profondeur; ; B1; Allgemein/Raum; Le bassin a une profondeur de trois mètres.; Das Becken hat eine Tiefe von drei Metern.
 fr-xe-0288; entfernt; éloigné; lointain; B1; Allgemein/Raum; Ils habitent dans un village très éloigné de la ville.; Sie wohnen in einem Dorf, das weit von der Stadt entfernt ist.
-fr-xe-0289; außen; à l'extérieur; dehors; B1; Allgemein/Raum; À l'extérieur, la maison est peinte en blanc.; Das Haus ist außen weiß gestrichen.
+fr-xe-0289; außen; à l'extérieur; dehors, hors; B1; Allgemein/Raum; À l'extérieur, la maison est peinte en blanc.; Das Haus ist außen weiß gestrichen.
 fr-xe-0290; außerhalb; en dehors de; hors de; B1; Allgemein/Raum; Nous habitons juste en dehors de la ville.; Wir wohnen knapp außerhalb der Stadt.
 fr-xe-0291; nirgends; nulle part; ; B1; Allgemein/Raum; Je ne trouvais ma clé nulle part.; Ich konnte meinen Schlüssel nirgends finden.
 fr-xe-0292; woanders; ailleurs; ; B1; Allgemein/Raum; Allons ailleurs, il y a trop de monde ici.; Lass uns woanders hingehen, hier ist es zu voll.
 fr-xe-0293; unterwegs; en route; en chemin; B1; Allgemein/Raum; Je t'appelle quand je suis en route.; Ich rufe dich an, wenn ich unterwegs bin.
 fr-xe-0294; rückwärts; en arrière; à reculons; B1; Allgemein/Raum; Fais trois pas en arrière, s'il te plaît.; Mach bitte drei Schritte rückwärts.
-fr-xe-0295; Zentrum; le centre; ; B1; Allgemein/Raum; Notre hôtel est situé en plein centre de la ville.; Unser Hotel liegt direkt im Zentrum der Stadt.
+fr-xe-0295; Zentrum; le centre; le milieu; B1; Allgemein/Raum; Notre hôtel est situé en plein centre de la ville.; Unser Hotel liegt direkt im Zentrum der Stadt.
 fr-xe-0296; Abstand; la distance; l'écart; B1; Allgemein/Raum; Garde assez de distance avec la voiture de devant.; Halte genug Abstand zum vorderen Auto.
-fr-xe-0297; Umgebung; les environs; les alentours; B1; Allgemein/Raum; Dans les environs, il y a beaucoup de belles promenades.; In der Umgebung gibt es viele schöne Spazierwege.
+fr-xe-0297; Umgebung; les environs; les alentours, l'environnement, le milieu; B1; Allgemein/Raum; Dans les environs, il y a beaucoup de belles promenades.; In der Umgebung gibt es viele schöne Spazierwege.
 fr-xe-0298; Lage (eine ruhige Lage); la situation; l'emplacement; B1; Allgemein/Raum; L'hôtel bénéficie d'une situation parfaite au bord de la mer.; Das Hotel hat eine perfekte Lage am Meer.
 fr-xe-0299; Kurve; le virage; la courbe; B1; Allgemein/Raum; Roule doucement, il y a un virage serré plus loin.; Fahr langsam, vorne kommt eine scharfe Kurve.
 fr-xe-0300; Hintergrund; l'arrière-plan; le fond; B1; Allgemein/Raum; À l'arrière-plan de la photo, on voit les montagnes.; Im Hintergrund des Fotos sieht man die Berge.
@@ -303,14 +303,14 @@ fr-xe-0301; Lücke; le trou; l'espace, la brèche; B1; Allgemein/Raum; Le chat s
 fr-xe-0302; Ordnung; l'ordre; le rangement; B1; Allgemein/Raum; Garde ta chambre en ordre, s'il te plaît.; Bitte halte in deinem Zimmer Ordnung.
 fr-xe-0303; sich befinden; se trouver; ; B1; Allgemein/Raum; Les toilettes se trouvent au premier étage.; Die Toiletten befinden sich im ersten Stock.
 fr-xe-0304; krumm; tordu; courbé; B1; Allgemein/Raum; Le vieil homme marchait avec une canne tordue.; Der alte Mann ging an einem krummen Stock.
-fr-xe-0305; spitz; pointu; ; B1; Allgemein/Raum; Ce crayon est très pointu, fais attention.; Dieser Bleistift ist sehr spitz, pass auf.
+fr-xe-0305; spitz; pointu; tranchant; B1; Allgemein/Raum; Ce crayon est très pointu, fais attention.; Dieser Bleistift ist sehr spitz, pass auf.
 fr-xe-0306; eckig; anguleux; carré; B1; Allgemein/Raum; Il a un visage anguleux et un menton pointu.; Er hat ein eckiges Gesicht und ein spitzes Kinn.
 fr-xe-0307; quadratisch; carré; ; B1; Allgemein/Raum; Le jardin derrière notre maison est presque carré.; Der Garten hinter unserem Haus ist fast quadratisch.
 fr-xe-0308; Nähe; la proximité; ; B2; Allgemein/Raum; La proximité de l'aéroport est un grand avantage.; Die Nähe zum Flughafen ist ein großer Vorteil.
 fr-xe-0309; umgeben; entourer; ; B2; Allgemein/Raum; Le château est entouré d'un fossé profond.; Das Schloss ist von einem tiefen Graben umgeben.
 fr-xe-0310; hohl; creux; ; B2; Allgemein/Raum; Le vieil arbre est complètement creux à l'intérieur.; Der alte Baum ist innen völlig hohl.
 fr-xe-0311; gebogen; courbé; courbe, recourbé; B2; Allgemein/Raum; Le vieux clou était tout courbé.; Der alte Nagel war ganz gebogen.
-fr-xe-0312; schräg; incliné; en pente, oblique; B2; Allgemein/Raum; Notre chambre sous les toits a un plafond incliné.; Unser Dachzimmer hat eine schräge Decke.
+fr-xe-0312; schräg; incliné; en pente, oblique, tordu, de travers, penché; B2; Allgemein/Raum; Notre chambre sous les toits a un plafond incliné.; Unser Dachzimmer hat eine schräge Decke.
 fr-xe-0313; senkrecht; vertical; ; B2; Allgemein/Raum; Trace une ligne verticale au milieu de la page.; Zieh eine senkrechte Linie in der Mitte der Seite.
 fr-xe-0314; waagerecht; horizontal; ; B2; Allgemein/Raum; Vérifie que l'étagère est bien horizontale.; Prüf, ob das Regal ganz waagerecht ist.
 fr-xe-0315; unterhalb; en dessous de; au-dessous de; B2; Allgemein/Raum; Le lac se trouve en dessous du château.; Der See liegt unterhalb der Burg.
@@ -326,7 +326,7 @@ fr-xe-0324; Gramm; le gramme; ; A2; Allgemein/Mengen; Il te faut deux cents gram
 fr-xe-0325; Kilo; le kilo; ; A2; Allgemein/Mengen; Un kilo de pommes coûte deux euros au marché.; Ein Kilo Äpfel kostet auf dem Markt zwei Euro.
 fr-xe-0326; Kilogramm; le kilogramme; ; A2; Allgemein/Mengen; La valise ne doit pas peser plus de vingt kilogrammes.; Der Koffer darf nicht mehr als zwanzig Kilogramm wiegen.
 fr-xe-0327; Liter; le litre; ; A2; Allgemein/Mengen; Nous buvons environ deux litres d'eau par jour.; Wir trinken etwa zwei Liter Wasser am Tag.
-fr-xe-0328; Reihe; la rangée; le rang; A2; Allgemein/Mengen; Au cinéma, nous étions assis dans la troisième rangée.; Wir saßen im Kino in der dritten Reihe.
+fr-xe-0328; Reihe; la rangée; le rang, la série, la suite; A2; Allgemein/Mengen; Au cinéma, nous étions assis dans la troisième rangée.; Wir saßen im Kino in der dritten Reihe.
 fr-xe-0329; doppelt; double; ; A2; Allgemein/Mengen; J'ai pris une double portion de frites.; Ich habe eine doppelte Portion Pommes genommen.
 fr-xe-0330; mehrere; plusieurs; ; A2; Allgemein/Mengen; J'ai essayé de t'appeler plusieurs fois.; Ich habe mehrere Male versucht, dich anzurufen.
 fr-xe-0331; weniger; moins; ; A2; Allgemein/Mengen; Je veux passer moins de temps sur mon portable.; Ich will weniger Zeit am Handy verbringen.
@@ -347,7 +347,7 @@ fr-xe-0345; pro; par; ; B1; Allgemein/Mengen; Les billets coûtent dix euros par
 fr-xe-0346; teilweise; en partie; partiellement; B1; Allgemein/Mengen; La route était en partie bloquée par la neige.; Die Straße war teilweise durch Schnee blockiert.
 fr-xe-0347; Ziffer; le chiffre; ; B1; Allgemein/Mengen; Le code secret de la porte a quatre chiffres.; Der Geheimcode für die Tür hat vier Ziffern.
 fr-xe-0348; verdoppeln; doubler; ; B1; Allgemein/Mengen; Le nombre de visiteurs a doublé cette année.; Die Zahl der Besucher hat sich dieses Jahr verdoppelt.
-fr-xe-0349; gesamt; entier; total; B1; Allgemein/Mengen; La classe entière est partie en excursion.; Die gesamte Klasse ist mit auf den Ausflug gefahren.
+fr-xe-0349; gesamt; entier; total, complet; B1; Allgemein/Mengen; La classe entière est partie en excursion.; Die gesamte Klasse ist mit auf den Ausflug gefahren.
 fr-xe-0350; Stapel; la pile; ; B2; Allgemein/Mengen; Il y avait une pile de livres sur le bureau du professeur.; Auf dem Lehrerpult lag ein Stapel Bücher.
 fr-xe-0351; Maximum; le maximum; ; B2; Allgemein/Mengen; La température a atteint un maximum de 35 degrés.; Die Temperatur erreichte ein Maximum von 35 Grad.
 fr-xe-0352; Minimum; le minimum; ; B2; Allgemein/Mengen; Pour ce jeu, il nous faut un minimum de dix joueurs.; Für das Spiel brauchen wir ein Minimum von zehn Spielern.
@@ -379,7 +379,7 @@ fr-xe-0377; besprechen; discuter de; parler de; B1; Allgemein/Denken & Sprechen;
 fr-xe-0378; ansprechen; aborder; adresser la parole à; B1; Allgemein/Denken & Sprechen; Un inconnu m'a abordé à l'arrêt de bus.; An der Bushaltestelle hat mich ein Fremder angesprochen.
 fr-xe-0379; zweifeln; douter; ; B1; Allgemein/Denken & Sprechen; Je n'ai pas douté de toi un seul instant.; Ich habe keinen Moment an dir gezweifelt.
 fr-xe-0380; nennen; appeler; nommer; B1; Allgemein/Denken & Sprechen; Ils ont appelé leur fils Paul, comme son grand-père.; Sie nannten ihren Sohn Paul, wie seinen Großvater.
-fr-xe-0381; mitteilen; communiquer; informer, faire savoir; B1; Allgemein/Denken & Sprechen; Merci de nous communiquer votre nouvelle adresse.; Bitte teilen Sie uns Ihre neue Adresse mit.
+fr-xe-0381; mitteilen; communiquer; informer, faire savoir, raconter quelque chose à quelqu'un, raconter, dire quelque chose à quelqu'un, dire; B1; Allgemein/Denken & Sprechen; Merci de nous communiquer votre nouvelle adresse.; Bitte teilen Sie uns Ihre neue Adresse mit.
 fr-xe-0382; schweigen; se taire; ; B1; Allgemein/Denken & Sprechen; Elle s'est tue pendant un long moment.; Sie schwieg eine lange Zeit.
 fr-xe-0383; loben; louer; féliciter, complimenter; B1; Allgemein/Denken & Sprechen; Tout le monde loue la qualité de son travail.; Alle loben die Qualität seiner Arbeit.
 fr-xe-0384; schimpfen; gronder; râler; B1; Allgemein/Denken & Sprechen; Maman m'a grondé parce que je suis rentré trop tard.; Meine Mama hat geschimpft, weil ich zu spät nach Hause kam.
@@ -414,7 +414,7 @@ fr-xe-0412; Behauptung; l'affirmation; ; B2; Allgemein/Denken & Sprechen; Il n'y
 fr-xe-0413; Bemerkung; la remarque; ; B2; Allgemein/Denken & Sprechen; Sa remarque impolie l'a beaucoup blessée hier soir.; Seine unhöfliche Bemerkung hat sie gestern Abend sehr verletzt.
 fr-xe-0414; Überzeugung; la conviction; ; B2; Allgemein/Denken & Sprechen; Il a parlé de ses projets avec une grande conviction.; Er sprach mit großer Überzeugung über seine Pläne.
 fr-xe-0415; Zusammenhang; le lien; le rapport, le contexte; B2; Allgemein/Denken & Sprechen; Je ne vois aucun lien entre les deux événements.; Ich sehe keinen Zusammenhang zwischen den beiden Ereignissen.
-fr-xe-0416; berücksichtigen; tenir compte de; prendre en compte; C1; Allgemein/Denken & Sprechen; Nous devons tenir compte de la météo.; Wir müssen das Wetter berücksichtigen.
+fr-xe-0416; berücksichtigen; tenir compte de; prendre en compte, considérer, envisager; C1; Allgemein/Denken & Sprechen; Nous devons tenir compte de la météo.; Wir müssen das Wetter berücksichtigen.
 fr-xe-0417; Vorwurf; le reproche; ; C1; Allgemein/Denken & Sprechen; Ses paroles ressemblaient pour moi à un reproche.; Seine Worte klangen für mich wie ein Vorwurf.
 fr-xe-0418; Andeutung; l'allusion; le sous-entendu; C1; Allgemein/Denken & Sprechen; Il a fait une allusion à son départ de l'entreprise.; Er machte eine Andeutung über seinen Weggang aus der Firma.
 fr-xe-0419; Wut; la colère; la rage; A2; Mensch/Gefühle; Après la dispute, il tremblait de colère.; Nach dem Streit zitterte er vor Wut.
@@ -450,7 +450,7 @@ fr-xe-0448; Reue; le remords; le regret; C1; Mensch/Gefühle; Le voleur n'a mont
 fr-xe-0449; Kummer; le chagrin; la peine; C1; Mensch/Gefühle; Elle a essayé de cacher son chagrin aux enfants.; Sie versuchte, ihren Kummer vor den Kindern zu verbergen.
 fr-xe-0450; gerührt; ému; touché; C1; Mensch/Gefühle; Nous avons été profondément émus par son discours.; Wir waren von seiner Rede tief gerührt.
 fr-xe-0451; frech; insolent; effronté; A2; Mensch/Charakter; Ne sois pas si insolent avec ta grand-mère !; Sei nicht so frech zu deiner Oma!
-fr-xe-0452; unordentlich; désordonné; ; A2; Mensch/Charakter; Mon frère est très désordonné, sa chambre est un vrai chaos.; Mein Bruder ist sehr unordentlich, sein Zimmer ist ein echtes Chaos.
+fr-xe-0452; unordentlich; désordonné; en désordre, mal rangé; A2; Mensch/Charakter; Mon frère est très désordonné, sa chambre est un vrai chaos.; Mein Bruder ist sehr unordentlich, sein Zimmer ist ein echtes Chaos.
 fr-xe-0453; gemein; méchant; ; A2; Mensch/Charakter; C'était vraiment méchant de te moquer de lui.; Es war echt gemein von dir, ihn auszulachen.
 fr-xe-0454; unfreundlich; peu aimable; désagréable; A2; Mensch/Charakter; Le serveur du café a été vraiment peu aimable.; Der Kellner im Café war sehr unfreundlich.
 fr-xe-0455; kreativ; créatif; ; A2; Mensch/Charakter; Ma tante est très créative et peint de beaux tableaux.; Meine Tante ist sehr kreativ und malt schöne Bilder.
@@ -482,7 +482,7 @@ fr-xe-0480; sparsam; économe; ; B1; Mensch/Charakter; Ma grand-mère est très 
 fr-xe-0481; nachdenklich; pensif; songeur; B2; Mensch/Charakter; Après le film, il était silencieux et pensif.; Nach dem Film war er still und nachdenklich.
 fr-xe-0482; Fleiß; l'assiduité; l'application, le zèle; B2; Mensch/Charakter; Elle a réussi l'examen grâce à son assiduité.; Sie hat die Prüfung dank ihres Fleißes bestanden.
 fr-xe-0483; ausgeglichen; équilibré; ; C1; Mensch/Charakter; Le yoga m'aide à rester calme et équilibré.; Yoga hilft mir, ruhig und ausgeglichen zu bleiben.
-fr-xe-0484; aufrichtig; sincère; ; C1; Mensch/Charakter; Veuillez accepter mes excuses sincères pour le retard.; Bitte nehmen Sie meine aufrichtige Entschuldigung für die Verspätung an.
+fr-xe-0484; aufrichtig; sincère; franc, honnête; C1; Mensch/Charakter; Veuillez accepter mes excuses sincères pour le retard.; Bitte nehmen Sie meine aufrichtige Entschuldigung für die Verspätung an.
 fr-xe-0485; taktvoll; plein de tact; délicat; C1; Mensch/Charakter; Elle lui a donné une réponse pleine de tact.; Sie gab ihm eine taktvolle Antwort.
 fr-xe-0486; Tugend; la vertu; ; C1; Mensch/Charakter; La patience ne fait pas partie de mes vertus.; Geduld gehört nicht zu meinen Tugenden.
 fr-xe-0487; gutmütig; débonnaire; bon enfant; C1; Mensch/Charakter; Notre vieux chien est paresseux, mais très débonnaire.; Unser alter Hund ist faul, aber sehr gutmütig.

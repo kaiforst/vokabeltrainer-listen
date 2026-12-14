@@ -23,10 +23,10 @@ no-gw-0020; buchstabieren; å stave; ; A1; Grundwortschatz/Kommunikation; Kan du
 no-gw-0021; sein; å være; ; A1; Grundwortschatz/Verben; Jeg vil bare være hjemme nå.; Ich will jetzt zu Hause sein.
 no-gw-0022; haben; å ha; ; A1; Grundwortschatz/Verben; Vi har to katter og en hund.; Wir haben zwei Katzen und einen Hund.
 no-gw-0023; machen; å gjøre; å lage; A1; Grundwortschatz/Verben; Hva skal du gjøre i helgen?; Was machst du am Wochenende?
-no-gw-0024; gehen; å gå; ; A1; Grundwortschatz/Verben; Vi går til skolen hver morgen.; Wir gehen jeden Morgen zur Schule.
+no-gw-0024; gehen; å gå; å dra; A1; Grundwortschatz/Verben; Vi går til skolen hver morgen.; Wir gehen jeden Morgen zur Schule.
 no-gw-0025; kommen; å komme; ; A1; Grundwortschatz/Verben; Kan du komme på festen min i morgen?; Kannst du morgen zu meiner Party kommen?
 no-gw-0026; sehen; å se; ; A1; Grundwortschatz/Verben; Fra vinduet her kan jeg se bussen.; Ich kann den Bus von hier sehen.
-no-gw-0027; hören; å høre; ; A1; Grundwortschatz/Verben; Jeg hører musikk i rommet ved siden av.; Ich höre Musik im Nebenzimmer.
+no-gw-0027; hören; å høre; å høre på, å lytte til; A1; Grundwortschatz/Verben; Jeg hører musikk i rommet ved siden av.; Ich höre Musik im Nebenzimmer.
 no-gw-0028; sprechen; å snakke; ; A1; Grundwortschatz/Verben; Hun kan snakke tre språk veldig godt.; Sie kann drei Sprachen sehr gut sprechen.
 no-gw-0029; sagen; å si; ; A1; Grundwortschatz/Verben; Hva var det læreren sa til deg?; Was hat der Lehrer zu dir gesagt?
 no-gw-0030; fragen; å spørre; ; A1; Grundwortschatz/Verben; Kan jeg spørre deg om noe?; Darf ich dich bitte etwas fragen?
@@ -42,7 +42,7 @@ no-gw-0039; schreiben; å skrive; ; A1; Grundwortschatz/Verben; Jeg skriver en e
 no-gw-0040; kaufen; å kjøpe; ; A1; Grundwortschatz/Verben; Vi kjøper brød og melk i butikken.; Wir kaufen Brot und Milch im Supermarkt.
 no-gw-0041; bezahlen; å betale; ; A1; Grundwortschatz/Verben; Kan jeg betale med kort her?; Kann ich hier mit Karte bezahlen?
 no-gw-0042; spielen; å spille; å leke; A1; Grundwortschatz/Verben; Barna spiller fotball sammen i parken.; Die Kinder spielen Fußball im Park.
-no-gw-0043; fahren; å kjøre; ; A1; Grundwortschatz/Verben; Moren min kjører til jobben hver dag.; Meine Mutter fährt jeden Tag zur Arbeit.
+no-gw-0043; fahren; å kjøre; å gå, å dra; A1; Grundwortschatz/Verben; Moren min kjører til jobben hver dag.; Meine Mutter fährt jeden Tag zur Arbeit.
 no-gw-0044; fliegen; å fly; ; A1; Grundwortschatz/Verben; Vi flyr til London fredag morgen.; Wir fliegen am Freitagmorgen nach London.
 no-gw-0045; laufen; å løpe; ; A1; Grundwortschatz/Verben; Han løper i parken hver søndag.; Er läuft jeden Sonntag im Park.
 no-gw-0046; schwimmen; å svømme; ; A1; Grundwortschatz/Verben; Barna svømmer i innsjøen om sommeren.; Die Kinder schwimmen im Sommer im See.
@@ -50,7 +50,7 @@ no-gw-0047; kochen; å lage mat; ; A1; Grundwortschatz/Verben; Broren min lager 
 no-gw-0048; helfen; å hjelpe; ; A1; Grundwortschatz/Verben; Kan du hjelpe meg med leksene?; Kannst du mir bei den Hausaufgaben helfen?
 no-gw-0049; verstehen; å forstå; ; A1; Grundwortschatz/Verben; Jeg forstår ikke denne lange setningen.; Ich verstehe diesen langen Satz nicht.
 no-gw-0050; wissen; å vite; ; A1; Grundwortschatz/Verben; Vet du hvor nøklene mine er?; Weißt du, wo meine Schlüssel sind?
-no-gw-0051; denken; å tenke; ; A1; Grundwortschatz/Verben; Jeg tenker at filmen starter klokka åtte.; Ich denke, der Film beginnt um acht.
+no-gw-0051; denken; å tenke; å tro, å mene; A1; Grundwortschatz/Verben; Jeg tenker at filmen starter klokka åtte.; Ich denke, der Film beginnt um acht.
 no-gw-0052; lieben; å elske; ; A1; Grundwortschatz/Verben; Jeg elsker familien min mer enn alt.; Ich liebe meine Familie sehr.
 no-gw-0053; mögen; å like; ; A1; Grundwortschatz/Verben; Liker du kaffe eller te best?; Magst du Kaffee oder Tee lieber?
 no-gw-0054; brauchen; å trenge; ; A1; Grundwortschatz/Verben; Jeg trenger en ny penn til skolen.; Ich brauche einen neuen Stift für die Schule.
@@ -59,7 +59,7 @@ no-gw-0056; geben; å gi; ; A1; Grundwortschatz/Verben; Gi meg boka på bordet, 
 no-gw-0057; nehmen; å ta; ; A1; Grundwortschatz/Verben; Vi tar bussen inn til sentrum i dag.; Wir nehmen den Bus in die Stadt.
 no-gw-0058; bringen; å ta med; å bringe; A1; Grundwortschatz/Verben; Kan du ta med et glass vann til meg?; Kannst du mir ein Glas Wasser bringen?
 no-gw-0059; finden; å finne; ; A1; Grundwortschatz/Verben; Jeg finner ikke mobilen min i huset.; Ich kann mein Handy im Haus nicht finden.
-no-gw-0060; suchen; å lete etter; å søke etter; A1; Grundwortschatz/Verben; Vi leter etter et fint hotell i Roma.; Wir suchen ein schönes Hotel in Rom.
+no-gw-0060; suchen; å lete etter; å søke etter, å søke; A1; Grundwortschatz/Verben; Vi leter etter et fint hotell i Roma.; Wir suchen ein schönes Hotel in Rom.
 no-gw-0061; öffnen; å åpne; ; A1; Grundwortschatz/Verben; Åpne vinduet, vær så snill, det er varmt.; Bitte öffne das Fenster, es ist heiß.
 no-gw-0062; schließen; å lukke; å stenge; A1; Grundwortschatz/Verben; Kan du lukke vinduet, vær så snill? Det er kaldt.; Kannst du bitte das Fenster schließen? Es ist kalt.
 no-gw-0063; beginnen; å begynne; å starte; A1; Grundwortschatz/Verben; Undervisningen begynner klokka ni om morgenen.; Der Unterricht beginnt morgens um neun.
@@ -69,7 +69,7 @@ no-gw-0066; besuchen; å besøke; ; A1; Grundwortschatz/Verben; Vi besøker best
 no-gw-0067; reisen; å reise; ; A1; Grundwortschatz/Verben; De reiser til Spania hver sommer.; Sie reisen jeden Sommer nach Spanien.
 no-gw-0068; ankommen; å komme fram; å komme frem, å ankomme; A1; Grundwortschatz/Verben; Toget kommer fram klokka ti om morgenen.; Der Zug kommt morgens um zehn an.
 no-gw-0069; zeigen; å vise; ; A1; Grundwortschatz/Verben; Kan du vise meg veien til hotellet?; Kannst du mir den Weg zum Hotel zeigen?
-no-gw-0070; glauben; å tro; ; A1; Grundwortschatz/Verben; Jeg tror deg, historien er sann.; Ich glaube dir, die Geschichte ist wahr.
+no-gw-0070; glauben; å tro; å tenke, å mene; A1; Grundwortschatz/Verben; Jeg tror deg, historien er sann.; Ich glaube dir, die Geschichte ist wahr.
 no-gw-0071; hoffen; å håpe; ; A1; Grundwortschatz/Verben; Jeg håper det blir fint vær i morgen.; Ich hoffe, das Wetter ist morgen schön.
 no-gw-0072; tragen (eine Brille tragen); å ha på seg; ; A1; Grundwortschatz/Verben; Hun har på seg en rød kjole på festen.; Sie trägt ein rotes Kleid auf der Party.
 no-gw-0073; kosten; å koste; ; A1; Grundwortschatz/Verben; Hvor mye koster denne billetten til Bergen?; Wie viel kostet diese Fahrkarte, bitte?
@@ -111,7 +111,7 @@ no-gw-0108; Leute; folk; mennesker; A1; Grundwortschatz/Menschen & Familie; Mye 
 no-gw-0109; Person; en person; ; A1; Grundwortschatz/Menschen & Familie; Bare en person sitter i rommet.; Nur eine Person sitzt im Zimmer.
 no-gw-0110; Nachbar; en nabo; ; A1; Grundwortschatz/Menschen & Familie; Naboen vår har to hunder og en katt.; Unser Nachbar hat zwei Hunde und eine Katze.
 no-gw-0111; Lehrer; en lærer; ; A1; Grundwortschatz/Schule & Arbeit; Læreren vår forklarer de nye ordene sakte.; Unser Lehrer erklärt die neuen Wörter langsam.
-no-gw-0112; Schüler; en elev; ; A1; Grundwortschatz/Schule & Arbeit; Elevene skriver en kort prøve i dag.; Die Schüler schreiben heute einen kurzen Test.
+no-gw-0112; Schüler; en elev; en student; A1; Grundwortschatz/Schule & Arbeit; Elevene skriver en kort prøve i dag.; Die Schüler schreiben heute einen kurzen Test.
 no-gw-0113; Schule; en skole; ; A1; Grundwortschatz/Schule & Arbeit; Skolen vår ligger nær den store parken.; Unsere Schule ist in der Nähe des großen Parks.
 no-gw-0114; Arbeit; et arbeid; en jobb; A1; Grundwortschatz/Schule & Arbeit; Moren min tar toget til arbeid.; Meine Mutter fährt mit dem Zug zur Arbeit.
 no-gw-0115; Buch; ei bok; en bok; A1; Grundwortschatz/Schule & Arbeit; Denne boka om dyr er veldig interessant.; Dieses Buch über Tiere ist sehr interessant.
@@ -192,23 +192,23 @@ no-gw-0189; neun; ni; ; A1; Grundwortschatz/Zahlen & Mengen; På mandager begynn
 no-gw-0190; zehn; ti; ; A1; Grundwortschatz/Zahlen & Mengen; Den lille leken koster bare ti kroner.; Das kleine Spielzeug kostet nur zehn Kronen.
 no-gw-0191; hundert; hundre; ; A1; Grundwortschatz/Zahlen & Mengen; Dette gamle huset er hundre år gammelt.; Dieses alte Haus ist hundert Jahre alt.
 no-gw-0192; tausend; tusen; ; A1; Grundwortschatz/Zahlen & Mengen; Telefonen koster mer enn tusen kroner.; Das Handy kostet mehr als tausend Kronen.
-no-gw-0193; Nummer; et nummer; ; A1; Grundwortschatz/Zahlen & Mengen; Hva er telefonnummeret ditt, vær så snill?; Wie ist deine Telefonnummer, bitte?
+no-gw-0193; Nummer; et nummer; et tall; A1; Grundwortschatz/Zahlen & Mengen; Hva er telefonnummeret ditt, vær så snill?; Wie ist deine Telefonnummer, bitte?
 no-gw-0194; viel; mye; ; A1; Grundwortschatz/Zahlen & Mengen; Vi har ikke mye tid i dag.; Wir haben heute nicht viel Zeit.
-no-gw-0195; wenig; lite; ; A1; Grundwortschatz/Zahlen & Mengen; Jeg har veldig lite penger denne måneden.; Ich habe diesen Monat sehr wenig Geld.
-no-gw-0196; alle; alle; ; A1; Grundwortschatz/Zahlen & Mengen; Alle vennene mine kommer på festen.; Alle meine Freunde kommen zur Party.
-no-gw-0197; etwas; noe; ; A1; Grundwortschatz/Zahlen & Mengen; Vil du ha noe å drikke?; Möchtest du etwas trinken?
+no-gw-0195; wenig; lite; liten; A1; Grundwortschatz/Zahlen & Mengen; Jeg har veldig lite penger denne måneden.; Ich habe diesen Monat sehr wenig Geld.
+no-gw-0196; alle; alle; alt, helt, fullstendig; A1; Grundwortschatz/Zahlen & Mengen; Alle vennene mine kommer på festen.; Alle meine Freunde kommen zur Party.
+no-gw-0197; etwas; noe; noen; A1; Grundwortschatz/Zahlen & Mengen; Vil du ha noe å drikke?; Möchtest du etwas trinken?
 no-gw-0198; nichts; ingenting; ikke noe; A1; Grundwortschatz/Zahlen & Mengen; Det er ingenting igjen i kjøleskapet.; Es ist nichts im Kühlschrank.
 no-gw-0199; halb; halv; ; A1; Grundwortschatz/Zahlen & Mengen; Jeg spiser bare en halv kake.; Ich esse nur den halben Kuchen.
 no-gw-0200; zählen; å telle; ; A1; Grundwortschatz/Zahlen & Mengen; Den lille gutten kan telle til ti.; Der kleine Junge kann bis zehn zählen.
 no-gw-0201; gut; god; bra; A1; Grundwortschatz/Adjektive; Dette er en veldig god film.; Das ist ein sehr guter Film.
 no-gw-0202; schlecht; dårlig; ; A1; Grundwortschatz/Adjektive; Filmen i går var virkelig dårlig, beklager.; Der Film gestern war wirklich schlecht, tut mir leid.
 no-gw-0203; groß; stor; ; A1; Grundwortschatz/Adjektive; De bor i et stort hus med hage.; Sie wohnen in einem großen Haus mit Garten.
-no-gw-0204; klein; liten; ; A1; Grundwortschatz/Adjektive; Leiligheten vår er liten, men veldig fin.; Unsere Wohnung ist klein, aber sehr schön.
+no-gw-0204; klein; liten; lite; A1; Grundwortschatz/Adjektive; Leiligheten vår er liten, men veldig fin.; Unsere Wohnung ist klein, aber sehr schön.
 no-gw-0205; neu; ny; ; A1; Grundwortschatz/Adjektive; Jeg trenger nye sko til vinteren.; Ich brauche neue Schuhe für den Winter.
 no-gw-0206; alt; gammel; ; A1; Grundwortschatz/Adjektive; Kirken i byen vår er veldig gammel.; Die Kirche in unserer Stadt ist sehr alt.
 no-gw-0207; jung; ung; ; A1; Grundwortschatz/Adjektive; Den unge mannen hjelper den gamle damen.; Der junge Mann hilft der alten Frau.
 no-gw-0208; schön; fin; vakker, pen; A1; Grundwortschatz/Adjektive; For en fin dag å dra til stranden!; Was für ein schöner Tag für den Strand!
-no-gw-0209; schnell; rask; kjapp; A1; Grundwortschatz/Adjektive; Dette toget er veldig raskt og moderne.; Dieser Zug ist sehr schnell und modern.
+no-gw-0209; schnell; rask; kjapp, hurtig, fort, raskt; A1; Grundwortschatz/Adjektive; Dette toget er veldig raskt og moderne.; Dieser Zug ist sehr schnell und modern.
 no-gw-0210; langsam; langsom; ; A1; Grundwortschatz/Adjektive; Den gamle bussen er veldig langsom i dag.; Der alte Bus ist heute sehr langsam.
 no-gw-0211; heiß; het; ; A1; Grundwortschatz/Adjektive; Pass på, suppen er veldig het!; Vorsicht, die Suppe ist sehr heiß!
 no-gw-0212; kalt; kald; ; A1; Grundwortschatz/Adjektive; Vannet i sjøen er veldig kaldt.; Das Wasser im See ist kalt.
@@ -223,8 +223,8 @@ no-gw-0220; müde; trøtt; sliten; A1; Grundwortschatz/Adjektive; Jeg er trøtt 
 no-gw-0221; hungrig; sulten; ; A1; Grundwortschatz/Adjektive; Etter trening er jeg alltid veldig sulten.; Nach dem Sport bin ich immer sehr hungrig.
 no-gw-0222; durstig; tørst; ; A1; Grundwortschatz/Adjektive; Jeg er tørst, kan jeg få litt vann?; Ich bin durstig, kann ich Wasser haben?
 no-gw-0223; krank; syk; ; A1; Grundwortschatz/Adjektive; Broren min er syk og blir i sengen.; Mein Bruder ist krank und bleibt im Bett.
-no-gw-0224; gesund; sunn; ; A1; Grundwortschatz/Adjektive; Grønnsaker og frukt er veldig sunt.; Gemüse und Obst sind sehr gesund.
-no-gw-0225; nett; hyggelig; ; A1; Grundwortschatz/Adjektive; Den nye naboen vår er veldig hyggelig.; Unser neuer Nachbar ist wirklich nett.
+no-gw-0224; gesund; sunn; frisk; A1; Grundwortschatz/Adjektive; Grønnsaker og frukt er veldig sunt.; Gemüse und Obst sind sehr gesund.
+no-gw-0225; nett; hyggelig; vennlig, snill, grei; A1; Grundwortschatz/Adjektive; Den nye naboen vår er veldig hyggelig.; Unser neuer Nachbar ist wirklich nett.
 no-gw-0226; wichtig; viktig; ; A1; Grundwortschatz/Adjektive; Det er viktig å drikke nok vann.; Es ist wichtig, genug Wasser zu trinken.
 no-gw-0227; richtig; riktig; rett; A1; Grundwortschatz/Adjektive; Svaret ditt er riktig, bra jobbet!; Deine Antwort ist richtig, gut gemacht!
 no-gw-0228; falsch; feil; ; A1; Grundwortschatz/Adjektive; Dette svaret er feil, prøv igjen.; Diese Antwort ist falsch, bitte versuch es nochmal.
@@ -235,9 +235,9 @@ no-gw-0232; Wohnung; en leilighet; ; A1; Grundwortschatz/Orte; Leiligheten vår 
 no-gw-0233; Zimmer; et rom; ; A1; Grundwortschatz/Orte; Rommet mitt har et stort vindu.; Mein Zimmer hat ein großes Fenster.
 no-gw-0234; Küche; et kjøkken; ; A1; Grundwortschatz/Orte; Vi lager middag sammen på kjøkkenet.; Wir kochen das Abendessen zusammen in der Küche.
 no-gw-0235; Bad; et bad; et baderom; A1; Grundwortschatz/Orte; Badet ligger ved siden av kjøkkenet.; Das Bad ist neben der Küche.
-no-gw-0236; Stadt; en by; ; A1; Grundwortschatz/Orte; Bergen er en stor by med en flyplass.; Bergen ist eine große Stadt mit einem Flughafen.
-no-gw-0237; Dorf; en landsby; ; A1; Grundwortschatz/Orte; Besteforeldrene mine bor i en rolig landsby.; Meine Großeltern wohnen in einem ruhigen Dorf.
-no-gw-0238; Straße; en gate; ; A1; Grundwortschatz/Orte; Gata vår er stille om natten.; Unsere Straße ist nachts ruhig.
+no-gw-0236; Stadt; en by; en storby; A1; Grundwortschatz/Orte; Bergen er en stor by med en flyplass.; Bergen ist eine große Stadt mit einem Flughafen.
+no-gw-0237; Dorf; en landsby; ei bygd; A1; Grundwortschatz/Orte; Besteforeldrene mine bor i en rolig landsby.; Meine Großeltern wohnen in einem ruhigen Dorf.
+no-gw-0238; Straße; en gate; en vei; A1; Grundwortschatz/Orte; Gata vår er stille om natten.; Unsere Straße ist nachts ruhig.
 no-gw-0239; Geschäft (im Geschäft einkaufen); en butikk; en forretning; A1; Grundwortschatz/Orte; Butikken åpner klokka ni om morgenen.; Das Geschäft öffnet morgens um neun.
 no-gw-0240; Supermarkt; et supermarked; ; A1; Grundwortschatz/Orte; Supermarkedet er åpent til klokka ti i dag.; Der Supermarkt hat heute bis zehn geöffnet.
 no-gw-0241; Bahnhof; en togstasjon; en stasjon, en jernbanestasjon; A1; Grundwortschatz/Orte; Vi møtes på togstasjonen klokka fem.; Wir treffen uns um fünf am Bahnhof.
@@ -251,7 +251,7 @@ no-gw-0248; Fahrrad; en sykkel; ; A1; Grundwortschatz/Alltag; Jeg kjører sykkel
 no-gw-0249; Geld; penger; ; A1; Grundwortschatz/Alltag; Jeg sparer penger til en ny sykkel.; Ich spare Geld für ein neues Fahrrad.
 no-gw-0250; Schlüssel; en nøkkel; ; A1; Grundwortschatz/Alltag; Hvor er nøkkelen til inngangsdøra vår?; Wo ist der Schlüssel für die Haustür?
 no-gw-0251; akzeptieren; å godta; å akseptere; A2; Grundwortschatz/Verben; Hun godtok invitasjonen til festen på lørdag.; Sie akzeptierte die Einladung zur Party am Samstag.
-no-gw-0252; zustimmen; å være enig; ; A2; Grundwortschatz/Verben; Jeg er enig med deg i den nye planen.; Ich stimme dir bei dem neuen Plan zu.
+no-gw-0252; zustimmen; å være enig; å samtykke, å gå med på; A2; Grundwortschatz/Verben; Jeg er enig med deg i den nye planen.; Ich stimme dir bei dem neuen Plan zu.
 no-gw-0253; erlauben; å tillate; ; A2; Grundwortschatz/Verben; Foreldrene mine tillater meg å være oppe lenge.; Meine Eltern erlauben mir, lange aufzubleiben.
 no-gw-0254; erscheinen; å dukke opp; ; A2; Grundwortschatz/Verben; Etter regnet dukket det opp en regnbue på himmelen.; Nach dem Regen erschien ein Regenbogen am Himmel.
 no-gw-0255; klopfen; å banke på; ; A2; Grundwortschatz/Verben; Bank på døra før du går inn, takk.; Bitte klopfen Sie an die Tür, bevor Sie eintreten.
@@ -261,7 +261,7 @@ no-gw-0258; zerbrechen; å knuse; ; A2; Grundwortschatz/Verben; Vær forsiktig, 
 no-gw-0259; fangen; å fange; ; A2; Grundwortschatz/Verben; Hunden min elsker å fange ballen.; Mein Hund liebt es, den Ball zu fangen.
 no-gw-0260; wechseln; å bytte; å skifte; A2; Grundwortschatz/Verben; Jeg vil snart bytte den gamle mobilen min.; Ich möchte bald mein altes Handy wechseln.
 no-gw-0261; überprüfen; å sjekke; å kontrollere; A2; Grundwortschatz/Verben; Husk å sjekke svarene dine før slutten.; Bitte überprüfe deine Antworten vor dem Ende.
-no-gw-0262; auswählen; å velge; ; A2; Grundwortschatz/Verben; Du kan velge mellom te og kaffe.; Du kannst zwischen Tee und Kaffee auswählen.
+no-gw-0262; auswählen; å velge; å velge ut; A2; Grundwortschatz/Verben; Du kan velge mellom te og kaffe.; Du kannst zwischen Tee und Kaffee auswählen.
 no-gw-0263; klettern; å klatre; ; A2; Grundwortschatz/Verben; Barna klatrer i det store treet i hagen.; Die Kinder klettern auf den großen Baum im Garten.
 no-gw-0264; sammeln; å samle; ; A2; Grundwortschatz/Verben; Onkelen min samler på gamle mynter fra mange land.; Mein Onkel sammelt alte Münzen aus vielen Ländern.
 no-gw-0265; vergleichen; å sammenligne; ; A2; Grundwortschatz/Verben; Vi sammenlignet prisene i to butikker.; Wir verglichen die Preise in zwei Geschäften.
@@ -275,7 +275,7 @@ no-gw-0272; diskutieren; å diskutere; å drøfte; A2; Grundwortschatz/Verben; V
 no-gw-0273; zeichnen; å tegne; ; A2; Grundwortschatz/Verben; Hun tegner vakre bilder av ville dyr.; Sie zeichnet schöne Bilder von wilden Tieren.
 no-gw-0274; träumen; å drømme; ; A2; Grundwortschatz/Verben; I natt drømte jeg om en lang reise.; Letzte Nacht träumte ich von einer langen Reise.
 no-gw-0275; verdienen; å tjene; ; A2; Grundwortschatz/Verben; Han tjener gode penger i den nye jobben sin.; Er verdient gutes Geld in seinem neuen Job.
-no-gw-0276; betreten; å gå inn i; ; A2; Grundwortschatz/Verben; Bank på før du går inn i rommet.; Bitte klopfe, bevor du den Raum betrittst.
+no-gw-0276; betreten; å gå inn i; å gå inn, å tre inn; A2; Grundwortschatz/Verben; Bank på før du går inn i rommet.; Bitte klopfe, bevor du den Raum betrittst.
 no-gw-0277; erwarten; å forvente; ; A2; Grundwortschatz/Verben; Vi forventer rundt femti gjester på festen.; Wir erwarten etwa fünfzig Gäste auf der Party.
 no-gw-0278; erklären; å forklare; ; A2; Grundwortschatz/Verben; Læreren forklarte den nye grammatikkregelen for klassen.; Der Lehrer erklärte der Klasse die neue Grammatikregel.
 no-gw-0279; scheitern; å mislykkes; ; A2; Grundwortschatz/Verben; Planen mislyktes fordi ingen hadde tid.; Der Plan scheiterte, weil niemand Zeit hatte.
@@ -291,7 +291,7 @@ no-gw-0288; verletzen; å skade; ; A2; Grundwortschatz/Verben; Han skadet seg i 
 no-gw-0289; verbessern; å forbedre; ; A2; Grundwortschatz/Verben; Jeg vil forbedre engelsken min i år.; Ich möchte dieses Jahr mein Englisch verbessern.
 no-gw-0290; einladen; å invitere; ; A2; Grundwortschatz/Verben; De inviterte oss hjem til seg i det nye huset.; Sie luden uns in ihr neues Haus ein.
 no-gw-0291; beitreten; å melde seg inn i; ; A2; Grundwortschatz/Verben; Søsteren min vil melde seg inn i tennisklubben.; Meine Schwester möchte dem Tennisverein beitreten.
-no-gw-0292; behalten; å beholde; ; A2; Grundwortschatz/Verben; Du kan beholde boka, jeg har to.; Du kannst das Buch behalten, ich habe zwei.
+no-gw-0292; behalten; å beholde; å beholde noe; A2; Grundwortschatz/Verben; Du kan beholde boka, jeg har to.; Du kannst das Buch behalten, ich habe zwei.
 no-gw-0293; lügen; å lyve; ; A2; Grundwortschatz/Verben; Ikke lyv for meg om pengene, vær så snill.; Bitte lüg mich wegen des Geldes nicht an.
 no-gw-0294; verlieren; å miste; ; A2; Grundwortschatz/Verben; Ikke mist nøklene dine igjen, vær så snill.; Verlier bitte nicht wieder deine Schlüssel.
 no-gw-0295; heiraten; å gifte seg; ; A2; Grundwortschatz/Verben; De skal gifte seg neste sommer.; Sie werden nächsten Sommer heiraten.
@@ -303,7 +303,7 @@ no-gw-0300; besitzen; å eie; ; A2; Grundwortschatz/Verben; Familien eier et lit
 no-gw-0301; malen; å male; ; A2; Grundwortschatz/Verben; Barna malte fargerike bilder på skolen.; Die Kinder malten bunte Bilder in der Schule.
 no-gw-0302; üben; å øve; ; A2; Grundwortschatz/Verben; Du bør øve på piano hver dag.; Du solltest jeden Tag Klavier üben.
 no-gw-0303; bevorzugen; å foretrekke; ; A2; Grundwortschatz/Verben; Jeg foretrekker te om morgenen, ikke kaffe.; Ich bevorzuge morgens Tee, keinen Kaffee.
-no-gw-0304; vorbereiten; å forberede; ; A2; Grundwortschatz/Verben; Vi forberedte alt sammen til bursdagsfesten.; Wir bereiteten alles für die Geburtstagsfeier vor.
+no-gw-0304; vorbereiten; å forberede; å gjøre klar; A2; Grundwortschatz/Verben; Vi forberedte alt sammen til bursdagsfesten.; Wir bereiteten alles für die Geburtstagsfeier vor.
 no-gw-0305; versprechen; å love; ; A2; Grundwortschatz/Verben; Han lovet å ringe meg i kveld.; Er versprach, mich am Abend anzurufen.
 no-gw-0306; empfehlen; å anbefale; ; A2; Grundwortschatz/Verben; Kan du anbefale en god restaurant i nærheten?; Kannst du ein gutes Restaurant in der Nähe empfehlen?
 no-gw-0307; sich erinnern; å huske; ; A2; Grundwortschatz/Verben; Jeg kan ikke huske telefonnummeret hans.; Ich kann mich nicht an seine Telefonnummer erinnern.
@@ -321,7 +321,7 @@ no-gw-0318; Kunde; en kunde; ; A2; Grundwortschatz/Menschen & Familie; Butikken 
 no-gw-0319; Chef; en sjef; ; A2; Grundwortschatz/Menschen & Familie, Grundwortschatz/Arbeit & Schule; Sjefen min er vennlig, men veldig travel.; Mein Chef ist freundlich, aber sehr beschäftigt.
 no-gw-0320; Mitglied; et medlem; ; A2; Grundwortschatz/Menschen & Familie; Hun har vært medlem i foreningen i mange år.; Sie ist seit Jahren Mitglied im Verein.
 no-gw-0321; Zwilling; en tvilling; ; A2; Grundwortschatz/Menschen & Familie; Tvillingen min og jeg ser helt like ut.; Mein Zwilling und ich sehen genau gleich aus.
-no-gw-0322; Enkel; et barnebarn; ; A2; Grundwortschatz/Menschen & Familie; Barnebarnet deres besøker dem hver helg.; Ihr Enkel besucht sie jedes Wochenende.
+no-gw-0322; Enkel; et barnebarn; en sønnesønn, en dattersønn; A2; Grundwortschatz/Menschen & Familie; Barnebarnet deres besøker dem hver helg.; Ihr Enkel besucht sie jedes Wochenende.
 no-gw-0323; Nichte; ei niese; en niese; A2; Grundwortschatz/Menschen & Familie; Niesa mi lærer å sykle akkurat nå.; Meine Nichte lernt gerade Fahrrad fahren.
 no-gw-0324; Neffe; en nevø; ; A2; Grundwortschatz/Menschen & Familie; Nevøen deres spiller fotball i en liten klubb.; Ihr Neffe spielt Fußball in einem kleinen Verein.
 no-gw-0325; Paar; et par; ; A2; Grundwortschatz/Menschen & Familie; Et ungt par har flyttet inn i huset ved siden av.; Ein junges Paar ist in das Nachbarhaus eingezogen.
@@ -334,22 +334,22 @@ no-gw-0331; Jahrhundert; et århundre; ; A2; Grundwortschatz/Zeit; Denne kirken 
 no-gw-0332; Termin; en avtale; en time; A2; Grundwortschatz/Zeit; Jeg har en avtale hos tannlegen tirsdag morgen.; Ich habe am Dienstagmorgen einen Zahnarzttermin.
 no-gw-0333; Zukunft; en framtid; en fremtid; A2; Grundwortschatz/Zeit; Ingen vet hva framtiden vil bringe.; Niemand weiß, was die Zukunft bringen wird.
 no-gw-0334; Vergangenheit; en fortid; ; A2; Grundwortschatz/Zeit; I fortiden skrev folk mange brev.; In der Vergangenheit schrieben die Menschen viele Briefe.
-no-gw-0335; Gegenwart; en nåtid; ; A2; Grundwortschatz/Zeit; Glem bekymringene dine og nyt nåtiden.; Vergiss deine Sorgen und genieße die Gegenwart.
+no-gw-0335; Gegenwart; en nåtid; ei nåtid; A2; Grundwortschatz/Zeit; Glem bekymringene dine og nyt nåtiden.; Vergiss deine Sorgen und genieße die Gegenwart.
 no-gw-0336; Mitternacht; ei midnatt; en midnatt; A2; Grundwortschatz/Zeit; Festen vår sluttet like etter midnatt.; Die Party endete kurz nach Mitternacht.
 no-gw-0337; Jahreszeit; en årstid; ; A2; Grundwortschatz/Zeit; Våren er den årstiden jeg liker best.; Der Frühling ist meine liebste Jahreszeit.
-no-gw-0338; Augenblick; et øyeblikk; ; A2; Grundwortschatz/Zeit; Vent et øyeblikk, jeg kommer straks tilbake.; Warte einen Augenblick, ich bin gleich zurück.
-no-gw-0339; Zeitplan; en tidsplan; ; A2; Grundwortschatz/Zeit; Den nye tidsplanen starter neste mandag.; Der neue Zeitplan beginnt nächsten Montag.
+no-gw-0338; Augenblick; et øyeblikk; et moment; A2; Grundwortschatz/Zeit; Vent et øyeblikk, jeg kommer straks tilbake.; Warte einen Augenblick, ich bin gleich zurück.
+no-gw-0339; Zeitplan; en tidsplan; en fremdriftsplan; A2; Grundwortschatz/Zeit; Den nye tidsplanen starter neste mandag.; Der neue Zeitplan beginnt nächsten Montag.
 no-gw-0340; Datum; en dato; ; A2; Grundwortschatz/Zeit; Hva er datoen for bursdagen din?; Welches Datum hat dein Geburtstag?
 no-gw-0341; Feiertag; en helligdag; ; A2; Grundwortschatz/Zeit; Neste fredag er det helligdag i Tyskland.; Nächsten Freitag ist ein Feiertag in Deutschland.
 no-gw-0342; zweimal; to ganger; ; A2; Grundwortschatz/Zeit; Jeg går og svømmer to ganger i uken.; Ich gehe zweimal pro Woche schwimmen.
 no-gw-0343; sofort; med en gang; umiddelbart, straks; A2; Grundwortschatz/Zeit; Ring meg tilbake med en gang etter lunsjen.; Bitte ruf mich sofort nach dem Mittagessen zurück.
 no-gw-0344; kürzlich; nylig; ; A2; Grundwortschatz/Zeit; Vi har nylig flyttet til en større leilighet.; Wir sind kürzlich in eine größere Wohnung gezogen.
 no-gw-0345; plötzlich; plutselig; ; A2; Grundwortschatz/Zeit; Plutselig begynte det å regne veldig kraftig.; Plötzlich begann es sehr stark zu regnen.
-no-gw-0346; schließlich; til slutt; endelig; A2; Grundwortschatz/Zeit; Etter lang venting kom bussen til slutt.; Nach langem Warten kam der Bus schließlich.
-no-gw-0347; während; under; ; A2; Grundwortschatz/Zeit; Vær så snill å ikke snakke under filmen.; Bitte sprich während des Films nicht.
+no-gw-0346; schließlich; til slutt; endelig, omsider; A2; Grundwortschatz/Zeit; Etter lang venting kom bussen til slutt.; Nach langem Warten kam der Bus schließlich.
+no-gw-0347; während; under; mens; A2; Grundwortschatz/Zeit; Vær så snill å ikke snakke under filmen.; Bitte sprich während des Films nicht.
 no-gw-0348; übermorgen; i overmorgen; ; A2; Grundwortschatz/Zeit; Vi flyr til Spania i overmorgen.; Wir fliegen übermorgen nach Spanien.
 no-gw-0349; vorgestern; i forgårs; ; A2; Grundwortschatz/Zeit; Jeg så henne i byen i forgårs.; Ich habe sie vorgestern in der Stadt gesehen.
-no-gw-0350; pünktlich; punktlig; presis; A2; Grundwortschatz/Zeit; Toget kom helt punktlig i dag.; Der Zug kam heute genau pünktlich an.
+no-gw-0350; pünktlich; punktlig; presis, i tide, i rute, til rett tid; A2; Grundwortschatz/Zeit; Toget kom helt punktlig i dag.; Der Zug kam heute genau pünktlich an.
 no-gw-0351; Mahlzeit; et måltid; ; A2; Grundwortschatz/Essen & Trinken; Frokost er det viktigste måltidet for meg.; Das Frühstück ist für mich die wichtigste Mahlzeit.
 no-gw-0352; Nachtisch; en dessert; ; A2; Grundwortschatz/Essen & Trinken; Vi fikk is og jordbær til dessert.; Wir hatten Eis zum Nachtisch.
 no-gw-0353; Vorspeise; en forrett; ; A2; Grundwortschatz/Essen & Trinken; Til forrett bestilte jeg en liten salat.; Als Vorspeise bestellte ich einen kleinen Salat.
@@ -373,7 +373,7 @@ no-gw-0370; Honig; en honning; ; A2; Grundwortschatz/Essen & Trinken; Jeg liker 
 no-gw-0371; ängstlich; redd; engstelig, bang; A2; Grundwortschatz/Adjektive; Mange er redde for store edderkopper.; Viele Menschen haben Angst vor großen Spinnen.
 no-gw-0372; allein; alene; ; A2; Grundwortschatz/Adjektive; Hun bor alene i en liten leilighet.; Sie wohnt allein in einer kleinen Wohnung.
 no-gw-0373; erstaunlich; utrolig; forbløffende; A2; Grundwortschatz/Adjektive; Utsikten fra tårnet var helt utrolig.; Die Aussicht vom Turm war erstaunlich.
-no-gw-0374; schrecklich; forferdelig; fryktelig; A2; Grundwortschatz/Adjektive; Været var forferdelig under ferien vår.; Das Wetter war schrecklich während unseres Urlaubs.
+no-gw-0374; schrecklich; forferdelig; fryktelig, grusom; A2; Grundwortschatz/Adjektive; Været var forferdelig under ferien vår.; Das Wetter war schrecklich während unseres Urlaubs.
 no-gw-0375; mutig; modig; tapper; A2; Grundwortschatz/Adjektive; Den modige jenta hjalp den gamle mannen.; Das mutige Mädchen half dem alten Mann.
 no-gw-0376; kaputt; ødelagt; defekt; A2; Grundwortschatz/Adjektive; Mobilen min er ødelagt, jeg trenger en ny.; Mein Handy ist kaputt, ich brauche ein neues.
 no-gw-0377; beschäftigt; opptatt; ; A2; Grundwortschatz/Adjektive; Jeg er veldig opptatt på jobben denne uken.; Ich bin diese Woche bei der Arbeit sehr beschäftigt.
@@ -392,12 +392,12 @@ no-gw-0389; ausländisch; utenlandsk; ; A2; Grundwortschatz/Adjektive; Hun jobbe
 no-gw-0390; frisch; fersk; ; A2; Grundwortschatz/Adjektive; Vi kjøper ferskt brød hos bakeren hver morgen.; Wir kaufen jeden Morgen frisches Brot beim Bäcker.
 no-gw-0391; neblig; tåkete; ; A2; Grundwortschatz/Adjektive; Her er det ofte tåkete i november.; Hier ist es im November oft neblig.
 no-gw-0392; Seil; et tau; ; A2; Grundwortschatz/Alltag; Barna hoppet over det lange tauet.; Die Kinder sprangen über das lange Seil.
-no-gw-0393; laut; høy; ; A2; Grundwortschatz/Adjektive; Musikken på festen var for høy.; Die Musik auf der Party war zu laut.
+no-gw-0393; laut; høy; høylytt, bråkete, støyende; A2; Grundwortschatz/Adjektive; Musikken på festen var for høy.; Die Musik auf der Party war zu laut.
 no-gw-0394; leise; stille; ; A2; Grundwortschatz/Adjektive; Vær så snill å være stille, babyen sover.; Bitte sei leise, das Baby schläft.
 no-gw-0395; faul (zu faul zum Lernen); lat; ; A2; Grundwortschatz/Adjektive; På søndager er jeg ofte litt lat.; Sonntags bin ich oft ein bisschen faul.
 no-gw-0396; einsam; ensom; ; A2; Grundwortschatz/Adjektive; Han følte seg ensom i den store nye byen.; Er fühlte sich einsam in der großen neuen Stadt.
 no-gw-0397; modern; moderne; ; A2; Grundwortschatz/Adjektive; De bor i en moderne leilighet ved parken.; Sie wohnen in einer modernen Wohnung am Park.
-no-gw-0398; schmal; smal; ; A2; Grundwortschatz/Adjektive; Gamlebyen i Bergen har mange smale gater.; Die Altstadt hat viele schmale Gassen.
+no-gw-0398; schmal; smal; trang; A2; Grundwortschatz/Adjektive; Gamlebyen i Bergen har mange smale gater.; Die Altstadt hat viele schmale Gassen.
 no-gw-0399; nervös; nervøs; ; A2; Grundwortschatz/Adjektive; Før en prøve blir jeg alltid nervøs.; Vor einer Prüfung werde ich immer nervös.
 no-gw-0400; perfekt; perfekt; ; A2; Grundwortschatz/Adjektive; Været var perfekt for en piknik.; Das Wetter war perfekt für ein Picknick.
 no-gw-0401; höflich; høflig; ; A2; Grundwortschatz/Adjektive; Den unge mannen var høflig og hjelpsom.; Der junge Mann war höflich und hilfsbereit.
@@ -406,14 +406,14 @@ no-gw-0403; beliebt; populær; ; A2; Grundwortschatz/Adjektive; Denne sangen er 
 no-gw-0404; möglich; mulig; ; A2; Grundwortschatz/Adjektive; Er det mulig å endre billetten min?; Ist es möglich, mein Ticket zu ändern?
 no-gw-0405; stolz; stolt; ; A2; Grundwortschatz/Adjektive; Foreldrene hennes er veldig stolte av henne.; Ihre Eltern sind sehr stolz auf sie.
 no-gw-0406; reich; rik; ; A2; Grundwortschatz/Adjektive; Den rike mannen ga penger til skolen.; Der reiche Mann gab der Schule Geld.
-no-gw-0407; sicher; trygg; ; A2; Grundwortschatz/Adjektive; Oppbevar passet ditt på et trygt sted.; Bewahre deinen Reisepass an einem sicheren Ort auf.
+no-gw-0407; sicher; trygg; sikker; A2; Grundwortschatz/Adjektive; Oppbevar passet ditt på et trygt sted.; Bewahre deinen Reisepass an einem sicheren Ort auf.
 no-gw-0408; schüchtern; sjenert; ; A2; Grundwortschatz/Adjektive; Den sjenerte gutten sa ikke et ord.; Der schüchterne Junge sagte kein Wort.
 no-gw-0409; ähnlich; lik; liknende; A2; Grundwortschatz/Adjektive; De to brødrene er veldig like.; Die beiden Brüder sehen sich sehr ähnlich.
-no-gw-0410; weich; myk; ; A2; Grundwortschatz/Adjektive; Den nye puta er deilig myk.; Das neue Kissen ist wunderbar weich.
+no-gw-0410; weich; myk; mør; A2; Grundwortschatz/Adjektive; Den nye puta er deilig myk.; Das neue Kissen ist wunderbar weich.
 no-gw-0411; seltsam; merkelig; rar, underlig; A2; Grundwortschatz/Adjektive; Jeg hørte en merkelig lyd i natt.; Ich hörte in der Nacht ein seltsames Geräusch.
 no-gw-0412; dumm; dum; tåpelig; A2; Grundwortschatz/Adjektive; Det var dumt å glemme paraplyen min.; Es war dumm, meinen Regenschirm zu vergessen.
 no-gw-0413; überrascht; overrasket; ; A2; Grundwortschatz/Adjektive; Vi ble overrasket over det plutselige besøket.; Wir waren überrascht von dem plötzlichen Besuch.
-no-gw-0414; ordentlich; ryddig; ; A2; Grundwortschatz/Adjektive; Skrivebordet hennes er alltid rent og ryddig.; Ihr Schreibtisch ist immer sauber und ordentlich.
+no-gw-0414; ordentlich; ryddig; ordentlig; A2; Grundwortschatz/Adjektive; Skrivebordet hennes er alltid rent og ryddig.; Ihr Schreibtisch ist immer sauber und ordentlich.
 no-gw-0415; nützlich; nyttig; ; A2; Grundwortschatz/Adjektive; En ordbok er nyttig når man lærer engelsk.; Ein Wörterbuch ist nützlich, wenn man Englisch lernt.
 no-gw-0416; Brücke; ei bru; en bru; A2; Grundwortschatz/Orte; Vi gikk over den gamle broen av stein.; Wir gingen über die alte Steinbrücke.
 no-gw-0417; Schloss (ein Schloss besichtigen); et slott; ; A2; Grundwortschatz/Orte; Slottet ligger på en høyde over byen.; Das Schloss steht auf einem Hügel über der Stadt.
@@ -423,13 +423,13 @@ no-gw-0420; Insel; ei øy; en øy; A2; Grundwortschatz/Orte; Den lille øya har 
 no-gw-0421; See; en innsjø; en sjø; A2; Grundwortschatz/Orte; Om sommeren bader vi i innsjøen.; Im Sommer schwimmen wir im See.
 no-gw-0422; Hafen; en havn; ; A2; Grundwortschatz/Orte; Vi så på skipene i den gamle havnen.; Wir haben die Schiffe im alten Hafen beobachtet.
 no-gw-0423; Bauernhof; en gård; ; A2; Grundwortschatz/Orte; Barna elsker alle dyrene på gården.; Die Kinder lieben die Tiere auf dem Bauernhof.
-no-gw-0424; Fabrik; en fabrikk; ; A2; Grundwortschatz/Orte; Han jobber på en fabrikk utenfor Frankfurt.; Er arbeitet in einer Fabrik außerhalb von Frankfurt.
+no-gw-0424; Fabrik; en fabrikk; et anlegg, et verk; A2; Grundwortschatz/Orte; Han jobber på en fabrikk utenfor Frankfurt.; Er arbeitet in einer Fabrik außerhalb von Frankfurt.
 no-gw-0425; Stadion; et stadion; ; A2; Grundwortschatz/Orte; Stadionet var fullt under den store kampen.; Das Stadion war beim großen Spiel voll.
 no-gw-0426; Turm; et tårn; ; A2; Grundwortschatz/Orte; Fra tårnet kan man se hele byen.; Vom Turm kann man die ganze Stadt sehen.
 no-gw-0427; Platz (der Platz vor dem Rathaus); en plass; ; A2; Grundwortschatz/Orte; På plassen er det marked hver fredag.; Auf dem Platz ist jeden Freitag ein Markt.
 no-gw-0428; Ecke; et hjørne; ; A2; Grundwortschatz/Orte; Bakeriet ligger like rundt det neste hjørnet.; Die Bäckerei ist gleich um die Ecke.
 no-gw-0429; Gegend; et område; en egn; A2; Grundwortschatz/Orte; Dette området er kjent for den gode vinen.; Diese Gegend ist bekannt für ihren guten Wein.
-no-gw-0430; Pfad; en sti; ; A2; Grundwortschatz/Orte; En smal sti fører ned til stranden.; Ein schmaler Pfad führt hinunter zum Strand.
+no-gw-0430; Pfad; en sti; en tursti; A2; Grundwortschatz/Orte; En smal sti fører ned til stranden.; Ein schmaler Pfad führt hinunter zum Strand.
 no-gw-0431; Feld; en åker; et jorde; A2; Grundwortschatz/Orte; Bonden jobber hele dagen på åkeren.; Der Bauer arbeitet den ganzen Tag auf dem Feld.
 no-gw-0432; Hügel; en bakke; ; A2; Grundwortschatz/Orte; Huset vårt ligger på en liten grønn bakke.; Unser Haus steht auf einem kleinen grünen Hügel.
 no-gw-0433; Höhle; ei hule; en hule; A2; Grundwortschatz/Orte; Barna fant en mørk hule ved sjøen.; Die Kinder fanden eine dunkle Höhle am Meer.
@@ -445,13 +445,13 @@ no-gw-0442; Neuigkeiten; nyheter; ; A2; Grundwortschatz/Kommunikation; Har du h�
 no-gw-0443; Gespräch; en samtale; ; A2; Grundwortschatz/Kommunikation; Vi hadde en lang samtale om planene våre.; Wir hatten ein langes Gespräch über unsere Pläne.
 no-gw-0444; Meinung; en mening; ; A2; Grundwortschatz/Kommunikation; Etter min mening var filmen for lang.; Meiner Meinung nach war der Film zu lang.
 no-gw-0445; Grund; en grunn; en årsak; A2; Grundwortschatz/Kommunikation; Hva var grunnen til at du kom for sent?; Was war der Grund für deine späte Ankunft?
-no-gw-0446; Erklärung; en forklaring; ; A2; Grundwortschatz/Kommunikation; Læreren ga oss en klar forklaring.; Der Lehrer gab uns eine klare Erklärung.
+no-gw-0446; Erklärung; en forklaring; en uttalelse, en erklæring; A2; Grundwortschatz/Kommunikation; Læreren ga oss en klar forklaring.; Der Lehrer gab uns eine klare Erklärung.
 no-gw-0447; Geheimnis; en hemmelighet; ; A2; Grundwortschatz/Kommunikation; Kan du holde på en hemmelighet for meg?; Kannst du bitte ein Geheimnis für dich behalten?
 no-gw-0448; Witz; en vits; ; A2; Grundwortschatz/Kommunikation; Han fortalte en morsom vits under middagen.; Er erzählte beim Abendessen einen lustigen Witz.
-no-gw-0449; Streit; en krangel; ; A2; Grundwortschatz/Kommunikation; De hadde en krangel om pengene.; Sie hatten einen Streit um das Geld.
+no-gw-0449; Streit; en krangel; en tvist, en strid; A2; Grundwortschatz/Kommunikation; De hadde en krangel om pengene.; Sie hatten einen Streit um das Geld.
 no-gw-0450; Rat (einen Rat geben); et råd; ; A2; Grundwortschatz/Kommunikation; Faren min ga meg et godt råd.; Mein Vater gab mir einen guten Rat.
 no-gw-0451; Einladung; en invitasjon; ; A2; Grundwortschatz/Kommunikation; Takk for invitasjonen til festen din.; Danke für die Einladung zu deiner Party.
-no-gw-0452; Anruf; en oppringning; en telefon, en telefonsamtale; A2; Grundwortschatz/Kommunikation; Jeg fikk en oppringning fra en gammel venn.; Ich bekam einen Anruf von meinem alten Freund.
+no-gw-0452; Anruf; en oppringning; en telefon, en telefonsamtale, et anrop; A2; Grundwortschatz/Kommunikation; Jeg fikk en oppringning fra en gammel venn.; Ich bekam einen Anruf von meinem alten Freund.
 no-gw-0453; Postkarte; et postkort; ; A2; Grundwortschatz/Kommunikation; Hun sendte oss et postkort fra Italia.; Sie schickte uns eine Postkarte aus Italien.
 no-gw-0454; Umschlag; en konvolutt; ; A2; Grundwortschatz/Kommunikation; Legg brevet i konvolutten, er du snill.; Steck den Brief bitte in den Umschlag.
 no-gw-0455; Wörterbuch; ei ordbok; en ordbok; A2; Grundwortschatz/Kommunikation; Slå opp det nye ordet i ordboka di.; Schlag das neue Wort in deinem Wörterbuch nach.
@@ -497,9 +497,9 @@ no-gw-0494; Note (eine gute Note); en karakter; ; A2; Grundwortschatz/Arbeit & S
 no-gw-0495; Fach; et fag; ; A2; Grundwortschatz/Arbeit & Schule; Det beste faget mitt på skolen er historie.; Mein Lieblingsfach in der Schule ist Geschichte.
 no-gw-0496; Pause; en pause; ; A2; Grundwortschatz/Arbeit & Schule; La oss ta en kort pause etter denne timen.; Machen wir nach dieser Stunde eine kurze Pause.
 no-gw-0497; Projekt; et prosjekt; ; A2; Grundwortschatz/Arbeit & Schule; Klassen vår jobber med et prosjekt i naturfag.; Unsere Klasse arbeitet an einem Wissenschaftsprojekt.
-no-gw-0498; Bericht; en rapport; ; A2; Grundwortschatz/Arbeit & Schule; Skriv en kort rapport om turen, er du snill.; Bitte schreib einen kurzen Bericht über den Ausflug.
+no-gw-0498; Bericht; en rapport; en registrering; A2; Grundwortschatz/Arbeit & Schule; Skriv en kort rapport om turen, er du snill.; Bitte schreib einen kurzen Bericht über den Ausflug.
 no-gw-0499; Regel; en regel; ; A2; Grundwortschatz/Arbeit & Schule; Hvert spill har regler man må følge.; Jedes Spiel hat Regeln, die man befolgen muss.
-no-gw-0500; Fähigkeit; en ferdighet; ; A2; Grundwortschatz/Arbeit & Schule; Matlaging er en nyttig ferdighet for alle.; Kochen ist eine nützliche Fähigkeit für jeden.
+no-gw-0500; Fähigkeit; en ferdighet; en evne, en egnethet, en dyktighet, ei ferdighet; A2; Grundwortschatz/Arbeit & Schule; Matlaging er en nyttig ferdighet for alle.; Kochen ist eine nützliche Fähigkeit für jeden.
 no-gw-0501; erreichen; å oppnå; ; B1; Grundwortschatz/Verben; Hun jobbet hardt for å oppnå målene sine i år.; Sie hat hart gearbeitet, um dieses Jahr ihre Ziele zu erreichen.
 no-gw-0502; zugeben; å innrømme; ; B1; Grundwortschatz/Verben; Til slutt innrømmet han at han hadde gjort en feil.; Er gab schließlich zu, dass er einen Fehler gemacht hatte.
 no-gw-0503; beeinflussen; å påvirke; ; B1; Grundwortschatz/Verben; Sosiale medier kan påvirke unge menneskers meninger sterkt.; Soziale Medien können die Meinungen junger Menschen stark beeinflussen.
@@ -512,7 +512,7 @@ no-gw-0509; streiten; å krangle; ; B1; Grundwortschatz/Verben; De krangler ofte
 no-gw-0510; vereinbaren; å avtale; ; B1; Grundwortschatz/Verben; Vi avtalte et møte neste tirsdag morgen.; Wir vereinbarten ein Treffen für nächsten Dienstagmorgen.
 no-gw-0511; annehmen (ich nehme an, er kommt); å anta; ; B1; Grundwortschatz/Verben; Jeg antar at toget kommer presis.; Ich nehme an, dass der Zug pünktlich sein wird.
 no-gw-0512; vermeiden; å unngå; ; B1; Grundwortschatz/Verben; Prøv å unngå feil ved å sjekke arbeidet to ganger.; Versuche Fehler zu vermeiden, indem du deine Arbeit zweimal prüfst.
-no-gw-0513; sich verhalten; å oppføre seg; ; B1; Grundwortschatz/Verben; Barna oppførte seg veldig bra på den lange reisen.; Die Kinder verhielten sich während der langen Reise sehr gut.
+no-gw-0513; sich verhalten; å oppføre seg; å handle; B1; Grundwortschatz/Verben; Barna oppførte seg veldig bra på den lange reisen.; Die Kinder verhielten sich während der langen Reise sehr gut.
 no-gw-0514; verschütten; å søle; ; B1; Grundwortschatz/Verben; Pass på at du ikke søler kaffe på tastaturet.; Pass auf, dass du keinen Kaffee über die Tastatur verschüttest.
 no-gw-0515; beschuldigen; å beskylde; å anklage; B1; Grundwortschatz/Verben; Ikke beskyld meg for ulykken, er du snill.; Bitte beschuldige mich nicht wegen des Unfalls.
 no-gw-0516; absagen; å avlyse; ; B1; Grundwortschatz/Verben; Vi måtte avlyse konserten på grunn av stormen.; Wir mussten das Konzert wegen des Sturms absagen.
@@ -521,8 +521,8 @@ no-gw-0518; behaupten; å påstå; ; B1; Grundwortschatz/Verben; Han påstår at
 no-gw-0519; falten; å brette; å folde; B1; Grundwortschatz/Verben; Hun bretter de rene håndklærne etter vask.; Sie faltet die sauberen Handtücher nach dem Waschen.
 no-gw-0520; sich beschweren; å klage; ; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; Hun klaget over den kalde maten på restauranten.; Sie beschwerte sich über das kalte Essen im Restaurant.
 no-gw-0521; bestätigen; å bekrefte; ; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; Bekreft bestillingen din på e-post før fredag.; Bitte bestätigen Sie Ihre Buchung vor Freitag per E-Mail.
-no-gw-0522; erwägen; å vurdere; ; B1; Grundwortschatz/Verben; Vi vurderer å flytte til en større by.; Wir erwägen, in eine größere Stadt zu ziehen.
-no-gw-0523; enthalten; å inneholde; ; B1; Grundwortschatz/Verben; Denne drikken inneholder veldig mye sukker.; Dieses Getränk enthält sehr viel Zucker.
+no-gw-0522; erwägen; å vurdere; å overveie; B1; Grundwortschatz/Verben; Vi vurderer å flytte til en større by.; Wir erwägen, in eine größere Stadt zu ziehen.
+no-gw-0523; enthalten; å inneholde; å inkludere, å omfatte; B1; Grundwortschatz/Verben; Denne drikken inneholder veldig mye sukker.; Dieses Getränk enthält sehr viel Zucker.
 no-gw-0524; überzeugen; å overbevise; ; B1; Grundwortschatz/Verben; Hun overbeviste sjefen sin om å endre planen.; Sie überzeugte ihren Chef, den Plan zu ändern.
 no-gw-0525; bewältigen; å takle; å klare; B1; Grundwortschatz/Verben; Det er vanskelig å takle så mye stress.; Es ist schwer, so viel Stress zu bewältigen.
 no-gw-0526; kritisieren; å kritisere; ; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; Avisen kritiserte den nye loven hardt.; Die Zeitung kritisierte das neue Gesetz scharf.
@@ -548,7 +548,7 @@ no-gw-0545; erlangen; å tilegne seg; å skaffe seg; B1; Grundwortschatz/Verben;
 no-gw-0546; zögern; å nøle; ; B1; Grundwortschatz/Verben; Ikke nøl med å ringe meg hvis du trenger hjelp.; Zögere nicht, mich anzurufen, wenn du Hilfe brauchst.
 no-gw-0547; jagen; å jage; å jakte; B1; Grundwortschatz/Verben; Hunden elsker å jage ballen i parken.; Der Hund liebt es, im Park dem Ball nachzujagen.
 no-gw-0548; erhöhen; å øke; å heve; B1; Grundwortschatz/Verben; Kommunen vil øke prisen på bussbilletter i Oslo.; Die Stadt erhöhte den Preis für Busfahrkarten.
-no-gw-0549; bestehen auf; å insistere på; ; B1; Grundwortschatz/Verben; Hun insisterte på å betale for maten selv.; Sie bestand darauf, das Essen selbst zu bezahlen.
+no-gw-0549; bestehen auf; å insistere på; å kreve; B1; Grundwortschatz/Verben; Hun insisterte på å betale for maten selv.; Sie bestand darauf, das Essen selbst zu bezahlen.
 no-gw-0550; beabsichtigen; å ha til hensikt; å planlegge; B1; Grundwortschatz/Verben; Vi har til hensikt å besøke Portugal neste sommer.; Wir beabsichtigen, nächsten Sommer Portugal zu besuchen.
 no-gw-0551; vorstellen (jemanden); å presentere; ; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; La meg presentere kollegaen min Anna for deg.; Lass mich dir meine Kollegin Anna vorstellen.
 no-gw-0552; erfinden; å finne opp; ; B1; Grundwortschatz/Verben; Hvem fant egentlig opp den første mobiltelefonen?; Wer hat eigentlich das erste Handy erfunden?
@@ -566,7 +566,7 @@ no-gw-0563; beweisen; å bevise; ; B1; Grundwortschatz/Verben; Forskeren beviste
 no-gw-0564; bereitstellen; å stille til rådighet; å stille til disposisjon; B1; Grundwortschatz/Verben; Skolen stiller gratis bøker til rådighet for alle elevene.; Die Schule stellt allen Schülern kostenlose Bücher bereit.
 no-gw-0565; veröffentlichen; å publisere; å utgi; B1; Grundwortschatz/Verben; Forfatteren publiserte sin første roman i fjor.; Die Autorin veröffentlichte letztes Jahr ihren ersten Roman.
 no-gw-0566; begreifen; å innse; å skjønne; B1; Grundwortschatz/Verben; Jeg innså plutselig at jeg hadde glemt nøklene.; Ich begriff plötzlich, dass ich meine Schlüssel vergessen hatte.
-no-gw-0567; erkennen; å gjenkjenne; å kjenne igjen; B1; Grundwortschatz/Verben; Jeg gjenkjente ham nesten ikke med den nye frisyren.; Ich erkannte ihn mit seiner neuen Frisur kaum.
+no-gw-0567; erkennen; å gjenkjenne; å kjenne igjen, å innse, å oppdage, å bli klar over; B1; Grundwortschatz/Verben; Jeg gjenkjente ham nesten ikke med den nye frisyren.; Ich erkannte ihn mit seiner neuen Frisur kaum.
 no-gw-0568; niesen; å nyse; ; B1; Grundwortschatz/Verben; Han nøs tre ganger på grunn av støvet.; Er nieste dreimal wegen des Staubs.
 no-gw-0569; ablehnen; å avslå; å avvise; B1; Grundwortschatz/Verben; Hun avslo å svare på personlige spørsmål.; Sie lehnte es ab, persönliche Fragen zu beantworten.
 no-gw-0570; bereuen; å angre; ; B1; Grundwortschatz/Verben, Grundwortschatz/Gefühle & Meinung; Du kommer til å angre på den avgjørelsen senere, tro meg.; Du wirst diese Entscheidung später bereuen, glaub mir.
@@ -580,15 +580,15 @@ no-gw-0577; besorgt; bekymret; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/
 no-gw-0578; verfügbar; tilgjengelig; ; B1; Grundwortschatz/Adjektive; Billettene er fortsatt tilgjengelige på nettsiden.; Die Karten sind auf der Website noch verfügbar.
 no-gw-0579; bewusst; bevisst; ; B1; Grundwortschatz/Adjektive; De fleste er bevisste på risikoen ved røyking.; Die meisten Menschen sind sich der Risiken des Rauchens bewusst.
 no-gw-0580; nachlässig; slurvete; uaktsom; B1; Grundwortschatz/Adjektive; En slurvete sjåfør forårsaket ulykken i går.; Ein nachlässiger Fahrer verursachte gestern den Unfall.
-no-gw-0581; gewiss; sikker; ; B1; Grundwortschatz/Adjektive; Vi kan være sikre på at prisene stiger igjen.; Wir können sicher sein, dass die Preise wieder steigen.
+no-gw-0581; gewiss; sikker; sikkert, viss; B1; Grundwortschatz/Adjektive; Vi kan være sikre på at prisene stiger igjen.; Wir können sicher sein, dass die Preise wieder steigen.
 no-gw-0582; verbreitet; utbredt; ; B1; Grundwortschatz/Adjektive; Dette etternavnet er svært utbredt i Tyskland.; Dieser Nachname ist in Deutschland sehr verbreitet.
 no-gw-0583; selbstbewusst; selvsikker; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Hun følte seg selvsikker før den viktige eksamenen.; Sie fühlte sich vor der wichtigen Prüfung selbstbewusst.
 no-gw-0584; praktisch; praktisk; ; B1; Grundwortschatz/Adjektive; Nettbank er veldig praktisk for de fleste kunder.; Online-Banking ist für die meisten Kunden sehr praktisch.
 no-gw-0585; neugierig; nysgjerrig; ; B1; Grundwortschatz/Adjektive; Det nysgjerrige barnet stilte spørsmål om alt.; Das neugierige Kind stellte Fragen zu allem.
-no-gw-0586; aktuell; aktuell; gjeldende; B1; Grundwortschatz/Adjektive; Den aktuelle situasjonen på veiene er vanskelig.; Die aktuelle Lage auf den Straßen ist schwierig.
+no-gw-0586; aktuell; aktuell; gjeldende, nåværende; B1; Grundwortschatz/Adjektive; Den aktuelle situasjonen på veiene er vanskelig.; Die aktuelle Lage auf den Straßen ist schwierig.
 no-gw-0587; enttäuscht; skuffet; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Vi var skuffet over hotellet og servicen.; Wir waren von dem Hotel und dem Service enttäuscht.
 no-gw-0588; verlegen (verlegen lächeln); flau; brydd; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Han ble flau da han glemte navnet hennes.; Er war verlegen, als er ihren Namen vergaß.
-no-gw-0589; riesig; enorm; diger, kjempestor; B1; Grundwortschatz/Adjektive; De bor i et enormt hus ved sjøen.; Sie wohnen in einem riesigen Haus am See.
+no-gw-0589; riesig; enorm; diger, kjempestor, immens, gigantisk; B1; Grundwortschatz/Adjektive; De bor i et enormt hus ved sjøen.; Sie wohnen in einem riesigen Haus am See.
 no-gw-0590; wesentlich; vesentlig; ; B1; Grundwortschatz/Adjektive; God planlegging er vesentlig for et vellykket prosjekt.; Gute Planung ist wesentlich für ein erfolgreiches Projekt.
 no-gw-0591; erschöpft; utmattet; utslitt; B1; Grundwortschatz/Adjektive; Etter den lange turen var vi helt utmattet.; Nach der langen Wanderung waren wir völlig erschöpft.
 no-gw-0592; vertraut; kjent; ; B1; Grundwortschatz/Adjektive; Ansiktet hennes virket kjent, men jeg hadde glemt navnet.; Ihr Gesicht wirkte vertraut, aber ich hatte ihren Namen vergessen.
@@ -598,13 +598,13 @@ no-gw-0595; großzügig; sjenerøs; gavmild, raus; B1; Grundwortschatz/Adjektive
 no-gw-0596; dankbar; takknemlig; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Jeg er virkelig takknemlig for all støtten din.; Ich bin wirklich dankbar für deine ganze Unterstützung.
 no-gw-0597; schuldig; skyldig; ; B1; Grundwortschatz/Adjektive; Retten fant mannen skyldig i tyveri.; Das Gericht befand den Mann des Diebstahls für schuldig.
 no-gw-0598; schädlich; skadelig; ; B1; Grundwortschatz/Adjektive; For mye sol kan være skadelig for huden din.; Zu viel Sonne kann für deine Haut schädlich sein.
-no-gw-0599; ehrlich; ærlig; ; B1; Grundwortschatz/Adjektive; For å være ærlig likte jeg ikke filmen.; Um ehrlich zu sein, der Film hat mir nicht gefallen.
+no-gw-0599; ehrlich; ærlig; oppriktig, åpen; B1; Grundwortschatz/Adjektive; For å være ærlig likte jeg ikke filmen.; Um ehrlich zu sein, der Film hat mir nicht gefallen.
 no-gw-0600; sofortig; umiddelbar; ; B1; Grundwortschatz/Adjektive; Medisinen hadde en umiddelbar virkning på smertene.; Das Medikament hatte eine sofortige Wirkung auf die Schmerzen.
 no-gw-0601; unabhängig; uavhengig; selvstendig; B1; Grundwortschatz/Adjektive; Hun vil være uavhengig av foreldrene sine.; Sie möchte von ihren Eltern unabhängig sein.
 no-gw-0602; eifersüchtig; sjalu; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Han blir sjalu når hun snakker med andre menn.; Er wird eifersüchtig, wenn sie mit anderen Männern spricht.
-no-gw-0603; wahrscheinlich; sannsynlig; ; B1; Grundwortschatz/Adjektive; Det er sannsynlig at flyet blir forsinket.; Es ist wahrscheinlich, dass der Flug Verspätung haben wird.
+no-gw-0603; wahrscheinlich; sannsynlig; sannsynligvis, antagelig, trolig; B1; Grundwortschatz/Adjektive; Det er sannsynlig at flyet blir forsinket.; Es ist wahrscheinlich, dass der Flug Verspätung haben wird.
 no-gw-0604; notwendig; nødvendig; ; B1; Grundwortschatz/Adjektive; Det er nødvendig å bestille billettene tidlig.; Es ist notwendig, die Karten früh zu buchen.
-no-gw-0605; offensichtlich; åpenbar; tydelig; B1; Grundwortschatz/Adjektive; Det var åpenbart at hun ikke snakket sant.; Es war offensichtlich, dass sie nicht die Wahrheit sagte.
+no-gw-0605; offensichtlich; åpenbar; tydelig, åpenbart, tydeligvis; B1; Grundwortschatz/Adjektive; Det var åpenbart at hun ikke snakket sant.; Es war offensichtlich, dass sie nicht die Wahrheit sagte.
 no-gw-0606; geduldig; tålmodig; ; B1; Grundwortschatz/Adjektive; Man må være tålmodig med små barn.; Mit kleinen Kindern muss man geduldig sein.
 no-gw-0607; gewöhnlich; vanlig; alminnelig; B1; Grundwortschatz/Adjektive; Det var bare en vanlig dag på kontoret.; Es war nur ein gewöhnlicher Tag im Büro.
 no-gw-0608; vorherig; forrige; tidligere; B1; Grundwortschatz/Adjektive; I den forrige jobben sin tjente hun mye mer.; In ihrer vorherigen Stelle verdiente sie viel mehr.
@@ -612,11 +612,11 @@ no-gw-0609; rutschig; glatt; ; B1; Grundwortschatz/Adjektive; Veien er glatt ett
 no-gw-0610; streng; streng; ; B1; Grundwortschatz/Adjektive; Den nye læreren vår er streng, men rettferdig.; Unser neuer Lehrer ist streng, aber gerecht.
 no-gw-0611; zuverlässig; pålitelig; ; B1; Grundwortschatz/Adjektive; Vi trenger en pålitelig kollega til denne viktige oppgaven.; Wir brauchen einen zuverlässigen Kollegen für diese wichtige Aufgabe.
 no-gw-0612; verantwortlich; ansvarlig; ; B1; Grundwortschatz/Adjektive; Foreldre er ansvarlige for de små barna sine.; Eltern sind für ihre kleinen Kinder verantwortlich.
-no-gw-0613; zufrieden; fornøyd; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; De fleste kundene var fornøyde med den nye servicen.; Die meisten Kunden waren mit dem neuen Service zufrieden.
+no-gw-0613; zufrieden; fornøyd; tilfreds; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; De fleste kundene var fornøyde med den nye servicen.; Die meisten Kunden waren mit dem neuen Service zufrieden.
 no-gw-0614; vernünftig; fornuftig; ; B1; Grundwortschatz/Adjektive; Å ta toget var en fornuftig avgjørelse.; Den Zug zu nehmen war eine vernünftige Entscheidung.
 no-gw-0615; sensibel; følsom; ; B1; Grundwortschatz/Adjektive; Han reagerer veldig følsomt på kritikk fra kolleger.; Er reagiert sehr sensibel auf Kritik von Kollegen.
 no-gw-0616; bedeutend; betydelig; ; B1; Grundwortschatz/Adjektive; Det har vært en betydelig økning i prisene.; Es hat einen bedeutenden Anstieg der Preise gegeben.
-no-gw-0617; still; stille; ; B1; Grundwortschatz/Adjektive; Klasserommet var helt stille under prøven.; Das Klassenzimmer war während des Tests völlig still.
+no-gw-0617; still; stille; rolig; B1; Grundwortschatz/Adjektive; Klasserommet var helt stille under prøven.; Das Klassenzimmer war während des Tests völlig still.
 no-gw-0618; anspruchsvoll; krevende; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/Arbeit & Schule; Den nye jobben hennes er interessant, men veldig krevende.; Ihre neue Stelle ist interessant, aber sehr anspruchsvoll.
 no-gw-0619; geeignet; egnet; passende; B1; Grundwortschatz/Adjektive; Denne filmen er ikke egnet for små barn.; Dieser Film ist für kleine Kinder nicht geeignet.
 no-gw-0620; überraschend; overraskende; ; B1; Grundwortschatz/Adjektive; Det var overraskende at ingen klaget på støyen.; Es war überraschend, dass sich niemand über den Lärm beschwerte.
@@ -627,9 +627,9 @@ no-gw-0624; wertvoll; verdifull; ; B1; Grundwortschatz/Adjektive; Museet har man
 no-gw-0625; gewillt; villig; ; B1; Grundwortschatz/Adjektive; Han er alltid villig til å hjelpe naboene sine.; Er ist immer gewillt, seinen Nachbarn zu helfen.
 no-gw-0626; tatsächlich; faktisk; ; B1; Grundwortschatz/Adverbien; Faktisk har jeg aldri vært i Bergen.; Tatsächlich war ich noch nie in Bergen.
 no-gw-0627; anscheinend; tilsynelatende; visstnok; B1; Grundwortschatz/Adverbien; Tilsynelatende er møtet flyttet til mandag.; Anscheinend wurde die Besprechung auf Montag verlegt.
-no-gw-0628; ungefähr; omtrent; cirka; B1; Grundwortschatz/Adverbien; Turen tar omtrent to og en halv time.; Die Fahrt dauert ungefähr zweieinhalb Stunden.
+no-gw-0628; ungefähr; omtrent; cirka, circa; B1; Grundwortschatz/Adverbien; Turen tar omtrent to og en halv time.; Die Fahrt dauert ungefähr zweieinhalb Stunden.
 no-gw-0629; sicherlich; sikkert; ; B1; Grundwortschatz/Adverbien; Dette er sikkert ikke den billigste løsningen.; Das ist sicherlich nicht die günstigste Lösung.
-no-gw-0630; völlig; helt; fullstendig, totalt; B1; Grundwortschatz/Adverbien; Jeg glemte avtalen vår helt i går.; Ich habe unseren Termin gestern völlig vergessen.
+no-gw-0630; völlig; helt; fullstendig, totalt, total, samlet; B1; Grundwortschatz/Adverbien; Jeg glemte avtalen vår helt i går.; Ich habe unseren Termin gestern völlig vergessen.
 no-gw-0631; definitiv; definitivt; garantert; B1; Grundwortschatz/Adverbien; Jeg kommer definitivt på festen din på lørdag.; Ich komme am Samstag definitiv zu deiner Party.
 no-gw-0632; besonders; spesielt; særlig, især; B1; Grundwortschatz/Adverbien; Jeg liker italiensk mat, spesielt frisk pasta.; Ich mag italienisches Essen, besonders frische Pasta.
 no-gw-0633; gähnen; å gjespe; ; B1; Grundwortschatz/Verben; Han gjespet høyt under det lange møtet.; Er gähnte laut während der langen Besprechung.
@@ -650,15 +650,15 @@ no-gw-0647; geringfügig; marginalt; litt; B1; Grundwortschatz/Adverbien; Result
 no-gw-0648; stattdessen; i stedet; ; B1; Grundwortschatz/Adverbien; Han ringte ikke, han sendte en melding i stedet.; Er rief nicht an, stattdessen schickte er eine Nachricht.
 no-gw-0649; andernfalls; ellers; ; B1; Grundwortschatz/Adverbien; Skynd deg, ellers mister vi toget.; Beeil dich, andernfalls verpassen wir den Zug.
 no-gw-0650; währenddessen; i mellomtiden; imens; B1; Grundwortschatz/Adverbien; I mellomtiden hadde situasjonen i byen endret seg totalt.; Währenddessen hatte sich die Lage in der Stadt völlig verändert.
-no-gw-0651; Vorteil; en fordel; ; B1; Grundwortschatz/Abstrakte Begriffe; Å bo like ved jernbanestasjonen er en stor fordel.; In Bahnhofsnähe zu wohnen ist ein großer Vorteil.
+no-gw-0651; Vorteil; en fordel; en nytte; B1; Grundwortschatz/Abstrakte Begriffe; Å bo like ved jernbanestasjonen er en stor fordel.; In Bahnhofsnähe zu wohnen ist ein großer Vorteil.
 no-gw-0652; Nachteil; en ulempe; ; B1; Grundwortschatz/Abstrakte Begriffe; Den eneste ulempen med leiligheten er støyen.; Der einzige Nachteil der Wohnung ist der Lärm.
 no-gw-0653; Daumen; en tommel; en tommelfinger; B1; Grundwortschatz/Alltag; Han skadet tommelen da han reparerte sykkelen.; Er hat sich beim Reparieren des Fahrrads den Daumen verletzt.
 no-gw-0654; Leistung; en prestasjon; ; B1; Grundwortschatz/Abstrakte Begriffe; Å vinne prisen var en stor prestasjon for henne.; Der Gewinn des Preises war eine große Leistung für sie.
-no-gw-0655; Vereinbarung; en avtale; ; B1; Grundwortschatz/Kommunikation; De to firmaene signerte endelig en avtale.; Die beiden Firmen unterzeichneten endlich eine Vereinbarung.
-no-gw-0656; Ziel; et mål; ; B1; Grundwortschatz/Abstrakte Begriffe; Målet med kurset er at du skal bli bedre til å snakke.; Das Ziel des Kurses ist es, dein Sprechen zu verbessern.
-no-gw-0657; Menge; en mengde; ; B1; Grundwortschatz/Abstrakte Begriffe; Det ble brukt en stor mengde penger på prosjektet.; Eine große Menge Geld wurde für das Projekt ausgegeben.
+no-gw-0655; Vereinbarung; en avtale; en overenskomst, en enighet; B1; Grundwortschatz/Kommunikation; De to firmaene signerte endelig en avtale.; Die beiden Firmen unterzeichneten endlich eine Vereinbarung.
+no-gw-0656; Ziel; et mål; en målsetting, et formål, en hensikt; B1; Grundwortschatz/Abstrakte Begriffe; Målet med kurset er at du skal bli bedre til å snakke.; Das Ziel des Kurses ist es, dein Sprechen zu verbessern.
+no-gw-0657; Menge; en mengde; et omfang, et beløp; B1; Grundwortschatz/Abstrakte Begriffe; Det ble brukt en stor mengde penger på prosjektet.; Eine große Menge Geld wurde für das Projekt ausgegeben.
 no-gw-0658; Einstellung (eine positive Einstellung); en holdning; en innstilling; B1; Grundwortschatz/Gefühle & Meinung; Den positive holdningen hennes hjalp henne i vanskelige tider.; Ihre positive Einstellung half ihr in schwierigen Zeiten.
-no-gw-0659; Publikum; et publikum; ; B1; Grundwortschatz/Gesellschaft; Publikum klappet høyt da forestillingen var slutt.; Das Publikum klatschte am Ende der Vorstellung laut.
+no-gw-0659; Publikum; et publikum; tilskuere; B1; Grundwortschatz/Gesellschaft; Publikum klappet høyt da forestillingen var slutt.; Das Publikum klatschte am Ende der Vorstellung laut.
 no-gw-0660; Behörde; en myndighet; ; B1; Grundwortschatz/Gesellschaft; Du må melde ulykken til de lokale myndighetene.; Du musst den Unfall der örtlichen Behörde melden.
 no-gw-0661; Durchschnitt; et gjennomsnitt; ; B1; Grundwortschatz/Abstrakte Begriffe; Karakterene hans ligger over klassens gjennomsnitt.; Seine Noten liegen über dem Durchschnitt der Klasse.
 no-gw-0662; Verhalten; en oppførsel; en atferd; B1; Grundwortschatz/Alltag; Læreren var ikke fornøyd med oppførselen hans.; Die Lehrerin war mit seinem Verhalten nicht zufrieden.
@@ -678,7 +678,7 @@ no-gw-0675; Anstrengung; en anstrengelse; ; B1; Grundwortschatz/Abstrakte Begrif
 no-gw-0676; Wahl; et valg; ; B1; Grundwortschatz/Gesellschaft; Det neste valget i Norge holdes i september.; Die nächste Wahl findet im September statt.
 no-gw-0677; Angestellter; en ansatt; ; B1; Grundwortschatz/Arbeit & Schule; Hver ansatt får tretti dager ferie i året.; Jeder Angestellte bekommt dreißig Tage Urlaub im Jahr.
 no-gw-0678; Arbeitgeber; en arbeidsgiver; ; B1; Grundwortschatz/Arbeit & Schule; Arbeidsgiveren min lar meg jobbe hjemmefra.; Mein Arbeitgeber erlaubt mir, von zu Hause zu arbeiten.
-no-gw-0679; Umwelt; et miljø; ; B1; Grundwortschatz/Gesellschaft; Vi bør alle gjøre mer for å beskytte miljøet.; Wir sollten alle mehr tun, um die Umwelt zu schützen.
+no-gw-0679; Umwelt; et miljø; omgivelser; B1; Grundwortschatz/Gesellschaft; Vi bør alle gjøre mer for å beskytte miljøet.; Wir sollten alle mehr tun, um die Umwelt zu schützen.
 no-gw-0680; Ausrüstung; et utstyr; ; B1; Grundwortschatz/Arbeit & Schule; Brannmennene sjekket utstyret sitt før øvelsen.; Die Feuerwehrleute überprüften ihre Ausrüstung vor der Übung.
 no-gw-0681; Beweis; et bevis; ; B1; Grundwortschatz/Abstrakte Begriffe; Politiet fant ingen bevis mot den unge mannen.; Die Polizei fand keinen Beweis gegen den jungen Mann.
 no-gw-0682; Ausnahme; et unntak; ; B1; Grundwortschatz/Abstrakte Begriffe; Det finnes et unntak fra nesten alle regler.; Es gibt zu fast jeder Regel eine Ausnahme.
@@ -700,8 +700,8 @@ no-gw-0697; Niveau; et nivå; ; B1; Grundwortschatz/Abstrakte Begriffe; Engelskk
 no-gw-0698; Mehrheit; et flertall; ; B1; Grundwortschatz/Gesellschaft; Flertallet av folk stemte for den nye planen.; Die Mehrheit der Menschen stimmte für den neuen Plan.
 no-gw-0699; Maßnahme; et tiltak; ; B1; Grundwortschatz/Abstrakte Begriffe; Byen iverksatte flere tiltak for å redusere trafikken.; Die Stadt ergriff mehrere Maßnahmen, um den Verkehr zu verringern.
 no-gw-0700; Erinnerung; et minne; ; B1; Grundwortschatz/Gefühle & Meinung; Jeg har mange gode minner fra barndommen min.; Ich habe viele glückliche Erinnerungen an meine Kindheit.
-no-gw-0701; Gelegenheit; en sjanse; ; B1; Grundwortschatz/Abstrakte Begriffe; Denne stillingen er en flott sjanse for unge folk.; Diese Stelle ist eine großartige Gelegenheit für junge Leute.
-no-gw-0702; Möglichkeit; en mulighet; ; B1; Grundwortschatz/Abstrakte Begriffe; Det er en mulighet for at flyet blir kansellert.; Es besteht die Möglichkeit, dass der Flug gestrichen wird.
+no-gw-0701; Gelegenheit; en sjanse; en mulighet, en anledning; B1; Grundwortschatz/Abstrakte Begriffe; Denne stillingen er en flott sjanse for unge folk.; Diese Stelle ist eine großartige Gelegenheit für junge Leute.
+no-gw-0702; Möglichkeit; en mulighet; en sjanse; B1; Grundwortschatz/Abstrakte Begriffe; Det er en mulighet for at flyet blir kansellert.; Es besteht die Möglichkeit, dass der Flug gestrichen wird.
 no-gw-0703; Zeitraum; en periode; et tidsrom; B1; Grundwortschatz/Abstrakte Begriffe; Museet er stengt i en lengre periode.; Das Museum ist für einen längeren Zeitraum geschlossen.
 no-gw-0704; Politiker; en politiker; ; B1; Grundwortschatz/Gesellschaft; Politikeren lovet å bygge flere rimelige boliger.; Der Politiker versprach, mehr bezahlbare Wohnungen zu bauen.
 no-gw-0705; Umweltverschmutzung; en forurensning; en forurensing; B1; Grundwortschatz/Gesellschaft; Forurensning er et alvorlig problem i store byer.; Umweltverschmutzung ist ein ernstes Problem in großen Städten.
@@ -709,8 +709,8 @@ no-gw-0706; Bevölkerung; en befolkning; ; B1; Grundwortschatz/Gesellschaft; Bef
 no-gw-0707; Armut; en fattigdom; ; B1; Grundwortschatz/Gesellschaft; Mange barn i verden lever fortsatt i fattigdom.; Viele Kinder auf der Welt leben immer noch in Armut.
 no-gw-0708; Vorgang; en prosess; ; B1; Grundwortschatz/Abstrakte Begriffe; Å lære et språk er en langsom, men givende prosess.; Eine Sprache zu lernen ist ein langsamer, aber lohnender Vorgang.
 no-gw-0709; Gewinn; en fortjeneste; en profitt; B1; Grundwortschatz/Arbeit & Schule; Den lille butikken hadde god fortjeneste i fjor.; Das kleine Geschäft machte letztes Jahr einen guten Gewinn.
-no-gw-0710; Fortschritt; et framskritt; et fremskritt, en framgang; B1; Grundwortschatz/Abstrakte Begriffe; Hun har gjort store framskritt i engelsk dette halvåret.; Sie hat in diesem Halbjahr große Fortschritte in Englisch gemacht.
-no-gw-0711; Zweck; et formål; ; B1; Grundwortschatz/Abstrakte Begriffe; Formålet med møtet er å planlegge turen.; Der Zweck des Treffens ist es, die Reise zu planen.
+no-gw-0710; Fortschritt; et framskritt; et fremskritt, en framgang, en fremdrift, en framdrift; B1; Grundwortschatz/Abstrakte Begriffe; Hun har gjort store framskritt i engelsk dette halvåret.; Sie hat in diesem Halbjahr große Fortschritte in Englisch gemacht.
+no-gw-0711; Zweck; et formål; en hensikt; B1; Grundwortschatz/Abstrakte Begriffe; Formålet med møtet er å planlegge turen.; Der Zweck des Treffens ist es, die Reise zu planen.
 no-gw-0712; Beziehung; et forhold; en relasjon; B1; Grundwortschatz/Gefühle & Meinung; De har hatt et nært forhold i mange år.; Sie haben seit vielen Jahren eine enge Beziehung.
 no-gw-0713; Forschung; en forskning; ; B1; Grundwortschatz/Arbeit & Schule; Moderne forskning har endret behandlingen av mange sykdommer.; Die moderne Forschung hat die Behandlung vieler Krankheiten verändert.
 no-gw-0714; Verantwortung; et ansvar; ; B1; Grundwortschatz/Abstrakte Begriffe; Som teamleder har hun mye ansvar.; Als Teamleiterin trägt sie viel Verantwortung.
@@ -720,7 +720,7 @@ no-gw-0717; Lösung; en løsning; ; B1; Grundwortschatz/Abstrakte Begriffe; Samm
 no-gw-0718; Stärke; en styrke; ; B1; Grundwortschatz/Abstrakte Begriffe; Tålmodighet er en av hennes største styrker.; Geduld ist eine ihrer größten Stärken.
 no-gw-0719; Niederlage; et nederlag; ; B1; Grundwortschatz/Abstrakte Begriffe; Laget tok nederlaget med stor verdighet.; Das Team nahm die Niederlage mit großer Würde hin.
 no-gw-0720; Vorschlag; et forslag; ; B1; Grundwortschatz/Kommunikation; Takk for det nyttige forslaget ditt om tidsplanen.; Danke für deinen hilfreichen Vorschlag zum Zeitplan.
-no-gw-0721; trotz; til tross for; ; B1; Grundwortschatz/Wendungen; Til tross for regnet likte vi turen.; Trotz des Regens haben wir den Ausflug genossen.
+no-gw-0721; trotz; til tross for; tross; B1; Grundwortschatz/Wendungen; Til tross for regnet likte vi turen.; Trotz des Regens haben wir den Ausflug genossen.
 no-gw-0722; sobald; så snart; ; B1; Grundwortschatz/Wendungen; Ring meg så snart du kommer til hotellet.; Ruf mich an, sobald du im Hotel ankommst.
 no-gw-0723; solange; så lenge; ; B1; Grundwortschatz/Wendungen; Du kan bli her så lenge du vil.; Du kannst hier bleiben, solange du möchtest.
 no-gw-0724; mindestens; minst; ; B1; Grundwortschatz/Wendungen; Du bør drikke minst to liter vann hver dag.; Du solltest täglich mindestens zwei Liter Wasser trinken.
@@ -735,7 +735,7 @@ no-gw-0732; aufgeben; å gi opp; ; B1; Grundwortschatz/Wendungen; Ikke gi opp, s
 no-gw-0733; herausfinden; å finne ut; ; B1; Grundwortschatz/Wendungen; Jeg må finne ut når toget går.; Ich muss herausfinden, wann der Zug abfährt.
 no-gw-0734; durchführen; å gjennomføre; å utføre; B1; Grundwortschatz/Wendungen, Grundwortschatz/Arbeit & Schule; Elevene gjennomførte et interessant eksperiment i timen.; Die Schüler führten im Unterricht ein interessantes Experiment durch.
 no-gw-0735; hinweisen auf; å påpeke; å peke på; B1; Grundwortschatz/Wendungen, Grundwortschatz/Kommunikation; Han påpekte at tallene var feil.; Er wies darauf hin, dass die Zahlen falsch waren.
-no-gw-0736; sich kümmern um; å ta seg av; å ta hånd om; B1; Grundwortschatz/Wendungen, Grundwortschatz/Alltag; Hvem tar seg av hunden mens du er på ferie?; Wer kümmert sich während deines Urlaubs um den Hund?
+no-gw-0736; sich kümmern um; å ta seg av; å ta hånd om, å ta vare på; B1; Grundwortschatz/Wendungen, Grundwortschatz/Alltag; Hvem tar seg av hunden mens du er på ferie?; Wer kümmert sich während deines Urlaubs um den Hund?
 no-gw-0737; eine Entscheidung treffen; å ta en beslutning; å ta en avgjørelse; B1; Grundwortschatz/Wendungen; Vi må ta en beslutning innen fredag.; Wir müssen bis Freitag eine Entscheidung treffen.
 no-gw-0738; Sinn ergeben; å gi mening; ; B1; Grundwortschatz/Wendungen; Forklaringen din gir mening for meg nå.; Deine Erklärung ergibt jetzt Sinn für mich.
 no-gw-0739; stattfinden; å finne sted; ; B1; Grundwortschatz/Wendungen; Festivalen finner sted hvert år i juli.; Das Festival findet jedes Jahr im Juli statt.
@@ -747,7 +747,7 @@ no-gw-0744; übrigens; forresten; ; B1; Grundwortschatz/Wendungen, Grundwortscha
 no-gw-0745; bisher; hittil; til nå, så langt; B1; Grundwortschatz/Wendungen; Hittil har ingen klaget på de nye reglene.; Bisher hat sich niemand über die neuen Regeln beschwert.
 no-gw-0746; von nun an; fra nå av; heretter; B1; Grundwortschatz/Wendungen; Fra nå av skal jeg spare mer penger hver måned.; Von nun an werde ich jeden Monat mehr Geld sparen.
 no-gw-0747; sowie; samt; så vel som; B1; Grundwortschatz/Wendungen; Hun snakker fransk samt spansk og italiensk.; Sie spricht Französisch sowie Spanisch und Italienisch.
-no-gw-0748; gemäß; ifølge; i henhold til; B1; Grundwortschatz/Wendungen; Ifølge værmeldingen blir det snø i morgen.; Gemäß dem Wetterbericht wird es morgen schneien.
+no-gw-0748; gemäß; ifølge; i henhold til, etter; B1; Grundwortschatz/Wendungen; Ifølge værmeldingen blir det snø i morgen.; Gemäß dem Wetterbericht wird es morgen schneien.
 no-gw-0749; aufgrund; på grunn av; grunnet; B1; Grundwortschatz/Wendungen; Flyet ble kansellert på grunn av tett tåke.; Der Flug wurde aufgrund von dichtem Nebel gestrichen.
 no-gw-0750; spätestens; senest; ; B1; Grundwortschatz/Wendungen; Send inn søknaden din senest på mandag.; Bitte schicken Sie Ihre Bewerbung spätestens bis Montag.
 no-gw-0751; verstreuen; å spre; ; B2; Grundwortschatz/Verben; Den sterke vinden spredte bladene over gårdsplassen.; Der Wind verstreute die Blätter über den Hof.
@@ -774,7 +774,7 @@ no-gw-0771; einschätzen; å anslå; å estimere; B2; Grundwortschatz/Verben; Ek
 no-gw-0772; erweitern; å utvide; ; B2; Grundwortschatz/Verben; Firmaet planlegger å utvide virksomheten i utlandet.; Die Firma plant, ihr Geschäft im Ausland zu erweitern.
 no-gw-0773; verblüffen; å forbløffe; ; B2; Grundwortschatz/Verben; Det raske svaret hennes forbløffet hele publikum.; Ihre schnelle Antwort verblüffte das ganze Publikum.
 no-gw-0774; schwanken; å svinge; å variere; B2; Grundwortschatz/Verben; Prisene på hotellene svinger mye i feriesesongen.; Die Preise schwanken in der Ferienzeit stark.
-no-gw-0775; steigern; å øke; ; B2; Grundwortschatz/Verben; God søvn kan øke konsentrasjonen betydelig.; Guter Schlaf kann die Konzentration erheblich steigern.
+no-gw-0775; steigern; å øke; å heve; B2; Grundwortschatz/Verben; God søvn kan øke konsentrasjonen betydelig.; Guter Schlaf kann die Konzentration erheblich steigern.
 no-gw-0776; beseitigen; å fjerne; å eliminere; B2; Grundwortschatz/Verben; Vi må fjerne disse feilene raskt.; Wir müssen diese Fehler schnell beseitigen.
 no-gw-0777; erzielen; å oppnå; ; B2; Grundwortschatz/Verben; Laget oppnådde utmerkede resultater i år.; Das Team erzielte dieses Jahr hervorragende Ergebnisse.
 no-gw-0778; beitragen; å bidra; ; B2; Grundwortschatz/Verben; Alle kan bidra til et bedre arbeidsmiljø.; Jeder kann zu einer besseren Arbeitsatmosphäre beitragen.
@@ -787,7 +787,7 @@ no-gw-0784; entziffern; å tyde; å dechiffrere; B2; Grundwortschatz/Verben; Jeg
 no-gw-0785; nachahmen; å imitere; å etterligne; B2; Grundwortschatz/Verben; Barn imiterer ofte oppførselen til foreldrene sine.; Kinder ahmen oft das Verhalten ihrer Eltern nach.
 no-gw-0786; verfolgen; å forfølge; ; B2; Grundwortschatz/Verben; Hun forfølger drømmen om en karriere innen forskning.; Sie verfolgt den Traum von einer Karriere in der Forschung.
 no-gw-0787; verfeinern; å finpusse; å forfine; B2; Grundwortschatz/Verben; Vi finpusset planen etter den første tilbakemeldingen.; Wir haben den Plan nach dem ersten Feedback verfeinert.
-no-gw-0788; andeuten; å antyde; ; B2; Grundwortschatz/Verben; Prøver du å antyde at jeg gjorde en feil?; Willst du andeuten, dass ich einen Fehler gemacht habe?
+no-gw-0788; andeuten; å antyde; å indikere; B2; Grundwortschatz/Verben; Prøver du å antyde at jeg gjorde en feil?; Willst du andeuten, dass ich einen Fehler gemacht habe?
 no-gw-0789; überwachen; å overvåke; ; B2; Grundwortschatz/Verben; Legene overvåket den syke pasienten hele natten.; Die Ärzte überwachten den Patienten die ganze Nacht.
 no-gw-0790; vernachlässigen; å forsømme; å neglisjere; B2; Grundwortschatz/Verben; Han forsømte helsen sin i de stressende månedene.; Er vernachlässigte seine Gesundheit in den stressigen Monaten.
 no-gw-0791; einprägsam; fengende; iørefallende; B2; Grundwortschatz/Adjektive; Sangen har en veldig fengende melodi.; Das Lied hat eine sehr einprägsame Melodie.
@@ -810,7 +810,7 @@ no-gw-0807; anfällig; mottakelig; utsatt; B2; Grundwortschatz/Adjektive; Slitne
 no-gw-0808; ehrgeizig; ambisiøs; ; B2; Grundwortschatz/Adjektive; Han har satt seg svært ambisiøse mål i år.; Er hat sich dieses Jahr sehr ehrgeizige Ziele gesetzt.
 no-gw-0809; mahlen; å male; ; B2; Grundwortschatz/Verben; Han maler friske kaffebønner hver morgen.; Er mahlt jeden Morgen frische Kaffeebohnen.
 no-gw-0810; misstrauisch; mistenksom; skeptisk; B2; Grundwortschatz/Adjektive; Den gamle hunden er mistenksom overfor fremmede.; Der alte Hund ist Fremden gegenüber misstrauisch.
-no-gw-0811; gleichgültig; likegyldig; ; B2; Grundwortschatz/Adjektive; Han virket helt likegyldig til bekymringene våre.; Er schien unseren Sorgen gegenüber völlig gleichgültig.
+no-gw-0811; gleichgültig; likegyldig; uinteressert; B2; Grundwortschatz/Adjektive; Han virket helt likegyldig til bekymringene våre.; Er schien unseren Sorgen gegenüber völlig gleichgültig.
 no-gw-0812; voreingenommen; partisk; forutinntatt; B2; Grundwortschatz/Adjektive; En dommer må aldri være partisk.; Ein Richter darf niemals voreingenommen sein.
 no-gw-0813; ausgewogen; balansert; velbalansert; B2; Grundwortschatz/Adjektive; Et balansert kosthold holder deg sunn og i form.; Eine ausgewogene Ernährung hält dich gesund und fit.
 no-gw-0814; aufschlussreich; avslørende; ; B2; Grundwortschatz/Adjektive; Det lange intervjuet var på mange måter avslørende.; Das lange Interview war in vielerlei Hinsicht aufschlussreich.
@@ -837,7 +837,7 @@ no-gw-0834; letztendlich; til syvende og sist; når alt kommer til alt; B2; Grun
 no-gw-0835; überwiegend; overveiende; for det meste; B2; Grundwortschatz/Adverbien; Publikum besto overveiende av unge folk.; Das Publikum bestand überwiegend aus jungen Leuten.
 no-gw-0836; absichtlich; med vilje; bevisst; B2; Grundwortschatz/Adverbien; Hun ignorerte de gjentatte anropene hans med vilje.; Sie ignorierte seine wiederholten Anrufe absichtlich.
 no-gw-0837; demnach; dermed; ; B2; Grundwortschatz/Adverbien; Prognosen var feil, dermed ble planen endret.; Die Prognose war falsch, demnach wurde der Plan geändert.
-no-gw-0838; dennoch; likevel; allikevel, ikke desto mindre; B2; Grundwortschatz/Adverbien; Oppgaven var vanskelig, likevel fullførte vi den.; Die Aufgabe war schwer, dennoch haben wir sie beendet.
+no-gw-0838; dennoch; likevel; allikevel, ikke desto mindre, imidlertid; B2; Grundwortschatz/Adverbien; Oppgaven var vanskelig, likevel fullførte vi den.; Die Aufgabe war schwer, dennoch haben wir sie beendet.
 no-gw-0839; schäbig; forfallen; sjabby; B2; Grundwortschatz/Adjektive; Hotellet så ganske forfallent ut utenfra.; Das Hotel sah von außen schäbig aus.
 no-gw-0840; zunehmend; i økende grad; stadig mer; B2; Grundwortschatz/Adverbien; Kundene bestiller i økende grad maten på nett.; Kunden bestellen ihre Lebensmittel zunehmend online.
 no-gw-0841; vermutlich; sannsynligvis; antakelig, trolig; B2; Grundwortschatz/Adverbien; Kveldsflyet til Bergen blir sannsynligvis forsinket igjen.; Der Abendflug wird vermutlich wieder Verspätung haben.
@@ -849,10 +849,10 @@ no-gw-0846; Rückschlag; et tilbakeslag; ; B2; Grundwortschatz/Abstrakte Begriff
 no-gw-0847; Voraussetzung; en forutsetning; ; B2; Grundwortschatz/Abstrakte Begriffe; En utdanning er en forutsetning for denne stillingen.; Ein Abschluss ist eine Voraussetzung für diese Stelle.
 no-gw-0848; Einschätzung; en vurdering; ; B2; Grundwortschatz/Abstrakte Begriffe; Etter min vurdering er risikoen ganske liten.; Nach meiner Einschätzung ist das Risiko eher gering.
 no-gw-0849; Vorwand; et påskudd; ; B2; Grundwortschatz/Abstrakte Begriffe; Han brukte møtet som påskudd for å gå.; Er nutzte das Meeting als Vorwand, um zu gehen.
-no-gw-0850; Auswirkung; en innvirkning; ; B2; Grundwortschatz/Abstrakte Begriffe; Den nye loven fikk enorm innvirkning på små bedrifter.; Das neue Gesetz hatte enorme Auswirkungen auf kleine Betriebe.
+no-gw-0850; Auswirkung; en innvirkning; en virkning, en effekt, en konsekvens, en påvirkning; B2; Grundwortschatz/Abstrakte Begriffe; Den nye loven fikk enorm innvirkning på små bedrifter.; Das neue Gesetz hatte enorme Auswirkungen auf kleine Betriebe.
 no-gw-0851; Wahrnehmung; en persepsjon; ; B2; Grundwortschatz/Abstrakte Begriffe; Persepsjonen vår av tid endrer seg med alderen.; Unsere Wahrnehmung der Zeit verändert sich mit dem Alter.
 no-gw-0852; Verpflichtung; en forpliktelse; ; B2; Grundwortschatz/Abstrakte Begriffe; Jeg har flere forpliktelser overfor familien i helgen.; Ich habe an diesem Wochenende mehrere familiäre Verpflichtungen.
-no-gw-0853; Absicht; en hensikt; en intensjon; B2; Grundwortschatz/Abstrakte Begriffe; Det var aldri hensikten min å såre deg.; Es war nie meine Absicht, dich zu verletzen.
+no-gw-0853; Absicht; en hensikt; en intensjon, et formål; B2; Grundwortschatz/Abstrakte Begriffe; Det var aldri hensikten min å såre deg.; Es war nie meine Absicht, dich zu verletzen.
 no-gw-0854; Annahme (Vermutung); en antakelse; en antagelse; B2; Grundwortschatz/Abstrakte Begriffe; Konklusjonen din bygger på en feil antakelse.; Deine Schlussfolgerung beruht auf einer falschen Annahme.
 no-gw-0855; Einwand; en innvending; ; B2; Grundwortschatz/Abstrakte Begriffe, Grundwortschatz/Kommunikation; Er det noen innvendinger mot dette forslaget?; Gibt es Einwände gegen diesen Vorschlag?
 no-gw-0856; makellos; plettfri; ulastelig, feilfri; B2; Grundwortschatz/Adjektive; Opptredenen hennes på konserten var rett og slett plettfri.; Ihr Auftritt beim Konzert war einfach makellos.
@@ -864,7 +864,7 @@ no-gw-0861; Spielraum; et spillerom; et handlingsrom; B2; Grundwortschatz/Abstra
 no-gw-0862; holprig; humpete; ; B2; Grundwortschatz/Adjektive; Den humpete veien reduserte farten vår betydelig.; Die holprige Straße verlangsamte unsere Fahrt erheblich.
 no-gw-0863; Nachfrage; en etterspørsel; ; B2; Grundwortschatz/Abstrakte Begriffe; Etterspørselen etter elbiler i Norge vokser jevnt.; Die Nachfrage nach Elektroautos wächst stetig.
 no-gw-0864; Umstand; en omstendighet; ; B2; Grundwortschatz/Abstrakte Begriffe; Under disse omstendighetene kan vi ikke fortsette kampen.; Unter diesen Umständen können wir das Spiel nicht fortsetzen.
-no-gw-0865; Ursprung; en opprinnelse; et opphav; B2; Grundwortschatz/Abstrakte Begriffe; Skikken har sin opprinnelse i middelalderen.; Der Brauch hat seinen Ursprung im Mittelalter.
+no-gw-0865; Ursprung; en opprinnelse; et opphav, en kilde, ei kilde; B2; Grundwortschatz/Abstrakte Begriffe; Skikken har sin opprinnelse i middelalderen.; Der Brauch hat seinen Ursprung im Mittelalter.
 no-gw-0866; Verfahren; en prosedyre; en framgangsmåte; B2; Grundwortschatz/Abstrakte Begriffe; Hele prosedyren tar omtrent seks uker.; Das ganze Verfahren dauert etwa sechs Wochen.
 no-gw-0867; Verdacht; en mistanke; ; B2; Grundwortschatz/Abstrakte Begriffe; Politiet fikk bekreftet mistanken sin etter ransakingen.; Die Polizei bestätigte ihren Verdacht nach der Durchsuchung.
 no-gw-0868; Vorurteil; en fordom; ; B2; Grundwortschatz/Abstrakte Begriffe, Grundwortschatz/Gesellschaft; Vi bør oftere stille spørsmål ved våre egne fordommer.; Wir sollten unsere eigenen Vorurteile öfter hinterfragen.
@@ -872,7 +872,7 @@ no-gw-0869; Widerspruch; en motsigelse; en selvmotsigelse; B2; Grundwortschatz/A
 no-gw-0870; üppig; frodig; ; B2; Grundwortschatz/Adjektive; Hagen så frodig ut etter sommerregnet.; Der Garten sah nach dem Sommerregen üppig aus.
 no-gw-0871; Zweifel; en tvil; ; B2; Grundwortschatz/Abstrakte Begriffe; Det er ingen tvil om ærligheten hennes.; An ihrer Ehrlichkeit besteht überhaupt kein Zweifel.
 no-gw-0872; Bewusstsein; en bevissthet; ; B2; Grundwortschatz/Abstrakte Begriffe; Den offentlige bevisstheten om klimaspørsmål har økt.; Das öffentliche Bewusstsein für Klimafragen ist gewachsen.
-no-gw-0873; Ausmaß; et omfang; ; B2; Grundwortschatz/Abstrakte Begriffe; Det fulle omfanget av skaden er ennå ukjent.; Das volle Ausmaß des Schadens ist noch unbekannt.
+no-gw-0873; Ausmaß; et omfang; et mål; B2; Grundwortschatz/Abstrakte Begriffe; Det fulle omfanget av skaden er ennå ukjent.; Das volle Ausmaß des Schadens ist noch unbekannt.
 no-gw-0874; Bestandteil; en bestanddel; et element; B2; Grundwortschatz/Abstrakte Begriffe; Bevegelse er en viktig bestanddel av et sunt liv.; Bewegung ist ein wichtiger Bestandteil eines gesunden Lebens.
 no-gw-0875; Gleichgewicht; en balanse; en likevekt; B2; Grundwortschatz/Abstrakte Begriffe; Hun prøver å finne en balanse mellom jobb og familie.; Sie versucht, ein Gleichgewicht zwischen Beruf und Familie zu halten.
 no-gw-0876; Gerechtigkeit; en rettferdighet; ; B2; Grundwortschatz/Gesellschaft; Mange gikk ut i gatene for rettferdighet.; Viele Menschen gingen für Gerechtigkeit auf die Straße.
@@ -886,7 +886,7 @@ no-gw-0883; Minderheit; et mindretall; en minoritet; B2; Grundwortschatz/Gesells
 no-gw-0884; vorsorglich; for sikkerhets skyld; ; B2; Grundwortschatz/Adverbien; For sikkerhets skyld bestilte vi et tidligere tog.; Vorsorglich buchten wir einen früheren Zug.
 no-gw-0885; Wahlrecht; en stemmerett; ; B2; Grundwortschatz/Gesellschaft; Kvinner fikk stemmerett i Norge i 1913.; Frauen erhielten in Norwegen 1913 das Wahlrecht.
 no-gw-0886; Öffentlichkeit; en offentlighet; en allmennhet; B2; Grundwortschatz/Gesellschaft; Den hemmelige rapporten ble aldri vist til offentligheten.; Der geheime Bericht wurde der Öffentlichkeit nie gezeigt.
-no-gw-0887; Gemeinschaft; et fellesskap; ; B2; Grundwortschatz/Gesellschaft; Et sterkt fellesskap støtter de svakeste medlemmene sine.; Eine starke Gemeinschaft unterstützt ihre schwächsten Mitglieder.
+no-gw-0887; Gemeinschaft; et fellesskap; et samfunn, en kommune; B2; Grundwortschatz/Gesellschaft; Et sterkt fellesskap støtter de svakeste medlemmene sine.; Eine starke Gemeinschaft unterstützt ihre schwächsten Mitglieder.
 no-gw-0888; Staatsbürgerschaft; et statsborgerskap; ; B2; Grundwortschatz/Gesellschaft; Hun søkte om norsk statsborgerskap i fjor.; Sie beantragte letztes Jahr die norwegische Staatsbürgerschaft.
 no-gw-0889; Gesetzgebung; en lovgivning; ; B2; Grundwortschatz/Gesellschaft; Den nye lovgivningen trer i kraft i mai.; Die neue Gesetzgebung tritt im Mai in Kraft.
 no-gw-0890; Lebensstandard; en levestandard; ; B2; Grundwortschatz/Gesellschaft; Levestandarden har steget i løpet av de siste tiårene.; Der Lebensstandard ist in den letzten Jahrzehnten gestiegen.
@@ -896,7 +896,7 @@ no-gw-0893; Verzweiflung; en fortvilelse; ; B2; Grundwortschatz/Gefühle & Meinu
 no-gw-0894; Zuversicht; en optimisme; en framtidstro; B2; Grundwortschatz/Gefühle & Meinung; Vi ser på framtiden med stor optimisme.; Wir blicken mit großer Zuversicht in die Zukunft.
 no-gw-0895; Erleichterung; en lettelse; ; B2; Grundwortschatz/Gefühle & Meinung; Til min store lettelse var prøvesvarene negative.; Zu meiner großen Erleichterung waren die Testergebnisse negativ.
 no-gw-0896; Eifersucht; en sjalusi; ; B2; Grundwortschatz/Gefühle & Meinung; Den stadige sjalusien hans ødela sakte forholdet.; Seine ständige Eifersucht zerstörte langsam die Beziehung.
-no-gw-0897; Standpunkt; et ståsted; et synspunkt; B2; Grundwortschatz/Gefühle & Meinung; Prøv å se det fra mitt ståsted.; Versuch, es von meinem Standpunkt aus zu sehen.
+no-gw-0897; Standpunkt; et ståsted; et synspunkt, en mening; B2; Grundwortschatz/Gefühle & Meinung; Prøv å se det fra mitt ståsted.; Versuch, es von meinem Standpunkt aus zu sehen.
 no-gw-0898; Missverständnis; en misforståelse; ; B2; Grundwortschatz/Kommunikation; Hele krangelen skyldtes en enkel misforståelse.; Der ganze Streit beruhte auf einem einfachen Missverständnis.
 no-gw-0899; auf den Punkt bringen; å komme til poenget; å gå rett på sak; B2; Grundwortschatz/Wendungen, Grundwortschatz/Kommunikation; Kom til poenget, vi har dårlig tid.; Bitte bring es auf den Punkt, wir haben wenig Zeit.
 no-gw-0900; eine Rolle spielen; å spille en rolle; å ha betydning; B2; Grundwortschatz/Wendungen; Penger spiller en stor rolle i avgjørelsene hans.; Geld spielt bei seinen Entscheidungen eine große Rolle.

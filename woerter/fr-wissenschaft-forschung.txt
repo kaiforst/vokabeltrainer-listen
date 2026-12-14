@@ -2,7 +2,7 @@
 id; Deutsch; Französisch; Weitere Antworten; Niveau; Themen; Beispiel Französisch; Beispiel Deutsch
 fr-wi-0001; Frage; la question; ; A1; Wissenschaft/Forschung & Methode; Toute bonne expérience commence par une question simple.; Jedes gute Experiment beginnt mit einer einfachen Frage.
 fr-wi-0002; Antwort; la réponse; ; A1; Wissenschaft/Forschung & Methode; La science ne donne pas toujours une réponse rapide.; Die Wissenschaft gibt nicht immer eine schnelle Antwort.
-fr-wi-0003; Test; le test; l'essai; A1; Wissenschaft/Forschung & Methode; Le nouveau matériau a réussi chaque test au laboratoire.; Das neue Material bestand jeden Test im Labor.
+fr-wi-0003; Test; le test; l'essai, le contrôle, l'interro; A1; Wissenschaft/Forschung & Methode; Le nouveau matériau a réussi chaque test au laboratoire.; Das neue Material bestand jeden Test im Labor.
 fr-wi-0004; Wissenschaft; la science; les sciences; A2; Wissenschaft/Forschung & Methode; La science nous aide à mieux comprendre le monde.; Die Wissenschaft hilft uns, die Welt besser zu verstehen.
 fr-wi-0005; Wissenschaftler; le scientifique; la scientifique, le chercheur, la chercheuse; A2; Wissenschaft/Forschung & Methode; Le scientifique a expliqué ses résultats avec des mots simples.; Der Wissenschaftler erklärte seine Ergebnisse in einfachen Worten.
 fr-wi-0006; Forschung; la recherche; ; A2; Wissenschaft/Forschung & Methode; La recherche sur les nouvelles batteries progresse rapidement.; Die Forschung an neuen Batterien macht schnelle Fortschritte.
@@ -14,10 +14,10 @@ fr-wi-0011; Entdeckung; la découverte; ; B1; Wissenschaft/Forschung & Methode; 
 fr-wi-0012; erfinden; inventer; ; A2; Wissenschaft/Forschung & Methode; Il veut inventer une machine qui nettoie les rivières.; Er will eine Maschine erfinden, die Flüsse reinigt.
 fr-wi-0013; Erfindung; l'invention; ; B1; Wissenschaft/Forschung & Methode; L'imprimerie a été une invention révolutionnaire.; Der Buchdruck war eine bahnbrechende Erfindung.
 fr-wi-0014; Ergebnis; le résultat; ; A2; Wissenschaft/Forschung & Methode; Le résultat du test a surpris tout le monde.; Das Ergebnis des Tests überraschte alle.
-fr-wi-0015; untersuchen; examiner; analyser, étudier; B1; Wissenschaft/Forschung & Methode; L'équipe examinera les échantillons d'eau demain.; Das Team wird die Wasserproben morgen untersuchen.
+fr-wi-0015; untersuchen; examiner; analyser, étudier, ausculter; B1; Wissenschaft/Forschung & Methode; L'équipe examinera les échantillons d'eau demain.; Das Team wird die Wasserproben morgen untersuchen.
 fr-wi-0016; Fachzeitschrift; la revue scientifique; la revue spécialisée; C1; Wissenschaft/Forschung & Methode; L'étude est parue dans une grande revue scientifique.; Die Studie erschien in einer führenden Fachzeitschrift.
 fr-wi-0017; Theorie; la théorie; ; B1; Wissenschaft/Forschung & Methode; Une bonne théorie peut être vérifiée par des expériences.; Eine gute Theorie lässt sich durch Experimente prüfen.
-fr-wi-0018; Methode; la méthode; ; B1; Wissenschaft/Forschung & Methode; La nouvelle méthode fournit des valeurs beaucoup plus précises.; Die neue Methode liefert viel genauere Werte.
+fr-wi-0018; Methode; la méthode; le système; B1; Wissenschaft/Forschung & Methode; La nouvelle méthode fournit des valeurs beaucoup plus précises.; Die neue Methode liefert viel genauere Werte.
 fr-wi-0019; Beweis; la preuve; ; B1; Wissenschaft/Forschung & Methode; Il n'existe encore aucune preuve de cette affirmation.; Für diese Behauptung gibt es noch keinen Beweis.
 fr-wi-0020; beweisen; prouver; démontrer; B1; Wissenschaft/Forschung & Methode; Les données prouvent clairement que la méthode fonctionne.; Die Daten beweisen eindeutig, dass die Methode funktioniert.
 fr-wi-0021; Hypothese; l'hypothèse; ; B2; Wissenschaft/Forschung & Methode; Les résultats ne confirment pas l'hypothèse de départ.; Die Ergebnisse stützen die ursprüngliche Hypothese nicht.
@@ -25,8 +25,8 @@ fr-wi-0022; Daten; les données; ; B1; Wissenschaft/Forschung & Methode; Les cap
 fr-wi-0023; messen; mesurer; ; A2; Wissenschaft/Forschung & Methode; Nous mesurons la température trois fois par jour.; Wir messen die Temperatur dreimal am Tag.
 fr-wi-0024; Messgenauigkeit; la précision de mesure; la précision; C2; Wissenschaft/Forschung & Methode; Le nouvel instrument double la précision de mesure du système.; Das neue Instrument verdoppelt die Messgenauigkeit des Systems.
 fr-wi-0025; vergleichen; comparer; ; A2; Wissenschaft/Forschung & Methode; Les élèves comparent les résultats des deux groupes.; Die Schüler vergleichen die Ergebnisse beider Gruppen.
-fr-wi-0026; Annahme (Vermutung); la supposition; le postulat, l'hypothèse; B2; Wissenschaft/Forschung & Methode; Le modèle repose sur une supposition simple.; Das Modell beruht auf einer einfachen Annahme.
-fr-wi-0027; Erkenntnis; le constat; la connaissance, la conclusion; C1; Wissenschaft/Forschung & Methode; L'étude a conduit à un constat surprenant sur le sommeil.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
+fr-wi-0026; Annahme (Vermutung); la supposition; le postulat, l'hypothèse, la présomption; B2; Wissenschaft/Forschung & Methode; Le modèle repose sur une supposition simple.; Das Modell beruht auf einer einfachen Annahme.
+fr-wi-0027; Erkenntnis; le constat; la connaissance, la conclusion, la découverte; C1; Wissenschaft/Forschung & Methode; L'étude a conduit à un constat surprenant sur le sommeil.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
 fr-wi-0028; Gutachten; le rapport d'expertise; l'expertise, l'avis d'expert; C1; Wissenschaft/Forschung & Methode; Le tribunal a demandé un rapport d'expertise à l'université.; Das Gericht forderte ein Gutachten der Universität an.
 fr-wi-0029; Versuchsreihe; la série d'expériences; la série d'essais; C1; Wissenschaft/Forschung & Methode; La longue série d'expériences a confirmé les premiers résultats.; Die lange Versuchsreihe bestätigte die ersten Ergebnisse.
 fr-wi-0030; Grundlagenforschung; la recherche fondamentale; ; C2; Wissenschaft/Forschung & Methode; La recherche fondamentale ne porte souvent ses fruits qu'après des décennies.; Grundlagenforschung zahlt sich oft erst nach Jahrzehnten aus.
@@ -51,10 +51,10 @@ fr-wi-0048; Quantenmechanik; la mécanique quantique; ; C1; Wissenschaft/Physik;
 fr-wi-0049; Relativitätstheorie; la théorie de la relativité; la relativité; C1; Wissenschaft/Physik; Einstein a publié sa théorie de la relativité en 1905.; Einstein veröffentlichte seine Relativitätstheorie im Jahr 1905.
 fr-wi-0050; Spannung (elektrische Spannung); la tension; ; B2; Wissenschaft/Physik; La tension dans ce câble est dangereusement élevée.; Die Spannung in diesem Kabel ist gefährlich hoch.
 fr-wi-0051; Brechung; la réfraction; ; C2; Wissenschaft/Physik; La réfraction de la lumière fait paraître la paille tordue.; Die Brechung des Lichts lässt den Strohhalm gebogen aussehen.
-fr-wi-0052; Wechselwirkung; l'interaction; ; C1; Wissenschaft/Physik; Les chercheurs étudient l'interaction entre la lumière et la matière.; Forscher untersuchen die Wechselwirkung zwischen Licht und Materie.
+fr-wi-0052; Wechselwirkung; l'interaction; l'interaction médicamenteuse; C1; Wissenschaft/Physik; Les chercheurs étudient l'interaction entre la lumière et la matière.; Forscher untersuchen die Wechselwirkung zwischen Licht und Materie.
 fr-wi-0053; Wasser; l'eau; ; A1; Wissenschaft/Chemie; L'eau bout à cent degrés Celsius.; Wasser kocht bei hundert Grad Celsius.
 fr-wi-0054; Luft; l'air; ; A1; Wissenschaft/Chemie; L'air de la montagne est pur et frais.; Die Luft in den Bergen ist sauber und frisch.
-fr-wi-0055; Feuer; le feu; ; A1; Wissenschaft/Chemie; Le feu a besoin d'oxygène pour continuer à brûler.; Feuer braucht Sauerstoff, um weiterzubrennen.
+fr-wi-0055; Feuer; le feu; l'incendie; A1; Wissenschaft/Chemie; Le feu a besoin d'oxygène pour continuer à brûler.; Feuer braucht Sauerstoff, um weiterzubrennen.
 fr-wi-0056; Gold; l'or; ; A2; Wissenschaft/Chemie; L'or ne rouille pas et reste brillant.; Gold rostet nicht und bleibt glänzend.
 fr-wi-0057; Sauerstoff; l'oxygène; ; B1; Wissenschaft/Chemie; Notre sang transporte l'oxygène dans tout le corps.; Unser Blut transportiert Sauerstoff durch den ganzen Körper.
 fr-wi-0058; Wasserstoff; l'hydrogène; ; B2; Wissenschaft/Chemie; L'hydrogène pourrait devenir un carburant important de l'avenir.; Wasserstoff könnte ein wichtiger Kraftstoff der Zukunft werden.
@@ -72,7 +72,7 @@ fr-wi-0069; Verbindung (eine chemische Verbindung); le composé; le composé chi
 fr-wi-0070; auflösen; dissoudre; se dissoudre; B2; Wissenschaft/Chemie; Le comprimé se dissout complètement dans un verre d'eau.; Die Tablette löst sich vollständig in einem Glas Wasser auf.
 fr-wi-0071; Katalysator; le catalyseur; ; C1; Wissenschaft/Chemie; Un catalyseur accélère la réaction sans être consommé.; Ein Katalysator beschleunigt die Reaktion, ohne verbraucht zu werden.
 fr-wi-0072; Destillation; la distillation; ; C2; Wissenschaft/Chemie; La distillation sépare l'alcool de l'eau par un chauffage prudent.; Die Destillation trennt Alkohol durch vorsichtiges Erhitzen vom Wasser.
-fr-wi-0073; Tier; l'animal; ; A1; Wissenschaft/Biologie; L'éléphant est le plus grand animal terrestre.; Der Elefant ist das größte Landtier.
+fr-wi-0073; Tier; l'animal; la bête; A1; Wissenschaft/Biologie; L'éléphant est le plus grand animal terrestre.; Der Elefant ist das größte Landtier.
 fr-wi-0074; Pflanze; la plante; ; A1; Wissenschaft/Biologie; Cette plante a besoin de beaucoup de lumière et d'eau.; Diese Pflanze braucht viel Licht und Wasser.
 fr-wi-0075; Natur; la nature; ; A2; Wissenschaft/Biologie; Nous passons le week-end dehors, dans la nature.; Wir verbringen das Wochenende draußen in der Natur.
 fr-wi-0076; Zelle; la cellule; ; B1; Wissenschaft/Biologie; Tout être vivant est composé de minuscules cellules.; Jedes Lebewesen besteht aus winzigen Zellen.
@@ -94,7 +94,7 @@ fr-wi-0091; Einzeller; l'organisme unicellulaire; l'unicellulaire; C2; Wissensch
 fr-wi-0092; Artenvielfalt; la biodiversité; la diversité des espèces; C1; Wissenschaft/Biologie; La biodiversité de la forêt tropicale est gravement menacée.; Die Artenvielfalt des Regenwaldes ist ernsthaft bedroht.
 fr-wi-0093; Erbgut; le patrimoine génétique; le génome, le matériel génétique; C1; Wissenschaft/Biologie; Le virus introduit son patrimoine génétique dans la cellule.; Das Virus schleust sein Erbgut in die Zelle ein.
 fr-wi-0094; Zellkern; le noyau cellulaire; le noyau; C1; Wissenschaft/Biologie; Le noyau cellulaire contient presque toute l'information génétique.; Der Zellkern enthält fast die gesamte Erbinformation.
-fr-wi-0095; Zahl; le nombre; le chiffre; A1; Wissenschaft/Mathematik; Sept est mon nombre préféré dans tous les jeux.; Sieben ist in jedem Spiel meine Lieblingszahl.
+fr-wi-0095; Zahl; le nombre; le chiffre, le numéro; A1; Wissenschaft/Mathematik; Sept est mon nombre préféré dans tous les jeux.; Sieben ist in jedem Spiel meine Lieblingszahl.
 fr-wi-0096; rechnen; calculer; compter; A2; Wissenschaft/Mathematik; Aujourd'hui, les élèves calculent sans calculatrice.; Die Schüler rechnen heute ohne Taschenrechner.
 fr-wi-0097; zählen; compter; ; A2; Wissenschaft/Mathematik; Le petit garçon sait compter jusqu'à cent.; Der kleine Junge kann bis hundert zählen.
 fr-wi-0098; Prozent; pour cent; le pourcentage; A2; Wissenschaft/Mathematik; Environ soixante-dix pour cent de la Terre sont recouverts d'eau.; Etwa siebzig Prozent der Erde sind von Wasser bedeckt.
@@ -114,7 +114,7 @@ fr-wi-0111; Statistik; la statistique; les statistiques; B2; Wissenschaft/Mathem
 fr-wi-0112; unendlich; infini; ; B2; Wissenschaft/Mathematik; La suite des nombres premiers est infinie.; Die Reihe der Primzahlen ist unendlich.
 fr-wi-0113; Ableitung; la dérivée; ; C2; Wissenschaft/Mathematik; La dérivée décrit à quelle vitesse une fonction varie.; Die Ableitung beschreibt, wie schnell sich eine Funktion ändert.
 fr-wi-0114; Primzahl; le nombre premier; ; C1; Wissenschaft/Mathematik; Dix-sept est un nombre premier, et treize aussi.; Siebzehn ist eine Primzahl und dreizehn auch.
-fr-wi-0115; Arzt; le médecin; le docteur, la médecin; A1; Wissenschaft/Medizin; Le médecin examine le patient très attentivement.; Der Arzt untersucht den Patienten sehr gründlich.
+fr-wi-0115; Arzt; le médecin; le docteur, la médecin, la docteure; A1; Wissenschaft/Medizin; Le médecin examine le patient très attentivement.; Der Arzt untersucht den Patienten sehr gründlich.
 fr-wi-0116; Krankheit; la maladie; ; A2; Wissenschaft/Medizin; La maladie s'est propagée rapidement dans l'école.; Die Krankheit verbreitete sich schnell in der Schule.
 fr-wi-0117; Medikament; le médicament; ; A2; Wissenschaft/Medizin; Prends le médicament deux fois par jour après les repas.; Nimm das Medikament zweimal täglich nach dem Essen.
 fr-wi-0118; Impfung; la vaccination; le vaccin; B1; Wissenschaft/Medizin; La vaccination protège les enfants contre des maladies dangereuses.; Die Impfung schützt Kinder vor gefährlichen Krankheiten.

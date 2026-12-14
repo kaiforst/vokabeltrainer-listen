@@ -1,12 +1,12 @@
 # Italienisch: Schule & Bildung
 id; Deutsch; Italienisch; Weitere Antworten; Niveau; Themen; Beispiel Italienisch; Beispiel Deutsch
 it-sb-0001; Schule; la scuola; ; A1; Bildung/Schule/Schulformen; Ogni mattina i bambini vanno a scuola a piedi.; Die Kinder gehen jeden Morgen zu Fuß zur Schule.
-it-sb-0002; Lehrer; l'insegnante; il maestro, la maestra, il professore, la professoressa; A1; Bildung/Schule/Unterricht; Il nostro insegnante spiega tutto molto bene.; Unser Lehrer erklärt alles sehr gut.
-it-sb-0003; Schüler; l'alunno; l'alunna, lo scolaro, lo studente; A1; Bildung/Schule/Unterricht; Ogni alunno della classe ha un libro.; Jeder Schüler in der Klasse hat ein Buch.
+it-sb-0002; Lehrer; l'insegnante; il maestro, la maestra, il professore, la professoressa, il docente; A1; Bildung/Schule/Unterricht; Il nostro insegnante spiega tutto molto bene.; Unser Lehrer erklärt alles sehr gut.
+it-sb-0003; Schüler; l'alunno; l'alunna, lo scolaro, lo studente, l'allievo, la studentessa; A1; Bildung/Schule/Unterricht; Ogni alunno della classe ha un libro.; Jeder Schüler in der Klasse hat ein Buch.
 it-sb-0004; Klasse; la classe; ; A1; Bildung/Schule/Unterricht; Nella nostra classe ci sono venticinque bambini.; In unserer Klasse sind fünfundzwanzig Kinder.
 it-sb-0005; Buch; il libro; ; A1; Bildung/Schule/Schulsachen; Per favore, aprite il libro a pagina dieci.; Bitte öffnet euer Buch auf Seite zehn.
 it-sb-0006; Heft; il quaderno; ; A1; Bildung/Schule/Schulsachen; Scrivi le parole nuove sul quaderno.; Schreib die neuen Wörter in dein Heft.
-it-sb-0007; Stift; la penna; ; A1; Bildung/Schule/Schulsachen; Mi presti una penna?; Kann ich mir einen Stift von dir leihen?
+it-sb-0007; Stift; la penna; la matita; A1; Bildung/Schule/Schulsachen; Mi presti una penna?; Kann ich mir einen Stift von dir leihen?
 it-sb-0008; Bleistift; la matita; ; A1; Bildung/Schule/Schulsachen; Disegno il quadro con una matita.; Ich zeichne das Bild mit einem Bleistift.
 it-sb-0009; Tafel; la lavagna; ; A1; Bildung/Schule/Unterricht; L'insegnante scrive la data alla lavagna.; Der Lehrer schreibt das Datum an die Tafel.
 it-sb-0010; Schultasche; lo zaino; la cartella; A1; Bildung/Schule/Schulsachen; Oggi il mio zaino è molto pesante.; Meine Schultasche ist heute sehr schwer.
@@ -16,7 +16,7 @@ it-sb-0013; schreiben; scrivere; ; A1; Bildung/Lernen; Gli alunni scrivono un br
 it-sb-0014; rechnen; fare i calcoli; calcolare, contare; A1; Bildung/Lernen; All'inizio i bambini fanno i calcoli con numeri piccoli.; Die Kinder rechnen zuerst mit kleinen Zahlen.
 it-sb-0015; fragen; chiedere; domandare; A1; Bildung/Schule/Unterricht; Puoi sempre chiedere se qualcosa non è chiaro.; Du kannst immer fragen, wenn etwas unklar ist.
 it-sb-0016; antworten; rispondere; ; A1; Bildung/Schule/Unterricht; Prima pensa, poi rispondi con frasi complete.; Denk zuerst nach und antworte dann in ganzen Sätzen.
-it-sb-0017; Frage; la domanda; ; A1; Bildung/Schule/Unterricht; Ho una domanda sui compiti.; Ich habe eine Frage zu den Hausaufgaben.
+it-sb-0017; Frage; la domanda; il quesito; A1; Bildung/Schule/Unterricht; Ho una domanda sui compiti.; Ich habe eine Frage zu den Hausaufgaben.
 it-sb-0018; Antwort; la risposta; ; A1; Bildung/Schule/Unterricht; La risposta giusta è alla pagina successiva.; Die richtige Antwort steht auf der nächsten Seite.
 it-sb-0019; Hausaufgaben; i compiti; i compiti per casa; A1; Bildung/Schule/Unterricht; Faccio i compiti dopo pranzo.; Ich mache meine Hausaufgaben nach dem Mittagessen.
 it-sb-0020; Pause (die große Pause); la ricreazione; l'intervallo, la pausa; A1; Bildung/Schule/Unterricht; Durante la ricreazione giochiamo a calcio.; In der großen Pause spielen wir Fußball.
@@ -37,15 +37,15 @@ it-sb-0034; Stundenplan; l'orario; l'orario scolastico; A2; Bildung/Schule/Unter
 it-sb-0035; Unterricht; la lezione; le lezioni; A2; Bildung/Schule/Unterricht; La lezione inizia alle otto in punto.; Der Unterricht beginnt pünktlich um acht Uhr.
 it-sb-0036; Note (eine gute Note); il voto; ; A2; Bildung/Schule/Prüfungen; Ha preso un bel voto nel test.; Sie hat eine gute Note im Test bekommen.
 it-sb-0037; Zeugnis (am Ende des Schuljahres); la pagella; ; A2; Bildung/Schule/Prüfungen; Ha mostrato la pagella ai suoi genitori.; Er zeigte seinen Eltern sein Zeugnis.
-it-sb-0038; Prüfung; l'esame; ; A2; Bildung/Schule/Prüfungen; L'esame si terrà venerdì prossimo di mattina.; Die Prüfung findet nächsten Freitagmorgen statt.
-it-sb-0039; Test; il test; la verifica, il compito in classe; A2; Bildung/Schule/Prüfungen; Ogni due settimane facciamo un breve test.; Wir schreiben alle zwei Wochen einen kurzen Test.
+it-sb-0038; Prüfung; l'esame; la prova; A2; Bildung/Schule/Prüfungen; L'esame si terrà venerdì prossimo di mattina.; Die Prüfung findet nächsten Freitagmorgen statt.
+it-sb-0039; Test; il test; la verifica, il compito in classe, la prova; A2; Bildung/Schule/Prüfungen; Ogni due settimane facciamo un breve test.; Wir schreiben alle zwei Wochen einen kurzen Test.
 it-sb-0040; bestehen (eine Prüfung bestehen); superare; passare; A2; Bildung/Schule/Prüfungen; Sono sicuro che supererai l'esame.; Ich bin sicher, dass du die Prüfung bestehst.
 it-sb-0041; durchfallen; essere bocciato; non superare, essere respinto; A2; Bildung/Schule/Prüfungen; Nessuno vuole essere bocciato all'ultimo test.; Niemand will beim letzten Test durchfallen.
-it-sb-0042; üben; esercitarsi; fare pratica; A2; Bildung/Lernen; Dovresti esercitarti ogni giorno con le parole nuove.; Du solltest die neuen Wörter jeden Tag üben.
+it-sb-0042; üben; esercitarsi; fare pratica, fare esercizio, allenarsi, praticare; A2; Bildung/Lernen; Dovresti esercitarti ogni giorno con le parole nuove.; Du solltest die neuen Wörter jeden Tag üben.
 it-sb-0043; wiederholen (für die Prüfung wiederholen); ripassare; ; A2; Bildung/Lernen; Ripassiamo la grammatica della settimana scorsa.; Lass uns die Grammatik von letzter Woche wiederholen.
 it-sb-0044; erklären; spiegare; ; A2; Bildung/Schule/Unterricht; Puoi spiegare di nuovo questa regola, per favore?; Kannst du diese Regel bitte noch einmal erklären?
 it-sb-0045; verstehen; capire; comprendere; A2; Bildung/Lernen; Non ho capito l'ultima frase.; Ich habe den letzten Satz nicht verstanden.
-it-sb-0046; vergessen; dimenticare; scordare; A2; Bildung/Lernen; Non dimenticare i compiti a casa.; Vergiss deine Hausaufgaben nicht zu Hause.
+it-sb-0046; vergessen; dimenticare; scordare, dimenticarsi; A2; Bildung/Lernen; Non dimenticare i compiti a casa.; Vergiss deine Hausaufgaben nicht zu Hause.
 it-sb-0047; Wörterbuch; il dizionario; il vocabolario; A2; Bildung/Schule/Schulsachen; Cerca la parola nuova nel dizionario.; Schlag das neue Wort im Wörterbuch nach.
 it-sb-0048; Lineal; il righello; ; A2; Bildung/Schule/Schulsachen; Traccia una linea dritta con il righello.; Zieh mit dem Lineal eine gerade Linie.
 it-sb-0049; Schere; le forbici; ; A2; Bildung/Schule/Schulsachen; Ritaglia l'immagine con le forbici.; Schneide das Bild mit der Schere aus.
@@ -55,7 +55,7 @@ it-sb-0052; Spitzer; il temperamatite; il temperino; A2; Bildung/Schule/Schulsac
 it-sb-0053; Füller; la penna stilografica; la stilografica; A2; Bildung/Schule/Schulsachen; In terza i bambini scrivono con la penna stilografica.; In der dritten Klasse schreiben die Kinder mit dem Füller.
 it-sb-0054; Taschenrechner; la calcolatrice; ; A2; Bildung/Schule/Schulsachen; Per questo esercizio puoi usare la calcolatrice.; Bei dieser Aufgabe darfst du einen Taschenrechner benutzen.
 it-sb-0055; Klassenzimmer; l'aula; l'aula scolastica; A2; Bildung/Schule/Unterricht; La nostra aula è al secondo piano.; Unser Klassenzimmer ist im zweiten Stock.
-it-sb-0056; Turnhalle; la palestra; ; A2; Bildung/Schule/Unterricht; Per l'ora di educazione fisica ci troviamo in palestra.; Wir treffen uns zur Sportstunde in der Turnhalle.
+it-sb-0056; Turnhalle; la palestra; il palazzetto dello sport; A2; Bildung/Schule/Unterricht; Per l'ora di educazione fisica ci troviamo in palestra.; Wir treffen uns zur Sportstunde in der Turnhalle.
 it-sb-0057; Schulhof; il cortile della scuola; il cortile; A2; Bildung/Schule/Unterricht; Durante la ricreazione gli alunni giocano nel cortile della scuola.; Die Schüler spielen in der Pause auf dem Schulhof.
 it-sb-0058; Mensa; la mensa; ; A2; Bildung/Universität; Pranziamo insieme in mensa.; Wir essen zusammen in der Mensa zu Mittag.
 it-sb-0059; Grundschule; la scuola elementare; la scuola primaria, le elementari; A2; Bildung/Schule/Schulformen; Quest'anno mia figlia ha cominciato la scuola elementare.; Meine Tochter kam dieses Jahr in die Grundschule.
@@ -65,7 +65,7 @@ it-sb-0062; weiterführende Schule; la scuola secondaria; la scuola media, la sc
 it-sb-0063; Abschluss (einen Schulabschluss machen); il diploma; il titolo di studio; B1; Bildung/Schule/Prüfungen; Un buon diploma apre molte porte in futuro.; Ein guter Abschluss öffnet später viele Türen.
 it-sb-0064; Abitur; la maturità; l'esame di maturità, il diploma di maturità; B1; Bildung/Schule/Prüfungen; Ha superato la maturità con ottimi voti.; Er hat sein Abitur mit sehr guten Noten bestanden.
 it-sb-0065; Universität; l'università; ; B1; Bildung/Universität; Studia giurisprudenza all'università di Magonza.; Sie studiert Jura an der Universität in Mainz.
-it-sb-0066; Student; lo studente; la studentessa, lo studente universitario; B1; Bildung/Universität; Da studente viveva in un piccolo appartamento.; Als Student wohnte er in einer kleinen Wohnung.
+it-sb-0066; Student; lo studente; la studentessa, lo studente universitario, l'universitario, l'alunno, l'alunna; B1; Bildung/Universität; Da studente viveva in un piccolo appartamento.; Als Student wohnte er in einer kleinen Wohnung.
 it-sb-0067; Vorlesung; la lezione universitaria; il corso; B1; Bildung/Universität; La lezione universitaria di storia europea inizia alle dieci.; Die Vorlesung über europäische Geschichte beginnt um zehn.
 it-sb-0068; Seminar; il seminario; ; B1; Bildung/Universität; Nel seminario discutiamo un testo ogni settimana.; Im Seminar besprechen wir jede Woche einen Text.
 it-sb-0069; Semester; il semestre; ; B1; Bildung/Universität; Il nuovo semestre inizia a ottobre.; Das neue Semester beginnt im Oktober.
@@ -83,7 +83,7 @@ it-sb-0080; Referat; la presentazione; la relazione, l'esposizione; B1; Bildung/
 it-sb-0081; Notizen; gli appunti; le note; B1; Bildung/Lernen; Dei buoni appunti ti aiutano molto prima degli esami.; Gute Notizen helfen dir vor Prüfungen sehr.
 it-sb-0082; auswendig lernen; imparare a memoria; ; B1; Bildung/Lernen; Per lunedì abbiamo dovuto imparare a memoria una poesia.; Wir mussten für Montag ein Gedicht auswendig lernen.
 it-sb-0083; nachschlagen; cercare; consultare; B1; Bildung/Lernen; Le parole sconosciute puoi cercarle online.; Unbekannte Wörter kannst du online nachschlagen.
-it-sb-0084; teilnehmen; partecipare; ; B1; Bildung/Schule/Unterricht; Tutti gli alunni devono partecipare alla settimana dei progetti.; Alle Schüler müssen an der Projektwoche teilnehmen.
+it-sb-0084; teilnehmen; partecipare; prendere parte; B1; Bildung/Schule/Unterricht; Tutti gli alunni devono partecipare alla settimana dei progetti.; Alle Schüler müssen an der Projektwoche teilnehmen.
 it-sb-0085; sich anmelden; iscriversi; ; B1; Bildung/Universität; Puoi iscriverti al corso fino a venerdì.; Bis Freitag kannst du dich für den Kurs anmelden.
 it-sb-0086; abgeben; consegnare; ; B1; Bildung/Universität; Per favore, consegna il tuo saggio entro la fine di maggio.; Bitte gib deinen Aufsatz bis Ende Mai ab.
 it-sb-0087; korrigieren; correggere; ; B1; Bildung/Schule/Prüfungen; L'insegnante corregge i test durante il fine settimana.; Die Lehrerin korrigiert die Tests am Wochenende.
@@ -98,7 +98,7 @@ it-sb-0095; Berufsschule; la scuola professionale; l'istituto professionale; B1;
 it-sb-0096; Ausbildung; l'apprendistato; la formazione professionale; B2; Bildung/Lernen; Dopo la scuola ha iniziato un apprendistato come elettricista.; Nach der Schule begann sie eine Ausbildung als Elektrikerin.
 it-sb-0097; Schulpflicht; l'obbligo scolastico; ; B2; Bildung/Bildungspolitik; In Germania l'obbligo scolastico inizia a sei anni.; In Deutschland beginnt die Schulpflicht mit sechs Jahren.
 it-sb-0098; Lehrplan; il programma scolastico; il programma, il piano di studi; B2; Bildung/Schule/Unterricht; Il nuovo programma scolastico dà più peso alle competenze digitali.; Der neue Lehrplan legt mehr Gewicht auf digitale Kompetenzen.
-it-sb-0099; Leistung; il rendimento; la prestazione; B2; Bildung/Schule/Prüfungen; Nella seconda metà dell'anno il suo rendimento è migliorato nettamente.; Ihre Leistung verbesserte sich in der zweiten Jahreshälfte deutlich.
+it-sb-0099; Leistung; il rendimento; la prestazione, la performance, il risultato, il successo; B2; Bildung/Schule/Prüfungen; Nella seconda metà dell'anno il suo rendimento è migliorato nettamente.; Ihre Leistung verbesserte sich in der zweiten Jahreshälfte deutlich.
 it-sb-0100; Bewertung (die Bewertung durch den Lehrer); la valutazione; ; B2; Bildung/Schule/Prüfungen; La valutazione delle prove orali è spesso difficile.; Die Bewertung mündlicher Leistungen ist oft schwierig.
 it-sb-0101; Abschlussprüfung; l'esame finale; ; B2; Bildung/Schule/Prüfungen; L'esame finale comprende il programma di due anni.; Die Abschlussprüfung umfasst den Stoff von zwei Jahren.
 it-sb-0102; Bachelorarbeit; la tesi triennale; la tesi di laurea triennale, la tesi di bachelor; B2; Bildung/Universität; Sta scrivendo la tesi triennale sulle energie rinnovabili.; Er schreibt seine Bachelorarbeit über erneuerbare Energien.
@@ -117,10 +117,10 @@ it-sb-0114; Prüfungsordnung; il regolamento degli esami; il regolamento d'esame
 it-sb-0115; Leistungspunkt; il credito formativo; il credito, il CFU; B2; Bildung/Universität; Questo seminario vale cinque crediti formativi.; Dieses Seminar bringt fünf Leistungspunkte.
 it-sb-0116; Pflichtfach; la materia obbligatoria; l'esame obbligatorio; B2; Bildung/Universität; In questo corso di laurea la statistica è una materia obbligatoria.; Statistik ist in diesem Studiengang ein Pflichtfach.
 it-sb-0117; Wahlfach; la materia a scelta; la materia facoltativa, l'esame a scelta; B2; Bildung/Universität; Questo semestre ha scelto lo spagnolo come materia a scelta.; Sie wählte dieses Semester Spanisch als Wahlfach.
-it-sb-0118; Weiterbildung; la formazione continua; l'aggiornamento professionale; B2; Bildung/Lernen; L'azienda paga i corsi di formazione continua.; Die Firma bezahlt Kurse zur Weiterbildung.
+it-sb-0118; Weiterbildung; la formazione continua; l'aggiornamento professionale, la formazione permanente; B2; Bildung/Lernen; L'azienda paga i corsi di formazione continua.; Die Firma bezahlt Kurse zur Weiterbildung.
 it-sb-0119; Fernstudium; lo studio a distanza; la formazione a distanza, l'università telematica; B2; Bildung/Universität; Lo studio a distanza ti permette di studiare mentre lavori.; Ein Fernstudium lässt dich neben dem Beruf studieren.
 it-sb-0120; Praktikum; il tirocinio; lo stage; B2; Bildung/Universität; Ha fatto un tirocinio in uno studio di ingegneria.; Er machte ein Praktikum in einem Ingenieurbüro.
-it-sb-0121; Bewerbung; la candidatura; la domanda; B2; Bildung/Universität; La sua candidatura per la laurea magistrale ha avuto successo.; Ihre Bewerbung für den Masterstudiengang war erfolgreich.
+it-sb-0121; Bewerbung; la candidatura; la domanda, la domanda di lavoro; B2; Bildung/Universität; La sua candidatura per la laurea magistrale ha avuto successo.; Ihre Bewerbung für den Masterstudiengang war erfolgreich.
 it-sb-0122; Lebenslauf; il curriculum; il curriculum vitae, il CV; B2; Bildung/Universität; Per favore, allega il tuo curriculum alla candidatura.; Bitte füge der Bewerbung deinen Lebenslauf bei.
 it-sb-0123; Zulassung (zum Studium); l'ammissione; ; B2; Bildung/Universität; Sta ancora aspettando l'ammissione all'università.; Sie wartet noch auf ihre Zulassung zur Universität.
 it-sb-0124; Einschreibung; l'iscrizione; l'immatricolazione; B2; Bildung/Universität; Il termine per l'iscrizione scade a metà settembre.; Die Frist für die Einschreibung endet Mitte September.

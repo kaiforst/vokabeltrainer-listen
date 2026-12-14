@@ -3,7 +3,7 @@ id; Deutsch; Französisch; Weitere Antworten; Niveau; Themen; Beispiel Französi
 fr-sf-0001; Fußball; le football; le foot; A1; Freizeit/Sport/Sportarten; Nous jouons au football au parc tous les samedis.; Wir spielen jeden Samstag im Park Fußball.
 fr-sf-0002; Ball; le ballon; la balle; A1; Freizeit/Sport/Ausrüstung; Lance-moi le ballon, s'il te plaît.; Wirf mir bitte den Ball zu.
 fr-sf-0003; schwimmen; nager; se baigner; A1; Freizeit/Sport/Sportarten; Je nage dans le lac chaque été.; Ich schwimme jeden Sommer im See.
-fr-sf-0004; laufen; courir; ; A1; Freizeit/Sport/Training; Il court trois kilomètres tous les matins.; Er läuft jeden Morgen drei Kilometer.
+fr-sf-0004; laufen; courir; marcher; A1; Freizeit/Sport/Training; Il court trois kilomètres tous les matins.; Er läuft jeden Morgen drei Kilometer.
 fr-sf-0005; spielen; jouer; ; A1; Freizeit/Sport/Sportarten; Les enfants jouent au tennis après l'école.; Die Kinder spielen nach der Schule Tennis.
 fr-sf-0006; Tennis; le tennis; ; A1; Freizeit/Sport/Sportarten; Le dimanche, elle joue au tennis avec son frère.; Sie spielt sonntags mit ihrem Bruder Tennis.
 fr-sf-0007; Spiel (ein Fußballspiel ansehen); le match; la partie; A1; Freizeit/Sport/Wettkampf; Le match commence aujourd'hui à trois heures.; Das Spiel beginnt heute um drei Uhr.
@@ -17,9 +17,9 @@ fr-sf-0014; tanzen; danser; ; A1; Freizeit/Sport/Sportarten; Elle danse dans un 
 fr-sf-0015; Fahrrad; le vélo; la bicyclette; A1; Freizeit/Sport/Ausrüstung; Mon nouveau vélo est léger et rapide.; Mein neues Fahrrad ist leicht und schnell.
 fr-sf-0016; Rad fahren; faire du vélo; aller à vélo, pédaler; A1; Freizeit/Sport/Sportarten; En été, nous faisons du vélo jusqu'au lac.; Im Sommer fahren wir mit dem Rad zum See.
 fr-sf-0017; Schwimmbad; la piscine; ; A1; Freizeit/Sport/Sportarten; La piscine ouvre à sept heures du matin.; Das Schwimmbad öffnet morgens um sieben.
-fr-sf-0018; schnell; rapide; vite; A1; Freizeit/Sport/Training; Il est très rapide sur les courtes distances.; Er ist auf kurzen Strecken sehr schnell.
+fr-sf-0018; schnell; rapide; vite, rapidement; A1; Freizeit/Sport/Training; Il est très rapide sur les courtes distances.; Er ist auf kurzen Strecken sehr schnell.
 fr-sf-0019; langsam; lent; lentement; A1; Freizeit/Sport/Training; Commence lentement, puis accélère.; Beginne langsam und werde später schneller.
-fr-sf-0020; stark; fort; ; A1; Freizeit/Sport/Training; Elle a les bras forts grâce à la natation.; Ihre Arme sind vom Schwimmen stark.
+fr-sf-0020; stark; fort; puissant, solide; A1; Freizeit/Sport/Training; Elle a les bras forts grâce à la natation.; Ihre Arme sind vom Schwimmen stark.
 fr-sf-0021; Trainer; l'entraîneur; l'entraîneuse, le coach; A1; Freizeit/Sport/Verein; Notre entraîneur explique très bien chaque exercice.; Unser Trainer erklärt jede Übung sehr gut.
 fr-sf-0022; Training; l'entraînement; ; A1; Freizeit/Sport/Training; L'entraînement commence à six heures du soir.; Das Training beginnt um sechs Uhr abends.
 fr-sf-0023; Punkt; le point; ; A1; Freizeit/Sport/Wettkampf; Il nous faut encore un point pour gagner.; Wir brauchen noch einen Punkt zum Sieg.
@@ -35,18 +35,18 @@ fr-sf-0032; wandern; faire de la randonnée; randonner, marcher; A2; Freizeit/Sp
 fr-sf-0033; reiten; faire du cheval; monter à cheval, faire de l'équitation; A2; Freizeit/Sport/Sportarten; Elle a appris à faire du cheval à six ans.; Sie lernte mit sechs Jahren reiten.
 fr-sf-0034; Ski fahren; faire du ski; skier; A2; Freizeit/Sport/Sportarten; Nous faisons du ski en Autriche chaque hiver.; Wir fahren jeden Winter in Österreich Ski.
 fr-sf-0035; Schlittschuh laufen; faire du patin à glace; patiner; A2; Freizeit/Sport/Sportarten; Les enfants font du patin à glace sur le lac gelé.; Die Kinder laufen auf dem zugefrorenen See Schlittschuh.
-fr-sf-0036; klettern; grimper; faire de l'escalade; A2; Freizeit/Sport/Sportarten; Il grimpe dans la nouvelle salle tous les mardis.; Er klettert jeden Dienstag in der neuen Halle.
+fr-sf-0036; klettern; grimper; faire de l'escalade, escalader; A2; Freizeit/Sport/Sportarten; Il grimpe dans la nouvelle salle tous les mardis.; Er klettert jeden Dienstag in der neuen Halle.
 fr-sf-0037; trainieren; s'entraîner; ; A2; Freizeit/Sport/Training; L'équipe s'entraîne dur pour la nouvelle saison.; Die Mannschaft trainiert hart für die neue Saison.
 fr-sf-0038; sich aufwärmen; s'échauffer; ; A2; Freizeit/Sport/Training; Échauffe-toi toujours avant de courir.; Wärm dich immer auf, bevor du läufst.
 fr-sf-0039; sich dehnen; s'étirer; ; A2; Freizeit/Sport/Training; Étire bien tes jambes après la course.; Dehne nach dem Lauf deine Beine gut.
 fr-sf-0040; Übung; l'exercice; ; A2; Freizeit/Sport/Training; Cet exercice est bon pour ton dos.; Diese Übung ist gut für deinen Rücken.
 fr-sf-0041; Verein; le club; l'association; A2; Freizeit/Sport/Verein; Notre club compte plus de cinq cents membres.; Unser Verein hat mehr als fünfhundert Mitglieder.
-fr-sf-0042; Mitglied; le membre; ; A2; Freizeit/Sport/Verein; Il est membre du club depuis dix ans.; Er ist seit zehn Jahren Vereinsmitglied.
+fr-sf-0042; Mitglied; le membre; l'adhérent; A2; Freizeit/Sport/Verein; Il est membre du club depuis dix ans.; Er ist seit zehn Jahren Vereinsmitglied.
 fr-sf-0043; Turnhalle; le gymnase; ; A2; Freizeit/Sport/Verein; Le gymnase est fermé pendant les vacances.; Die Turnhalle ist in den Ferien geschlossen.
 fr-sf-0044; Fitnessstudio; la salle de sport; la salle de fitness, la salle de gym; A2; Freizeit/Sport/Fitnessstudio; Je vais à la salle de sport avant le travail.; Ich gehe vor der Arbeit ins Fitnessstudio.
 fr-sf-0045; Spieler; le joueur; la joueuse; A2; Freizeit/Sport/Wettkampf; Le meilleur joueur a reçu un petit prix.; Der beste Spieler bekam einen kleinen Preis.
 fr-sf-0046; Schiedsrichter; l'arbitre; ; A2; Freizeit/Sport/Wettkampf; L'arbitre a montré un carton jaune au joueur.; Der Schiedsrichter zeigte dem Spieler eine Gelbe Karte.
-fr-sf-0047; Zuschauer; le spectateur; la spectatrice; A2; Freizeit/Sport/Wettkampf; Des milliers de spectateurs ont regardé le dernier match.; Tausende Zuschauer sahen das letzte Spiel.
+fr-sf-0047; Zuschauer; le spectateur; la spectatrice, les spectateurs, le public, l'auditoire, le téléspectateur, la téléspectatrice; A2; Freizeit/Sport/Wettkampf; Des milliers de spectateurs ont regardé le dernier match.; Tausende Zuschauer sahen das letzte Spiel.
 fr-sf-0048; Wettkampf; la compétition; le concours; A2; Freizeit/Sport/Wettkampf; Elle a gagné sa première compétition à douze ans.; Sie gewann ihren ersten Wettkampf mit zwölf.
 fr-sf-0049; Rennen; la course; ; A2; Freizeit/Sport/Wettkampf; La course commence tôt dimanche matin.; Das Rennen startet früh am Sonntagmorgen.
 fr-sf-0050; Sieg; la victoire; ; A2; Freizeit/Sport/Wettkampf; L'équipe a fêté la victoire toute la nuit.; Die Mannschaft feierte den Sieg die ganze Nacht.
@@ -57,7 +57,7 @@ fr-sf-0054; Sportplatz; le terrain de sport; le terrain; A2; Freizeit/Sport/Vere
 fr-sf-0055; Stadion; le stade; ; A2; Freizeit/Sport/Wettkampf; Le stade était plein bien avant le match.; Das Stadion war lange vor dem Spiel voll.
 fr-sf-0056; Sportschuhe; les baskets; les chaussures de sport; A2; Freizeit/Sport/Ausrüstung; Mes vieilles baskets sont complètement usées.; Meine alten Sportschuhe sind völlig abgenutzt.
 fr-sf-0057; Trikot; le maillot; ; A2; Freizeit/Sport/Ausrüstung; Il porte le maillot de son équipe préférée.; Er trägt das Trikot seiner Lieblingsmannschaft.
-fr-sf-0058; Badeanzug; le maillot de bain; ; A2; Freizeit/Sport/Ausrüstung; N'oublie pas ton maillot de bain pour la piscine.; Vergiss deinen Badeanzug fürs Schwimmbad nicht.
+fr-sf-0058; Badeanzug; le maillot de bain; le maillot une pièce; A2; Freizeit/Sport/Ausrüstung; N'oublie pas ton maillot de bain pour la piscine.; Vergiss deinen Badeanzug fürs Schwimmbad nicht.
 fr-sf-0059; Helm; le casque; ; A2; Freizeit/Sport/Ausrüstung; Porte toujours un casque à vélo.; Trag auf dem Fahrrad immer einen Helm.
 fr-sf-0060; fit; en forme; ; A2; Freizeit/Sport/Fitnessstudio; Un entraînement régulier te garde en forme et fort.; Regelmäßiges Training hält dich fit und stark.
 fr-sf-0061; Ausdauer; l'endurance; ; B1; Freizeit/Sport/Training; Les longues courses développent l'endurance au fil des mois.; Lange Läufe bauen über Monate Ausdauer auf.
@@ -95,12 +95,12 @@ fr-sf-0092; Schläger; la raquette; la batte; B1; Freizeit/Sport/Ausrüstung; Ma
 fr-sf-0093; Netz; le filet; ; B1; Freizeit/Sport/Ausrüstung; Le ballon a touché le filet et il est retombé.; Der Ball berührte das Netz und fiel zurück.
 fr-sf-0094; Pfeife; le sifflet; ; B1; Freizeit/Sport/Ausrüstung; L'entraîneur a donné deux grands coups de sifflet.; Der Trainer blies zweimal laut in seine Pfeife.
 fr-sf-0095; Matte; le tapis; ; B1; Freizeit/Sport/Ausrüstung; Rangez les tapis après le cours.; Räumt die Matten nach der Stunde weg.
-fr-sf-0096; Leistung; la performance; les résultats; B2; Freizeit/Sport/Training; Sa performance s'est nettement améliorée pendant l'hiver.; Ihre Leistung verbesserte sich über den Winter deutlich.
+fr-sf-0096; Leistung; la performance; les résultats, le rendement, la réussite, l'exploit, la prestation; B2; Freizeit/Sport/Training; Sa performance s'est nettement améliorée pendant l'hiver.; Ihre Leistung verbesserte sich über den Winter deutlich.
 fr-sf-0097; Ehrgeiz; l'ambition; ; B2; Freizeit/Sport/Training; Son ambition le pousse à s'entraîner tous les jours.; Sein Ehrgeiz treibt ihn zu täglichem Training.
 fr-sf-0098; Disziplin; la discipline; ; B2; Freizeit/Sport/Training; Réussir dans le sport demande de la discipline et de la patience.; Erfolg im Sport braucht Disziplin und Geduld.
 fr-sf-0099; Taktik; la tactique; ; B2; Freizeit/Sport/Wettkampf; L'entraîneur a changé de tactique à la mi-temps.; Der Trainer änderte zur Halbzeit die Taktik.
 fr-sf-0100; Strategie; la stratégie; ; B2; Freizeit/Sport/Wettkampf; Leur stratégie était simple mais très efficace.; Ihre Strategie war einfach, aber sehr wirkungsvoll.
-fr-sf-0101; Gegner; l'adversaire; ; B2; Freizeit/Sport/Wettkampf; Il ne faut jamais sous-estimer un adversaire inconnu.; Man sollte einen unbekannten Gegner nie unterschätzen.
+fr-sf-0101; Gegner; l'adversaire; le rival; B2; Freizeit/Sport/Wettkampf; Il ne faut jamais sous-estimer un adversaire inconnu.; Man sollte einen unbekannten Gegner nie unterschätzen.
 fr-sf-0102; Rivale; le rival; la rivale; B2; Freizeit/Sport/Wettkampf; Les deux rivaux se retrouvent en finale.; Die beiden Rivalen treffen im Finale wieder aufeinander.
 fr-sf-0103; Favorit; le favori; la favorite; B2; Freizeit/Sport/Wettkampf; Le favori a perdu à la surprise générale au premier tour.; Der Favorit verlor überraschend in der ersten Runde.
 fr-sf-0104; Außenseiter; l'outsider; ; B2; Freizeit/Sport/Wettkampf; L'outsider a surpris tout le monde avec une nette victoire.; Der Außenseiter überraschte alle mit einem klaren Sieg.
@@ -132,7 +132,7 @@ fr-sf-0129; Doping; le dopage; ; C1; Freizeit/Sport/Wettkampf; Le dopage détrui
 fr-sf-0130; Dopingkontrolle; le contrôle antidopage; ; C1; Freizeit/Sport/Wettkampf; Le vainqueur a dû se soumettre au contrôle antidopage.; Der Sieger musste zur Dopingkontrolle gehen.
 fr-sf-0131; Sportsgeist; l'esprit sportif; le fair-play; C1; Freizeit/Sport/Wettkampf; Après la défaite amère, il a fait preuve d'un véritable esprit sportif.; Nach der bitteren Niederlage zeigte er wahren Sportsgeist.
 fr-sf-0132; Ehrenamt; le bénévolat; ; C1; Freizeit/Sport/Verein; Le club ne fonctionne que grâce au bénévolat.; Der Verein funktioniert nur dank des Ehrenamts.
-fr-sf-0133; Vorstand; le comité directeur; le bureau, le conseil d'administration; C1; Freizeit/Sport/Verein; Le comité directeur a décidé de rénover le gymnase.; Der Vorstand beschloss, die Turnhalle zu renovieren.
+fr-sf-0133; Vorstand; le comité directeur; le bureau, le conseil d'administration, le directoire, la direction; C1; Freizeit/Sport/Verein; Le comité directeur a décidé de rénover le gymnase.; Der Vorstand beschloss, die Turnhalle zu renovieren.
 fr-sf-0134; Satzung; les statuts; ; C1; Freizeit/Sport/Verein; Les statuts définissent l'objet du club.; Die Satzung legt den Zweck des Vereins fest.
 fr-sf-0135; Jahreshauptversammlung; l'assemblée générale annuelle; l'assemblée générale, l'AG; C1; Freizeit/Sport/Verein; L'assemblée générale annuelle élit un nouveau comité directeur.; Die Jahreshauptversammlung wählt einen neuen Vorstand.
 fr-sf-0136; Nachwuchsförderung; la formation des jeunes; le développement des jeunes talents; C1; Freizeit/Sport/Verein; Le club investit beaucoup dans la formation des jeunes.; Der Verein investiert stark in die Nachwuchsförderung.

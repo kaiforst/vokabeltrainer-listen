@@ -19,7 +19,7 @@ al-0017; Arbeitszimmer; study; home office; B1; Alltag/Zuhause/Räume; He works 
 al-0018; Abstellraum; storage room; box room; B2; Alltag/Zuhause/Räume; The vacuum cleaner is in the storage room.; Der Staubsauger steht im Abstellraum.
 al-0019; Dachgeschoss; top floor; attic floor; B2; Alltag/Zuhause/Räume; They converted the top floor into a bright flat.; Sie haben das Dachgeschoss in eine helle Wohnung umgebaut.
 al-0020; Altbau; old building; period building; B2; Alltag/Zuhause/Räume; She loves the high ceilings in her old building.; Sie liebt die hohen Decken in ihrem Altbau.
-al-0021; Tisch; table; ; A1; Alltag/Zuhause/Möbel; The keys are on the table in the kitchen.; Die Schlüssel liegen auf dem Tisch in der Küche.
+al-0021; Tisch; table; desk; A1; Alltag/Zuhause/Möbel; The keys are on the table in the kitchen.; Die Schlüssel liegen auf dem Tisch in der Küche.
 al-0022; Stuhl; chair; ; A1; Alltag/Zuhause/Möbel; This chair is not very comfortable.; Dieser Stuhl ist nicht sehr bequem.
 al-0023; Bett; bed; ; A1; Alltag/Zuhause/Möbel; I go to bed at ten o'clock.; Ich gehe um zehn Uhr ins Bett.
 al-0024; Lampe; lamp; light; A1; Alltag/Zuhause/Möbel; Turn on the lamp when it gets dark.; Mach die Lampe an, wenn es dunkel wird.
@@ -67,7 +67,7 @@ al-0065; Müll; rubbish; garbage, trash; A2; Alltag/Zuhause/Haushalt; Can you ta
 al-0066; Mülleimer; bin; trash can, dustbin; A2; Alltag/Zuhause/Haushalt; The bin in the kitchen is full again.; Der Mülleimer in der Küche ist schon wieder voll.
 al-0067; Handtuch; towel; ; A2; Alltag/Zuhause/Haushalt; There is a fresh towel in the bathroom.; Im Badezimmer hängt ein frisches Handtuch.
 al-0068; Heizung; heating; heater; A2; Alltag/Zuhause/Haushalt; Turn on the heating because it is cold.; Mach die Heizung an, weil es kalt ist.
-al-0069; bügeln; to iron; ; B1; Alltag/Zuhause/Haushalt; He irons his shirts on Sunday evenings.; Er bügelt seine Hemden am Sonntagabend.
+al-0069; bügeln; to iron; to press; B1; Alltag/Zuhause/Haushalt; He irons his shirts on Sunday evenings.; Er bügelt seine Hemden am Sonntagabend.
 al-0070; Staubsauger; vacuum cleaner; hoover; B1; Alltag/Zuhause/Haushalt; The vacuum cleaner is far too loud.; Der Staubsauger ist viel zu laut.
 al-0071; Besen; broom; ; B1; Alltag/Zuhause/Haushalt; She sweeps the terrace with an old broom.; Sie fegt die Terrasse mit einem alten Besen.
 al-0072; Eimer; bucket; pail; B1; Alltag/Zuhause/Haushalt; Fill the bucket with warm water, please.; Füll den Eimer bitte mit warmem Wasser.
@@ -83,13 +83,13 @@ al-0081; wischen; to mop; to wipe; B2; Alltag/Zuhause/Haushalt; She mops the kit
 al-0082; Glühbirne; light bulb; bulb; B2; Alltag/Zuhause/Haushalt; The light bulb in the hallway needs replacing.; Die Glühbirne im Flur muss ausgetauscht werden.
 al-0083; Steckdose; socket; power outlet; B2; Alltag/Zuhause/Haushalt; Is there a socket behind the sofa?; Gibt es hinter dem Sofa eine Steckdose?
 al-0084; Weichspüler; fabric softener; ; C1; Alltag/Zuhause/Haushalt; This fabric softener smells like fresh lavender.; Dieser Weichspüler riecht nach frischem Lavendel.
-al-0085; Mülltrennung; waste separation; recycling; C1; Alltag/Zuhause/Haushalt; Waste separation is taken very seriously in Germany.; Mülltrennung wird in Deutschland sehr ernst genommen.
+al-0085; Mülltrennung; waste separation; recycling, waste sorting; C1; Alltag/Zuhause/Haushalt; Waste separation is taken very seriously in Germany.; Mülltrennung wird in Deutschland sehr ernst genommen.
 al-0086; Schimmel; mould; mold, mildew; C1; Alltag/Zuhause/Haushalt; We found mould behind the bathroom cupboard.; Wir haben hinter dem Badezimmerschrank Schimmel gefunden.
 al-0087; verstopft; clogged; blocked; C1; Alltag/Zuhause/Haushalt; The drain in the shower is clogged again.; Der Abfluss in der Dusche ist wieder verstopft.
 al-0088; undicht; leaky; leaking; C1; Alltag/Zuhause/Haushalt; The old tap is leaky and drips all night.; Der alte Wasserhahn ist undicht und tropft die ganze Nacht.
 al-0089; Sicherung (die Sicherung ist durchgebrannt); fuse; circuit breaker; C1; Alltag/Zuhause/Haushalt; The fuse blew when I turned on the oven.; Die Sicherung flog raus, als ich den Backofen anmachte.
 al-0090; entrümpeln; to declutter; to clear out; C2; Alltag/Zuhause/Haushalt; We want to declutter the cellar this weekend.; Wir wollen am Wochenende den Keller entrümpeln.
-al-0091; Werkzeug; tool; tools; A2; Alltag/Zuhause/Werkzeug; You need the right tool for this job.; Für diese Arbeit brauchst du das richtige Werkzeug.
+al-0091; Werkzeug; tool; tools, instrument; A2; Alltag/Zuhause/Werkzeug; You need the right tool for this job.; Für diese Arbeit brauchst du das richtige Werkzeug.
 al-0092; Hammer; hammer; ; A2; Alltag/Zuhause/Werkzeug; He hit the nail with the hammer.; Er schlug den Nagel mit dem Hammer ein.
 al-0093; reparieren; to repair; to fix; B1; Alltag/Zuhause/Werkzeug; My father can repair almost everything himself.; Mein Vater kann fast alles selbst reparieren.
 al-0094; Leiter (auf eine Leiter steigen); ladder; stepladder; B1; Alltag/Zuhause/Werkzeug; Hold the ladder while I climb up.; Halt die Leiter fest, während ich hinaufsteige.
@@ -143,7 +143,7 @@ al-0141; ausschlafen; to sleep in; to have a lie-in; B2; Alltag/Zuhause/Tagesabl
 al-0142; Gewohnheit; habit; custom; B2; Alltag/Zuhause/Tagesablauf; Reading before bed has become a nice habit.; Lesen vor dem Schlafen ist eine schöne Gewohnheit geworden.
 al-0143; pendeln; to commute; ; C1; Alltag/Zuhause/Tagesablauf; He commutes to Frankfurt by train every day.; Er pendelt jeden Tag mit dem Zug nach Frankfurt.
 al-0144; Besorgungen machen; to run errands; to do errands; C1; Alltag/Zuhause/Tagesablauf; I have to run a few errands in town.; Ich muss in der Stadt ein paar Besorgungen machen.
-al-0145; Feierabend; end of the working day; after-work time, end of the workday; C1; Alltag/Zuhause/Tagesablauf; At the end of the working day she switches off her computer.; Am Feierabend schaltet sie ihren Computer aus.
+al-0145; Feierabend; end of the working day; after-work time, end of the workday, closing time; C1; Alltag/Zuhause/Tagesablauf; At the end of the working day she switches off her computer.; Am Feierabend schaltet sie ihren Computer aus.
 al-0146; Morgenmuffel; morning grouch; not a morning person; C1; Alltag/Zuhause/Tagesablauf; My brother is a real morning grouch.; Mein Bruder ist ein echter Morgenmuffel.
 al-0147; aufschieben; to put off; to postpone, to procrastinate; C1; Alltag/Zuhause/Tagesablauf; Do not put off the cleaning until tomorrow.; Schieb das Putzen nicht bis morgen auf.
 al-0148; trödeln; to dawdle; to dillydally; C2; Alltag/Zuhause/Tagesablauf; Stop dawdling because we have to leave now.; Trödel nicht, wir müssen jetzt los.

@@ -2,7 +2,7 @@
 id; Deutsch; Französisch; Weitere Antworten; Niveau; Themen; Beispiel Französisch; Beispiel Deutsch
 fr-al-0001; Wohnung; l'appartement; le logement; A1; Alltag/Zuhause/Räume; Nous cherchons un nouvel appartement en ville.; Wir suchen eine neue Wohnung in der Stadt.
 fr-al-0002; Haus; la maison; ; A1; Alltag/Zuhause/Räume; Leur maison a un petit jardin derrière.; Ihr Haus hat einen kleinen Garten dahinter.
-fr-al-0003; Zimmer; la chambre; la pièce; A1; Alltag/Zuhause/Räume; Ma chambre est petite, mais très lumineuse.; Mein Zimmer ist klein, aber sehr hell.
+fr-al-0003; Zimmer; la chambre; la pièce, la salle; A1; Alltag/Zuhause/Räume; Ma chambre est petite, mais très lumineuse.; Mein Zimmer ist klein, aber sehr hell.
 fr-al-0004; Küche; la cuisine; ; A1; Alltag/Zuhause/Räume; Nous prenons le petit-déjeuner dans la cuisine tous les matins.; Wir frühstücken jeden Morgen in der Küche.
 fr-al-0005; Badezimmer; la salle de bains; la salle de bain; A1; Alltag/Zuhause/Räume; La salle de bains est à côté de la chambre à coucher.; Das Badezimmer ist neben dem Schlafzimmer.
 fr-al-0006; Fenster; la fenêtre; ; A1; Alltag/Zuhause/Räume; Ouvre la fenêtre, s'il te plaît, parce qu'il fait chaud.; Bitte öffne das Fenster, weil es warm ist.
@@ -20,13 +20,13 @@ fr-al-0017; Arbeitszimmer; le bureau; ; B1; Alltag/Zuhause/Räume; Il travaille 
 fr-al-0018; Abstellraum; le débarras; le cagibi, la remise; B2; Alltag/Zuhause/Räume; L'aspirateur est dans le débarras.; Der Staubsauger steht im Abstellraum.
 fr-al-0019; Dachgeschoss; les combles; le dernier étage, l'étage mansardé; B2; Alltag/Zuhause/Räume; Ils ont transformé les combles en un appartement lumineux.; Sie haben das Dachgeschoss in eine helle Wohnung umgebaut.
 fr-al-0020; Altbau; l'immeuble ancien; le bâtiment ancien, l'ancien; B2; Alltag/Zuhause/Räume; Elle adore les hauts plafonds de son immeuble ancien.; Sie liebt die hohen Decken in ihrem Altbau.
-fr-al-0021; Tisch; la table; ; A1; Alltag/Zuhause/Möbel; Les clés sont sur la table de la cuisine.; Die Schlüssel liegen auf dem Tisch in der Küche.
-fr-al-0022; Stuhl; la chaise; ; A1; Alltag/Zuhause/Möbel; Cette chaise n'est pas très confortable.; Dieser Stuhl ist nicht sehr bequem.
+fr-al-0021; Tisch; la table; le bureau; A1; Alltag/Zuhause/Möbel; Les clés sont sur la table de la cuisine.; Die Schlüssel liegen auf dem Tisch in der Küche.
+fr-al-0022; Stuhl; la chaise; le siège; A1; Alltag/Zuhause/Möbel; Cette chaise n'est pas très confortable.; Dieser Stuhl ist nicht sehr bequem.
 fr-al-0023; Bett; le lit; ; A1; Alltag/Zuhause/Möbel; Je vais au lit à dix heures.; Ich gehe um zehn Uhr ins Bett.
 fr-al-0024; Lampe; la lampe; ; A1; Alltag/Zuhause/Möbel; Allume la lampe quand il commence à faire nuit.; Mach die Lampe an, wenn es dunkel wird.
 fr-al-0025; Sofa; le canapé; le sofa; A2; Alltag/Zuhause/Möbel; Le chat dort encore sur le canapé.; Die Katze schläft schon wieder auf dem Sofa.
 fr-al-0026; Schrank; l'armoire; le placard; A2; Alltag/Zuhause/Möbel; Accroche ta veste dans l'armoire, s'il te plaît.; Häng deine Jacke bitte in den Schrank.
-fr-al-0027; Regal; l'étagère; la bibliothèque; A2; Alltag/Zuhause/Möbel; Les livres sont sur l'étagère près de la fenêtre.; Die Bücher stehen im Regal am Fenster.
+fr-al-0027; Regal; l'étagère; la bibliothèque, le rayon, le rayonnage; A2; Alltag/Zuhause/Möbel; Les livres sont sur l'étagère près de la fenêtre.; Die Bücher stehen im Regal am Fenster.
 fr-al-0028; Teppich; le tapis; la moquette; A2; Alltag/Zuhause/Möbel; Le nouveau tapis rend la pièce chaleureuse.; Der neue Teppich lässt den Raum warm wirken.
 fr-al-0029; Spiegel; le miroir; la glace; A2; Alltag/Zuhause/Möbel; Elle se regardait dans le miroir.; Sie betrachtete sich im Spiegel.
 fr-al-0030; Kissen; le coussin; l'oreiller; A2; Alltag/Zuhause/Möbel; Il a posé un coussin moelleux sur la chaise.; Er legte ein weiches Kissen auf den Stuhl.
@@ -60,13 +60,13 @@ fr-al-0057; Dosenöffner; l'ouvre-boîte; l'ouvre-boîtes; B2; Alltag/Zuhause/K�
 fr-al-0058; Küchenmaschine; le robot de cuisine; le robot ménager, le robot; B2; Alltag/Zuhause/Küche; Le robot de cuisine hache les légumes en quelques secondes.; Die Küchenmaschine zerkleinert das Gemüse in Sekunden.
 fr-al-0059; sauber; propre; ; A1; Alltag/Zuhause/Haushalt; La cuisine est enfin propre.; Die Küche ist endlich wieder sauber.
 fr-al-0060; schmutzig; sale; ; A1; Alltag/Zuhause/Haushalt; Mes chaussures sont sales à cause du jardin.; Meine Schuhe sind schmutzig vom Garten.
-fr-al-0061; waschen; laver; ; A2; Alltag/Zuhause/Haushalt; Je lave mes vêtements le samedi.; Ich wasche meine Kleidung samstags.
+fr-al-0061; waschen; laver; se laver; A2; Alltag/Zuhause/Haushalt; Je lave mes vêtements le samedi.; Ich wasche meine Kleidung samstags.
 fr-al-0062; Waschmaschine; la machine à laver; le lave-linge; A2; Alltag/Zuhause/Haushalt; La machine à laver tourne à la cave.; Die Waschmaschine läuft im Keller.
 fr-al-0063; putzen; nettoyer; faire le ménage; A2; Alltag/Zuhause/Haushalt; Nous nettoyons tout l'appartement chaque samedi.; Wir putzen jeden Samstag die ganze Wohnung.
 fr-al-0064; aufräumen; ranger; ; A2; Alltag/Zuhause/Haushalt; Range ta chambre avant le dîner, s'il te plaît.; Räum bitte vor dem Abendessen dein Zimmer auf.
 fr-al-0065; Müll; les ordures; les déchets, la poubelle; A2; Alltag/Zuhause/Haushalt; Tu peux sortir les ordures, s'il te plaît ?; Kannst du bitte den Müll rausbringen?
 fr-al-0066; Mülleimer; la poubelle; ; A2; Alltag/Zuhause/Haushalt; La poubelle de la cuisine est encore pleine.; Der Mülleimer in der Küche ist schon wieder voll.
-fr-al-0067; Handtuch; la serviette; la serviette de bain; A2; Alltag/Zuhause/Haushalt; Il y a une serviette propre dans la salle de bains.; Im Badezimmer hängt ein frisches Handtuch.
+fr-al-0067; Handtuch; la serviette; la serviette de bain, la serviette de plage; A2; Alltag/Zuhause/Haushalt; Il y a une serviette propre dans la salle de bains.; Im Badezimmer hängt ein frisches Handtuch.
 fr-al-0068; Heizung; le chauffage; le radiateur; A2; Alltag/Zuhause/Haushalt; Allume le chauffage, parce qu'il fait froid.; Mach die Heizung an, weil es kalt ist.
 fr-al-0069; bügeln; repasser; ; B1; Alltag/Zuhause/Haushalt; Il repasse ses chemises le dimanche soir.; Er bügelt seine Hemden am Sonntagabend.
 fr-al-0070; Staubsauger; l'aspirateur; ; B1; Alltag/Zuhause/Haushalt; L'aspirateur est beaucoup trop bruyant.; Der Staubsauger ist viel zu laut.
@@ -128,8 +128,8 @@ fr-al-0125; jäten; désherber; arracher les mauvaises herbes; C2; Alltag/Zuhaus
 fr-al-0126; düngen; fertiliser; mettre de l'engrais; C2; Alltag/Zuhause/Garten; Tu devrais fertiliser les rosiers deux fois par an.; Du solltest die Rosen zweimal im Jahr düngen.
 fr-al-0127; aufstehen (morgens aufstehen); se lever; ; A1; Alltag/Zuhause/Tagesablauf; Je me lève à sept heures tous les matins.; Ich stehe jeden Morgen um sieben auf.
 fr-al-0128; frühstücken; prendre le petit-déjeuner; prendre le petit déjeuner; A1; Alltag/Zuhause/Tagesablauf; Le dimanche, nous prenons le petit-déjeuner ensemble.; Sonntags frühstücken wir zusammen.
-fr-al-0129; kochen; cuisiner; faire la cuisine; A1; Alltag/Zuhause/Tagesablauf, Alltag/Essen/Kochen; Ce soir, je cuisine des pâtes pour la famille.; Heute Abend koche ich Nudeln für die Familie.
-fr-al-0130; einkaufen; faire les courses; faire des courses, faire du shopping; A1; Alltag/Zuhause/Tagesablauf, Alltag/Einkaufen/Geschäfte; Le vendredi, nous faisons les courses au supermarché.; Freitags gehen wir im Supermarkt einkaufen.
+fr-al-0129; kochen; cuisiner; faire la cuisine, préparer à manger; A1; Alltag/Zuhause/Tagesablauf, Alltag/Essen/Kochen; Ce soir, je cuisine des pâtes pour la famille.; Heute Abend koche ich Nudeln für die Familie.
+fr-al-0130; einkaufen; faire les courses; faire des courses, faire du shopping, faire des achats; A1; Alltag/Zuhause/Tagesablauf, Alltag/Einkaufen/Geschäfte; Le vendredi, nous faisons les courses au supermarché.; Freitags gehen wir im Supermarkt einkaufen.
 fr-al-0131; duschen; se doucher; prendre une douche; A2; Alltag/Zuhause/Tagesablauf; Il se douche rapidement avant d'aller au travail.; Er duscht schnell, bevor er zur Arbeit geht.
 fr-al-0132; aufwachen; se réveiller; ; A2; Alltag/Zuhause/Tagesablauf; Je me réveille tôt, même le week-end.; Ich wache sogar am Wochenende früh auf.
 fr-al-0133; sich anziehen; s'habiller; ; A2; Alltag/Zuhause/Tagesablauf; Habille-toi vite, nous partons bientôt.; Zieh dich schnell an, weil wir gleich losfahren.
@@ -144,7 +144,7 @@ fr-al-0141; ausschlafen; faire la grasse matinée; dormir tard; B2; Alltag/Zuhau
 fr-al-0142; Gewohnheit; l'habitude; ; B2; Alltag/Zuhause/Tagesablauf; Lire avant de dormir est devenu une belle habitude.; Lesen vor dem Schlafen ist eine schöne Gewohnheit geworden.
 fr-al-0143; pendeln; faire la navette; ; C1; Alltag/Zuhause/Tagesablauf; Il fait tous les jours la navette en train jusqu'à Francfort.; Er pendelt jeden Tag mit dem Zug nach Frankfurt.
 fr-al-0144; Besorgungen machen; faire des commissions; faire des courses; C1; Alltag/Zuhause/Tagesablauf; Je dois faire quelques commissions en ville.; Ich muss in der Stadt ein paar Besorgungen machen.
-fr-al-0145; Feierabend; la fin de la journée de travail; la fin de journée, la sortie du travail; C1; Alltag/Zuhause/Tagesablauf; À la fin de la journée de travail, elle éteint son ordinateur.; Am Feierabend schaltet sie ihren Computer aus.
+fr-al-0145; Feierabend; la fin de la journée de travail; la fin de journée, la sortie du travail, la fin du travail; C1; Alltag/Zuhause/Tagesablauf; À la fin de la journée de travail, elle éteint son ordinateur.; Am Feierabend schaltet sie ihren Computer aus.
 fr-al-0146; Morgenmuffel; pas du matin; le grincheux du matin; C1; Alltag/Zuhause/Tagesablauf; Mon frère n'est vraiment pas du matin.; Mein Bruder ist ein echter Morgenmuffel.
 fr-al-0147; aufschieben; remettre à plus tard; reporter, repousser, procrastiner; C1; Alltag/Zuhause/Tagesablauf; Ne remets pas le ménage à plus tard, et surtout pas à demain.; Schieb das Putzen nicht bis morgen auf.
 fr-al-0148; trödeln; traîner; lambiner, traînasser; C2; Alltag/Zuhause/Tagesablauf; Ne traîne pas, nous devons partir maintenant.; Trödel nicht, wir müssen jetzt los.

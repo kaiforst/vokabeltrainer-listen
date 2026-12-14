@@ -19,7 +19,7 @@ nl-nt-0016; Baum; de boom; ; A1; Natur/Pflanzen; De oude boom geeft ons in de zo
 nl-nt-0017; Blume; de bloem; ; A1; Natur/Pflanzen; Zij plukte een bloem voor haar moeder.; Sie pflückte eine Blume für ihre Mutter.
 nl-nt-0018; Gras; het gras; ; A1; Natur/Pflanzen; Het gras is nog nat van de regen.; Das Gras ist noch nass vom Regen.
 nl-nt-0019; Blatt (ein Blatt am Baum); het blad; ; A1; Natur/Pflanzen; Een geel blad viel van de boom.; Ein gelbes Blatt fiel vom Baum.
-nl-nt-0020; Wald; het bos; ; A1; Natur/Landschaft; We lopen elke zondag door het bos.; Wir gehen jeden Sonntag durch den Wald.
+nl-nt-0020; Wald; het bos; het woud; A1; Natur/Landschaft; We lopen elke zondag door het bos.; Wir gehen jeden Sonntag durch den Wald.
 nl-nt-0021; Berg; de berg; ; A1; Natur/Landschaft; De berg is in de winter met sneeuw bedekt.; Der Berg ist im Winter mit Schnee bedeckt.
 nl-nt-0022; See; het meer; ; A1; Natur/Landschaft; We zwemmen elke zomer in het meer.; Wir schwimmen jeden Sommer im See.
 nl-nt-0023; Fluss; de rivier; ; A1; Natur/Landschaft; De rivier stroomt langzaam door het dal.; Der Fluss fließt langsam durch das Tal.
@@ -76,13 +76,13 @@ nl-nt-0073; Herde; de kudde; ; B1; Natur/Tiere/Wildtiere; Een kudde koeien blokk
 nl-nt-0074; Schwarm; de zwerm; ; B1; Natur/Tiere/Insekten; Een zwerm bijen nestelde zich in de oude boom.; Ein Bienenschwarm ließ sich im alten Baum nieder.
 nl-nt-0075; Art (eine bedrohte Tierart); de soort; ; B1; Natur/Tiere/Wildtiere; Deze vlindersoort is hier heel zeldzaam.; Diese Schmetterlingsart ist hier sehr selten.
 nl-nt-0076; Lebensraum; het leefgebied; de leefomgeving, de habitat; B1; Natur/Tiere/Wildtiere; Wetlands zijn een belangrijk leefgebied voor veel vogels.; Feuchtgebiete sind ein wichtiger Lebensraum für viele Vögel.
-nl-nt-0077; Umwelt; het milieu; ; B1; Natur/Landschaft; We moeten allemaal ons milieu beter beschermen.; Wir sollten alle unsere Umwelt besser schützen.
+nl-nt-0077; Umwelt; het milieu; de omgeving; B1; Natur/Landschaft; We moeten allemaal ons milieu beter beschermen.; Wir sollten alle unsere Umwelt besser schützen.
 nl-nt-0078; Naturschutz; de natuurbescherming; het natuurbehoud; B1; Natur/Landschaft; Natuurbescherming begint in je eigen tuin.; Naturschutz beginnt im eigenen Garten.
 nl-nt-0079; Gebirge; het gebergte; ; B1; Natur/Landschaft; Het gebergte scheidt de twee landen.; Das Gebirge trennt die beiden Länder.
 nl-nt-0080; Tal; het dal; de vallei; B1; Natur/Landschaft; Diep in het dal ligt een klein dorp.; Tief im Tal liegt ein kleines Dorf.
 nl-nt-0081; Ufer; de oever; ; B1; Natur/Landschaft; We picknickten aan de oever van het meer.; Wir machten ein Picknick am Ufer des Sees.
 nl-nt-0082; Küste; de kust; ; B1; Natur/Landschaft; De ruige kust trekt veel fotografen aan.; Die raue Küste zieht viele Fotografen an.
-nl-nt-0083; Bach; de beek; ; B1; Natur/Landschaft; Achter het huis stroomt een heldere beek.; Hinter dem Haus fließt ein klarer Bach.
+nl-nt-0083; Bach; de beek; het beekje; B1; Natur/Landschaft; Achter het huis stroomt een heldere beek.; Hinter dem Haus fließt ein klarer Bach.
 nl-nt-0084; Teich; de vijver; ; B1; Natur/Landschaft; Bij onze vijver leven kikkers en libellen.; An unserem Teich leben Frösche und Libellen.
 nl-nt-0085; Wüste; de woestijn; ; B1; Natur/Landschaft; In de droge woestijn groeit bijna niets.; In der trockenen Wüste wächst kaum etwas.
 nl-nt-0086; Höhle; de grot; het hol; B1; Natur/Landschaft; Vleermuizen overwinteren in deze grot.; Fledermäuse überwintern in dieser Höhle.
@@ -107,7 +107,7 @@ nl-nt-0104; Greifvogel; de roofvogel; ; B2; Natur/Tiere/Vögel; We zagen een roo
 nl-nt-0105; Zugvogel; de trekvogel; ; B2; Natur/Tiere/Vögel; Veel trekvogels rusten hier in de herfst.; Viele Zugvögel rasten hier im Herbst.
 nl-nt-0106; Winterschlaf; de winterslaap; ; B2; Natur/Tiere/Wildtiere; Egels gaan in november in winterslaap.; Igel gehen im November in den Winterschlaf.
 nl-nt-0107; brüten; broeden; ; B2; Natur/Tiere/Vögel; De zwanen broeden op het kleine eiland.; Die Schwäne brüten auf der kleinen Insel.
-nl-nt-0108; jagen; jagen; ; B2; Natur/Tiere/Wildtiere; Vossen jagen meestal in de schemering en 's nachts.; Füchse jagen meist in der Dämmerung und nachts.
+nl-nt-0108; jagen; jagen; achtervolgen, najagen; B2; Natur/Tiere/Wildtiere; Vossen jagen meestal in de schemering en 's nachts.; Füchse jagen meist in der Dämmerung und nachts.
 nl-nt-0109; Köder; het aas; het lokaas; B2; Natur/Tiere/Wildtiere; De visser deed vers aas aan de haak.; Der Angler steckte frischen Köder an den Haken.
 nl-nt-0110; Falle; de val; ; B2; Natur/Tiere/Wildtiere; De onderzoekers zetten een onschadelijke val met camera op.; Die Forscher stellten eine harmlose Falle mit Kamera auf.
 nl-nt-0111; Aussterben; het uitsterven; ; B2; Natur/Tiere/Wildtiere; Veel insectensoorten worden met uitsterven bedreigd.; Viele Insektenarten sind vom Aussterben bedroht.
@@ -118,18 +118,18 @@ nl-nt-0115; Unkraut; het onkruid; ; B2; Natur/Pflanzen; Zij wiedt elk weekend on
 nl-nt-0116; Dünger; de mest; de meststof, de kunstmest; B2; Natur/Pflanzen; Te veel mest schaadt het grondwater.; Zu viel Dünger schadet dem Grundwasser.
 nl-nt-0117; Moos; het mos; ; B2; Natur/Pflanzen; Zacht mos bedekt de stenen bij de beek.; Weiches Moos bedeckt die Steine am Bach.
 nl-nt-0118; Farn; de varen; ; B2; Natur/Pflanzen; Varens groeien goed in het schaduwrijke bos.; Farne wachsen gut im schattigen Wald.
-nl-nt-0119; Pilz; de paddenstoel; de zwam; B2; Natur/Pflanzen; Eet nooit een paddenstoel die je niet kunt herkennen.; Iss nie einen Pilz, den du nicht bestimmen kannst.
+nl-nt-0119; Pilz; de paddenstoel; de zwam, de champignon; B2; Natur/Pflanzen; Eet nooit een paddenstoel die je niet kunt herkennen.; Iss nie einen Pilz, den du nicht bestimmen kannst.
 nl-nt-0120; Strauch; de struik; de heester; B2; Natur/Pflanzen; We hebben een bessenstruik bij het hek geplant.; Wir haben einen Beerenstrauch am Zaun gepflanzt.
 nl-nt-0121; Hecke; de heg; de haag; B2; Natur/Pflanzen; Een dichte heg biedt vogels een veilige plek.; Eine dichte Hecke bietet Vögeln einen sicheren Platz.
 nl-nt-0122; Gletscher; de gletsjer; ; B2; Natur/Landschaft; De gletsjer is de laatste decennia duidelijk kleiner geworden.; Der Gletscher ist in den letzten Jahrzehnten deutlich zurückgegangen.
 nl-nt-0123; Sumpf; het moeras; ; B2; Natur/Landschaft; Aan de rand van het moeras groeien zeldzame orchideeën.; Am Rand des Sumpfes wachsen seltene Orchideen.
-nl-nt-0124; Klippe; de klif; het klif, de rotswand; B2; Natur/Landschaft; Zeevogels nestelen hoog op de klif.; Seevögel nisten hoch oben auf der Klippe.
+nl-nt-0124; Klippe; de klif; het klif, de rotswand, de rots; B2; Natur/Landschaft; Zeevogels nestelen hoog op de klif.; Seevögel nisten hoch oben auf der Klippe.
 nl-nt-0125; Wasserfall; de waterval; ; B2; Natur/Landschaft; De waterval is na zware regen bijzonder indrukwekkend.; Der Wasserfall ist nach starkem Regen besonders beeindruckend.
 nl-nt-0126; Artenvielfalt; de biodiversiteit; de soortenrijkdom; C1; Natur/Tiere/Wildtiere; Heggen en bloemenstroken bevorderen de biodiversiteit.; Hecken und Blühstreifen fördern die Artenvielfalt.
 nl-nt-0127; Ökosystem; het ecosysteem; ; C1; Natur/Landschaft; Een bos is een zeer complex ecosysteem.; Ein Wald ist ein hochkomplexes Ökosystem.
 nl-nt-0128; Nahrungskette; de voedselketen; ; C1; Natur/Tiere/Wildtiere; Plasticdeeltjes zijn in de mariene voedselketen terechtgekomen.; Plastikpartikel sind in die marine Nahrungskette gelangt.
 nl-nt-0129; Bestäubung; de bestuiving; ; C1; Natur/Tiere/Insekten; Veel gewassen zijn volledig afhankelijk van bestuiving door insecten.; Viele Nutzpflanzen hängen vollständig von der Bestäubung durch Insekten ab.
-nl-nt-0130; Fortpflanzung; de voortplanting; ; C1; Natur/Tiere/Wildtiere; Schone paaiplaatsen zijn onmisbaar voor de voortplanting van zalmen.; Saubere Laichplätze sind für die Fortpflanzung der Lachse unerlässlich.
+nl-nt-0130; Fortpflanzung; de voortplanting; de reproductie; C1; Natur/Tiere/Wildtiere; Schone paaiplaatsen zijn onmisbaar voor de voortplanting van zalmen.; Saubere Laichplätze sind für die Fortpflanzung der Lachse unerlässlich.
 nl-nt-0131; Paarung; de paring; ; C1; Natur/Tiere/Wildtiere; De paringstijd van de herten begint in september.; Die Paarungszeit der Hirsche beginnt im September.
 nl-nt-0132; Revier; het territorium; ; C1; Natur/Tiere/Wildtiere; Het mannetje markeert zijn territorium met geurstoffen.; Das Männchen markiert sein Revier mit Duftstoffen.
 nl-nt-0133; Wilderei; de stroperij; ; C1; Natur/Tiere/Wildtiere; Stroperij blijft een ernstige bedreiging voor olifanten.; Die Wilderei bleibt eine ernste Bedrohung für Elefanten.

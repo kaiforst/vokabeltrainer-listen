@@ -9,7 +9,7 @@ nl-wu-0006; Himmel (der blaue Himmel); de hemel; de lucht; A1; Natur/Umwelt/Wett
 nl-wu-0007; Wetter; het weer; ; A1; Natur/Umwelt/Wetter; Het weer is deze week mooi.; Das Wetter ist diese Woche schön.
 nl-wu-0008; warm; warm; ; A1; Natur/Umwelt/Wetter; Het is vandaag warm in de tuin.; Es ist heute warm im Garten.
 nl-wu-0009; kalt; koud; ; A1; Natur/Umwelt/Wetter; Buiten is het in januari erg koud.; Draußen ist es im Januar sehr kalt.
-nl-wu-0010; heiß; heet; ; A1; Natur/Umwelt/Wetter; De zomer was heet en lang.; Der Sommer war heiß und lang.
+nl-wu-0010; heiß; heet; warm; A1; Natur/Umwelt/Wetter; De zomer was heet en lang.; Der Sommer war heiß und lang.
 nl-wu-0011; Sommer; de zomer; ; A1; Natur/Umwelt/Jahreszeiten; In de zomer zwemmen we in het meer.; Im Sommer schwimmen wir im See.
 nl-wu-0012; Winter; de winter; ; A1; Natur/Umwelt/Jahreszeiten; In de winter zijn de dagen kort.; Im Winter sind die Tage kurz.
 nl-wu-0013; Frühling; de lente; het voorjaar; A1; Natur/Umwelt/Jahreszeiten; In de lente komen de bloemen terug.; Im Frühling kommen die Blumen zurück.
@@ -41,7 +41,7 @@ nl-wu-0038; Regenbogen; de regenboog; ; A2; Natur/Umwelt/Wetter; Na de regen zag
 nl-wu-0039; Schauer; de bui; de regenbui; A2; Natur/Umwelt/Wetter; In de middag is een korte bui mogelijk.; Am Nachmittag ist ein kurzer Schauer möglich.
 nl-wu-0040; wehen; waaien; ; A2; Natur/Umwelt/Wetter; Er waait een koude wind uit het noorden.; Ein kalter Wind weht aus dem Norden.
 nl-wu-0041; frieren; het koud hebben; ; A2; Natur/Umwelt/Wetter; Zonder jas zul je het buiten koud hebben.; Ohne Jacke wirst du draußen frieren.
-nl-wu-0042; Umwelt; het milieu; ; A2; Natur/Umwelt/Umweltschutz; We moeten het milieu voor onze kinderen beschermen.; Wir müssen die Umwelt für unsere Kinder schützen.
+nl-wu-0042; Umwelt; het milieu; de omgeving; A2; Natur/Umwelt/Umweltschutz; We moeten het milieu voor onze kinderen beschermen.; Wir müssen die Umwelt für unsere Kinder schützen.
 nl-wu-0043; Klima; het klimaat; ; A2; Natur/Umwelt/Klima & Klimawandel; Het klimaat aan de kust is mild.; Das Klima an der Küste ist mild.
 nl-wu-0044; Energie; de energie; ; A2; Natur/Umwelt/Energie; Ons huis verbruikt in de winter veel energie.; Unser Haus verbraucht im Winter viel Energie.
 nl-wu-0045; Strom; de stroom; de elektriciteit; A2; Natur/Umwelt/Energie; Tijdens de storm viel de stroom uit.; Während des Sturms fiel der Strom aus.
@@ -84,7 +84,7 @@ nl-wu-0081; Verpackung; de verpakking; ; B1; Natur/Umwelt/Recycling; Dit product
 nl-wu-0082; verschmutzen; vervuilen; verontreinigen; B1; Natur/Umwelt/Umweltschutz; Fabrieken mogen de rivieren niet meer vervuilen.; Fabriken dürfen die Flüsse nicht mehr verschmutzen.
 nl-wu-0083; vermeiden; vermijden; voorkomen; B1; Natur/Umwelt/Umweltschutz; Bij het boodschappen doen proberen we plastic afval te vermijden.; Beim Einkaufen versuchen wir, Plastikmüll zu vermeiden.
 nl-wu-0084; verbrauchen; verbruiken; ; B1; Natur/Umwelt/Energie; Nieuwe koelkasten verbruiken veel minder stroom.; Neue Kühlschränke verbrauchen viel weniger Strom.
-nl-wu-0085; Verbrauch; het verbruik; ; B1; Natur/Umwelt/Energie; Het verbruik is dit jaar met tien procent gedaald.; Der Verbrauch ist dieses Jahr um zehn Prozent gesunken.
+nl-wu-0085; Verbrauch; het verbruik; het brandstofverbruik; B1; Natur/Umwelt/Energie; Het verbruik is dit jaar met tien procent gedaald.; Der Verbrauch ist dieses Jahr um zehn Prozent gesunken.
 nl-wu-0086; Niederschlag; de neerslag; ; B1; Natur/Umwelt/Wetter; In het zuiden wordt zware neerslag verwacht.; Im Süden wird starker Niederschlag erwartet.
 nl-wu-0087; Luftfeuchtigkeit; de luchtvochtigheid; ; B1; Natur/Umwelt/Wetter; Voor een onweersbui is de luchtvochtigheid erg hoog.; Vor einem Gewitter ist die Luftfeuchtigkeit sehr hoch.
 nl-wu-0088; Klimaanlage; de airconditioning; de airco; B1; Natur/Umwelt/Energie; De airconditioning verbruikt heel veel stroom.; Die Klimaanlage verbraucht sehr viel Strom.
@@ -115,7 +115,7 @@ nl-wu-0112; Wirbelsturm; de wervelstorm; de cycloon, de orkaan; B2; Natur/Umwelt
 nl-wu-0113; Erdrutsch; de aardverschuiving; ; B2; Natur/Umwelt/Naturkatastrophen; Zware regen veroorzaakte een aardverschuiving bij het dorp.; Starker Regen verursachte einen Erdrutsch nahe dem Dorf.
 nl-wu-0114; Waldbrand; de bosbrand; ; B2; Natur/Umwelt/Naturkatastrophen; De bosbrand verspreidde zich snel in de droge hitte.; Der Waldbrand breitete sich in der trockenen Hitze schnell aus.
 nl-wu-0115; Luftqualität; de luchtkwaliteit; ; B2; Natur/Umwelt/Umweltschutz; De luchtkwaliteit in de stad is verbeterd.; Die Luftqualität in der Stadt hat sich verbessert.
-nl-wu-0116; Feinstaub; het fijnstof; ; B2; Natur/Umwelt/Umweltschutz; Fijnstof uit het verkeer schaadt onze longen.; Feinstaub aus dem Verkehr schadet unseren Lungen.
+nl-wu-0116; Feinstaub; het fijnstof; de fijnstof; B2; Natur/Umwelt/Umweltschutz; Fijnstof uit het verkeer schaadt onze longen.; Feinstaub aus dem Verkehr schadet unseren Lungen.
 nl-wu-0117; Schadstoff; de schadelijke stof; de verontreinigende stof; B2; Natur/Umwelt/Umweltschutz; Deze schadelijke stof werd in het drinkwater gevonden.; Dieser Schadstoff wurde im Trinkwasser gefunden.
 nl-wu-0118; Wasserkraft; de waterkracht; ; B2; Natur/Umwelt/Energie; Noorwegen haalt het grootste deel van zijn stroom uit waterkracht.; Norwegen gewinnt den größten Teil seines Stroms aus Wasserkraft.
 nl-wu-0119; Atomkraft; de kernenergie; de atoomenergie; B2; Natur/Umwelt/Energie; Duitsland besloot te stoppen met kernenergie.; Deutschland beschloss den Ausstieg aus der Atomkraft.
@@ -133,7 +133,7 @@ nl-wu-0130; Ozeanversauerung; de oceaanverzuring; de verzuring van de oceanen; C
 nl-wu-0131; Kipppunkt; het kantelpunt; het omslagpunt; C1; Natur/Umwelt/Klima & Klimawandel; Wetenschappers waarschuwen dat we een kantelpunt naderen.; Wissenschaftler warnen, dass wir uns einem Kipppunkt nähern.
 nl-wu-0132; Umweltverträglichkeitsprüfung; de milieueffectrapportage; ; C1; Natur/Umwelt/Umweltschutz; Het project vereist een gedetailleerde milieueffectrapportage.; Das Projekt erfordert eine detaillierte Umweltverträglichkeitsprüfung.
 nl-wu-0133; Versorgungssicherheit; de leveringszekerheid; de voorzieningszekerheid; C1; Natur/Umwelt/Energie; Leveringszekerheid werd een centraal politiek thema.; Versorgungssicherheit wurde zu einem zentralen politischen Thema.
-nl-wu-0134; Artensterben; het uitsterven van soorten; het soortenverlies; C1; Natur/Umwelt/Natur; Het uitsterven van soorten versnelt in alarmerend tempo.; Das Artensterben beschleunigt sich in alarmierendem Tempo.
+nl-wu-0134; Artensterben; het uitsterven van soorten; het soortenverlies, de soortensterfte; C1; Natur/Umwelt/Natur; Het uitsterven van soorten versnelt in alarmerend tempo.; Das Artensterben beschleunigt sich in alarmierendem Tempo.
 nl-wu-0135; Überfischung; de overbevissing; ; C1; Natur/Umwelt/Natur; De overbevissing heeft grote delen van de zeeën leeggehaald.; Die Überfischung hat große Teile der Meere geleert.
 nl-wu-0136; Wüstenbildung; de verwoestijning; de woestijnvorming; C1; Natur/Umwelt/Klima & Klimawandel; De verwoestijning verandert vruchtbaar land in schrale grond.; Die Wüstenbildung verwandelt fruchtbares Land in kargen Boden.
 nl-wu-0137; Klimaanpassung; de klimaatadaptatie; de klimaataanpassing; C1; Natur/Umwelt/Klima & Klimawandel; Steden investeren in klimaatadaptatie tegen hitte en overstromingen.; Städte investieren in Klimaanpassung gegen Hitze und Hochwasser.

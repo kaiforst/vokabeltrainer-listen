@@ -17,7 +17,7 @@ fr-kg-0014; Finger; le doigt; ; A1; Gesundheit/Körper; Je me suis coupé le doi
 fr-kg-0015; Herz; le cœur; ; A1; Gesundheit/Körper; Son cœur bat vite après la course.; Ihr Herz schlägt nach dem Laufen schnell.
 fr-kg-0016; krank; malade; ; A1; Gesundheit/Krankheiten; Il est malade et reste au lit aujourd'hui.; Er ist krank und bleibt heute im Bett.
 fr-kg-0017; gesund; sain; en bonne santé, bon pour la santé; A1; Gesundheit/Gesunde Lebensweise; Les fruits frais sont sains et ont bon goût.; Frisches Obst ist gesund und schmeckt gut.
-fr-kg-0018; Arzt; le médecin; le docteur; A1; Gesundheit/Beim Arzt; Je dois aller chez le médecin demain matin.; Ich muss morgen früh zum Arzt.
+fr-kg-0018; Arzt; le médecin; le docteur, la médecin, la docteure; A1; Gesundheit/Beim Arzt; Je dois aller chez le médecin demain matin.; Ich muss morgen früh zum Arzt.
 fr-kg-0019; Fieber; la fièvre; ; A1; Gesundheit/Symptome; Le bébé a beaucoup de fièvre cette nuit.; Das Baby hat heute Nacht hohes Fieber.
 fr-kg-0020; Schmerz; la douleur; le mal; A1; Gesundheit/Symptome; La douleur dans mon genou s'aggrave.; Der Schmerz in meinem Knie wird schlimmer.
 fr-kg-0021; Tablette; le comprimé; la pilule, le cachet; A1; Gesundheit/Apotheke & Medikamente; Prenez un comprimé avec de l'eau chaque matin.; Nehmen Sie jeden Morgen eine Tablette mit Wasser.
@@ -58,7 +58,7 @@ fr-kg-0055; zittern; trembler; grelotter, frissonner; A2; Gesundheit/Symptome; E
 fr-kg-0056; niesen; éternuer; ; A2; Gesundheit/Symptome; Elle éternue chaque fois qu'un chat s'approche.; Sie niest jedes Mal, wenn eine Katze in die Nähe kommt.
 fr-kg-0057; sich erkälten; attraper un rhume; prendre froid, s'enrhumer; A2; Gesundheit/Krankheiten; Sans veste, tu vas attraper un rhume.; Ohne Jacke wirst du dich noch erkälten.
 fr-kg-0058; sich ausruhen; se reposer; ; A2; Gesundheit/Gesunde Lebensweise; Tu devrais te reposer quelques jours.; Du solltest dich ein paar Tage ausruhen.
-fr-kg-0059; untersuchen; examiner; ausculter; A2; Gesundheit/Beim Arzt; Le médecin a examiné le garçon très attentivement.; Der Arzt untersuchte den Jungen sehr gründlich.
+fr-kg-0059; untersuchen; examiner; ausculter, analyser, étudier; A2; Gesundheit/Beim Arzt; Le médecin a examiné le garçon très attentivement.; Der Arzt untersuchte den Jungen sehr gründlich.
 fr-kg-0060; Zahnarzt; le dentiste; la dentiste; A2; Gesundheit/Beim Arzt; Je vais chez mon dentiste deux fois par an.; Ich gehe zweimal im Jahr zu meinem Zahnarzt.
 fr-kg-0061; Gehirn; le cerveau; ; B1; Gesundheit/Körper; Le cerveau a besoin d'oxygène et de suffisamment de sommeil.; Das Gehirn braucht Sauerstoff und genug Schlaf.
 fr-kg-0062; Lunge; le poumon; les poumons; B1; Gesundheit/Körper; Avec les années, le tabac abîme les poumons.; Rauchen schädigt die Lunge über die Jahre.
@@ -96,7 +96,7 @@ fr-kg-0093; Krankenversicherung; l'assurance maladie; ; B1; Gesundheit/Beim Arzt
 fr-kg-0094; Überweisung (zum Facharzt); la lettre d'orientation; le courrier du médecin; B1; Gesundheit/Beim Arzt; J'ai besoin d'une lettre d'orientation pour le spécialiste.; Ich brauche eine Überweisung zum Facharzt.
 fr-kg-0095; Notaufnahme; les urgences; le service des urgences; B1; Gesundheit/Krankenhaus; Ils sont allés directement aux urgences.; Sie fuhren direkt in die Notaufnahme.
 fr-kg-0096; Diagnose; le diagnostic; ; B2; Gesundheit/Beim Arzt; Le diagnostic a été une surprise totale.; Die Diagnose kam völlig überraschend.
-fr-kg-0097; Behandlung; le traitement; ; B2; Gesundheit/Beim Arzt; Le traitement dure environ trois mois au total.; Die Behandlung dauert insgesamt etwa drei Monate.
+fr-kg-0097; Behandlung; le traitement; la thérapie; B2; Gesundheit/Beim Arzt; Le traitement dure environ trois mois au total.; Die Behandlung dauert insgesamt etwa drei Monate.
 fr-kg-0098; Therapie; la thérapie; ; B2; Gesundheit/Krankenhaus; La nouvelle thérapie donne de très bons résultats.; Die neue Therapie zeigt sehr gute Ergebnisse.
 fr-kg-0099; Operation; l'opération; l'intervention chirurgicale; B2; Gesundheit/Krankenhaus; L'opération a duré plus longtemps que prévu.; Die Operation dauerte länger als erwartet.
 fr-kg-0100; Chirurg; le chirurgien; la chirurgienne; B2; Gesundheit/Krankenhaus; Le chirurgien a expliqué chaque étape de l'intervention.; Der Chirurg erklärte jeden Schritt des Eingriffs.
@@ -148,5 +148,5 @@ fr-kg-0145; Prognose (die Prognose des Arztes); le pronostic; ; C2; Gesundheit/K
 fr-kg-0146; bösartig; malin; ; C2; Gesundheit/Krankheiten; Heureusement, la tumeur n'était pas maligne.; Zum Glück war der Tumor nicht bösartig.
 fr-kg-0147; gutartig; bénin; ; C2; Gesundheit/Krankheiten; La grosseur s'est révélée bénigne.; Die Geschwulst erwies sich als gutartig.
 fr-kg-0148; Beipackzettel; la notice; la notice d'utilisation; C2; Gesundheit/Apotheke & Medikamente; Lisez la notice avant de prendre le médicament.; Lesen Sie vor der Einnahme den Beipackzettel.
-fr-kg-0149; Unverträglichkeit; l'intolérance; ; C2; Gesundheit/Krankheiten; Une intolérance au lactose provoque souvent des maux d'estomac.; Eine Laktose-Unverträglichkeit verursacht oft Magenprobleme.
+fr-kg-0149; Unverträglichkeit; l'intolérance; l'intolérance alimentaire; C2; Gesundheit/Krankheiten; Une intolérance au lactose provoque souvent des maux d'estomac.; Eine Laktose-Unverträglichkeit verursacht oft Magenprobleme.
 fr-kg-0150; Krankheitsbild; le tableau clinique; ; C2; Gesundheit/Krankheiten; Le tableau clinique indiquait une maladie rare.; Das Krankheitsbild deutete auf eine seltene Krankheit hin.

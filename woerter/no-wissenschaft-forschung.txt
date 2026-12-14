@@ -2,7 +2,7 @@
 id; Deutsch; Norwegisch; Weitere Antworten; Niveau; Themen; Beispiel Norwegisch; Beispiel Deutsch
 no-wi-0001; Frage; et spørsmål; ; A1; Wissenschaft/Forschung & Methode; Hvert godt eksperiment begynner med et enkelt spørsmål.; Jedes gute Experiment beginnt mit einer einfachen Frage.
 no-wi-0002; Antwort; et svar; ; A1; Wissenschaft/Forschung & Methode; Vitenskapen gir ikke alltid et raskt svar.; Die Wissenschaft gibt nicht immer eine schnelle Antwort.
-no-wi-0003; Test; en test; ; A1; Wissenschaft/Forschung & Methode; Det nye materialet besto alle testene i laboratoriet.; Das neue Material bestand jeden Test im Labor.
+no-wi-0003; Test; en test; en prøve; A1; Wissenschaft/Forschung & Methode; Det nye materialet besto alle testene i laboratoriet.; Das neue Material bestand jeden Test im Labor.
 no-wi-0004; Wissenschaft; en vitenskap; ; A2; Wissenschaft/Forschung & Methode; Vitenskapen hjelper oss å forstå verden bedre.; Die Wissenschaft hilft uns, die Welt besser zu verstehen.
 no-wi-0005; Wissenschaftler; en forsker; en vitenskapsmann; A2; Wissenschaft/Forschung & Methode; Forskeren forklarte resultatene sine med enkle ord.; Der Wissenschaftler erklärte seine Ergebnisse in einfachen Worten.
 no-wi-0006; Forschung; en forskning; ; A2; Wissenschaft/Forschung & Methode; Forskningen på nye batterier gjør raske fremskritt.; Die Forschung an neuen Batterien macht schnelle Fortschritte.
@@ -17,7 +17,7 @@ no-wi-0014; Ergebnis; et resultat; ; A2; Wissenschaft/Forschung & Methode; Resul
 no-wi-0015; untersuchen; å undersøke; ; B1; Wissenschaft/Forschung & Methode; Teamet skal undersøke vannprøvene i morgen.; Das Team wird die Wasserproben morgen untersuchen.
 no-wi-0016; Fachzeitschrift; et fagtidsskrift; et tidsskrift; C1; Wissenschaft/Forschung & Methode; Studien ble publisert i et ledende fagtidsskrift.; Die Studie erschien in einer führenden Fachzeitschrift.
 no-wi-0017; Theorie; en teori; ; B1; Wissenschaft/Forschung & Methode; En god teori kan prøves gjennom eksperimenter.; Eine gute Theorie lässt sich durch Experimente prüfen.
-no-wi-0018; Methode; en metode; ; B1; Wissenschaft/Forschung & Methode; Den nye metoden gir mye mer nøyaktige verdier.; Die neue Methode liefert viel genauere Werte.
+no-wi-0018; Methode; en metode; et system; B1; Wissenschaft/Forschung & Methode; Den nye metoden gir mye mer nøyaktige verdier.; Die neue Methode liefert viel genauere Werte.
 no-wi-0019; Beweis; et bevis; ; B1; Wissenschaft/Forschung & Methode; Det finnes ennå ikke noe bevis for denne påstanden.; Für diese Behauptung gibt es noch keinen Beweis.
 no-wi-0020; beweisen; å bevise; ; B1; Wissenschaft/Forschung & Methode; Dataene beviser tydelig at metoden fungerer.; Die Daten beweisen eindeutig, dass die Methode funktioniert.
 no-wi-0021; Hypothese; en hypotese; ; B2; Wissenschaft/Forschung & Methode; Resultatene støtter ikke den opprinnelige hypotesen.; Die Ergebnisse stützen die ursprüngliche Hypothese nicht.
@@ -42,7 +42,7 @@ no-wi-0039; Welle (Licht- und Schallwellen); ei bølge; en bølge; B1; Wissensch
 no-wi-0040; Teilchen; en partikkel; ; B2; Wissenschaft/Physik; Hver minste partikkel bærer en elektrisk ladning.; Jedes winzige Teilchen trägt eine elektrische Ladung.
 no-wi-0041; Atom; et atom; ; B1; Wissenschaft/Physik; Et enkelt atom er altfor lite til å bli sett.; Ein einzelnes Atom ist viel zu klein, um es zu sehen.
 no-wi-0042; Schwerkraft; en tyngdekraft; en gravitasjon; B2; Wissenschaft/Physik; Tyngdekraften holder månen i bane rundt jorden.; Die Schwerkraft hält den Mond auf seiner Bahn um die Erde.
-no-wi-0043; Druck; et trykk; ; B1; Wissenschaft/Physik; Trykket i dekket er for lavt.; Der Druck im Reifen ist zu niedrig.
+no-wi-0043; Druck; et trykk; et press; B1; Wissenschaft/Physik; Trykket i dekket er for lavt.; Der Druck im Reifen ist zu niedrig.
 no-wi-0044; Masse; en masse; ; B2; Wissenschaft/Physik; Massen til et objekt endrer seg ikke i verdensrommet.; Die Masse eines Objekts ändert sich im Weltall nicht.
 no-wi-0045; Reibung; en friksjon; ; B2; Wissenschaft/Physik; Friksjon gjør langsomt bevegelse om til varme.; Reibung verwandelt Bewegung langsam in Wärme.
 no-wi-0046; Strahlung; en stråling; ; B2; Wissenschaft/Physik; Apparatet måler strålingen i omgivelsene rundt oss.; Das Gerät misst die Strahlung in der Umgebung.
@@ -94,7 +94,7 @@ no-wi-0091; Einzeller; en encellet organisme; ; C2; Wissenschaft/Biologie; Under
 no-wi-0092; Artenvielfalt; et artsmangfold; ; C1; Wissenschaft/Biologie; Artsmangfoldet i regnskogen er alvorlig truet.; Die Artenvielfalt des Regenwaldes ist ernsthaft bedroht.
 no-wi-0093; Erbgut; et arvestoff; et genom; C1; Wissenschaft/Biologie; Viruset sprøyter arvestoffet sitt inn i cellen.; Das Virus schleust sein Erbgut in die Zelle ein.
 no-wi-0094; Zellkern; en cellekjerne; ; C1; Wissenschaft/Biologie; Cellekjernen inneholder nesten all den genetiske informasjonen i cellen.; Der Zellkern enthält fast die gesamte Erbinformation.
-no-wi-0095; Zahl; et tall; ; A1; Wissenschaft/Mathematik; Sju er det tallet jeg liker best i alle spill.; Sieben ist in jedem Spiel meine Lieblingszahl.
+no-wi-0095; Zahl; et tall; et nummer; A1; Wissenschaft/Mathematik; Sju er det tallet jeg liker best i alle spill.; Sieben ist in jedem Spiel meine Lieblingszahl.
 no-wi-0096; rechnen; å regne; ; A2; Wissenschaft/Mathematik; Elevene regner uten kalkulator i dag.; Die Schüler rechnen heute ohne Taschenrechner.
 no-wi-0097; zählen; å telle; ; A2; Wissenschaft/Mathematik; Den lille gutten kan telle til hundre.; Der kleine Junge kann bis hundert zählen.
 no-wi-0098; Prozent; prosent; en prosentandel; A2; Wissenschaft/Mathematik; Omtrent sytti prosent av jorden er dekket av vann.; Etwa siebzig Prozent der Erde sind von Wasser bedeckt.

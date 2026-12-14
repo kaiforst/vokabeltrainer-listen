@@ -75,8 +75,8 @@ it-nt-0072; Beute; la preda; ; B1; Natur/Tiere/Wildtiere; Il gufo si avvicina si
 it-nt-0073; Herde; la mandria; il gregge; B1; Natur/Tiere/Wildtiere; Una mandria di mucche bloccava la stradina.; Eine Herde Kühe blockierte die kleine Straße.
 it-nt-0074; Schwarm; lo sciame; lo stormo, il banco; B1; Natur/Tiere/Insekten; Uno sciame di api si è posato sul vecchio albero.; Ein Bienenschwarm ließ sich im alten Baum nieder.
 it-nt-0075; Art (eine bedrohte Tierart); la specie; ; B1; Natur/Tiere/Wildtiere; Questa specie di farfalla è molto rara qui.; Diese Schmetterlingsart ist hier sehr selten.
-it-nt-0076; Lebensraum; l'habitat; ; B1; Natur/Tiere/Wildtiere; Le zone umide sono un habitat importante per molti uccelli.; Feuchtgebiete sind ein wichtiger Lebensraum für viele Vögel.
-it-nt-0077; Umwelt; l'ambiente; ; B1; Natur/Landschaft; Dovremmo tutti proteggere meglio il nostro ambiente.; Wir sollten alle unsere Umwelt besser schützen.
+it-nt-0076; Lebensraum; l'habitat; lo spazio vitale; B1; Natur/Tiere/Wildtiere; Le zone umide sono un habitat importante per molti uccelli.; Feuchtgebiete sind ein wichtiger Lebensraum für viele Vögel.
+it-nt-0077; Umwelt; l'ambiente; i dintorni; B1; Natur/Landschaft; Dovremmo tutti proteggere meglio il nostro ambiente.; Wir sollten alle unsere Umwelt besser schützen.
 it-nt-0078; Naturschutz; la tutela della natura; la protezione della natura, la conservazione della natura; B1; Natur/Landschaft; La tutela della natura comincia nel proprio giardino.; Naturschutz beginnt im eigenen Garten.
 it-nt-0079; Gebirge; la catena montuosa; le montagne; B1; Natur/Landschaft; La catena montuosa separa i due paesi.; Das Gebirge trennt die beiden Länder.
 it-nt-0080; Tal; la valle; ; B1; Natur/Landschaft; In fondo alla valle si trova un piccolo villaggio.; Tief im Tal liegt ein kleines Dorf.
@@ -107,7 +107,7 @@ it-nt-0104; Greifvogel; il rapace; l'uccello rapace; B2; Natur/Tiere/Vögel; Abb
 it-nt-0105; Zugvogel; l'uccello migratore; ; B2; Natur/Tiere/Vögel; In autunno molti uccelli migratori si fermano qui.; Viele Zugvögel rasten hier im Herbst.
 it-nt-0106; Winterschlaf; il letargo; ; B2; Natur/Tiere/Wildtiere; I ricci vanno in letargo a novembre.; Igel gehen im November in den Winterschlaf.
 it-nt-0107; brüten; covare; ; B2; Natur/Tiere/Vögel; I cigni covano sulla piccola isola.; Die Schwäne brüten auf der kleinen Insel.
-it-nt-0108; jagen; cacciare; ; B2; Natur/Tiere/Wildtiere; Le volpi cacciano soprattutto al crepuscolo e di notte.; Füchse jagen meist in der Dämmerung und nachts.
+it-nt-0108; jagen; cacciare; inseguire, rincorrere; B2; Natur/Tiere/Wildtiere; Le volpi cacciano soprattutto al crepuscolo e di notte.; Füchse jagen meist in der Dämmerung und nachts.
 it-nt-0109; Köder; l'esca; ; B2; Natur/Tiere/Wildtiere; Il pescatore ha messo un'esca fresca sull'amo.; Der Angler steckte frischen Köder an den Haken.
 it-nt-0110; Falle; la trappola; ; B2; Natur/Tiere/Wildtiere; I ricercatori hanno piazzato una trappola innocua con una telecamera.; Die Forscher stellten eine harmlose Falle mit Kamera auf.
 it-nt-0111; Aussterben; l'estinzione; ; B2; Natur/Tiere/Wildtiere; Molte specie di insetti sono a rischio di estinzione.; Viele Insektenarten sind vom Aussterben bedroht.

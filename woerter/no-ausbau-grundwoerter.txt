@@ -26,7 +26,7 @@ no-xe-0023; belohnen; å belønne; ; B1; Allgemein/Verben; Hunden ble belønnet 
 no-xe-0024; verwenden; å bruke; å benytte; B1; Allgemein/Verben; Til denne suppen bruker vi bare ferske grønnsaker.; Für diese Suppe verwenden wir nur frisches Gemüse.
 no-xe-0025; nutzen; å utnytte; å benytte seg av; B1; Allgemein/Verben; Utnytt fritiden til å slappe litt av.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
 no-xe-0026; beobachten; å observere; å iaktta; B1; Allgemein/Verben; Vi observerte fuglene fra kjøkkenvinduet vårt.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
-no-xe-0027; bestimmen; å bestemme; ; B1; Allgemein/Verben; Hvem er det som bestemmer hva vi gjør i helga?; Wer bestimmt, was wir am Wochenende machen?
+no-xe-0027; bestimmen; å bestemme; å avgjøre; B1; Allgemein/Verben; Hvem er det som bestemmer hva vi gjør i helga?; Wer bestimmt, was wir am Wochenende machen?
 no-xe-0028; bieten; å tilby; å by på; B1; Allgemein/Verben; Hotellet tilbyr en fantastisk utsikt over havet.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
 no-xe-0029; erstellen; å lage; å opprette; B1; Allgemein/Verben; Lag en liste over alle deltakerne på kurset.; Erstelle bitte eine Liste aller Teilnehmer des Kurses.
 no-xe-0030; garantieren; å garantere; ; B1; Allgemein/Verben; Jeg kan ikke garantere at det kommer til å fungere.; Ich kann nicht garantieren, dass es funktionieren wird.
@@ -49,7 +49,7 @@ no-xe-0046; interessieren; å interessere; ; B1; Allgemein/Verben; Politikk inte
 no-xe-0047; ausreichen; å strekke til; ; B1; Allgemein/Verben; Pengene strekker ikke til for en ny bil.; Das Geld wird für ein neues Auto nicht ausreichen.
 no-xe-0048; beschädigen; å skade; ; B1; Allgemein/Verben; Stormen skadet taket på huset vårt.; Der Sturm hat das Dach unseres Hauses beschädigt.
 no-xe-0049; biegen; å bøye; ; B1; Allgemein/Verben; Han bøyde tråden med bare hendene.; Er bog den Draht mit bloßen Händen.
-no-xe-0050; erledigen; å ordne; å gjøre unna; B1; Allgemein/Verben; Jeg må ordne noen ting i dag.; Ich muss heute noch ein paar Sachen erledigen.
+no-xe-0050; erledigen; å ordne; å gjøre unna, å gjøre noe; B1; Allgemein/Verben; Jeg må ordne noen ting i dag.; Ich muss heute noch ein paar Sachen erledigen.
 no-xe-0051; ergänzen; å legge til; å supplere; B1; Allgemein/Verben; Vil du legge til noe mer på listen?; Möchtest du noch etwas auf der Liste ergänzen?
 no-xe-0052; festhalten; å holde seg fast; ; B1; Allgemein/Verben; Hold deg godt fast, bussen kjører snart.; Halt dich gut fest, der Bus fährt bald los.
 no-xe-0053; lehnen; å lene; ; B1; Allgemein/Verben; Han lente sykkelen sin mot veggen.; Er lehnte sein Fahrrad an die Wand.
@@ -64,7 +64,7 @@ no-xe-0061; klappen; å gå bra; å gå greit; B1; Allgemein/Verben; Jeg håper 
 no-xe-0062; sich kümmern; å ta seg av; ; B1; Allgemein/Verben; Hvem tar seg av katten din når du er borte?; Wer kümmert sich um deine Katze, wenn du weg bist?
 no-xe-0063; sich anstrengen; å anstrenge seg; ; B1; Allgemein/Verben; Hvis du anstrenger deg, består du prøven.; Wenn du dich anstrengst, bestehst du den Test.
 no-xe-0064; sich trauen; å tørre; ; B1; Allgemein/Verben; Jeg torde ikke å spørre læreren.; Ich habe mich nicht getraut, die Lehrerin zu fragen.
-no-xe-0065; sich wundern; å undre seg; ; B1; Allgemein/Verben; Jeg undret meg over at ingen kom til festen.; Ich habe mich gewundert, dass niemand zur Party kam.
+no-xe-0065; sich wundern; å undre seg; å lure på; B1; Allgemein/Verben; Jeg undret meg over at ingen kom til festen.; Ich habe mich gewundert, dass niemand zur Party kam.
 no-xe-0066; betreffen; å angå; å berøre; B2; Allgemein/Verben; De nye reglene angår alle elevene ved skolen.; Die neuen Regeln betreffen alle Schüler der Schule.
 no-xe-0067; darstellen; å fremstille; å framstille; B2; Allgemein/Verben; Maleriet fremstiller en rolig landsby ved en innsjø.; Das Gemälde stellt ein ruhiges Dorf an einem See dar.
 no-xe-0068; entsprechen; å svare til; å tilsvare; B2; Allgemein/Verben; Resultatet svarer nøyaktig til forventningene våre.; Das Ergebnis entspricht genau unseren Erwartungen.
@@ -88,7 +88,7 @@ no-xe-0085; versorgen; å forsyne; ; B2; Allgemein/Verben; Gården forsyner bygd
 no-xe-0086; verstärken; å forsterke; ; B2; Allgemein/Verben; Den dårlige nyheten forsterket frykten hans.; Die schlechte Nachricht verstärkte seine Ängste.
 no-xe-0087; vertreten; å representere; ; B2; Allgemein/Verben; Hun representerer klassen vår i elevrådet.; Sie vertritt unsere Klasse in der Schülervertretung.
 no-xe-0088; toll; flott; fantastisk; A1; Allgemein/Adjektive; Vi hadde det flott på stranda.; Wir hatten eine tolle Zeit am Strand.
-no-xe-0089; fertig; ferdig; ; A1; Allgemein/Adjektive; Er du allerede ferdig med leksene dine?; Bist du schon mit deinen Hausaufgaben fertig?
+no-xe-0089; fertig; ferdig; klar; A1; Allgemein/Adjektive; Er du allerede ferdig med leksene dine?; Bist du schon mit deinen Hausaufgaben fertig?
 no-xe-0090; hell; lys; ; A2; Allgemein/Adjektive; Den nye leiligheten vår er stor og veldig lys.; Unsere neue Wohnung ist groß und sehr hell.
 no-xe-0091; komisch; rar; merkelig; A2; Allgemein/Adjektive; Det lukter litt rart på kjøkkenet.; In der Küche riecht es komisch.
 no-xe-0092; kompliziert; komplisert; ; A2; Allgemein/Adjektive; Veiledningen til spillet er veldig komplisert.; Die Anleitung für das Spiel ist sehr kompliziert.
@@ -99,7 +99,7 @@ no-xe-0096; wach; våken; ; A2; Allgemein/Adjektive; Jeg var våken halve natten
 no-xe-0097; wild; vill; ; A2; Allgemein/Adjektive; Barna var veldig ville etter festen.; Die Kinder waren nach der Party sehr wild.
 no-xe-0098; normal; normal; ; A2; Allgemein/Adjektive; Det er helt normalt å være nervøs før en prøve.; Es ist normal, vor einer Prüfung nervös zu sein.
 no-xe-0099; schlimm; ille; fæl; A2; Allgemein/Adjektive; Trafikken var virkelig ille i morges.; Der Verkehr war heute Morgen wirklich schlimm.
-no-xe-0100; echt; ekte; ; A2; Allgemein/Adjektive; Er dette en ekte diamant eller en forfalskning?; Ist das ein echter Diamant oder eine Fälschung?
+no-xe-0100; echt; ekte; genuin, autentisk; A2; Allgemein/Adjektive; Er dette en ekte diamant eller en forfalskning?; Ist das ein echter Diamant oder eine Fälschung?
 no-xe-0101; nötig; nødvendig; ; A2; Allgemein/Adjektive; Er det virkelig nødvendig å ringe ham nå?; Ist es wirklich nötig, ihn jetzt anzurufen?
 no-xe-0102; witzig; morsom; ; A2; Allgemein/Adjektive; Han fortalte oss en veldig morsom historie.; Er hat uns eine sehr witzige Geschichte erzählt.
 no-xe-0103; unfair; urettferdig; ; A2; Allgemein/Adjektive; Det er urettferdig at jeg alltid må vaske opp.; Es ist unfair, dass ich immer abwaschen muss.
@@ -134,7 +134,7 @@ no-xe-0131; negativ; negativ; ; B1; Allgemein/Adjektive; Ikke tenk alltid på de
 no-xe-0132; ideal; ideell; perfekt; B1; Allgemein/Adjektive; Været var ideelt for en sykkeltur.; Das Wetter war ideal für eine Radtour.
 no-xe-0133; fein; fin; ; B1; Allgemein/Adjektive; Sanden på denne stranda er veldig fin.; Der Sand an diesem Strand ist sehr fein.
 no-xe-0134; gemischt; blandet; ; B1; Allgemein/Adjektive; Reaksjonene på filmen var ganske blandede.; Die Reaktionen auf den Film waren ziemlich gemischt.
-no-xe-0135; vollständig; fullstendig; komplett; B1; Allgemein/Adjektive; Ta med en fullstendig liste over bøkene dine.; Bitte bring eine vollständige Liste deiner Bücher mit.
+no-xe-0135; vollständig; fullstendig; komplett, hel; B1; Allgemein/Adjektive; Ta med en fullstendig liste over bøkene dine.; Bitte bring eine vollständige Liste deiner Bücher mit.
 no-xe-0136; hervorragend; fremragende; framragende; B2; Allgemein/Adjektive; Hun leverte en fremragende prestasjon i teaterstykket.; Sie hat in dem Theaterstück eine hervorragende Leistung gezeigt.
 no-xe-0137; gewaltig; enorm; voldsom; B2; Allgemein/Adjektive; En enorm bølge traff den lille båten.; Eine gewaltige Welle traf das kleine Boot.
 no-xe-0138; eindeutig; klar; tydelig, entydig; B2; Allgemein/Adjektive; Resultatet av avstemningen var helt klart.; Das Ergebnis der Abstimmung war ganz klar.
@@ -146,7 +146,7 @@ no-xe-0143; sinnlos; meningsløs; ; B2; Allgemein/Adjektive; Det er meningsløst
 no-xe-0144; sanft; myk; mild; B2; Allgemein/Adjektive; Hun vekket babyen med en myk stemme.; Sie weckte das Baby mit sanfter Stimme.
 no-xe-0145; gleichmäßig; jevn; ; B2; Allgemein/Adjektive; Fordel smøret jevnt utover hele brødskiva.; Verteile die Butter gleichmäßig auf der ganzen Brotscheibe.
 no-xe-0146; in; i; ; A1; Allgemein/Kleine Wörter; Alle nøklene er i skoleposen min.; Alle Schlüssel sind in meiner Schultasche.
-no-xe-0147; an; ved; ; A1; Allgemein/Kleine Wörter; Det står noen ved døra, tror jeg.; Jemand steht an der Tür, glaube ich.
+no-xe-0147; an; ved; på; A1; Allgemein/Kleine Wörter; Det står noen ved døra, tror jeg.; Jemand steht an der Tür, glaube ich.
 no-xe-0148; bei; hos; ; A1; Allgemein/Kleine Wörter; Jeg er hos tanten min i helga.; Ich bin dieses Wochenende bei meiner Tante.
 no-xe-0149; so; så; ; A1; Allgemein/Kleine Wörter; Jeg er så trøtt etter den lange dagen.; Ich bin nach dem langen Tag so müde.
 no-xe-0150; denn; for; ; A1; Allgemein/Kleine Wörter; Jeg blir hjemme, for jeg er syk.; Ich bleibe zu Hause, denn ich bin krank.
@@ -176,7 +176,7 @@ no-xe-0173; entweder; enten; ; B1; Allgemein/Kleine Wörter; Vi kan enten ta bus
 no-xe-0174; weder; verken; ; B1; Allgemein/Kleine Wörter; Jeg liker verken fisk eller kjøtt.; Ich mag weder Fisch noch Fleisch.
 no-xe-0175; allerdings; imidlertid; dog; B1; Allgemein/Kleine Wörter; Hotellet var fint, maten var imidlertid forferdelig.; Das Hotel war schön, das Essen war allerdings schrecklich.
 no-xe-0176; außerdem; dessuten; i tillegg; B1; Allgemein/Kleine Wörter; Det er for sent, og dessuten er jeg trøtt.; Es ist zu spät, und außerdem bin ich müde.
-no-xe-0177; genauso; like; ; B1; Allgemein/Kleine Wörter; Den nye mobilen min er like god som den gamle.; Mein neues Handy ist genauso gut wie das alte.
+no-xe-0177; genauso; like; så, som; B1; Allgemein/Kleine Wörter; Den nye mobilen min er like god som den gamle.; Mein neues Handy ist genauso gut wie das alte.
 no-xe-0178; bloß; bare; kun; B1; Allgemein/Kleine Wörter; Jeg ville egentlig bare hjelpe deg.; Ich wollte dir eigentlich nur helfen.
 no-xe-0179; eher; heller; ; B1; Allgemein/Kleine Wörter; Jeg blir heller hjemme i kveld.; Ich bleibe heute Abend eher zu Hause.
 no-xe-0180; höchstens; høyst; på det meste; B1; Allgemein/Kleine Wörter; Selve filmen varer høyst halvannen time.; Der Film selbst dauert höchstens eineinhalb Stunden.
@@ -221,8 +221,8 @@ no-xe-0218; Vormittag; en formiddag; ; A2; Allgemein/Zeit; På mandagsformiddage
 no-xe-0219; Nachmittag; en ettermiddag; ; A2; Allgemein/Zeit; Vi tilbrakte hele ettermiddagen i parken.; Wir haben den ganzen Nachmittag im Park verbracht.
 no-xe-0220; Viertelstunde; et kvarter; ; A2; Allgemein/Zeit; Bussen til byen kommer hvert kvarter.; Der Bus in die Stadt kommt jede Viertelstunde.
 no-xe-0221; früher (früher war alles anders); før i tiden; tidligere; A2; Allgemein/Zeit; Før i tiden var det kino i gata vår.; Früher gab es in unserer Straße ein Kino.
-no-xe-0222; damals; den gangen; på den tiden; A2; Allgemein/Zeit; Den gangen hadde vi ikke mobiltelefoner.; Damals hatten wir keine Handys.
-no-xe-0223; danach; etterpå; deretter; A2; Allgemein/Zeit; Vi handlet og spiste lunsj etterpå.; Wir waren einkaufen und haben danach zu Mittag gegessen.
+no-xe-0222; damals; den gangen; på den tiden, da; A2; Allgemein/Zeit; Den gangen hadde vi ikke mobiltelefoner.; Damals hatten wir keine Handys.
+no-xe-0223; danach; etterpå; deretter, så; A2; Allgemein/Zeit; Vi handlet og spiste lunsj etterpå.; Wir waren einkaufen und haben danach zu Mittag gegessen.
 no-xe-0224; täglich; daglig; hver dag; A2; Allgemein/Zeit; Jeg øver piano daglig i en halv time.; Ich übe täglich eine halbe Stunde Klavier.
 no-xe-0225; mittags; midt på dagen; ved lunsjtid; A2; Allgemein/Zeit; Midt på dagen spiser vi i skolekantina.; Mittags essen wir in der Schulkantine.
 no-xe-0226; nachmittags; om ettermiddagen; på ettermiddagen; A2; Allgemein/Zeit; Om ettermiddagen gjør jeg som regel leksene mine.; Nachmittags mache ich meistens meine Hausaufgaben.
@@ -268,7 +268,7 @@ no-xe-0265; neben; ved siden av; ; A1; Allgemein/Raum; Kom og sett deg ved siden
 no-xe-0266; vor (vor dem Haus); foran; ; A1; Allgemein/Raum; Foran huset vårt står det et stort tre.; Vor unserem Haus steht ein großer Baum.
 no-xe-0267; nach (nach Berlin fahren); til; ; A1; Allgemein/Raum; I morgen flyr vi til Spania.; Morgen fliegen wir nach Spanien.
 no-xe-0268; oben; oppe; ; A2; Allgemein/Raum; Badet er oppe til venstre, ved trappa.; Das Badezimmer ist oben links, bei der Treppe.
-no-xe-0269; unten; nede; ; A2; Allgemein/Raum; Kjøkkenet er nede ved siden av stua.; Die Küche ist unten neben dem Wohnzimmer.
+no-xe-0269; unten; nede; ned, nedover; A2; Allgemein/Raum; Kjøkkenet er nede ved siden av stua.; Die Küche ist unten neben dem Wohnzimmer.
 no-xe-0270; vorne; foran; fremme; A2; Allgemein/Raum; Jeg sitter helst foran på bussen.; Ich sitze im Bus gern vorne.
 no-xe-0271; hinten; bak; bakerst; A2; Allgemein/Raum; Elevene bak i klasserommet hører ikke læreren.; Die Schüler hinten können die Lehrerin nicht hören.
 no-xe-0272; drinnen; inne; innendørs; A2; Allgemein/Raum; Når det regner, leker vi inne.; Wenn es regnet, spielen wir drinnen.
@@ -288,15 +288,15 @@ no-xe-0285; Rechteck; et rektangel; ; A2; Allgemein/Raum; Tegn et rektangel og e
 no-xe-0286; Breite; en bredde; ; B1; Allgemein/Raum; Mål først bredden på det store vinduet.; Miss zuerst die Breite des großen Fensters.
 no-xe-0287; Tiefe; en dybde; ; B1; Allgemein/Raum; Bassenget har en dybde på tre meter.; Das Becken hat eine Tiefe von drei Metern.
 no-xe-0288; entfernt; unna; ; B1; Allgemein/Raum; Den lille landsbyen ligger ti kilometer unna.; Das kleine Dorf ist zehn Kilometer entfernt.
-no-xe-0289; außen; utvendig; utenpå; B1; Allgemein/Raum; Huset vårt er malt hvitt utvendig.; Unser Haus ist außen weiß gestrichen.
+no-xe-0289; außen; utvendig; utenpå, ut; B1; Allgemein/Raum; Huset vårt er malt hvitt utvendig.; Unser Haus ist außen weiß gestrichen.
 no-xe-0290; außerhalb; utenfor; ; B1; Allgemein/Raum; Vi bor like utenfor byen, ved fjorden.; Wir wohnen knapp außerhalb der Stadt, am Fjord.
 no-xe-0291; nirgends; ingen steder; ; B1; Allgemein/Raum; Nøkkelen min var ingen steder å finne.; Mein Schlüssel war nirgends zu finden.
 no-xe-0292; woanders; et annet sted; ; B1; Allgemein/Raum; La oss gå et annet sted, det er for fullt her.; Lass uns woanders hingehen, hier ist es zu voll.
 no-xe-0293; unterwegs; underveis; på veien; B1; Allgemein/Raum; Jeg ringer deg når jeg er underveis.; Ich rufe dich an, wenn ich unterwegs bin.
 no-xe-0294; rückwärts; baklengs; bakover; B1; Allgemein/Raum; Hun parkerte bilen baklengs i garasjen.; Sie parkte das Auto rückwärts in die Garage.
-no-xe-0295; Zentrum; et sentrum; ; B1; Allgemein/Raum; Hotellet vårt ligger rett i sentrum av byen.; Unser Hotel liegt direkt im Zentrum der Stadt.
+no-xe-0295; Zentrum; et sentrum; en midte; B1; Allgemein/Raum; Hotellet vårt ligger rett i sentrum av byen.; Unser Hotel liegt direkt im Zentrum der Stadt.
 no-xe-0296; Abstand; en avstand; ; B1; Allgemein/Raum; Hold avstand til bilen foran deg, takk.; Bitte halte Abstand zum vorderen Auto.
-no-xe-0297; Umgebung; en omegn; omgivelser; B1; Allgemein/Raum; I omegnen er det mange fine turstier.; In der Umgebung gibt es viele schöne Spazierwege.
+no-xe-0297; Umgebung; en omegn; omgivelser, et miljø; B1; Allgemein/Raum; I omegnen er det mange fine turstier.; In der Umgebung gibt es viele schöne Spazierwege.
 no-xe-0298; Lage (eine ruhige Lage); en beliggenhet; ei beliggenhet; B1; Allgemein/Raum; Hotellet har en perfekt beliggenhet ved sjøen.; Das Hotel hat eine perfekte Lage am Meer.
 no-xe-0299; Kurve; en sving; ; B1; Allgemein/Raum; Kjør sakte, det kommer en skarp sving.; Fahr langsam, vorne kommt eine scharfe Kurve.
 no-xe-0300; Hintergrund; en bakgrunn; ; B1; Allgemein/Raum; I bakgrunnen på bildet ser man fjellene.; Im Hintergrund des Fotos sieht man die Berge.
@@ -304,14 +304,14 @@ no-xe-0301; Lücke; et hull; ; B1; Allgemein/Raum; Katta presset seg gjennom et 
 no-xe-0302; Ordnung; en orden; ; B1; Allgemein/Raum; Hold orden på rommet ditt, takk.; Bitte halte in deinem Zimmer Ordnung.
 no-xe-0303; sich befinden; å befinne seg; å ligge; B1; Allgemein/Raum; Toalettene befinner seg i andre etasje.; Die Toiletten befinden sich in der zweiten Etage.
 no-xe-0304; krumm; kroket; skjev; B1; Allgemein/Raum; Den gamle mannen gikk med en kroket stokk.; Der alte Mann ging an einem krummen Stock.
-no-xe-0305; spitz; spiss; ; B1; Allgemein/Raum; Blyanten du ga meg er veldig spiss.; Der Bleistift, den du mir gegeben hast, ist sehr spitz.
+no-xe-0305; spitz; spiss; skarp, hvass; B1; Allgemein/Raum; Blyanten du ga meg er veldig spiss.; Der Bleistift, den du mir gegeben hast, ist sehr spitz.
 no-xe-0306; eckig; kantet; ; B1; Allgemein/Raum; Vi kjøpte et kantet bord til kjøkkenet.; Wir haben einen eckigen Tisch für die Küche gekauft.
 no-xe-0307; quadratisch; kvadratisk; ; B1; Allgemein/Raum; Hagen bak huset vårt er nesten kvadratisk.; Der Garten hinter unserem Haus ist fast quadratisch.
 no-xe-0308; Nähe; en nærhet; ei nærhet; B2; Allgemein/Raum; Nærheten til flyplassen er en stor fordel.; Die Nähe zum Flughafen ist ein großer Vorteil.
 no-xe-0309; umgeben; å omgi; å omringe; B2; Allgemein/Raum; Slottet er omgitt av en dyp vollgrav.; Das Schloss ist von einem tiefen Graben umgeben.
 no-xe-0310; hohl; hul; ; B2; Allgemein/Raum; Det gamle treet er helt hult inni.; Der alte Baum ist innen völlig hohl.
 no-xe-0311; gebogen; buet; bøyd; B2; Allgemein/Raum; Brua har en svakt buet form.; Die Brücke hat eine leicht gebogene Form.
-no-xe-0312; schräg; skrå; ; B2; Allgemein/Raum; Loftsrommet vårt har et skrått tak.; Unser Dachzimmer hat eine schräge Decke.
+no-xe-0312; schräg; skrå; skjev; B2; Allgemein/Raum; Loftsrommet vårt har et skrått tak.; Unser Dachzimmer hat eine schräge Decke.
 no-xe-0313; senkrecht; loddrett; vertikal; B2; Allgemein/Raum; Trekk en loddrett linje nedover midt på arket.; Zieh eine senkrechte Linie in der Mitte nach unten.
 no-xe-0314; waagerecht; vannrett; horisontal; B2; Allgemein/Raum; Hyllen på veggen må være helt vannrett.; Das Regal an der Wand muss ganz waagerecht sein.
 no-xe-0315; unterhalb; nedenfor; ; B2; Allgemein/Raum; Den lille innsjøen ligger nedenfor festningen.; Der kleine See liegt unterhalb der Festung.
@@ -327,7 +327,7 @@ no-xe-0324; Gramm; et gram; ; A2; Allgemein/Mengen; Du trenger to hundre gram me
 no-xe-0325; Kilo; et kilo; ; A2; Allgemein/Mengen; Et kilo epler koster femti kroner på torget.; Ein Kilo Äpfel kostet auf dem Markt fünfzig Kronen.
 no-xe-0326; Kilogramm; et kilo; et kilogram; A2; Allgemein/Mengen; Kofferten får ikke veie mer enn tjue kilo.; Der Koffer darf nicht mehr als zwanzig Kilogramm wiegen.
 no-xe-0327; Liter; en liter; ; A2; Allgemein/Mengen; Vi drikker omtrent to liter vann hver dag.; Wir trinken etwa zwei Liter Wasser am Tag.
-no-xe-0328; Reihe; en rad; ; A2; Allgemein/Mengen; Vi satt på tredje rad på kino.; Wir saßen im Kino in der dritten Reihe.
+no-xe-0328; Reihe; en rad; en serie; A2; Allgemein/Mengen; Vi satt på tredje rad på kino.; Wir saßen im Kino in der dritten Reihe.
 no-xe-0329; doppelt; dobbel; ; A2; Allgemein/Mengen; På nett må du betale dobbel pris for skjorta.; Online kostet dieses Hemd den doppelten Preis.
 no-xe-0330; mehrere; flere; ; A2; Allgemein/Mengen; Jeg har prøvd å ringe deg flere ganger.; Ich habe mehrere Male versucht, dich anzurufen.
 no-xe-0331; weniger; mindre; færre; A2; Allgemein/Mengen; Jeg vil bruke mindre tid på mobilen.; Ich will weniger Zeit am Handy verbringen.
@@ -342,13 +342,13 @@ no-xe-0339; Pfund (ein Pfund Butter); et pund; ; B1; Allgemein/Mengen; Kan jeg f
 no-xe-0340; Quadratmeter; en kvadratmeter; ; B1; Allgemein/Mengen; Leiligheten vår er på sytti kvadratmeter.; Die Wohnung hat siebzig Quadratmeter.
 no-xe-0341; Haufen; en haug; ; B1; Allgemein/Mengen; Det ligger en haug med skittent tøy på gulvet.; Auf dem Boden liegt ein Haufen schmutziger Kleider.
 no-xe-0342; Kleinigkeit; en liten ting; ; B1; Allgemein/Mengen; Jeg har kjøpt en liten ting til deg i bursdagsgave.; Ich habe dir eine Kleinigkeit zum Geburtstag gekauft.
-no-xe-0343; Auswahl; et utvalg; ; B1; Allgemein/Mengen; Butikken har et stort utvalg av treningssko.; Der Laden hat eine große Auswahl an Sportschuhen.
+no-xe-0343; Auswahl; et utvalg; et valg; B1; Allgemein/Mengen; Butikken har et stort utvalg av treningssko.; Der Laden hat eine große Auswahl an Sportschuhen.
 no-xe-0344; mehrmals; flere ganger; ; B1; Allgemein/Mengen; Jeg har lest brevet flere ganger.; Ich habe den Brief mehrmals gelesen.
 no-xe-0345; pro; per; ; B1; Allgemein/Mengen; Billettene koster hundre kroner per person.; Die Karten kosten hundert Kronen pro Person.
 no-xe-0346; teilweise; delvis; ; B1; Allgemein/Mengen; Veien var delvis blokkert av snø.; Die Straße war teilweise durch Schnee blockiert.
 no-xe-0347; Ziffer; et siffer; ; B1; Allgemein/Mengen; Den hemmelige koden til døra har fire siffer.; Der Geheimcode für die Tür hat vier Ziffern.
 no-xe-0348; verdoppeln; å doble; å fordoble; B1; Allgemein/Mengen; Antallet besøkende har doblet seg i år.; Die Zahl der Besucher hat sich dieses Jahr verdoppelt.
-no-xe-0349; gesamt; hel; samlet; B1; Allgemein/Mengen; Hele klassen var med på turen.; Die gesamte Klasse ist mit auf den Ausflug gefahren.
+no-xe-0349; gesamt; hel; samlet, total, fullstendig; B1; Allgemein/Mengen; Hele klassen var med på turen.; Die gesamte Klasse ist mit auf den Ausflug gefahren.
 no-xe-0350; Stapel; en stabel; ; B2; Allgemein/Mengen; På lærerpulten lå det en stabel bøker.; Auf dem Lehrerpult lag ein Stapel Bücher.
 no-xe-0351; Maximum; et maksimum; ; B2; Allgemein/Mengen; Temperaturen nådde et maksimum på trettifem grader.; Die Temperatur erreichte ein Maximum von 35 Grad.
 no-xe-0352; Minimum; et minimum; ; B2; Allgemein/Mengen; Til kampen trenger vi et minimum på ti spillere.; Für das Spiel brauchen wir ein Minimum von zehn Spielern.
@@ -368,7 +368,7 @@ no-xe-0365; reden; å snakke; å prate; A2; Allgemein/Denken & Sprechen; Vi snak
 no-xe-0366; sich unterhalten; å prate; å snakke sammen; A2; Allgemein/Denken & Sprechen; Vi pratet lenge sammen etter middagen.; Wir haben uns nach dem Essen lange unterhalten.
 no-xe-0367; grüßen; å hilse; ; A2; Allgemein/Denken & Sprechen; Han hilser alltid vennlig på naboene.; Er grüßt die Nachbarn immer freundlich.
 no-xe-0368; gratulieren; å gratulere; ; A2; Allgemein/Denken & Sprechen; Vi gratulerte henne med den nye jobben.; Wir haben ihr zu ihrer neuen Stelle gratuliert.
-no-xe-0369; nachdenken; å tenke over; å fundere på; B1; Allgemein/Denken & Sprechen; Jeg trenger litt tid til å tenke over det.; Ich brauche etwas Zeit, um darüber nachzudenken.
+no-xe-0369; nachdenken; å tenke over; å fundere på, å tenke seg om, å reflektere; B1; Allgemein/Denken & Sprechen; Jeg trenger litt tid til å tenke over det.; Ich brauche etwas Zeit, um darüber nachzudenken.
 no-xe-0370; überlegen (sich etwas gut überlegen); å vurdere; å overveie; B1; Allgemein/Denken & Sprechen; Jeg vurderer tilbudet ditt til i morgen.; Ich überlege mir dein Angebot bis morgen.
 no-xe-0371; erraten; å gjette; ; B1; Allgemein/Denken & Sprechen; Du gjetter aldri hvem som ringte meg.; Du errätst nie, wer mich angerufen hat.
 no-xe-0372; vermuten; å anta; å formode; B1; Allgemein/Denken & Sprechen; Jeg antar at han har mistet bussen igjen.; Ich vermute, er hat wieder den Bus verpasst.
@@ -380,7 +380,7 @@ no-xe-0377; besprechen; å diskutere; å snakke om; B1; Allgemein/Denken & Sprec
 no-xe-0378; ansprechen; å snakke til; ; B1; Allgemein/Denken & Sprechen; En fremmed snakket til meg på bussholdeplassen.; An der Bushaltestelle hat mich ein Fremder angesprochen.
 no-xe-0379; zweifeln; å tvile; ; B1; Allgemein/Denken & Sprechen; Jeg har ikke tvilt på deg et eneste øyeblikk.; Ich habe keinen Moment an dir gezweifelt.
 no-xe-0380; nennen; å kalle; ; B1; Allgemein/Denken & Sprechen; De kalte sønnen sin Ola etter bestefaren.; Sie nannten ihren Sohn Ola nach seinem Großvater.
-no-xe-0381; mitteilen; å gi beskjed; å informere; B1; Allgemein/Denken & Sprechen; Gi oss beskjed om den nye adressen din.; Bitte teilen Sie uns Ihre neue Adresse mit.
+no-xe-0381; mitteilen; å gi beskjed; å informere, å fortelle noen noe, å si noe til noen, å fortelle; B1; Allgemein/Denken & Sprechen; Gi oss beskjed om den nye adressen din.; Bitte teilen Sie uns Ihre neue Adresse mit.
 no-xe-0382; schweigen; å tie; å være stille; B1; Allgemein/Denken & Sprechen; Hun sa ingenting og tidde lenge.; Sie sagte nichts und schwieg lange.
 no-xe-0383; loben; å rose; ; B1; Allgemein/Denken & Sprechen; Læreren roste henne for det gode arbeidet.; Die Lehrerin lobte sie für ihre gute Arbeit.
 no-xe-0384; schimpfen; å skjenne; å kjefte; B1; Allgemein/Denken & Sprechen; Mamma skjente på meg fordi jeg kom for sent hjem.; Meine Mama hat geschimpft, weil ich zu spät nach Hause kam.
@@ -415,7 +415,7 @@ no-xe-0412; Behauptung; en påstand; ; B2; Allgemein/Denken & Sprechen; Det finn
 no-xe-0413; Bemerkung; en bemerkning; en kommentar; B2; Allgemein/Denken & Sprechen; Den uhøflige bemerkningen hans såret henne.; Seine unhöfliche Bemerkung hat sie verletzt.
 no-xe-0414; Überzeugung; en overbevisning; ; B2; Allgemein/Denken & Sprechen; Han snakket med stor overbevisning om planene sine.; Er sprach mit großer Überzeugung über seine Pläne.
 no-xe-0415; Zusammenhang; en sammenheng; ; B2; Allgemein/Denken & Sprechen; Jeg ser ingen sammenheng mellom de to hendelsene.; Ich sehe keinen Zusammenhang zwischen den beiden Ereignissen.
-no-xe-0416; berücksichtigen; å ta hensyn til; ; C1; Allgemein/Denken & Sprechen; Vi må ta hensyn til været.; Wir müssen das Wetter berücksichtigen.
+no-xe-0416; berücksichtigen; å ta hensyn til; å vurdere, å overveie; C1; Allgemein/Denken & Sprechen; Vi må ta hensyn til været.; Wir müssen das Wetter berücksichtigen.
 no-xe-0417; Vorwurf; en bebreidelse; ; C1; Allgemein/Denken & Sprechen; Ordene hans hørtes ut som en bebreidelse for meg.; Seine Worte klangen für mich wie ein Vorwurf.
 no-xe-0418; Andeutung; en antydning; ; C1; Allgemein/Denken & Sprechen; Han kom med en antydning om at han kunne slutte i firmaet.; Er machte eine Andeutung, dass er die Firma verlassen könnte.
 no-xe-0419; Wut; et raseri; et sinne; A2; Mensch/Gefühle; Etter krangelen skalv han av raseri.; Nach dem Streit zitterte er vor Wut.
@@ -450,7 +450,7 @@ no-xe-0447; Trost; en trøst; ; C1; Mensch/Gefühle; De vennlige ordene hennes v
 no-xe-0448; Reue; en anger; ; C1; Mensch/Gefühle; Tyven viste ingen anger i det hele tatt.; Der Dieb zeigte überhaupt keine Reue.
 no-xe-0449; Kummer; en sorg; ; C1; Mensch/Gefühle; Hun prøvde å skjule sorgen sin for barna.; Sie versuchte, ihren Kummer vor den Kindern zu verbergen.
 no-xe-0450; gerührt; rørt; ; C1; Mensch/Gefühle; Vi ble dypt rørt av talen hans.; Wir waren von seiner Rede tief gerührt.
-no-xe-0451; frech; frekk; ; A2; Mensch/Charakter; Ikke vær så frekk mot bestemor!; Sei nicht so frech zu deiner Oma!
+no-xe-0451; frech; frekk; uforskammet; A2; Mensch/Charakter; Ikke vær så frekk mot bestemor!; Sei nicht so frech zu deiner Oma!
 no-xe-0452; unordentlich; rotete; uryddig; A2; Mensch/Charakter; Rommet til broren min er alltid veldig rotete.; Das Zimmer meines Bruders ist immer sehr unordentlich.
 no-xe-0453; gemein; slem; ; A2; Mensch/Charakter; Det var veldig slemt av deg å le av ham.; Es war echt gemein von dir, ihn auszulachen.
 no-xe-0454; unfreundlich; uvennlig; ; A2; Mensch/Charakter; Kelneren på kafeen var veldig uvennlig.; Der Kellner im Café war sehr unfreundlich.
@@ -483,7 +483,7 @@ no-xe-0480; sparsam; sparsommelig; nøysom; B1; Mensch/Charakter; Bestemoren min
 no-xe-0481; nachdenklich; ettertenksom; tankefull; B2; Mensch/Charakter; Etter filmen var han stille og ettertenksom.; Nach dem Film war er still und nachdenklich.
 no-xe-0482; Fleiß; en flid; ; B2; Mensch/Charakter; Hun besto prøven takket være flid.; Sie hat die Prüfung dank ihres Fleißes bestanden.
 no-xe-0483; ausgeglichen; harmonisk; balansert; C1; Mensch/Charakter; Yoga hjelper meg å være rolig og harmonisk.; Yoga hilft mir, ruhig und ausgeglichen zu bleiben.
-no-xe-0484; aufrichtig; oppriktig; ; C1; Mensch/Charakter; Vær snill og ta imot min oppriktige unnskyldning for forsinkelsen.; Bitte nehmen Sie meine aufrichtige Entschuldigung für die Verspätung an.
+no-xe-0484; aufrichtig; oppriktig; åpen, ærlig; C1; Mensch/Charakter; Vær snill og ta imot min oppriktige unnskyldning for forsinkelsen.; Bitte nehmen Sie meine aufrichtige Entschuldigung für die Verspätung an.
 no-xe-0485; taktvoll; taktfull; ; C1; Mensch/Charakter; Hun ga ham et taktfullt svar.; Sie gab ihm eine taktvolle Antwort.
 no-xe-0486; Tugend; en dyd; ; C1; Mensch/Charakter; Tålmodighet hører ikke til mine dyder.; Geduld gehört nicht zu meinen Tugenden.
 no-xe-0487; gutmütig; godmodig; ; C1; Mensch/Charakter; Den gamle hunden vår er lat, men veldig godmodig.; Unser alter Hund ist faul, aber sehr gutmütig.

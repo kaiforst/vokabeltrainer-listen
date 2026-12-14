@@ -4,22 +4,22 @@ no-vm-0001; Auto; en bil; ; A1; Reisen/Verkehr/Auto; Bilen min står parkert for
 no-vm-0002; Bus; en buss; ; A1; Reisen/Verkehr/Bus & Bahn; Bussen til sentrum går klokka ni.; Der Bus in die Innenstadt fährt um neun.
 no-vm-0003; Zug; et tog; ; A1; Reisen/Verkehr/Bus & Bahn; Toget kommer inn på spor to i dag.; Der Zug kommt heute an Gleis zwei an.
 no-vm-0004; Fahrrad; en sykkel; ; A1; Reisen/Verkehr/Fahrrad; Jeg tar sykkelen til jobb hver dag.; Ich fahre jeden Tag mit dem Fahrrad zur Arbeit.
-no-vm-0005; Straße; en gate; ; A1; Reisen/Verkehr/Straße & Regeln; Gata er veldig rolig om natten.; Die Straße ist nachts sehr ruhig.
+no-vm-0005; Straße; en gate; en vei; A1; Reisen/Verkehr/Straße & Regeln; Gata er veldig rolig om natten.; Die Straße ist nachts sehr ruhig.
 no-vm-0006; Ampel; et trafikklys; et lyssignal; A1; Reisen/Verkehr/Straße & Regeln; Vent til trafikklyset blir grønt, før du går over.; Bitte warte, bis die Ampel grün wird.
 no-vm-0007; Haltestelle; en holdeplass; et stoppested, et busstopp; A1; Reisen/Verkehr/Bus & Bahn; Holdeplassen for bussen ligger rett rundt hjørnet.; Die Haltestelle für den Bus liegt gleich um die Ecke.
 no-vm-0008; Bahnhof; en togstasjon; en stasjon, en jernbanestasjon; A1; Reisen/Verkehr/Bus & Bahn; Vi møtes på togstasjonen til lunsj.; Wir treffen uns mittags am Bahnhof.
 no-vm-0009; Fahrkarte; en billett; ; A1; Reisen/Verkehr/Bus & Bahn; Jeg kjøpte en billett til nattoget.; Ich habe eine Fahrkarte für den Nachtzug gekauft.
-no-vm-0010; fahren; å kjøre; ; A1; Reisen/Verkehr/Auto; Hun kjører til kontoret hver morgen.; Sie fährt jeden Morgen ins Büro.
+no-vm-0010; fahren; å kjøre; å gå, å dra; A1; Reisen/Verkehr/Auto; Hun kjører til kontoret hver morgen.; Sie fährt jeden Morgen ins Büro.
 no-vm-0011; zu Fuß gehen; å gå til fots; å gå; A1; Reisen/Verkehr/Wegbeschreibung; Vi går til fots til bakeren hver søndag.; Wir gehen sonntags zu Fuß zum Bäcker.
 no-vm-0012; links; til venstre; ; A1; Reisen/Verkehr/Wegbeschreibung; Ta til venstre ved neste hjørne, takk.; Biegen Sie an der nächsten Ecke bitte links ab.
-no-vm-0013; rechts; til høyre; ; A1; Reisen/Verkehr/Wegbeschreibung; Posten ligger til høyre for kirka.; Die Post liegt rechts von der Kirche.
+no-vm-0013; rechts; til høyre; på høyre side; A1; Reisen/Verkehr/Wegbeschreibung; Posten ligger til høyre for kirka.; Die Post liegt rechts von der Kirche.
 no-vm-0014; geradeaus; rett frem; like frem; A1; Reisen/Verkehr/Wegbeschreibung; Gå rett frem til du kommer til kirka.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
 no-vm-0015; Taxi; en drosje; en taxi; A1; Reisen/Verkehr/Auto; Vi tok en drosje fra flyplassen i går kveld.; Wir haben gestern Abend vom Flughafen ein Taxi genommen.
-no-vm-0016; U-Bahn; en t-bane; en undergrunnsbane; A1; Reisen/Verkehr/Bus & Bahn; T-banen går hvert femte minutt her.; Die U-Bahn fährt hier alle fünf Minuten.
+no-vm-0016; U-Bahn; en t-bane; en undergrunnsbane, en tunnelbane; A1; Reisen/Verkehr/Bus & Bahn; T-banen går hvert femte minutt her.; Die U-Bahn fährt hier alle fünf Minuten.
 no-vm-0017; Weg; en vei; ; A1; Reisen/Verkehr/Wegbeschreibung; Kan du vise meg veien til havna?; Können Sie mir den Weg zum Hafen zeigen?
 no-vm-0018; Brücke; ei bru; en bru; A1; Reisen/Verkehr/Straße & Regeln; Den gamle brua fører over den brede elva.; Die alte Brücke führt über den breiten Fluss.
 no-vm-0019; Karte (auf der Karte nachsehen); et kart; ; A1; Reisen/Verkehr/Wegbeschreibung; Vi så på kartet før vi kjørte.; Wir haben uns vor der Fahrt die Karte angesehen.
-no-vm-0020; schnell; rask; kjapp; A1; Reisen/Verkehr/Straße & Regeln; Dette nye toget er veldig raskt og behagelig.; Dieser neue Zug ist sehr schnell und bequem.
+no-vm-0020; schnell; rask; kjapp, hurtig, fort, raskt; A1; Reisen/Verkehr/Straße & Regeln; Dette nye toget er veldig raskt og behagelig.; Dieser neue Zug ist sehr schnell und bequem.
 no-vm-0021; langsam; langsom; ; A1; Reisen/Verkehr/Straße & Regeln; Trafikken i sentrum er veldig langsom i dag.; Der Verkehr in der Innenstadt ist heute sehr langsam.
 no-vm-0022; halten (der Bus hält hier); å stoppe; ; A1; Reisen/Verkehr/Bus & Bahn; Bussen stopper alltid rett ved museet.; Der Bus hält immer direkt am Museum.
 no-vm-0023; Stadtplan; et bykart; ; A1; Reisen/Verkehr/Wegbeschreibung; Bykartet over Oslo viser alle bussrutene.; Der Stadtplan von Oslo zeigt alle Buslinien.
@@ -68,7 +68,7 @@ no-vm-0065; Vorfahrt; en forkjørsrett; ; B1; Reisen/Verkehr/Straße & Regeln; B
 no-vm-0066; Bußgeld; ei bot; en bot; B1; Reisen/Verkehr/Straße & Regeln; Han betalte en bot i går for å ha kjørt for fort.; Er hat gestern ein Bußgeld für zu schnelles Fahren bezahlt.
 no-vm-0067; Strafzettel; en parkeringsbot; ; B1; Reisen/Verkehr/Auto; Jeg fant en parkeringsbot på frontruta mi.; Ich fand einen Strafzettel an meiner Windschutzscheibe.
 no-vm-0068; Panne; en motorstopp; ; B1; Reisen/Verkehr/Auto; Vi fikk motorstopp på veien hjem.; Wir hatten auf dem Heimweg eine Panne.
-no-vm-0069; Werkstatt (mit dem Auto in die Werkstatt); et verksted; ; B1; Reisen/Verkehr/Auto; Bilen står på verkstedet til fredag.; Das Auto ist bis Freitag in der Werkstatt.
+no-vm-0069; Werkstatt (mit dem Auto in die Werkstatt); et verksted; et bilverksted; B1; Reisen/Verkehr/Auto; Bilen står på verkstedet til fredag.; Das Auto ist bis Freitag in der Werkstatt.
 no-vm-0070; Versicherung; en forsikring; ; B1; Reisen/Verkehr/Auto; Bilforsikringen er billigere for forsiktige sjåfører.; Die Autoversicherung ist für vorsichtige Fahrer günstiger.
 no-vm-0071; Kennzeichen; et registreringsnummer; et nummerskilt; B1; Reisen/Verkehr/Auto; Vitnet skrev opp bilens registreringsnummer på en lapp.; Der Zeuge schrieb das Kennzeichen des Wagens auf einen Zettel.
 no-vm-0072; Kofferraum; et bagasjerom; ; B1; Reisen/Verkehr/Auto; Kan du legge koffertene i bagasjerommet, takk?; Kannst du die Koffer bitte in den Kofferraum legen?

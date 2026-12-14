@@ -5,7 +5,7 @@ xa-0002; Gästezimmer; guest room; spare room; A2; Alltag/Zuhause/Räume; My aun
 xa-0003; Kinderzimmer; children's room; ; A1; Alltag/Zuhause/Räume; The toys are all over the children's room.; Die Spielsachen liegen im ganzen Kinderzimmer verstreut.
 xa-0004; Dach; roof; ; A2; Alltag/Zuhause/Räume; After the storm the roof needed new tiles.; Nach dem Sturm brauchte das Dach neue Ziegel.
 xa-0005; Haustür; front door; ; A2; Alltag/Zuhause/Räume; Did you lock the front door this morning?; Hast du heute Morgen die Haustür abgeschlossen?
-xa-0006; Briefkasten; letterbox; mailbox; A2; Alltag/Zuhause/Räume; There is a letter for you in the letterbox.; Im Briefkasten ist ein Brief für dich.
+xa-0006; Briefkasten; letterbox; mailbox, postbox; A2; Alltag/Zuhause/Räume; There is a letter for you in the letterbox.; Im Briefkasten ist ein Brief für dich.
 xa-0007; Mieter; tenant; ; B1; Alltag/Zuhause/Räume; The new tenant moves in next month.; Der neue Mieter zieht nächsten Monat ein.
 xa-0008; Vermieter; landlord; ; B1; Alltag/Zuhause/Räume; Our landlord finally repaired the heating.; Unser Vermieter hat endlich die Heizung repariert.
 xa-0009; Miete; rent; ; A2; Alltag/Zuhause/Räume; The rent for this flat is very high.; Die Miete für diese Wohnung ist sehr hoch.
@@ -150,7 +150,7 @@ xa-0142; Eintopf; stew; ; B1; Alltag/Essen/Mahlzeiten; A hot stew is just right 
 xa-0143; Auflauf; casserole; bake; B2; Alltag/Essen/Mahlzeiten; She made a vegetable casserole with cheese on top.; Sie hat einen Gemüseauflauf mit Käse obendrauf gemacht.
 xa-0144; Portion; portion; ; A2; Alltag/Essen/Mahlzeiten; The portions in this restaurant are huge.; Die Portionen in diesem Restaurant sind riesig.
 xa-0145; Scheibe (eine Scheibe Brot); slice; ; A2; Alltag/Essen/Mahlzeiten; Could I have another slice of bread?; Könnte ich noch eine Scheibe Brot haben?
-xa-0146; Kantine; canteen; ; B1; Alltag/Essen/Restaurant; We have lunch in the canteen at work.; Wir essen in der Kantine bei der Arbeit zu Mittag.
+xa-0146; Kantine; canteen; staff canteen; B1; Alltag/Essen/Restaurant; We have lunch in the canteen at work.; Wir essen in der Kantine bei der Arbeit zu Mittag.
 xa-0147; Café; café; cafe; A1; Alltag/Essen/Restaurant; Let's meet at the café on the corner.; Lass uns im Café an der Ecke treffen.
 xa-0148; Bedienung; service; ; B1; Alltag/Essen/Restaurant; The food was good but the service was slow.; Das Essen war gut, aber die Bedienung war langsam.
 xa-0149; Tagesgericht; dish of the day; ; B1; Alltag/Essen/Restaurant; The dish of the day is chicken curry.; Das Tagesgericht ist Hähnchencurry.

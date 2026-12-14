@@ -20,14 +20,14 @@ es-al-0017; Arbeitszimmer; el despacho; el estudio; B1; Alltag/Zuhause/Räume; T
 es-al-0018; Abstellraum; el trastero; el cuarto trastero, la despensa; B2; Alltag/Zuhause/Räume; La aspiradora está en el trastero.; Der Staubsauger steht im Abstellraum.
 es-al-0019; Dachgeschoss; el ático; la buhardilla, el último piso; B2; Alltag/Zuhause/Räume; Convirtieron el ático en un piso luminoso.; Sie haben das Dachgeschoss in eine helle Wohnung umgebaut.
 es-al-0020; Altbau; el edificio antiguo; la casa antigua; B2; Alltag/Zuhause/Räume; Le encantan los techos altos de su edificio antiguo.; Sie liebt die hohen Decken in ihrem Altbau.
-es-al-0021; Tisch; la mesa; ; A1; Alltag/Zuhause/Möbel; Las llaves están en la mesa de la cocina.; Die Schlüssel liegen auf dem Tisch in der Küche.
+es-al-0021; Tisch; la mesa; el escritorio; A1; Alltag/Zuhause/Möbel; Las llaves están en la mesa de la cocina.; Die Schlüssel liegen auf dem Tisch in der Küche.
 es-al-0022; Stuhl; la silla; ; A1; Alltag/Zuhause/Möbel; Esta silla no es muy cómoda.; Dieser Stuhl ist nicht sehr bequem.
 es-al-0023; Bett; la cama; ; A1; Alltag/Zuhause/Möbel; Me voy a la cama a las diez.; Ich gehe um zehn Uhr ins Bett.
 es-al-0024; Lampe; la lámpara; la luz; A1; Alltag/Zuhause/Möbel; Enciende la lámpara cuando oscurezca.; Mach die Lampe an, wenn es dunkel wird.
 es-al-0025; Sofa; el sofá; el diván; A2; Alltag/Zuhause/Möbel; El gato vuelve a dormir en el sofá.; Die Katze schläft schon wieder auf dem Sofa.
 es-al-0026; Schrank; el armario; el ropero, el clóset; A2; Alltag/Zuhause/Möbel; Cuelga tu chaqueta en el armario, por favor.; Häng deine Jacke bitte in den Schrank.
-es-al-0027; Regal; la estantería; el estante, la librería; A2; Alltag/Zuhause/Möbel; Los libros están en la estantería junto a la ventana.; Die Bücher stehen im Regal am Fenster.
-es-al-0028; Teppich; la alfombra; ; A2; Alltag/Zuhause/Möbel; La alfombra nueva hace que la habitación parezca acogedora.; Der neue Teppich lässt den Raum warm wirken.
+es-al-0027; Regal; la estantería; el estante, la librería, la balda; A2; Alltag/Zuhause/Möbel; Los libros están en la estantería junto a la ventana.; Die Bücher stehen im Regal am Fenster.
+es-al-0028; Teppich; la alfombra; la moqueta; A2; Alltag/Zuhause/Möbel; La alfombra nueva hace que la habitación parezca acogedora.; Der neue Teppich lässt den Raum warm wirken.
 es-al-0029; Spiegel; el espejo; ; A2; Alltag/Zuhause/Möbel; Se miró en el espejo.; Sie betrachtete sich im Spiegel.
 es-al-0030; Kissen; el cojín; la almohada; A2; Alltag/Zuhause/Möbel; Puso un cojín blando en la silla.; Er legte ein weiches Kissen auf den Stuhl.
 es-al-0031; Sessel; el sillón; la butaca; B1; Alltag/Zuhause/Möbel; El abuelo lee el periódico en el viejo sillón.; Opa liest seine Zeitung im alten Sessel.
@@ -46,7 +46,7 @@ es-al-0043; Glas; el vaso; la copa; A2; Alltag/Zuhause/Küche; Bebe un vaso de a
 es-al-0044; Herd; el fogón; la cocina, la estufa, la placa; A2; Alltag/Zuhause/Küche; La sopa todavía está en el fogón.; Die Suppe steht noch auf dem Herd.
 es-al-0045; Backofen; el horno; ; A2; Alltag/Zuhause/Küche; El pastel tiene que hacerse en el horno.; Der Kuchen muss im Backofen backen.
 es-al-0046; Mikrowelle; el microondas; ; A2; Alltag/Zuhause/Küche; Calentó el arroz en el microondas.; Er hat den Reis in der Mikrowelle aufgewärmt.
-es-al-0047; Topf; la olla; la cacerola, el cazo; A2; Alltag/Zuhause/Küche; El agua de la olla está hirviendo.; Das Wasser im Topf kocht.
+es-al-0047; Topf; la olla; la cacerola, el cazo, la cazuela; A2; Alltag/Zuhause/Küche; El agua de la olla está hirviendo.; Das Wasser im Topf kocht.
 es-al-0048; Pfanne; la sartén; ; A2; Alltag/Zuhause/Küche; Fríe los huevos en una sartén caliente.; Sie brät die Eier in einer heißen Pfanne.
 es-al-0049; Spülmaschine; el lavavajillas; el lavaplatos; A2; Alltag/Zuhause/Küche; Pon tu plato en el lavavajillas, por favor.; Stell deinen Teller bitte in die Spülmaschine.
 es-al-0050; Wasserkocher; el hervidor; el hervidor de agua, la tetera eléctrica; B1; Alltag/Zuhause/Küche; El hervidor calienta el agua en dos minutos.; Der Wasserkocher kocht Wasser in zwei Minuten.
@@ -60,7 +60,7 @@ es-al-0057; Dosenöffner; el abrelatas; ; B2; Alltag/Zuhause/Küche; No encuentr
 es-al-0058; Küchenmaschine; el robot de cocina; el procesador de alimentos; B2; Alltag/Zuhause/Küche; El robot de cocina pica la verdura en segundos.; Die Küchenmaschine zerkleinert das Gemüse in Sekunden.
 es-al-0059; sauber; limpio; ; A1; Alltag/Zuhause/Haushalt; Por fin la cocina vuelve a estar limpia.; Die Küche ist endlich wieder sauber.
 es-al-0060; schmutzig; sucio; ; A1; Alltag/Zuhause/Haushalt; Mis zapatos están sucios del jardín.; Meine Schuhe sind schmutzig vom Garten.
-es-al-0061; waschen; lavar; ; A2; Alltag/Zuhause/Haushalt; Lavo mi ropa los sábados.; Ich wasche meine Kleidung samstags.
+es-al-0061; waschen; lavar; lavarse; A2; Alltag/Zuhause/Haushalt; Lavo mi ropa los sábados.; Ich wasche meine Kleidung samstags.
 es-al-0062; Waschmaschine; la lavadora; ; A2; Alltag/Zuhause/Haushalt; La lavadora está funcionando en el sótano.; Die Waschmaschine läuft im Keller.
 es-al-0063; putzen; limpiar; ; A2; Alltag/Zuhause/Haushalt; Limpiamos todo el piso cada sábado.; Wir putzen jeden Samstag die ganze Wohnung.
 es-al-0064; aufräumen; ordenar; recoger; A2; Alltag/Zuhause/Haushalt; Por favor, ordena tu habitación antes de la cena.; Räum bitte vor dem Abendessen dein Zimmer auf.
@@ -84,13 +84,13 @@ es-al-0081; wischen; fregar; pasar la fregona, trapear, limpiar; B2; Alltag/Zuha
 es-al-0082; Glühbirne; la bombilla; el foco, la bombita; B2; Alltag/Zuhause/Haushalt; Hay que cambiar la bombilla del pasillo.; Die Glühbirne im Flur muss ausgetauscht werden.
 es-al-0083; Steckdose; el enchufe; la toma de corriente; B2; Alltag/Zuhause/Haushalt; ¿Hay un enchufe detrás del sofá?; Gibt es hinter dem Sofa eine Steckdose?
 es-al-0084; Weichspüler; el suavizante; ; C1; Alltag/Zuhause/Haushalt; Este suavizante huele a lavanda fresca.; Dieser Weichspüler riecht nach frischem Lavendel.
-es-al-0085; Mülltrennung; la separación de residuos; el reciclaje, la separación de basura; C1; Alltag/Zuhause/Haushalt; En Alemania la separación de residuos se toma muy en serio.; Mülltrennung wird in Deutschland sehr ernst genommen.
+es-al-0085; Mülltrennung; la separación de residuos; el reciclaje, la separación de basura, la separación de la basura; C1; Alltag/Zuhause/Haushalt; En Alemania la separación de residuos se toma muy en serio.; Mülltrennung wird in Deutschland sehr ernst genommen.
 es-al-0086; Schimmel; el moho; ; C1; Alltag/Zuhause/Haushalt; Encontramos moho detrás del armario del baño.; Wir haben hinter dem Badezimmerschrank Schimmel gefunden.
 es-al-0087; verstopft; atascado; obstruido, tapado; C1; Alltag/Zuhause/Haushalt; El desagüe de la ducha vuelve a estar atascado.; Der Abfluss in der Dusche ist wieder verstopft.
 es-al-0088; undicht; que gotea; con fugas, que pierde agua; C1; Alltag/Zuhause/Haushalt; Es un grifo viejo que gotea toda la noche.; Der alte Wasserhahn ist undicht und tropft die ganze Nacht.
 es-al-0089; Sicherung (die Sicherung ist durchgebrannt); el fusible; los plomos; C1; Alltag/Zuhause/Haushalt; Saltó el fusible cuando encendí el horno.; Die Sicherung flog raus, als ich den Backofen anmachte.
 es-al-0090; entrümpeln; hacer limpieza; despejar, vaciar; C2; Alltag/Zuhause/Haushalt; Queremos hacer limpieza en el sótano este fin de semana.; Wir wollen am Wochenende den Keller entrümpeln.
-es-al-0091; Werkzeug; la herramienta; las herramientas; A2; Alltag/Zuhause/Werkzeug; Para este trabajo necesitas la herramienta adecuada.; Für diese Arbeit brauchst du das richtige Werkzeug.
+es-al-0091; Werkzeug; la herramienta; las herramientas, el instrumento; A2; Alltag/Zuhause/Werkzeug; Para este trabajo necesitas la herramienta adecuada.; Für diese Arbeit brauchst du das richtige Werkzeug.
 es-al-0092; Hammer; el martillo; ; A2; Alltag/Zuhause/Werkzeug; Clavó el clavo con el martillo.; Er schlug den Nagel mit dem Hammer ein.
 es-al-0093; reparieren; reparar; arreglar; B1; Alltag/Zuhause/Werkzeug; Mi padre sabe reparar casi todo él mismo.; Mein Vater kann fast alles selbst reparieren.
 es-al-0094; Leiter (auf eine Leiter steigen); la escalera de mano; la escalera; B1; Alltag/Zuhause/Werkzeug; Sujeta la escalera de mano mientras subo.; Halt die Leiter fest, während ich hinaufsteige.
@@ -104,7 +104,7 @@ es-al-0101; Maßband; la cinta métrica; el metro, el flexómetro; B2; Alltag/Zu
 es-al-0102; Wasserwaage; el nivel; el nivel de burbuja; C1; Alltag/Zuhause/Werkzeug; Usa un nivel para colgar la estantería recta.; Benutz eine Wasserwaage, um das Regal gerade aufzuhängen.
 es-al-0103; Akkuschrauber; el atornillador inalámbrico; el destornillador eléctrico, el taladro inalámbrico; C1; Alltag/Zuhause/Werkzeug; El atornillador inalámbrico facilita mucho el montaje de muebles.; Der Akkuschrauber macht das Möbelaufbauen viel leichter.
 es-al-0104; Dübel; el taco; la espiga; C2; Alltag/Zuhause/Werkzeug; Sin taco, el tornillo no aguanta.; Ohne Dübel hält die Schraube nicht.
-es-al-0105; Garten; el jardín; el patio; A1; Alltag/Zuhause/Garten; Los niños están jugando en el jardín.; Die Kinder spielen im Garten.
+es-al-0105; Garten; el jardín; el patio, el huerto; A1; Alltag/Zuhause/Garten; Los niños están jugando en el jardín.; Die Kinder spielen im Garten.
 es-al-0106; Blume; la flor; ; A1; Alltag/Zuhause/Garten; Cogió una flor para su madre.; Sie pflückte eine Blume für ihre Mutter.
 es-al-0107; Baum; el árbol; ; A2; Alltag/Zuhause/Garten; En nuestro jardín hay un viejo manzano, un árbol precioso.; In unserem Garten steht ein alter Apfelbaum.
 es-al-0108; gießen (die Blumen gießen); regar; ; A2; Alltag/Zuhause/Garten; Riega las plantas mientras estoy fuera, por favor.; Gieß bitte die Pflanzen, während ich weg bin.
@@ -142,7 +142,7 @@ es-al-0139; sich beeilen; darse prisa; apurarse, apresurarse; B1; Alltag/Zuhause
 es-al-0140; verschlafen; quedarse dormido; no oír el despertador; B2; Alltag/Zuhause/Tagesablauf; Se quedó dormido y se perdió su primera reunión.; Er hat verschlafen und sein erstes Meeting verpasst.
 es-al-0141; ausschlafen; dormir hasta tarde; levantarse tarde; B2; Alltag/Zuhause/Tagesablauf; Los domingos nos encanta dormir hasta tarde.; Sonntags schlafen wir gerne aus.
 es-al-0142; Gewohnheit; la costumbre; el hábito; B2; Alltag/Zuhause/Tagesablauf; Leer antes de dormir se ha convertido en una bonita costumbre.; Lesen vor dem Schlafen ist eine schöne Gewohnheit geworden.
-es-al-0143; pendeln; desplazarse; ir y venir, viajar a diario; C1; Alltag/Zuhause/Tagesablauf; Se desplaza cada día en tren a Fráncfort.; Er pendelt jeden Tag mit dem Zug nach Frankfurt.
+es-al-0143; pendeln; desplazarse; ir y venir, viajar a diario, desplazarse a diario; C1; Alltag/Zuhause/Tagesablauf; Se desplaza cada día en tren a Fráncfort.; Er pendelt jeden Tag mit dem Zug nach Frankfurt.
 es-al-0144; Besorgungen machen; hacer recados; hacer mandados, hacer gestiones; C1; Alltag/Zuhause/Tagesablauf; Tengo que hacer unos recados en el centro.; Ich muss in der Stadt ein paar Besorgungen machen.
 es-al-0145; Feierabend; el final de la jornada; el fin de la jornada, la salida del trabajo; C1; Alltag/Zuhause/Tagesablauf; Al final de la jornada apaga el ordenador.; Am Feierabend schaltet sie ihren Computer aus.
 es-al-0146; Morgenmuffel; tener mal despertar; el gruñón, la gruñona; C1; Alltag/Zuhause/Tagesablauf; Mi hermano tiene muy mal despertar.; Mein Bruder ist ein echter Morgenmuffel.

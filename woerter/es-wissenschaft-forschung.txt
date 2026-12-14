@@ -1,8 +1,8 @@
 # Spanisch: Wissenschaft & Forschung
 id; Deutsch; Spanisch; Weitere Antworten; Niveau; Themen; Beispiel Spanisch; Beispiel Deutsch
-es-wi-0001; Frage; la pregunta; ; A1; Wissenschaft/Forschung & Methode; Todo buen experimento empieza con una pregunta sencilla.; Jedes gute Experiment beginnt mit einer einfachen Frage.
-es-wi-0002; Antwort; la respuesta; ; A1; Wissenschaft/Forschung & Methode; La ciencia no siempre da una respuesta rápida.; Die Wissenschaft gibt nicht immer eine schnelle Antwort.
-es-wi-0003; Test; el test; la prueba, el ensayo; A1; Wissenschaft/Forschung & Methode; El nuevo material superó todos los test del laboratorio.; Das neue Material bestand jeden Test im Labor.
+es-wi-0001; Frage; la pregunta; la cuestión; A1; Wissenschaft/Forschung & Methode; Todo buen experimento empieza con una pregunta sencilla.; Jedes gute Experiment beginnt mit einer einfachen Frage.
+es-wi-0002; Antwort; la respuesta; la contestación; A1; Wissenschaft/Forschung & Methode; La ciencia no siempre da una respuesta rápida.; Die Wissenschaft gibt nicht immer eine schnelle Antwort.
+es-wi-0003; Test; el test; la prueba, el ensayo, el control; A1; Wissenschaft/Forschung & Methode; El nuevo material superó todos los test del laboratorio.; Das neue Material bestand jeden Test im Labor.
 es-wi-0004; Wissenschaft; la ciencia; ; A2; Wissenschaft/Forschung & Methode; La ciencia nos ayuda a entender mejor el mundo.; Die Wissenschaft hilft uns, die Welt besser zu verstehen.
 es-wi-0005; Wissenschaftler; el científico; la científica, el investigador, la investigadora; A2; Wissenschaft/Forschung & Methode; El científico explicó sus resultados con palabras sencillas.; Der Wissenschaftler erklärte seine Ergebnisse in einfachen Worten.
 es-wi-0006; Forschung; la investigación; ; A2; Wissenschaft/Forschung & Methode; La investigación sobre nuevas baterías avanza rápidamente.; Die Forschung an neuen Batterien macht schnelle Fortschritte.
@@ -14,20 +14,20 @@ es-wi-0011; Entdeckung; el descubrimiento; el hallazgo; B1; Wissenschaft/Forschu
 es-wi-0012; erfinden; inventar; ; A2; Wissenschaft/Forschung & Methode; Quiere inventar una máquina que limpie los ríos.; Er will eine Maschine erfinden, die Flüsse reinigt.
 es-wi-0013; Erfindung; el invento; la invención; B1; Wissenschaft/Forschung & Methode; La imprenta fue un invento revolucionario.; Der Buchdruck war eine bahnbrechende Erfindung.
 es-wi-0014; Ergebnis; el resultado; ; A2; Wissenschaft/Forschung & Methode; El resultado de la prueba sorprendió a todos.; Das Ergebnis des Tests überraschte alle.
-es-wi-0015; untersuchen; examinar; analizar, investigar; B1; Wissenschaft/Forschung & Methode; Mañana el equipo examinará las muestras de agua.; Das Team wird die Wasserproben morgen untersuchen.
+es-wi-0015; untersuchen; examinar; analizar, investigar, explorar, revisar; B1; Wissenschaft/Forschung & Methode; Mañana el equipo examinará las muestras de agua.; Das Team wird die Wasserproben morgen untersuchen.
 es-wi-0016; Fachzeitschrift; la revista científica; la revista especializada; C1; Wissenschaft/Forschung & Methode; El estudio se publicó en una revista científica de referencia.; Die Studie erschien in einer führenden Fachzeitschrift.
 es-wi-0017; Theorie; la teoría; ; B1; Wissenschaft/Forschung & Methode; Una buena teoría se puede comprobar con experimentos.; Eine gute Theorie lässt sich durch Experimente prüfen.
-es-wi-0018; Methode; el método; ; B1; Wissenschaft/Forschung & Methode; El nuevo método ofrece valores mucho más precisos.; Die neue Methode liefert viel genauere Werte.
-es-wi-0019; Beweis; la prueba; la demostración; B1; Wissenschaft/Forschung & Methode; Todavía no hay ninguna prueba de esta afirmación.; Für diese Behauptung gibt es noch keinen Beweis.
+es-wi-0018; Methode; el método; el sistema; B1; Wissenschaft/Forschung & Methode; El nuevo método ofrece valores mucho más precisos.; Die neue Methode liefert viel genauere Werte.
+es-wi-0019; Beweis; la prueba; la demostración, las pruebas, la evidencia; B1; Wissenschaft/Forschung & Methode; Todavía no hay ninguna prueba de esta afirmación.; Für diese Behauptung gibt es noch keinen Beweis.
 es-wi-0020; beweisen; demostrar; probar; B1; Wissenschaft/Forschung & Methode; Los datos demuestran claramente que el método funciona.; Die Daten beweisen eindeutig, dass die Methode funktioniert.
 es-wi-0021; Hypothese; la hipótesis; ; B2; Wissenschaft/Forschung & Methode; Los resultados no respaldan la hipótesis original.; Die Ergebnisse stützen die ursprüngliche Hypothese nicht.
 es-wi-0022; Daten; los datos; ; B1; Wissenschaft/Forschung & Methode; Los sensores recogen datos las veinticuatro horas.; Die Sensoren sammeln rund um die Uhr Daten.
 es-wi-0023; messen; medir; ; A2; Wissenschaft/Forschung & Methode; Medimos la temperatura tres veces al día.; Wir messen die Temperatur dreimal am Tag.
 es-wi-0024; Messgenauigkeit; la precisión de medida; la precisión de medición, la precisión; C2; Wissenschaft/Forschung & Methode; El nuevo instrumento duplica la precisión de medida del sistema.; Das neue Instrument verdoppelt die Messgenauigkeit des Systems.
 es-wi-0025; vergleichen; comparar; ; A2; Wissenschaft/Forschung & Methode; Los alumnos comparan los resultados de ambos grupos.; Die Schüler vergleichen die Ergebnisse beider Gruppen.
-es-wi-0026; Annahme (Vermutung); la suposición; el supuesto; B2; Wissenschaft/Forschung & Methode; El modelo se basa en una suposición sencilla.; Das Modell beruht auf einer einfachen Annahme.
-es-wi-0027; Erkenntnis; el hallazgo; la conclusión, el conocimiento; C1; Wissenschaft/Forschung & Methode; El estudio condujo a un hallazgo sorprendente sobre el sueño.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
-es-wi-0028; Gutachten; el dictamen; el informe pericial; C1; Wissenschaft/Forschung & Methode; El tribunal pidió un dictamen a la universidad.; Das Gericht forderte ein Gutachten der Universität an.
+es-wi-0026; Annahme (Vermutung); la suposición; el supuesto, la hipótesis; B2; Wissenschaft/Forschung & Methode; El modelo se basa en una suposición sencilla.; Das Modell beruht auf einer einfachen Annahme.
+es-wi-0027; Erkenntnis; el hallazgo; la conclusión, el conocimiento, la revelación; C1; Wissenschaft/Forschung & Methode; El estudio condujo a un hallazgo sorprendente sobre el sueño.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
+es-wi-0028; Gutachten; el dictamen; el informe pericial, el informe de evaluación; C1; Wissenschaft/Forschung & Methode; El tribunal pidió un dictamen a la universidad.; Das Gericht forderte ein Gutachten der Universität an.
 es-wi-0029; Versuchsreihe; la serie de experimentos; la serie de ensayos; C1; Wissenschaft/Forschung & Methode; La larga serie de experimentos confirmó los primeros resultados.; Die lange Versuchsreihe bestätigte die ersten Ergebnisse.
 es-wi-0030; Grundlagenforschung; la investigación básica; la investigación fundamental; C2; Wissenschaft/Forschung & Methode; La investigación básica a menudo solo da frutos después de décadas.; Grundlagenforschung zahlt sich oft erst nach Jahrzehnten aus.
 es-wi-0031; Licht; la luz; ; A1; Wissenschaft/Physik; La luz es más rápida que cualquier otra cosa que conozcamos.; Licht ist schneller als alles andere, das wir kennen.
@@ -36,7 +36,7 @@ es-wi-0033; Kraft (Physik); la fuerza; ; B1; Wissenschaft/Physik; Una fuerza int
 es-wi-0034; Geschwindigkeit; la velocidad; ; B2; Wissenschaft/Physik; El cohete alcanza una velocidad enorme en pocos minutos.; Die Rakete erreicht innerhalb von Minuten eine enorme Geschwindigkeit.
 es-wi-0035; Temperatur; la temperatura; ; A2; Wissenschaft/Physik; La temperatura del laboratorio tiene que mantenerse constante.; Die Temperatur im Labor muss konstant bleiben.
 es-wi-0036; Trägheit; la inercia; ; C2; Wissenschaft/Physik; Por su inercia, la bola pesada sigue rodando.; Wegen seiner Trägheit rollt der schwere Ball weiter.
-es-wi-0037; Strom; la corriente eléctrica; la electricidad, la corriente; A2; Wissenschaft/Physik; Los aerogeneradores producen corriente eléctrica para miles de hogares.; Windräder erzeugen Strom für tausende Haushalte.
+es-wi-0037; Strom; la corriente eléctrica; la electricidad, la corriente, la luz; A2; Wissenschaft/Physik; Los aerogeneradores producen corriente eléctrica para miles de hogares.; Windräder erzeugen Strom für tausende Haushalte.
 es-wi-0038; Magnet; el imán; ; B1; Wissenschaft/Physik; El imán sujeta las notas en la nevera.; Der Magnet hält die Notizen am Kühlschrank.
 es-wi-0039; Welle (Licht- und Schallwellen); la onda; ; B1; Wissenschaft/Physik; El sonido se propaga por el aire como una onda.; Schall breitet sich als Welle in der Luft aus.
 es-wi-0040; Teilchen; la partícula; ; B2; Wissenschaft/Physik; Cada diminuta partícula tiene una carga eléctrica.; Jedes winzige Teilchen trägt eine elektrische Ladung.
@@ -54,7 +54,7 @@ es-wi-0051; Brechung; la refracción; ; C2; Wissenschaft/Physik; La refracción 
 es-wi-0052; Wechselwirkung; la interacción; ; C1; Wissenschaft/Physik; Los investigadores estudian la interacción entre la luz y la materia.; Forscher untersuchen die Wechselwirkung zwischen Licht und Materie.
 es-wi-0053; Wasser; el agua; ; A1; Wissenschaft/Chemie; El agua hierve a cien grados centígrados.; Wasser kocht bei hundert Grad Celsius.
 es-wi-0054; Luft; el aire; ; A1; Wissenschaft/Chemie; El aire de la montaña es limpio y fresco.; Die Luft in den Bergen ist sauber und frisch.
-es-wi-0055; Feuer; el fuego; ; A1; Wissenschaft/Chemie; El fuego necesita oxígeno para seguir ardiendo.; Feuer braucht Sauerstoff, um weiterzubrennen.
+es-wi-0055; Feuer; el fuego; el incendio; A1; Wissenschaft/Chemie; El fuego necesita oxígeno para seguir ardiendo.; Feuer braucht Sauerstoff, um weiterzubrennen.
 es-wi-0056; Gold; el oro; ; A2; Wissenschaft/Chemie; El oro no se oxida y sigue brillando.; Gold rostet nicht und bleibt glänzend.
 es-wi-0057; Sauerstoff; el oxígeno; ; B1; Wissenschaft/Chemie; Nuestra sangre transporta oxígeno por todo el cuerpo.; Unser Blut transportiert Sauerstoff durch den ganzen Körper.
 es-wi-0058; Wasserstoff; el hidrógeno; ; B2; Wissenschaft/Chemie; El hidrógeno podría convertirse en un combustible importante del futuro.; Wasserstoff könnte ein wichtiger Kraftstoff der Zukunft werden.
@@ -80,7 +80,7 @@ es-wi-0077; Gehirn; el cerebro; ; A2; Wissenschaft/Biologie; El cerebro humano n
 es-wi-0078; Herz; el corazón; ; A2; Wissenschaft/Biologie; Un corazón sano late unas setenta veces por minuto.; Ein gesundes Herz schlägt etwa siebzigmal pro Minute.
 es-wi-0079; Blut; la sangre; ; A2; Wissenschaft/Biologie; La sangre transporta oxígeno a todas las partes del cuerpo.; Das Blut transportiert Sauerstoff in jeden Teil des Körpers.
 es-wi-0080; Bakterie; la bacteria; el germen; B1; Wissenschaft/Biologie; Una sola bacteria puede multiplicarse muy deprisa.; Eine einzelne Bakterie kann sich sehr schnell vermehren.
-es-wi-0081; Virus; el virus; ; B1; Wissenschaft/Biologie; El virus se propaga sobre todo por el aire.; Das Virus verbreitet sich hauptsächlich über die Luft.
+es-wi-0081; Virus; el virus; el virus informático; B1; Wissenschaft/Biologie; El virus se propaga sobre todo por el aire.; Das Virus verbreitet sich hauptsächlich über die Luft.
 es-wi-0082; Gen; el gen; ; B2; Wissenschaft/Biologie; Un solo gen puede influir en el color de los ojos.; Ein einzelnes Gen kann die Augenfarbe beeinflussen.
 es-wi-0083; Vererbung; la herencia genética; la herencia; B2; Wissenschaft/Biologie; La herencia genética explica por qué los hijos se parecen a sus padres.; Die Vererbung erklärt, warum Kinder ihren Eltern ähneln.
 es-wi-0084; Evolution; la evolución; ; B2; Wissenschaft/Biologie; La evolución actúa a lo largo de muchos millones de años.; Die Evolution wirkt über viele Millionen Jahre.
@@ -126,7 +126,7 @@ es-wi-0123; Symptom; el síntoma; ; B1; Wissenschaft/Medizin; La fiebre suele se
 es-wi-0124; Nebenwirkung; el efecto secundario; ; B2; Wissenschaft/Medizin; El dolor de cabeza es un efecto secundario poco frecuente de este medicamento.; Kopfschmerzen sind eine seltene Nebenwirkung dieses Medikaments.
 es-wi-0125; klinische Studie; el ensayo clínico; el estudio clínico; C1; Wissenschaft/Medizin; El nuevo medicamento se está probando en un ensayo clínico.; Das neue Medikament wird in einer klinischen Studie getestet.
 es-wi-0126; Wirkstoff; el principio activo; la sustancia activa; C1; Wissenschaft/Medizin; El principio activo se descubrió en una planta tropical.; Der Wirkstoff wurde in einer tropischen Pflanze entdeckt.
-es-wi-0127; Immunsystem; el sistema inmunitario; el sistema inmune; B2; Wissenschaft/Medizin; Un sistema inmunitario fuerte combate la mayoría de las infecciones.; Ein starkes Immunsystem wehrt die meisten Infektionen ab.
+es-wi-0127; Immunsystem; el sistema inmunitario; el sistema inmune, el sistema inmunológico; B2; Wissenschaft/Medizin; Un sistema inmunitario fuerte combate la mayoría de las infecciones.; Ein starkes Immunsystem wehrt die meisten Infektionen ab.
 es-wi-0128; Ansteckung; el contagio; la infección; B2; Wissenschaft/Medizin; Lávate las manos con frecuencia para evitar el contagio.; Wasch dir regelmäßig die Hände, um eine Ansteckung zu vermeiden.
 es-wi-0129; Narkose; la anestesia; la anestesia general; C1; Wissenschaft/Medizin; El paciente se despertó lentamente de la anestesia.; Der Patient wachte langsam aus der Narkose auf.
 es-wi-0130; Placebo; el placebo; ; C1; Wissenschaft/Medizin; La mitad de los participantes solo recibió un placebo.; Die Hälfte der Teilnehmer erhielt nur ein Placebo.

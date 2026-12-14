@@ -52,7 +52,7 @@ no-km-0049; Rucksack; en ryggsekk; ; A2; Alltag/Kleidung/Schuhe & Accessoires, R
 no-km-0050; Größe; en størrelse; ; A2; Alltag/Kleidung/Einkauf & Passform; Har dere denne skjorta i størrelse M?; Haben Sie dieses Hemd in Größe M?
 no-km-0051; anprobieren; å prøve; ; A2; Alltag/Kleidung/Einkauf & Passform; Kan jeg prøve disse skoene i brun?; Kann ich diese Schuhe in Braun anprobieren?
 no-km-0052; passen; å passe; ; A2; Alltag/Kleidung/Einkauf & Passform; Disse jeansene passer perfekt i livet.; Diese Jeans passt an der Taille perfekt.
-no-km-0053; eng; trang; ; A2; Alltag/Kleidung/Einkauf & Passform; Kjolen er for trang over skuldrene.; Das Kleid ist an den Schultern zu eng.
+no-km-0053; eng; trang; smal; A2; Alltag/Kleidung/Einkauf & Passform; Kjolen er for trang over skuldrene.; Das Kleid ist an den Schultern zu eng.
 no-km-0054; weit (eine weite Hose); vid; ; A2; Alltag/Kleidung/Einkauf & Passform; Han liker vide skjorter i sommervarmen.; Er mag weite Hemden in der Sommerhitze.
 no-km-0055; bequem; komfortabel; behagelig; A2; Alltag/Kleidung/Einkauf & Passform; Disse joggeskoene er veldig komfortable for lange turer.; Diese Turnschuhe sind wirklich bequem für lange Spaziergänge.
 no-km-0056; billig; billig; ; A2; Alltag/Kleidung/Einkauf & Passform; Jakka var billig, men overraskende bra.; Die Jacke war billig, aber überraschend gut.
@@ -111,7 +111,7 @@ no-km-0108; Designer; en designer; ; B2; Alltag/Kleidung/Mode & Design; Den unge
 no-km-0109; Laufsteg; en catwalk; ; B2; Alltag/Kleidung/Mode & Design; Modellene gikk sakte nedover catwalken i Oslo.; Die Models gingen langsam über den Laufsteg.
 no-km-0110; Modenschau; et moteshow; en moteoppvisning; B2; Alltag/Kleidung/Mode & Design; Moteshowet i Milano varte i to timer.; Die Modenschau in Mailand dauerte zwei Stunden.
 no-km-0111; Anprobe; en prøving; ; B2; Alltag/Kleidung/Einkauf & Passform; Siste prøving av dressen er på mandag.; Die letzte Anprobe für den Anzug ist am Montag.
-no-km-0112; Maß; et mål; ; B2; Alltag/Kleidung/Pflege & Schneiderei; Skredderen tok målene mine til jakken.; Der Schneider nahm für das Jackett meine Maße.
+no-km-0112; Maß; et mål; et omfang; B2; Alltag/Kleidung/Pflege & Schneiderei; Skredderen tok målene mine til jakken.; Der Schneider nahm für das Jackett meine Maße.
 no-km-0113; maßgeschneidert; skreddersydd; ; B2; Alltag/Kleidung/Pflege & Schneiderei; Han hadde på seg en skreddersydd dress i bryllupet.; Er trug bei der Hochzeit einen maßgeschneiderten Anzug.
 no-km-0114; Übergröße; en plusstørrelse; ; B2; Alltag/Kleidung/Einkauf & Passform; Butikken har en stor avdeling for plusstørrelser.; Das Geschäft hat eine große Abteilung für Übergrößen.
 no-km-0115; dezent; diskret; ; B2; Alltag/Kleidung/Stil; Hun foretrekker diskrete farger som beige og grått.; Sie bevorzugt dezente Farben wie Beige und Grau.

@@ -11,7 +11,7 @@ it-al-0008; Schlafzimmer; la camera da letto; ; A2; Alltag/Zuhause/Räume; La no
 it-al-0009; Wohnzimmer; il soggiorno; il salotto; A2; Alltag/Zuhause/Räume; Guardiamo la televisione insieme in soggiorno.; Wir sehen zusammen im Wohnzimmer fern.
 it-al-0010; Balkon; il balcone; ; A2; Alltag/Zuhause/Räume; D'estate ceniamo sul balcone.; Im Sommer essen wir auf dem Balkon zu Abend.
 it-al-0011; Keller; la cantina; lo scantinato; A2; Alltag/Zuhause/Räume; Le vecchie biciclette sono giù in cantina.; Die alten Fahrräder stehen unten im Keller.
-it-al-0012; Treppe; la scala; le scale; A2; Alltag/Zuhause/Räume; Prendi le scale per salire al secondo piano.; Nimm die Treppe hinauf in den zweiten Stock.
+it-al-0012; Treppe; la scala; le scale, la scalinata; A2; Alltag/Zuhause/Räume; Prendi le scale per salire al secondo piano.; Nimm die Treppe hinauf in den zweiten Stock.
 it-al-0013; Wand; la parete; il muro; A2; Alltag/Zuhause/Räume; Abbiamo dipinto la parete di azzurro.; Wir haben die Wand hellblau gestrichen.
 it-al-0014; Flur; il corridoio; l'ingresso; B1; Alltag/Zuhause/Räume; Le tue scarpe sono nel corridoio vicino alla porta.; Deine Schuhe stehen im Flur neben der Tür.
 it-al-0015; Dachboden; la soffitta; il solaio; B1; Alltag/Zuhause/Räume; Le vecchie scatole sono in soffitta.; Alte Kartons lagern oben auf dem Dachboden.
@@ -20,16 +20,16 @@ it-al-0017; Arbeitszimmer; lo studio; ; B1; Alltag/Zuhause/Räume; Lavora da cas
 it-al-0018; Abstellraum; il ripostiglio; lo sgabuzzino; B2; Alltag/Zuhause/Räume; L'aspirapolvere è nel ripostiglio.; Der Staubsauger steht im Abstellraum.
 it-al-0019; Dachgeschoss; il sottotetto; la mansarda, l'ultimo piano; B2; Alltag/Zuhause/Räume; Hanno trasformato il sottotetto in un appartamento luminoso.; Sie haben das Dachgeschoss in eine helle Wohnung umgebaut.
 it-al-0020; Altbau; l'edificio d'epoca; il palazzo d'epoca, l'edificio storico; B2; Alltag/Zuhause/Räume; Adora i soffitti alti del suo edificio d'epoca.; Sie liebt die hohen Decken in ihrem Altbau.
-it-al-0021; Tisch; il tavolo; ; A1; Alltag/Zuhause/Möbel; Le chiavi sono sul tavolo in cucina.; Die Schlüssel liegen auf dem Tisch in der Küche.
+it-al-0021; Tisch; il tavolo; la tavola, la scrivania; A1; Alltag/Zuhause/Möbel; Le chiavi sono sul tavolo in cucina.; Die Schlüssel liegen auf dem Tisch in der Küche.
 it-al-0022; Stuhl; la sedia; ; A1; Alltag/Zuhause/Möbel; Questa sedia non è molto comoda.; Dieser Stuhl ist nicht sehr bequem.
 it-al-0023; Bett; il letto; ; A1; Alltag/Zuhause/Möbel; Vado a letto alle dieci.; Ich gehe um zehn Uhr ins Bett.
 it-al-0024; Lampe; la lampada; la luce; A1; Alltag/Zuhause/Möbel; Accendi la lampada quando diventa buio.; Mach die Lampe an, wenn es dunkel wird.
 it-al-0025; Sofa; il divano; il sofà; A2; Alltag/Zuhause/Möbel; Il gatto dorme di nuovo sul divano.; Die Katze schläft schon wieder auf dem Sofa.
 it-al-0026; Schrank; l'armadio; ; A2; Alltag/Zuhause/Möbel; Per favore, appendi la giacca nell'armadio.; Häng deine Jacke bitte in den Schrank.
 it-al-0027; Regal; lo scaffale; la mensola, la libreria; A2; Alltag/Zuhause/Möbel; I libri sono sullo scaffale vicino alla finestra.; Die Bücher stehen im Regal am Fenster.
-it-al-0028; Teppich; il tappeto; ; A2; Alltag/Zuhause/Möbel; Il nuovo tappeto rende la stanza accogliente.; Der neue Teppich lässt den Raum warm wirken.
+it-al-0028; Teppich; il tappeto; la moquette; A2; Alltag/Zuhause/Möbel; Il nuovo tappeto rende la stanza accogliente.; Der neue Teppich lässt den Raum warm wirken.
 it-al-0029; Spiegel; lo specchio; ; A2; Alltag/Zuhause/Möbel; Si è guardata allo specchio.; Sie betrachtete sich im Spiegel.
-it-al-0030; Kissen; il cuscino; ; A2; Alltag/Zuhause/Möbel; Ha messo un cuscino morbido sulla sedia.; Er legte ein weiches Kissen auf den Stuhl.
+it-al-0030; Kissen; il cuscino; il guanciale; A2; Alltag/Zuhause/Möbel; Ha messo un cuscino morbido sulla sedia.; Er legte ein weiches Kissen auf den Stuhl.
 it-al-0031; Sessel; la poltrona; ; B1; Alltag/Zuhause/Möbel; Il nonno legge il giornale nella vecchia poltrona.; Opa liest seine Zeitung im alten Sessel.
 it-al-0032; Vorhang; la tenda; ; B1; Alltag/Zuhause/Möbel; Ha aperto la tenda per far entrare la luce.; Sie öffnete den Vorhang, um Licht hereinzulassen.
 it-al-0033; Schublade; il cassetto; ; B1; Alltag/Zuhause/Möbel; Le forbici sono nel primo cassetto.; Die Schere liegt in der obersten Schublade.
@@ -66,7 +66,7 @@ it-al-0063; putzen; pulire; fare le pulizie; A2; Alltag/Zuhause/Haushalt; Ogni s
 it-al-0064; aufräumen; mettere in ordine; riordinare; A2; Alltag/Zuhause/Haushalt; Per favore, metti in ordine la tua stanza prima di cena.; Räum bitte vor dem Abendessen dein Zimmer auf.
 it-al-0065; Müll; la spazzatura; l'immondizia, i rifiuti; A2; Alltag/Zuhause/Haushalt; Puoi portare fuori la spazzatura, per favore?; Kannst du bitte den Müll rausbringen?
 it-al-0066; Mülleimer; il bidone della spazzatura; la pattumiera, il secchio della spazzatura, il cestino; A2; Alltag/Zuhause/Haushalt; Il bidone della spazzatura in cucina è di nuovo pieno.; Der Mülleimer in der Küche ist schon wieder voll.
-it-al-0067; Handtuch; l'asciugamano; ; A2; Alltag/Zuhause/Haushalt; In bagno c'è un asciugamano pulito.; Im Badezimmer hängt ein frisches Handtuch.
+it-al-0067; Handtuch; l'asciugamano; il telo da mare; A2; Alltag/Zuhause/Haushalt; In bagno c'è un asciugamano pulito.; Im Badezimmer hängt ein frisches Handtuch.
 it-al-0068; Heizung; il riscaldamento; il termosifone; A2; Alltag/Zuhause/Haushalt; Accendi il riscaldamento perché fa freddo.; Mach die Heizung an, weil es kalt ist.
 it-al-0069; bügeln; stirare; ; B1; Alltag/Zuhause/Haushalt; Stira le sue camicie la domenica sera.; Er bügelt seine Hemden am Sonntagabend.
 it-al-0070; Staubsauger; l'aspirapolvere; ; B1; Alltag/Zuhause/Haushalt; L'aspirapolvere è troppo rumoroso.; Der Staubsauger ist viel zu laut.
@@ -84,13 +84,13 @@ it-al-0081; wischen; lavare il pavimento; passare lo straccio, pulire; B2; Allta
 it-al-0082; Glühbirne; la lampadina; ; B2; Alltag/Zuhause/Haushalt; La lampadina nel corridoio va cambiata.; Die Glühbirne im Flur muss ausgetauscht werden.
 it-al-0083; Steckdose; la presa; la presa di corrente; B2; Alltag/Zuhause/Haushalt; C'è una presa dietro il divano?; Gibt es hinter dem Sofa eine Steckdose?
 it-al-0084; Weichspüler; l'ammorbidente; ; C1; Alltag/Zuhause/Haushalt; Questo ammorbidente profuma di lavanda fresca.; Dieser Weichspüler riecht nach frischem Lavendel.
-it-al-0085; Mülltrennung; la raccolta differenziata; la differenziata; C1; Alltag/Zuhause/Haushalt; In Germania la raccolta differenziata è presa molto sul serio.; Mülltrennung wird in Deutschland sehr ernst genommen.
+it-al-0085; Mülltrennung; la raccolta differenziata; la differenziata, la separazione dei rifiuti; C1; Alltag/Zuhause/Haushalt; In Germania la raccolta differenziata è presa molto sul serio.; Mülltrennung wird in Deutschland sehr ernst genommen.
 it-al-0086; Schimmel; la muffa; ; C1; Alltag/Zuhause/Haushalt; Abbiamo trovato la muffa dietro l'armadietto del bagno.; Wir haben hinter dem Badezimmerschrank Schimmel gefunden.
 it-al-0087; verstopft; intasato; otturato; C1; Alltag/Zuhause/Haushalt; Lo scarico della doccia è di nuovo intasato.; Der Abfluss in der Dusche ist wieder verstopft.
 it-al-0088; undicht; che perde; non a tenuta; C1; Alltag/Zuhause/Haushalt; Il vecchio rubinetto perde e gocciola tutta la notte.; Der alte Wasserhahn ist undicht und tropft die ganze Nacht.
 it-al-0089; Sicherung (die Sicherung ist durchgebrannt); il fusibile; il salvavita, l'interruttore automatico; C1; Alltag/Zuhause/Haushalt; È saltato il fusibile quando ho acceso il forno.; Die Sicherung flog raus, als ich den Backofen anmachte.
 it-al-0090; entrümpeln; sgomberare; svuotare, fare spazio; C2; Alltag/Zuhause/Haushalt; Questo fine settimana vogliamo sgomberare la cantina.; Wir wollen am Wochenende den Keller entrümpeln.
-it-al-0091; Werkzeug; l'attrezzo; lo strumento, gli attrezzi; A2; Alltag/Zuhause/Werkzeug; Per questo lavoro ti serve l'attrezzo giusto.; Für diese Arbeit brauchst du das richtige Werkzeug.
+it-al-0091; Werkzeug; l'attrezzo; lo strumento, gli attrezzi, il tool, l'utensile; A2; Alltag/Zuhause/Werkzeug; Per questo lavoro ti serve l'attrezzo giusto.; Für diese Arbeit brauchst du das richtige Werkzeug.
 it-al-0092; Hammer; il martello; ; A2; Alltag/Zuhause/Werkzeug; Ha piantato il chiodo con il martello.; Er schlug den Nagel mit dem Hammer ein.
 it-al-0093; reparieren; riparare; aggiustare; B1; Alltag/Zuhause/Werkzeug; Mio padre sa riparare quasi tutto da solo.; Mein Vater kann fast alles selbst reparieren.
 it-al-0094; Leiter (auf eine Leiter steigen); la scala a pioli; la scala; B1; Alltag/Zuhause/Werkzeug; Tieni ferma la scala a pioli mentre salgo.; Halt die Leiter fest, während ich hinaufsteige.
@@ -104,7 +104,7 @@ it-al-0101; Maßband; il metro a nastro; il metro; B2; Alltag/Zuhause/Werkzeug; 
 it-al-0102; Wasserwaage; la livella; la livella a bolla; C1; Alltag/Zuhause/Werkzeug; Usa una livella per appendere la mensola dritta.; Benutz eine Wasserwaage, um das Regal gerade aufzuhängen.
 it-al-0103; Akkuschrauber; l'avvitatore a batteria; l'avvitatore; C1; Alltag/Zuhause/Werkzeug; L'avvitatore a batteria rende molto più facile montare i mobili.; Der Akkuschrauber macht das Möbelaufbauen viel leichter.
 it-al-0104; Dübel; il tassello; ; C2; Alltag/Zuhause/Werkzeug; Senza tassello la vite non tiene.; Ohne Dübel hält die Schraube nicht.
-it-al-0105; Garten; il giardino; ; A1; Alltag/Zuhause/Garten; I bambini giocano in giardino.; Die Kinder spielen im Garten.
+it-al-0105; Garten; il giardino; l'orto; A1; Alltag/Zuhause/Garten; I bambini giocano in giardino.; Die Kinder spielen im Garten.
 it-al-0106; Blume; il fiore; ; A1; Alltag/Zuhause/Garten; Ha raccolto un fiore per sua madre.; Sie pflückte eine Blume für ihre Mutter.
 it-al-0107; Baum; l'albero; ; A2; Alltag/Zuhause/Garten; Nel nostro giardino c'è un vecchio albero di mele.; In unserem Garten steht ein alter Apfelbaum.
 it-al-0108; gießen (die Blumen gießen); annaffiare; innaffiare; A2; Alltag/Zuhause/Garten; Per favore, annaffia le piante mentre sono via.; Gieß bitte die Pflanzen, während ich weg bin.
@@ -116,7 +116,7 @@ it-al-0113; Rasenmäher; il tosaerba; il tagliaerba; B2; Alltag/Zuhause/Garten; 
 it-al-0114; Hecke; la siepe; ; B2; Alltag/Zuhause/Garten; La siepe tra i giardini è cresciuta molto.; Die Hecke zwischen den Gärten ist hoch gewachsen.
 it-al-0115; Beet; l'aiuola; l'aiola; B2; Alltag/Zuhause/Garten; Ha piantato delle rose nell'aiuola.; Sie pflanzte Rosen ins Beet.
 it-al-0116; Schuppen; il capanno; la rimessa, il capanno degli attrezzi; B2; Alltag/Zuhause/Garten; Gli attrezzi sono nel capanno.; Die Werkzeuge werden im Schuppen aufbewahrt.
-it-al-0117; Unkraut; le erbacce; l'erbaccia; B2; Alltag/Zuhause/Garten; Le erbacce crescono più in fretta della verdura.; Das Unkraut wächst schneller als das Gemüse.
+it-al-0117; Unkraut; le erbacce; l'erbaccia, la malerba; B2; Alltag/Zuhause/Garten; Le erbacce crescono più in fretta della verdura.; Das Unkraut wächst schneller als das Gemüse.
 it-al-0118; ernten; raccogliere; ; B2; Alltag/Zuhause/Garten; In autunno raccogliamo mele e pere.; Im Herbst ernten wir Äpfel und Birnen.
 it-al-0119; mähen; falciare; tagliare l'erba; B2; Alltag/Zuhause/Garten; Falcia il prato ogni sabato mattina.; Er mäht jeden Samstagmorgen den Rasen.
 it-al-0120; Gewächshaus; la serra; ; C1; Alltag/Zuhause/Garten; I cetrioli crescono bene nella serra calda.; Gurken wachsen gut im warmen Gewächshaus.
@@ -144,7 +144,7 @@ it-al-0141; ausschlafen; dormire fino a tardi; ; B2; Alltag/Zuhause/Tagesablauf;
 it-al-0142; Gewohnheit; l'abitudine; ; B2; Alltag/Zuhause/Tagesablauf; Leggere prima di dormire è diventata una bella abitudine.; Lesen vor dem Schlafen ist eine schöne Gewohnheit geworden.
 it-al-0143; pendeln; fare il pendolare; ; C1; Alltag/Zuhause/Tagesablauf; Fa il pendolare ogni giorno in treno verso Francoforte.; Er pendelt jeden Tag mit dem Zug nach Frankfurt.
 it-al-0144; Besorgungen machen; fare commissioni; sbrigare delle commissioni; C1; Alltag/Zuhause/Tagesablauf; Devo fare alcune commissioni in città.; Ich muss in der Stadt ein paar Besorgungen machen.
-it-al-0145; Feierabend; la fine della giornata lavorativa; il dopolavoro; C1; Alltag/Zuhause/Tagesablauf; Alla fine della giornata lavorativa spegne il computer.; Am Feierabend schaltet sie ihren Computer aus.
+it-al-0145; Feierabend; la fine della giornata lavorativa; il dopolavoro, la fine del lavoro; C1; Alltag/Zuhause/Tagesablauf; Alla fine della giornata lavorativa spegne il computer.; Am Feierabend schaltet sie ihren Computer aus.
 it-al-0146; Morgenmuffel; il dormiglione; la dormigliona; C1; Alltag/Zuhause/Tagesablauf; Mio fratello al mattino è proprio un dormiglione scontroso.; Mein Bruder ist ein echter Morgenmuffel.
 it-al-0147; aufschieben; rimandare; rinviare, posticipare; C1; Alltag/Zuhause/Tagesablauf; Non rimandare le pulizie a domani.; Schieb das Putzen nicht bis morgen auf.
 it-al-0148; trödeln; gingillarsi; perdere tempo, ciondolare; C2; Alltag/Zuhause/Tagesablauf; Non gingillarti, dobbiamo andare adesso.; Trödel nicht, wir müssen jetzt los.

@@ -9,8 +9,8 @@ nl-vm-0006; Ampel; het verkeerslicht; het stoplicht; A1; Reisen/Verkehr/Straße 
 nl-vm-0007; Haltestelle; de halte; de bushalte; A1; Reisen/Verkehr/Bus & Bahn; De halte is net om de hoek.; Die Haltestelle ist gleich um die Ecke.
 nl-vm-0008; Bahnhof; het station; het treinstation; A1; Reisen/Verkehr/Bus & Bahn; We ontmoeten elkaar 's middags op het station.; Wir treffen uns mittags am Bahnhof.
 nl-vm-0009; Fahrkarte; het kaartje; het treinkaartje, het ticket, het vervoerbewijs; A1; Reisen/Verkehr/Bus & Bahn; Ik heb een kaartje voor de nachttrein gekocht.; Ich habe eine Fahrkarte für den Nachtzug gekauft.
-nl-vm-0010; fahren; rijden; ; A1; Reisen/Verkehr/Auto; Zij rijdt elke ochtend naar kantoor.; Sie fährt jeden Morgen ins Büro.
-nl-vm-0011; zu Fuß gehen; lopen; te voet gaan; A1; Reisen/Verkehr/Wegbeschreibung; We lopen op zondag naar de bakker.; Wir gehen sonntags zu Fuß zum Bäcker.
+nl-vm-0010; fahren; rijden; gaan; A1; Reisen/Verkehr/Auto; Zij rijdt elke ochtend naar kantoor.; Sie fährt jeden Morgen ins Büro.
+nl-vm-0011; zu Fuß gehen; lopen; te voet gaan, wandelen; A1; Reisen/Verkehr/Wegbeschreibung; We lopen op zondag naar de bakker.; Wir gehen sonntags zu Fuß zum Bäcker.
 nl-vm-0012; links; links; ; A1; Reisen/Verkehr/Wegbeschreibung; Ga bij de volgende hoek alstublieft naar links.; Biegen Sie an der nächsten Ecke bitte links ab.
 nl-vm-0013; rechts; rechts; ; A1; Reisen/Verkehr/Wegbeschreibung; Het postkantoor is rechts van de kerk.; Die Post ist rechts von der Kirche.
 nl-vm-0014; geradeaus; rechtdoor; ; A1; Reisen/Verkehr/Wegbeschreibung; Ga rechtdoor tot u de kerk bereikt.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
@@ -19,8 +19,8 @@ nl-vm-0016; U-Bahn; de metro; ; A1; Reisen/Verkehr/Bus & Bahn; De metro rijdt hi
 nl-vm-0017; Weg; de weg; ; A1; Reisen/Verkehr/Wegbeschreibung; Kunt u mij de weg naar de haven wijzen?; Können Sie mir den Weg zum Hafen zeigen?
 nl-vm-0018; Brücke; de brug; ; A1; Reisen/Verkehr/Straße & Regeln; De oude brug leidt over de brede rivier.; Die alte Brücke führt über den breiten Fluss.
 nl-vm-0019; Karte (auf der Karte nachsehen); de kaart; de landkaart; A1; Reisen/Verkehr/Wegbeschreibung; We hebben voor de rit de kaart bekeken.; Wir haben uns vor der Fahrt die Karte angesehen.
-nl-vm-0020; schnell; snel; ; A1; Reisen/Verkehr/Straße & Regeln; Deze nieuwe trein is heel snel en comfortabel.; Dieser neue Zug ist sehr schnell und bequem.
-nl-vm-0021; langsam; langzaam; ; A1; Reisen/Verkehr/Straße & Regeln; Het verkeer in het centrum is vandaag erg langzaam.; Der Verkehr in der Innenstadt ist heute sehr langsam.
+nl-vm-0020; schnell; snel; vlug, hard; A1; Reisen/Verkehr/Straße & Regeln; Deze nieuwe trein is heel snel en comfortabel.; Dieser neue Zug ist sehr schnell und bequem.
+nl-vm-0021; langsam; langzaam; traag; A1; Reisen/Verkehr/Straße & Regeln; Het verkeer in het centrum is vandaag erg langzaam.; Der Verkehr in der Innenstadt ist heute sehr langsam.
 nl-vm-0022; halten (der Bus hält hier); stoppen; stilhouden; A1; Reisen/Verkehr/Bus & Bahn; De bus stopt direct bij het museum.; Der Bus hält direkt am Museum.
 nl-vm-0023; Stadtplan; de plattegrond; de stadsplattegrond, de stadskaart; A1; Reisen/Verkehr/Wegbeschreibung; De stadsplattegrond toont alle buslijnen.; Der Stadtplan zeigt alle Buslinien.
 nl-vm-0024; Fahrer; de chauffeur; de bestuurder; A1; Reisen/Verkehr/Auto; De chauffeur heeft bij het hotel op ons gewacht.; Der Fahrer hat am Hotel auf uns gewartet.
@@ -29,7 +29,7 @@ nl-vm-0026; abbiegen; afslaan; ; A2; Reisen/Verkehr/Wegbeschreibung; Na de brug 
 nl-vm-0027; Kreuzung; het kruispunt; de kruising; A2; Reisen/Verkehr/Straße & Regeln; Op het kruispunt was een klein ongeluk.; An der Kreuzung gab es einen kleinen Unfall.
 nl-vm-0028; Führerschein; het rijbewijs; ; A2; Reisen/Verkehr/Auto; Hij heeft afgelopen zomer zijn rijbewijs gehaald.; Er hat seinen Führerschein letzten Sommer gemacht.
 nl-vm-0029; tanken; tanken; ; A2; Reisen/Verkehr/Tanken & Laden; We moeten voor de lange rit tanken.; Wir müssen vor der langen Fahrt tanken.
-nl-vm-0030; Tankstelle; het tankstation; het benzinestation, de pomp; A2; Reisen/Verkehr/Tanken & Laden; Het volgende tankstation is tien kilometer verderop.; Die nächste Tankstelle ist zehn Kilometer entfernt.
+nl-vm-0030; Tankstelle; het tankstation; het benzinestation, de pomp, de benzinepomp; A2; Reisen/Verkehr/Tanken & Laden; Het volgende tankstation is tien kilometer verderop.; Die nächste Tankstelle ist zehn Kilometer entfernt.
 nl-vm-0031; Benzin; de benzine; ; A2; Reisen/Verkehr/Tanken & Laden; Benzine is dit jaar duurder geworden.; Benzin ist dieses Jahr teurer geworden.
 nl-vm-0032; Autobahn; de snelweg; de autosnelweg; A2; Reisen/Verkehr/Straße & Regeln; We hebben de snelweg genomen om tijd te besparen.; Wir haben die Autobahn genommen, um Zeit zu sparen.
 nl-vm-0033; Stau; de file; ; A2; Reisen/Verkehr/Straße & Regeln; We stonden urenlang in de file.; Wir standen stundenlang im Stau.
@@ -68,7 +68,7 @@ nl-vm-0065; Vorfahrt; de voorrang; ; B1; Reisen/Verkehr/Straße & Regeln; De aut
 nl-vm-0066; Bußgeld; de boete; ; B1; Reisen/Verkehr/Straße & Regeln; Hij heeft gisteren een boete voor te hard rijden betaald.; Er hat gestern ein Bußgeld für zu schnelles Fahren bezahlt.
 nl-vm-0067; Strafzettel; de parkeerbon; de bon, de prent; B1; Reisen/Verkehr/Auto; Ik vond een parkeerbon op mijn voorruit.; Ich fand einen Strafzettel an meiner Windschutzscheibe.
 nl-vm-0068; Panne; de pech; de autopech; B1; Reisen/Verkehr/Auto; We hadden op de terugweg pech met de auto.; Wir hatten auf dem Heimweg eine Panne.
-nl-vm-0069; Werkstatt (mit dem Auto in die Werkstatt); de garage; ; B1; Reisen/Verkehr/Auto; De auto staat tot vrijdag in de garage.; Das Auto ist bis Freitag in der Werkstatt.
+nl-vm-0069; Werkstatt (mit dem Auto in die Werkstatt); de garage; de werkplaats; B1; Reisen/Verkehr/Auto; De auto staat tot vrijdag in de garage.; Das Auto ist bis Freitag in der Werkstatt.
 nl-vm-0070; Versicherung; de verzekering; ; B1; Reisen/Verkehr/Auto; De autoverzekering is voor voorzichtige bestuurders goedkoper.; Die Autoversicherung ist für vorsichtige Fahrer günstiger.
 nl-vm-0071; Kennzeichen; het kenteken; de kentekenplaat, de nummerplaat; B1; Reisen/Verkehr/Auto; De getuige noteerde het kenteken van de wagen.; Der Zeuge notierte das Kennzeichen des Wagens.
 nl-vm-0072; Kofferraum; de kofferbak; de achterbak; B1; Reisen/Verkehr/Auto; Leg de koffers alsjeblieft in de kofferbak.; Leg die Koffer bitte in den Kofferraum.
@@ -127,7 +127,7 @@ nl-vm-0124; Fahrprüfung; het rijexamen; ; B2; Reisen/Verkehr/Auto; Zij heeft he
 nl-vm-0125; Standstreifen; de vluchtstrook; ; B2; Reisen/Verkehr/Straße & Regeln; Stop op de vluchtstrook alleen in geval van nood.; Halte auf dem Standstreifen nur im Notfall.
 nl-vm-0126; Verkehrswende; de mobiliteitstransitie; de verkeerstransitie; C1; Reisen/Verkehr/Straße & Regeln; De mobiliteitstransitie vereist beter openbaar vervoer.; Die Verkehrswende erfordert einen besseren öffentlichen Nahverkehr.
 nl-vm-0127; Elektromobilität; de elektromobiliteit; het elektrisch rijden; C1; Reisen/Verkehr/Tanken & Laden; Elektromobiliteit hangt af van een dicht netwerk van laadpalen.; Die Elektromobilität hängt von einem dichten Ladenetz ab.
-nl-vm-0128; Reichweite (eines Elektroautos); de actieradius; het bereik; C1; Reisen/Verkehr/Tanken & Laden; De actieradius daalt bij koud weer aanzienlijk.; Die Reichweite sinkt bei kaltem Wetter deutlich.
+nl-vm-0128; Reichweite (eines Elektroautos); de actieradius; het bereik, het rijbereik; C1; Reisen/Verkehr/Tanken & Laden; De actieradius daalt bij koud weer aanzienlijk.; Die Reichweite sinkt bei kaltem Wetter deutlich.
 nl-vm-0129; Emissionen; de emissies; de uitstoot; C1; Reisen/Verkehr/Straße & Regeln; De stad wil de emissies van het verkeer halveren.; Die Stadt will die Emissionen des Verkehrs halbieren.
 nl-vm-0130; Feinstaub; het fijnstof; de fijnstof; C1; Reisen/Verkehr/Straße & Regeln; De fijnstofwaarden overschreden opnieuw de grenswaarde.; Die Feinstaubwerte überschritten erneut den Grenzwert.
 nl-vm-0131; Umweltzone; de milieuzone; ; C1; Reisen/Verkehr/Straße & Regeln; Oudere dieselauto's mogen de milieuzone niet in.; Ältere Dieselautos dürfen nicht in die Umweltzone fahren.

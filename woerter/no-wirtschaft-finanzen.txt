@@ -9,7 +9,7 @@ no-wf-0006; teuer; dyr; ; A1; Wirtschaft/Finanzen/Markt & Handel; Dette hotellet
 no-wf-0007; billig; billig; ; A1; Wirtschaft/Finanzen/Markt & Handel; Grønnsaker er billige på markedet i dag.; Gemüse ist heute auf dem Markt billig.
 no-wf-0008; Geschäft (im Geschäft einkaufen); en butikk; en forretning; A1; Wirtschaft/Finanzen/Markt & Handel; Butikken åpner klokka ni om morgenen.; Das Geschäft öffnet um neun Uhr morgens.
 no-wf-0009; arbeiten; å jobbe; å arbeide; A1; Wirtschaft/Finanzen/Arbeit & Einkommen; Hun jobber i en bank i Bergen.; Sie arbeitet in einer Bank in Bergen.
-no-wf-0010; Firma; et firma; ; A1; Wirtschaft/Finanzen/Unternehmen; Firmaet mitt har kontorer i tre byer.; Meine Firma hat Büros in drei Städten.
+no-wf-0010; Firma; et firma; en bedrift, et selskap; A1; Wirtschaft/Finanzen/Unternehmen; Firmaet mitt har kontorer i tre byer.; Meine Firma hat Büros in drei Städten.
 no-wf-0011; Bank (Geld auf die Bank bringen); en bank; ; A2; Wirtschaft/Finanzen/Bank; Banken stenger klokka fire om ettermiddagen.; Die Bank schließt um vier Uhr nachmittags.
 no-wf-0012; Konto; en konto; en bankkonto; A2; Wirtschaft/Finanzen/Bank; Jeg har åpnet en konto for datteren min.; Ich habe ein Konto für meine Tochter eröffnet.
 no-wf-0013; sparen; å spare; å spare penger; A2; Wirtschaft/Finanzen/Bank; Vi sparer penger til en lang ferie.; Wir sparen Geld für einen langen Urlaub.
@@ -20,7 +20,7 @@ no-wf-0017; Markt; et marked; et torg; A2; Wirtschaft/Finanzen/Markt & Handel; M
 no-wf-0018; Angebot; et tilbud; ; A2; Wirtschaft/Finanzen/Markt & Handel; Tilbudet gjelder bare frem til fredag.; Das Angebot gilt nur bis einschließlich Freitag.
 no-wf-0019; verdienen; å tjene; ; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Hun tjener gode penger som ingeniør.; Sie verdient als Ingenieurin gutes Geld.
 no-wf-0020; Gehalt; en lønn; ei lønn; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Lønnen blir utbetalt på slutten av måneden.; Das Gehalt wird am Ende des Monats gezahlt.
-no-wf-0021; Lohn (der Lohn pro Stunde); en lønn; ; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Lønnen blir betalt ut kontant hver uke.; Der Lohn wird jede Woche bar ausgezahlt.
+no-wf-0021; Lohn (der Lohn pro Stunde); en lønn; ei lønn; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Lønnen blir betalt ut kontant hver uke.; Der Lohn wird jede Woche bar ausgezahlt.
 no-wf-0022; Chef; en sjef; ; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Sjefen min er på forretningsreise i dag.; Mein Chef ist heute auf Geschäftsreise.
 no-wf-0023; Mitarbeiter; en ansatt; en medarbeider; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Firmaet har fått tjue nye ansatte i vår.; Die Firma stellte in diesem Frühjahr zwanzig neue Mitarbeiter ein.
 no-wf-0024; Beruf; et yrke; ; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Pleie er et slitsomt, men viktig yrke.; Pflege ist ein anstrengender, aber wichtiger Beruf.
@@ -35,7 +35,7 @@ no-wf-0032; Quittung; en kvittering; ; A2; Wirtschaft/Finanzen/Geld & Zahlung; V
 no-wf-0033; bestellen; å bestille; ; A2; Wirtschaft/Finanzen/Markt & Handel; Vi har bestilt nye stoler til kontoret.; Wir haben neue Stühle für das Büro bestellt.
 no-wf-0034; liefern; å levere; ; A2; Wirtschaft/Finanzen/Markt & Handel; Butikken leverer møbler innen fem dager.; Das Geschäft liefert Möbel innerhalb von fünf Tagen.
 no-wf-0035; Geldautomat; en minibank; en pengeautomat, en bankautomat; A2; Wirtschaft/Finanzen/Bank; Ved siden av supermarkedet er det en minibank.; Neben dem Supermarkt gibt es einen Geldautomaten.
-no-wf-0036; Unternehmen; en bedrift; et foretak; B1; Wirtschaft/Finanzen/Unternehmen; Bedriften har over fem hundre ansatte.; Das Unternehmen beschäftigt über fünfhundert Menschen.
+no-wf-0036; Unternehmen; en bedrift; et foretak, en virksomhet, et selskap; B1; Wirtschaft/Finanzen/Unternehmen; Bedriften har over fem hundre ansatte.; Das Unternehmen beschäftigt über fünfhundert Menschen.
 no-wf-0037; Unternehmer; en gründer; ; B1; Wirtschaft/Finanzen/Unternehmen; Gründeren åpnet sin tredje restaurant i år.; Der Unternehmer eröffnete dieses Jahr sein drittes Restaurant.
 no-wf-0038; gründen; å grunnlegge; å stifte; B1; Wirtschaft/Finanzen/Unternehmen; De grunnla firmaet for tjue år siden.; Sie gründeten die Firma vor zwanzig Jahren.
 no-wf-0039; Gewinn; en fortjeneste; en profitt; B1; Wirtschaft/Finanzen/Unternehmen; Fortjenesten doblet seg på bare to år.; Der Gewinn verdoppelte sich innerhalb von nur zwei Jahren.
@@ -49,18 +49,18 @@ no-wf-0046; handeln (mit Waren handeln); å drive handel; å handle med; B1; Wir
 no-wf-0047; exportieren; å eksportere; ; B1; Wirtschaft/Finanzen/Markt & Handel; Tyskland eksporterer maskiner til hele verden.; Deutschland exportiert Maschinen in die ganze Welt.
 no-wf-0048; importieren; å importere; ; B1; Wirtschaft/Finanzen/Markt & Handel; Vi importerer det meste av frukten fra Spania.; Wir importieren das meiste Obst aus Spanien.
 no-wf-0049; Lieferung; en levering; en leveranse; B1; Wirtschaft/Finanzen/Markt & Handel; Leveringen kom to dager tidligere enn planlagt.; Die Lieferung kam zwei Tage früher als geplant.
-no-wf-0050; Ware; en vare; ; B1; Wirtschaft/Finanzen/Markt & Handel; Varen blir kontrollert før den forlater fabrikken.; Die Ware wird geprüft, bevor sie das Werk verlässt.
+no-wf-0050; Ware; en vare; en artikkel; B1; Wirtschaft/Finanzen/Markt & Handel; Varen blir kontrollert før den forlater fabrikken.; Die Ware wird geprüft, bevor sie das Werk verlässt.
 no-wf-0051; Lager (Waren im Lager); et lager; et varelager; B1; Wirtschaft/Finanzen/Markt & Handel; Lageret er alltid fullt før jul.; Das Lager ist vor Weihnachten immer voll.
 no-wf-0052; Nachfrage; en etterspørsel; ; B1; Wirtschaft/Finanzen/Markt & Handel; Etterspørselen etter varmepumper øker veldig raskt.; Die Nachfrage nach Wärmepumpen steigt schnell.
 no-wf-0053; Wettbewerb (zwischen Firmen); en konkurranse; ; B1; Wirtschaft/Finanzen/Markt & Handel; Hard konkurranse holder prisene svært lave.; Starker Wettbewerb hält die Preise sehr niedrig.
 no-wf-0054; Konkurrent; en konkurrent; ; B1; Wirtschaft/Finanzen/Markt & Handel; Vår største konkurrent senket prisene sine i går.; Unser größter Konkurrent senkte gestern seine Preise.
 no-wf-0055; Rabatt; en rabatt; ; B1; Wirtschaft/Finanzen/Markt & Handel; Studenter får en rabatt på tjue prosent.; Studenten bekommen einen Rabatt von zwanzig Prozent.
-no-wf-0056; Schulden; gjeld; ; B1; Wirtschaft/Finanzen/Bank; Han betalte ned gjelden sin i løpet av tre år.; Er zahlte seine Schulden innerhalb von drei Jahren ab.
+no-wf-0056; Schulden; gjeld; ei gjeld, en gjeld; B1; Wirtschaft/Finanzen/Bank; Han betalte ned gjelden sin i løpet av tre år.; Er zahlte seine Schulden innerhalb von drei Jahren ab.
 no-wf-0057; leihen (jemandem etwas); å låne ut; å låne bort; B1; Wirtschaft/Finanzen/Bank; Jeg kan låne ut sykkelen min til deg i helga.; Ich kann dir mein Fahrrad am Wochenende leihen.
-no-wf-0058; überweisen; å overføre penger; ; B1; Wirtschaft/Finanzen/Bank; Jeg har overført penger til utleieren for husleien i dag.; Ich habe die Miete heute an den Vermieter überwiesen.
+no-wf-0058; überweisen; å overføre penger; å overføre; B1; Wirtschaft/Finanzen/Bank; Jeg har overført penger til utleieren for husleien i dag.; Ich habe die Miete heute an den Vermieter überwiesen.
 no-wf-0059; Überweisung (Geld per Überweisung); en overføring; en bankoverføring; B1; Wirtschaft/Finanzen/Bank; Overføringen mellom bankene tar omtrent en virkedag.; Die Überweisung zwischen den Banken dauert ungefähr einen Werktag.
 no-wf-0060; abheben (Geld vom Konto abheben); å ta ut penger; å ta ut kontanter; B1; Wirtschaft/Finanzen/Bank; Hun tok ut penger i banken til reisen.; Sie hob für die Reise Geld bei der Bank ab.
-no-wf-0061; einzahlen; å sette inn penger; ; B1; Wirtschaft/Finanzen/Bank; Han setter inn penger på kontoen hver eneste måned.; Er zahlt jeden einzelnen Monat einen kleinen Betrag ein.
+no-wf-0061; einzahlen; å sette inn penger; å betale inn; B1; Wirtschaft/Finanzen/Bank; Han setter inn penger på kontoen hver eneste måned.; Er zahlt jeden einzelnen Monat einen kleinen Betrag ein.
 no-wf-0062; Aktie; en aksje; ; B1; Wirtschaft/Finanzen/Investieren & Börse; Aksjen mistet fem prosent av verdien sin.; Die Aktie verlor fünf Prozent ihres Wertes.
 no-wf-0063; Börse; en børs; ; B1; Wirtschaft/Finanzen/Investieren & Börse; Børsen i Oslo reagerte rolig på nyhetene.; Die Börse in Oslo reagierte gelassen auf die Nachrichten.
 no-wf-0064; investieren; å investere; ; B1; Wirtschaft/Finanzen/Investieren & Börse; De investerer hvert år en del av sparepengene sine.; Sie investieren jedes Jahr einen Teil ihrer Ersparnisse.
@@ -69,7 +69,7 @@ no-wf-0066; Anleger; en investor; ; B1; Wirtschaft/Finanzen/Investieren & Börse
 no-wf-0067; Gebühr; et gebyr; ; B1; Wirtschaft/Finanzen/Bank; Banken tar et månedlig gebyr for kontoen.; Die Bank verlangt eine monatliche Gebühr für das Konto.
 no-wf-0068; Budget; et budsjett; ; B1; Wirtschaft/Finanzen/Geld & Zahlung; Budsjettet vårt for prosjektet er veldig knapt.; Unser Budget für das Projekt ist sehr knapp.
 no-wf-0069; Filiale; en filial; ; B1; Wirtschaft/Finanzen/Bank; Banken stengte filialen i byen vår.; Die Bank schloss ihre Filiale in unserer Stadt.
-no-wf-0070; Vertrag; en kontrakt; en avtale; B1; Wirtschaft/Finanzen/Unternehmen; Les kontrakten nøye før du skriver under.; Lies den Vertrag sorgfältig, bevor du ihn unterschreibst.
+no-wf-0070; Vertrag; en kontrakt; en avtale, en traktat; B1; Wirtschaft/Finanzen/Unternehmen; Les kontrakten nøye før du skriver under.; Lies den Vertrag sorgfältig, bevor du ihn unterschreibst.
 no-wf-0071; verhandeln; å forhandle; ; B1; Wirtschaft/Finanzen/Markt & Handel; Vi forhandlet med leverandøren om en bedre pris.; Wir verhandelten mit dem Lieferanten einen besseren Preis.
 no-wf-0072; Branche; en bransje; ; B1; Wirtschaft/Finanzen/Unternehmen; Byggebransjen leter desperat etter faglærte arbeidere.; Die Baubranche sucht händeringend Fachkräfte.
 no-wf-0073; Produktion; en produksjon; ; B1; Wirtschaft/Finanzen/Unternehmen; Produksjonen av den nye modellen starter i mai.; Die Produktion des neuen Modells beginnt im Mai.
@@ -108,7 +108,7 @@ no-wf-0105; Buchhaltung; et regnskap; en bokføring; B2; Wirtschaft/Finanzen/Unt
 no-wf-0106; Bilanz; en balanse; ; B2; Wirtschaft/Finanzen/Unternehmen; Balansen viser alle eiendeler og all gjeld.; Die Bilanz zeigt alle Vermögenswerte und Verbindlichkeiten.
 no-wf-0107; Hypothek; et boliglån; et huslån; B2; Wirtschaft/Finanzen/Bank; De tok opp et boliglån på huset.; Sie nahmen eine Hypothek auf das Haus auf.
 no-wf-0108; Aufsichtsrat; et styre; et tilsynsråd; B2; Wirtschaft/Finanzen/Unternehmen; Styret godkjente den planlagte fusjonen i går.; Der Aufsichtsrat stimmte der geplanten Fusion zu.
-no-wf-0109; Vorstand; en konsernledelse; en toppledelse; B2; Wirtschaft/Finanzen/Unternehmen; Konsernledelsen la fram sin nye vekststrategi.; Der Vorstand stellte seine neue Wachstumsstrategie vor.
+no-wf-0109; Vorstand; en konsernledelse; en toppledelse, et styre; B2; Wirtschaft/Finanzen/Unternehmen; Konsernledelsen la fram sin nye vekststrategi.; Der Vorstand stellte seine neue Wachstumsstrategie vor.
 no-wf-0110; Geschäftsführer; en daglig leder; en administrerende direktør; B2; Wirtschaft/Finanzen/Unternehmen; Den daglige lederen forklarte planen for de ansatte.; Der Geschäftsführer erklärte der Belegschaft den Plan.
 no-wf-0111; Übernahme; et oppkjøp; en overtakelse; B2; Wirtschaft/Finanzen/Unternehmen; Oppkjøpet av konkurrenten overrasket markedene i Oslo.; Die Übernahme des Konkurrenten überraschte die Märkte.
 no-wf-0112; Fusion; en fusjon; ; B2; Wirtschaft/Finanzen/Unternehmen; Fusjonen skapte den største banken i Europa.; Die Fusion schuf die größte Bank Europas.
@@ -126,9 +126,9 @@ no-wf-0123; Kaufkraft; en kjøpekraft; ; C1; Wirtschaft/Finanzen/Konjunktur; Sti
 no-wf-0124; Wertschöpfung; en verdiskaping; ; C1; Wirtschaft/Finanzen/Unternehmen; Det meste av verdiskapingen skjer i sluttmonteringen.; Die meiste Wertschöpfung entsteht in der Endmontage.
 no-wf-0125; Liquidität; en likviditet; ; C1; Wirtschaft/Finanzen/Unternehmen; Firmaet sikret likviditeten sin med en kredittramme.; Die Firma sicherte ihre Liquidität mit einer Kreditlinie.
 no-wf-0126; Eigenkapital; en egenkapital; ; C1; Wirtschaft/Finanzen/Unternehmen; Gründerne skjøt inn en million i egenkapital.; Die Gründer brachten eine Million Eigenkapital ein.
-no-wf-0127; Fremdkapital; en fremmedkapital; en lånekapital; C1; Wirtschaft/Finanzen/Unternehmen; Prosjektet ble hovedsakelig finansiert med fremmedkapital.; Das Projekt wurde überwiegend mit Fremdkapital finanziert.
+no-wf-0127; Fremdkapital; en fremmedkapital; en lånekapital, et lånekapital; C1; Wirtschaft/Finanzen/Unternehmen; Prosjektet ble hovedsakelig finansiert med fremmedkapital.; Das Projekt wurde überwiegend mit Fremdkapital finanziert.
 no-wf-0128; Abschreibung; en avskrivning; ; C1; Wirtschaft/Finanzen/Unternehmen; Avskrivningen av maskinene reduserer det skattepliktige overskuddet.; Die Abschreibung der Maschinen senkt den steuerpflichtigen Gewinn.
-no-wf-0129; Rücklage; en reserve; ; C1; Wirtschaft/Finanzen/Unternehmen; Foreningen bygde opp en reserve for dårlige tider.; Der Verein bildete eine Rücklage für schlechte Zeiten.
+no-wf-0129; Rücklage; en reserve; en buffer, en sparebuffer; C1; Wirtschaft/Finanzen/Unternehmen; Foreningen bygde opp en reserve for dårlige tider.; Der Verein bildete eine Rücklage für schlechte Zeiten.
 no-wf-0130; Tilgung; et avdrag; en nedbetaling; C1; Wirtschaft/Finanzen/Bank; Den månedlige terminen består av renter og avdrag.; Die monatliche Rate enthält Zinsen und Tilgung.
 no-wf-0131; Bonität; en kredittverdighet; ; C1; Wirtschaft/Finanzen/Bank; Kredittverdigheten din bestemmer vilkårene for lånet.; Deine Bonität bestimmt die Konditionen des Kredits.
 no-wf-0132; Bürgschaft; en kausjon; ; C1; Wirtschaft/Finanzen/Bank; Foreldrene hans gikk i kausjon for lånet.; Seine Eltern übernahmen eine Bürgschaft für den Kredit.

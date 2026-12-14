@@ -1,24 +1,24 @@
 # Niederländisch: Business – Projektmanagement
 id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Niederländisch; Beispiel Deutsch
-nl-pm-0001; Projekt; het project; ; A1; Business/Projektmanagement/Planung; Het nieuwe project begint over twee weken.; Das neue Projekt beginnt in zwei Wochen.
+nl-pm-0001; Projekt; het project; het plan; A1; Business/Projektmanagement/Planung; Het nieuwe project begint over twee weken.; Das neue Projekt beginnt in zwei Wochen.
 nl-pm-0002; Plan; het plan; ; A1; Business/Projektmanagement/Planung; We hebben een duidelijk plan nodig voor volgend jaar.; Wir brauchen einen klaren Plan für nächstes Jahr.
 nl-pm-0003; Team; het team; ; A1; Business/Projektmanagement/Team & Rollen; Ons team komt elke maandagochtend bijeen.; Unser Team trifft sich jeden Montagmorgen.
-nl-pm-0004; Ziel; het doel; de doelstelling; A1; Business/Projektmanagement/Planung; Het doel van het project is heel duidelijk.; Das Ziel des Projekts ist sehr klar.
-nl-pm-0005; beginnen; beginnen; starten; A1; Business/Projektmanagement/Zeitplan & Meilensteine; We beginnen maandag met het werk.; Wir beginnen die Arbeit am Montag.
+nl-pm-0004; Ziel; het doel; de doelstelling, de bedoeling; A1; Business/Projektmanagement/Planung; Het doel van het project is heel duidelijk.; Das Ziel des Projekts ist sehr klar.
+nl-pm-0005; beginnen; beginnen; starten, iets beginnen, met iets beginnen, aanvangen; A1; Business/Projektmanagement/Zeitplan & Meilensteine; We beginnen maandag met het werk.; Wir beginnen die Arbeit am Montag.
 nl-pm-0006; Aufgabe; de taak; de opdracht; A2; Business/Projektmanagement/Planung; Elk teamlid heeft een duidelijke taak.; Jedes Teammitglied hat eine klare Aufgabe.
 nl-pm-0007; Besprechung; de vergadering; het overleg, de bespreking; A2; Business/Projektmanagement/Team & Rollen, Arbeit/Beruf/Arbeitsalltag; De vergadering begint om negen uur in zaal vier.; Die Besprechung beginnt um neun in Raum vier.
 nl-pm-0008; planen; plannen; ; A2; Business/Projektmanagement/Planung; We plannen de volgende stappen samen.; Wir planen die nächsten Schritte gemeinsam.
 nl-pm-0009; Kosten; de kosten; ; A2; Business/Projektmanagement/Budget & Ressourcen; De kosten voor het project zijn te hoog.; Die Kosten für das Projekt sind zu hoch.
-nl-pm-0010; Bericht; het verslag; het rapport; A2; Business/Projektmanagement/Berichtswesen; Schrijf alstublieft elke vrijdag een kort verslag.; Bitte schreiben Sie jeden Freitag einen kurzen Bericht.
+nl-pm-0010; Bericht; het verslag; het rapport, het bericht; A2; Business/Projektmanagement/Berichtswesen; Schrijf alstublieft elke vrijdag een kort verslag.; Bitte schreiben Sie jeden Freitag einen kurzen Bericht.
 nl-pm-0011; Problem; het probleem; ; A2; Business/Projektmanagement/Risiken; We hebben een probleem met de software gevonden.; Wir haben ein Problem mit der Software gefunden.
 nl-pm-0012; Lösung; de oplossing; ; A2; Business/Projektmanagement/Risiken; Het team vond snel een goede oplossing.; Das Team fand schnell eine gute Lösung.
-nl-pm-0013; Ergebnis; het resultaat; de uitkomst; A2; Business/Projektmanagement/Abschluss; Het resultaat van de test was heel goed.; Das Ergebnis des Tests war sehr gut.
+nl-pm-0013; Ergebnis; het resultaat; de uitkomst, de uitslag; A2; Business/Projektmanagement/Abschluss; Het resultaat van de test was heel goed.; Das Ergebnis des Tests war sehr gut.
 nl-pm-0014; Kalender; de kalender; de agenda; A2; Business/Projektmanagement/Zeitplan & Meilensteine, Arbeit/Beruf/Arbeitsalltag; Alle afspraken staan in de projectkalender.; Alle Termine stehen im Projektkalender.
 nl-pm-0015; Liste; de lijst; ; A2; Business/Projektmanagement/Planung; Hier is een lijst van alle openstaande punten.; Hier ist eine Liste aller offenen Punkte.
-nl-pm-0016; Chef; de baas; de chef; A2; Business/Projektmanagement/Team & Rollen; Mijn baas wil het plan uiterlijk donderdag hebben.; Mein Chef möchte den Plan bis Donnerstag.
+nl-pm-0016; Chef; de baas; de chef, de leidinggevende; A2; Business/Projektmanagement/Team & Rollen; Mijn baas wil het plan uiterlijk donderdag hebben.; Mein Chef möchte den Plan bis Donnerstag.
 nl-pm-0017; Mitarbeiter; de medewerker; de werknemer; A2; Business/Projektmanagement/Team & Rollen; Elke medewerker kan het projectplan zien.; Jeder Mitarbeiter kann den Projektplan sehen.
 nl-pm-0018; Kunde; de klant; ; A2; Business/Projektmanagement/Team & Rollen; De klant wil volgende week een presentatie.; Der Kunde möchte nächste Woche eine Präsentation.
-nl-pm-0019; beenden; beëindigen; afronden, afmaken; A2; Business/Projektmanagement/Abschluss; We willen het werk voor Kerstmis beëindigen.; Wir wollen die Arbeit vor Weihnachten beenden.
+nl-pm-0019; beenden; beëindigen; afronden, afmaken, voltooien; A2; Business/Projektmanagement/Abschluss; We willen het werk voor Kerstmis beëindigen.; Wir wollen die Arbeit vor Weihnachten beenden.
 nl-pm-0020; Fehler; de fout; de vergissing; A2; Business/Projektmanagement/Risiken; Een fout in het plan kostte ons twee dagen.; Ein Fehler im Plan kostete uns zwei Tage.
 nl-pm-0021; Frage; de vraag; ; A2; Business/Projektmanagement/Team & Rollen; Heeft u een vraag over het plan?; Haben Sie eine Frage zum Plan?
 nl-pm-0022; Antwort; het antwoord; ; A2; Business/Projektmanagement/Team & Rollen; We hebben vandaag een antwoord van de klant nodig.; Wir brauchen heute eine Antwort vom Kunden.
@@ -28,15 +28,15 @@ nl-pm-0025; Idee; het idee; ; A2; Business/Projektmanagement/Planung; Hij had ee
 nl-pm-0026; Projektleiter; de projectleider; de projectmanager; B1; Business/Projektmanagement/Team & Rollen; De projectleider presenteert het plan op dinsdag.; Der Projektleiter stellt den Plan am Dienstag vor.
 nl-pm-0027; Projektplan; het projectplan; ; B1; Business/Projektmanagement/Planung; Het projectplan toont alle taken en deadlines.; Der Projektplan zeigt alle Aufgaben und Termine.
 nl-pm-0028; Meilenstein; de mijlpaal; ; B1; Business/Projektmanagement/Zeitplan & Meilensteine; We bereikten de eerste mijlpaal twee dagen eerder.; Wir erreichten den ersten Meilenstein zwei Tage früher.
-nl-pm-0029; Zeitplan; de planning; het tijdschema; B1; Business/Projektmanagement/Zeitplan & Meilensteine; De planning voor het project is erg krap.; Der Zeitplan für das Projekt ist sehr eng.
+nl-pm-0029; Zeitplan; de planning; het tijdschema, het rooster, het schema; B1; Business/Projektmanagement/Zeitplan & Meilensteine; De planning voor het project is erg krap.; Der Zeitplan für das Projekt ist sehr eng.
 nl-pm-0030; Frist; de termijn; de deadline; B1; Business/Projektmanagement/Zeitplan & Meilensteine; De termijn voor het rapport verstrijkt volgende week vrijdag.; Die Frist für den Bericht ist nächsten Freitag.
-nl-pm-0031; Budget; het budget; ; B1; Business/Projektmanagement/Budget & Ressourcen; Het budget voor dit jaar is bijna op.; Das Budget für dieses Jahr ist fast aufgebraucht.
-nl-pm-0032; Ressource; de resource; de hulpbron; B1; Business/Projektmanagement/Budget & Ressourcen; We hebben een extra resource nodig voor de testfase.; Wir brauchen eine weitere Ressource für die Testphase.
+nl-pm-0031; Budget; het budget; de begroting; B1; Business/Projektmanagement/Budget & Ressourcen; Het budget voor dit jaar is bijna op.; Das Budget für dieses Jahr ist fast aufgebraucht.
+nl-pm-0032; Ressource; de resource; de hulpbron, de bron; B1; Business/Projektmanagement/Budget & Ressourcen; We hebben een extra resource nodig voor de testfase.; Wir brauchen eine weitere Ressource für die Testphase.
 nl-pm-0033; Abteilung; de afdeling; ; B1; Business/Projektmanagement/Team & Rollen; Drie afdelingen werken samen aan dit project.; Drei Abteilungen arbeiten gemeinsam an diesem Projekt.
 nl-pm-0034; Verantwortung; de verantwoordelijkheid; ; B1; Business/Projektmanagement/Team & Rollen; Zij heeft de verantwoordelijkheid voor het hele budget.; Sie hat die Verantwortung für das gesamte Budget.
 nl-pm-0035; verantwortlich; verantwoordelijk; ; B1; Business/Projektmanagement/Team & Rollen; Hij is verantwoordelijk voor de testfase.; Er ist für die Testphase verantwortlich.
 nl-pm-0036; Teammitglied; het teamlid; ; B1; Business/Projektmanagement/Team & Rollen; Elk teamlid rapporteert wekelijks over de voortgang.; Jedes Teammitglied berichtet wöchentlich über den Fortschritt.
-nl-pm-0037; Rolle; de rol; ; B1; Business/Projektmanagement/Team & Rollen; Haar rol in het project veranderde vorige maand.; Ihre Rolle im Projekt änderte sich letzten Monat.
+nl-pm-0037; Rolle; de rol; de functie, de taak; B1; Business/Projektmanagement/Team & Rollen; Haar rol in het project veranderde vorige maand.; Ihre Rolle im Projekt änderte sich letzten Monat.
 nl-pm-0038; Aufgabenliste; de takenlijst; de to-dolijst; B1; Business/Projektmanagement/Planung; De takenlijst voor deze week is erg lang.; Die Aufgabenliste für diese Woche ist sehr lang.
 nl-pm-0039; Fortschritt; de voortgang; de vooruitgang, de vordering; B1; Business/Projektmanagement/Berichtswesen; We bespreken de vooruitgang in elke vergadering.; Wir besprechen den Fortschritt in jeder Besprechung.
 nl-pm-0040; Phase; de fase; ; B1; Business/Projektmanagement/Planung; Het project heeft in totaal vier fasen.; Das Projekt hat insgesamt vier Phasen.
@@ -65,7 +65,7 @@ nl-pm-0062; Genehmigung; de goedkeuring; de toestemming; B1; Business/Projektman
 nl-pm-0063; Telefonkonferenz; de telefonische vergadering; de conference call, de telefoonconferentie, het telefonisch overleg; B1; Business/Projektmanagement/Team & Rollen; De telefonische vergadering met de klant begint om tien uur.; Die Telefonkonferenz mit dem Kunden beginnt um zehn.
 nl-pm-0064; Zusammenarbeit; de samenwerking; ; B1; Business/Projektmanagement/Team & Rollen; Goede samenwerking tussen de teams bespaart veel tijd.; Gute Zusammenarbeit zwischen den Teams spart viel Zeit.
 nl-pm-0065; abschließen (ein Projekt abschließen); afronden; afsluiten, voltooien; B1; Business/Projektmanagement/Abschluss; We hebben de eerste fase zonder grote problemen afgerond.; Wir haben die erste Phase ohne größere Probleme abgeschlossen.
-nl-pm-0066; Umfang; de omvang; de scope; B2; Business/Projektmanagement/Planung; De omvang van het project groeide in de loop van het jaar.; Der Umfang des Projekts wuchs im Laufe des Jahres.
+nl-pm-0066; Umfang; de omvang; de scope, de hoeveelheid, het bedrag; B2; Business/Projektmanagement/Planung; De omvang van het project groeide in de loop van het jaar.; Der Umfang des Projekts wuchs im Laufe des Jahres.
 nl-pm-0067; Meilensteinplan; de mijlpalenplanning; het mijlpalenplan; B2; Business/Projektmanagement/Zeitplan & Meilensteine; De mijlpalenplanning hangt aan de muur van ons kantoor.; Der Meilensteinplan hängt an der Wand unseres Büros.
 nl-pm-0068; Puffer; de buffer; de marge, de speling; B2; Business/Projektmanagement/Zeitplan & Meilensteine; We planden een buffer van twee weken voor de start.; Wir planten einen Puffer von zwei Wochen vor dem Start.
 nl-pm-0069; Vorlaufzeit; de levertijd; de doorlooptijd, de aanlooptijd; B2; Business/Projektmanagement/Zeitplan & Meilensteine; De levertijd voor deze onderdelen is acht weken.; Die Vorlaufzeit für diese Teile beträgt acht Wochen.
@@ -76,24 +76,24 @@ nl-pm-0073; Ausgaben; de uitgaven; ; B2; Business/Projektmanagement/Budget & Res
 nl-pm-0074; Mittel (finanzielle Mittel); de middelen; de gelden, de fondsen; B2; Business/Projektmanagement/Budget & Ressourcen; De middelen voor de tweede fase zijn al goedgekeurd.; Die Mittel für die zweite Phase sind bereits genehmigt.
 nl-pm-0075; zuweisen; toewijzen; toekennen; B2; Business/Projektmanagement/Budget & Ressourcen; We wijzen het budget toe aan de verschillende werkpakketten.; Wir weisen das Budget den verschiedenen Arbeitspaketen zu.
 nl-pm-0076; Ressourcenplanung; de resourceplanning; de capaciteitsplanning, de middelenplanning; B2; Business/Projektmanagement/Budget & Ressourcen; Een goede resourceplanning voorkomt stress aan het einde.; Eine gute Ressourcenplanung vermeidet Stress am Ende.
-nl-pm-0077; Personal; het personeel; ; B2; Business/Projektmanagement/Team & Rollen; We hebben meer personeel nodig voor de drukke zomermaanden.; Wir brauchen mehr Personal für die arbeitsreichen Sommermonate.
+nl-pm-0077; Personal; het personeel; de medewerkers; B2; Business/Projektmanagement/Team & Rollen; We hebben meer personeel nodig voor de drukke zomermaanden.; Wir brauchen mehr Personal für die arbeitsreichen Sommermonate.
 nl-pm-0078; einstellen (neue Mitarbeiter einstellen); aannemen; in dienst nemen, aanstellen; B2; Business/Projektmanagement/Team & Rollen; Het bedrijf wil nog twee ingenieurs aannemen.; Die Firma plant, zwei weitere Ingenieure einzustellen.
 nl-pm-0079; auslagern; uitbesteden; outsourcen; B2; Business/Projektmanagement/Budget & Ressourcen; We besloten de tests aan een partner uit te besteden.; Wir beschlossen, die Tests an einen Partner auszulagern.
 nl-pm-0080; Dienstleister; de dienstverlener; ; B2; Business/Projektmanagement/Team & Rollen; Een externe dienstverlener ondersteunt ons IT-team.; Ein externer Dienstleister unterstützt unser IT-Team.
 nl-pm-0081; Risikobewertung; de risicobeoordeling; de risicoanalyse, de risico-evaluatie; B2; Business/Projektmanagement/Risiken; De risicobeoordeling toonde drie kritieke punten.; Die Risikobewertung zeigte drei kritische Punkte.
 nl-pm-0082; Risikomanagement; het risicomanagement; het risicobeheer; B2; Business/Projektmanagement/Risiken; Risicomanagement is onderdeel van elke projectfase.; Risikomanagement ist Teil jeder Projektphase.
 nl-pm-0083; Auswirkung; het gevolg; de impact, het effect, de uitwerking; B2; Business/Projektmanagement/Risiken; De vertraging heeft grote gevolgen voor het budget.; Die Verzögerung hat große Auswirkungen auf das Budget.
-nl-pm-0084; Notfallplan; het noodplan; het calamiteitenplan; B2; Business/Projektmanagement/Risiken; We stelden een noodplan op voor een systeemstoring.; Wir erstellten einen Notfallplan für einen Systemausfall.
+nl-pm-0084; Notfallplan; het noodplan; het calamiteitenplan, het rampenplan; B2; Business/Projektmanagement/Risiken; We stelden een noodplan op voor een systeemstoring.; Wir erstellten einen Notfallplan für einen Systemausfall.
 nl-pm-0085; Interessenvertreter; de belanghebbende; de stakeholder; B2; Business/Projektmanagement/Team & Rollen; Elke belanghebbende ontvangt het maandelijkse statusrapport.; Jeder Interessenvertreter erhält den monatlichen Statusbericht.
 nl-pm-0086; Projektsponsor; de projectsponsor; de opdrachtgever; B2; Business/Projektmanagement/Team & Rollen; De projectsponsor keurde het extra budget goed.; Der Projektsponsor genehmigte das zusätzliche Budget.
 nl-pm-0087; Protokoll (Protokoll führen); de notulen; het verslag; B2; Business/Projektmanagement/Berichtswesen; Stuur de notulen vandaag nog naar alle deelnemers.; Bitte senden Sie das Protokoll heute an alle Teilnehmer.
-nl-pm-0088; Tagesordnung; de agenda; ; B2; Business/Projektmanagement/Berichtswesen; De agenda voor de vergadering heeft vijf punten.; Die Tagesordnung für die Besprechung hat fünf Punkte.
+nl-pm-0088; Tagesordnung; de agenda; de vergaderagenda; B2; Business/Projektmanagement/Berichtswesen; De agenda voor de vergadering heeft vijf punten.; Die Tagesordnung für die Besprechung hat fünf Punkte.
 nl-pm-0089; Statusbericht; het statusrapport; de statusupdate; B2; Business/Projektmanagement/Berichtswesen; Het wekelijkse statusrapport gaat naar de stuurgroep.; Der wöchentliche Statusbericht geht an den Lenkungsausschuss.
 nl-pm-0090; Fortschrittsbericht; het voortgangsrapport; het voortgangsverslag; B2; Business/Projektmanagement/Berichtswesen; Het voortgangsrapport toont een vertraging van vijf dagen.; Der Fortschrittsbericht zeigt eine Verzögerung von fünf Tagen.
 nl-pm-0091; Kennzahl; het kengetal; de indicator, de prestatie-indicator; B2; Business/Projektmanagement/Berichtswesen; Dit kengetal meet de kwaliteit van ons werk.; Diese Kennzahl misst die Qualität unserer Arbeit.
 nl-pm-0092; berichten; berichten; verslag doen, melden, rapporteren; B2; Business/Projektmanagement/Berichtswesen; De teamleiders berichten de projectleider wekelijks.; Die Teamleiter berichten dem Projektleiter wöchentlich.
-nl-pm-0093; Abweichung; de afwijking; ; B2; Business/Projektmanagement/Berichtswesen; Elke afwijking van het plan moet worden verklaard.; Jede Abweichung vom Plan muss erklärt werden.
-nl-pm-0094; Prognose; de prognose; de voorspelling; B2; Business/Projektmanagement/Berichtswesen; De prognose toont hogere kosten in de slotfase.; Die Prognose zeigt höhere Kosten in der Schlussphase.
+nl-pm-0093; Abweichung; de afwijking; het verschil; B2; Business/Projektmanagement/Berichtswesen; Elke afwijking van het plan moet worden verklaard.; Jede Abweichung vom Plan muss erklärt werden.
+nl-pm-0094; Prognose; de prognose; de voorspelling, de verwachting; B2; Business/Projektmanagement/Berichtswesen; De prognose toont hogere kosten in de slotfase.; Die Prognose zeigt höhere Kosten in der Schlussphase.
 nl-pm-0095; Schätzung; de schatting; de raming; B2; Business/Projektmanagement/Budget & Ressourcen; De eerste schatting was veel te optimistisch.; Die erste Schätzung war viel zu optimistisch.
 nl-pm-0096; schätzen (die Kosten schätzen); schatten; ramen, inschatten; B2; Business/Projektmanagement/Budget & Ressourcen; We schatten de inspanning op ongeveer veertig dagen.; Wir schätzen den Aufwand auf rund vierzig Tage.
 nl-pm-0097; Abnahme (die Abnahme durch den Kunden); de acceptatie; de oplevering; B2; Business/Projektmanagement/Abschluss; De acceptatie door de klant is gepland voor vrijdag.; Die Abnahme durch den Kunden ist für Freitag geplant.
@@ -106,7 +106,7 @@ nl-pm-0103; agil; agile; agiel; B2; Business/Projektmanagement/Agile; Onze afdel
 nl-pm-0104; Iteration; de iteratie; de cyclus; B2; Business/Projektmanagement/Agile; Elke iteratie eindigt met een korte terugblik.; Jede Iteration endet mit einer kurzen Rückschau.
 nl-pm-0105; Retrospektive; de retrospectieve; de retrospective, de retro; B2; Business/Projektmanagement/Agile; In de retrospectieve bespreekt het team mogelijke verbeteringen.; In der Retrospektive bespricht das Team mögliche Verbesserungen.
 nl-pm-0106; priorisieren; prioriteren; prioriteit geven, prioriteiten stellen; B2; Business/Projektmanagement/Planung; We prioriteren de taken op waarde en inspanning.; Wir priorisieren die Aufgaben nach Wert und Aufwand.
-nl-pm-0107; genehmigen; goedkeuren; toestemming geven; B2; Business/Projektmanagement/Abschluss; Het bestuur keurde het budget voor de volgende fase goed.; Der Vorstand genehmigte das Budget für die nächste Phase.
+nl-pm-0107; genehmigen; goedkeuren; toestemming geven, toestaan; B2; Business/Projektmanagement/Abschluss; Het bestuur keurde het budget voor de volgende fase goed.; Der Vorstand genehmigte das Budget für die nächste Phase.
 nl-pm-0108; Arbeitsbelastung; de werkdruk; de werkbelasting, de werklast; B2; Business/Projektmanagement/Team & Rollen; De werkdruk van het team is momenteel erg hoog.; Die Arbeitsbelastung des Teams ist derzeit sehr hoch.
 nl-pm-0109; Zwischenbericht; het tussenrapport; het tussentijdse rapport, het tussenverslag; B2; Business/Projektmanagement/Berichtswesen; Het tussenrapport moet eind juni klaar zijn.; Der Zwischenbericht ist Ende Juni fällig.
 nl-pm-0110; delegieren; delegeren; ; B2; Business/Projektmanagement/Team & Rollen; Een goede leider weet hoe je taken delegeert.; Eine gute Führungskraft weiß, wie man Aufgaben delegiert.
@@ -124,8 +124,8 @@ nl-pm-0121; Gantt-Diagramm; het Gantt-diagram; de Gantt-grafiek, de Gantt-chart;
 nl-pm-0122; Arbeitspaket; het werkpakket; ; C1; Business/Projektmanagement/Planung; Elk werkpakket heeft een verantwoordelijke en een deadline.; Jedes Arbeitspaket hat einen Verantwortlichen und eine Frist.
 nl-pm-0123; Projektstrukturplan; de work breakdown structure; de werkverdelingsstructuur, de productdecompositie; C1; Business/Projektmanagement/Planung; De work breakdown structure verdeelt het project in pakketten.; Der Projektstrukturplan gliedert das Projekt in Pakete.
 nl-pm-0124; Ressourcenengpass; het capaciteitstekort; het resourcetekort, het tekort aan middelen; C1; Business/Projektmanagement/Budget & Ressourcen; Een capaciteitstekort bij het testen bedreigt de startdatum.; Ein Ressourcenengpass im Test gefährdet den Starttermin.
-nl-pm-0125; Engpass; het knelpunt; de bottleneck; C1; Business/Projektmanagement/Risiken; Het goedkeuringsproces is momenteel het grootste knelpunt.; Der Genehmigungsprozess ist derzeit der größte Engpass.
-nl-pm-0126; mindern; verminderen; beperken, verkleinen; C1; Business/Projektmanagement/Risiken; We verminderen het risico door een extra leverancier.; Wir mindern das Risiko durch einen zusätzlichen Lieferanten.
+nl-pm-0125; Engpass; het knelpunt; de bottleneck, de flessenhals; C1; Business/Projektmanagement/Risiken; Het goedkeuringsproces is momenteel het grootste knelpunt.; Der Genehmigungsprozess ist derzeit der größte Engpass.
+nl-pm-0126; mindern; verminderen; beperken, verkleinen, verzachten; C1; Business/Projektmanagement/Risiken; We verminderen het risico door een extra leverancier.; Wir mindern das Risiko durch einen zusätzlichen Lieferanten.
 nl-pm-0127; Risikobereitschaft; de risicobereidheid; de risicoacceptatie; C1; Business/Projektmanagement/Risiken; Het bestuur definieerde een lage risicobereidheid voor dit programma.; Der Vorstand definierte eine geringe Risikobereitschaft für dieses Programm.
 nl-pm-0128; Eskalation; de escalatie; ; C1; Business/Projektmanagement/Risiken; De escalatie naar de stuurgroep loste het conflict op.; Die Eskalation an den Lenkungsausschuss löste den Konflikt.
 nl-pm-0129; eskalieren; escaleren; ; C1; Business/Projektmanagement/Risiken; Onopgeloste problemen escaleren naar de projectsponsor.; Ungelöste Probleme eskalieren zum Projektsponsor.

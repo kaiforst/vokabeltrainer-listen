@@ -5,11 +5,11 @@ fr-mk-0002; Radio; la radio; ; A1; Medien/Kommunikation/Fernsehen & Radio; Nous 
 fr-mk-0003; Fernsehen; la télévision; la télé; A1; Medien/Kommunikation/Fernsehen & Radio; Ce soir, il y a un bon film à la télévision.; Heute Abend kommt ein guter Film im Fernsehen.
 fr-mk-0004; Film; le film; ; A1; Medien/Kommunikation/Fernsehen & Radio; Le film commence à huit heures du soir.; Der Film beginnt um acht Uhr abends.
 fr-mk-0005; Buch; le livre; ; A1; Medien/Kommunikation/Bücher & Lesen; Elle lit un livre sur les vieux films.; Sie liest ein Buch über alte Filme.
-fr-mk-0006; Brief; la lettre; ; A1; Medien/Kommunikation/Telefon & Post; J'ai écrit une longue lettre à ma grand-mère.; Ich habe meiner Großmutter einen langen Brief geschrieben.
+fr-mk-0006; Brief; la lettre; le courrier; A1; Medien/Kommunikation/Telefon & Post; J'ai écrit une longue lettre à ma grand-mère.; Ich habe meiner Großmutter einen langen Brief geschrieben.
 fr-mk-0007; Frage; la question; ; A1; Medien/Kommunikation/Gespräch & Meinung; Est-ce que je peux te poser une petite question ?; Darf ich dir eine kurze Frage stellen?
 fr-mk-0008; Antwort; la réponse; ; A1; Medien/Kommunikation/Gespräch & Meinung; J'attends encore ta réponse.; Ich warte noch auf deine Antwort.
-fr-mk-0009; fragen; demander; ; A1; Medien/Kommunikation/Gespräch & Meinung; Tu peux toujours me demander de l'aide.; Du kannst mich immer um Hilfe fragen.
-fr-mk-0010; antworten; répondre; ; A1; Medien/Kommunikation/Gespräch & Meinung; Il n'a pas répondu à mon dernier e-mail.; Er hat auf meine letzte E-Mail nicht geantwortet.
+fr-mk-0009; fragen; demander; poser une question; A1; Medien/Kommunikation/Gespräch & Meinung; Tu peux toujours me demander de l'aide.; Du kannst mich immer um Hilfe fragen.
+fr-mk-0010; antworten; répondre; réagir; A1; Medien/Kommunikation/Gespräch & Meinung; Il n'a pas répondu à mon dernier e-mail.; Er hat auf meine letzte E-Mail nicht geantwortet.
 fr-mk-0011; sprechen; parler; ; A1; Medien/Kommunikation/Gespräch & Meinung; Elle parle très bien trois langues.; Sie spricht drei Sprachen sehr gut.
 fr-mk-0012; hören; entendre; écouter; A1; Medien/Kommunikation/Fernsehen & Radio; J'entends de la musique qui vient de la maison du voisin.; Ich höre Musik aus dem Haus des Nachbarn.
 fr-mk-0013; lesen; lire; ; A1; Medien/Kommunikation/Bücher & Lesen; Les enfants lisent une histoire avant de dormir.; Die Kinder lesen vor dem Schlafen eine Geschichte.
@@ -17,30 +17,30 @@ fr-mk-0014; schreiben; écrire; ; A1; Medien/Kommunikation/Telefon & Post; Je t'
 fr-mk-0015; sagen; dire; ; A1; Medien/Kommunikation/Gespräch & Meinung; Qu'est-ce qu'il a dit sur le nouveau plan ?; Was hat er über den neuen Plan gesagt?
 fr-mk-0016; anrufen; appeler; téléphoner; A1; Medien/Kommunikation/Telefon & Post; Je t'appelle demain après le travail.; Ich rufe dich morgen nach der Arbeit an.
 fr-mk-0017; Wort; le mot; ; A1; Medien/Kommunikation/Gespräch & Meinung; J'apprends dix nouveaux mots chaque jour.; Ich lerne jeden Tag zehn neue Wörter.
-fr-mk-0018; Sprache; la langue; ; A1; Medien/Kommunikation/Gespräch & Meinung; L'anglais est une langue importante pour le travail.; Englisch ist eine wichtige Sprache für die Arbeit.
+fr-mk-0018; Sprache; la langue; le langage; A1; Medien/Kommunikation/Gespräch & Meinung; L'anglais est une langue importante pour le travail.; Englisch ist eine wichtige Sprache für die Arbeit.
 fr-mk-0019; Musik; la musique; ; A1; Medien/Kommunikation/Fernsehen & Radio; La radio passe de la musique toute la journée.; Das Radio spielt den ganzen Tag Musik.
-fr-mk-0020; Bild; l'image; la photo; A1; Medien/Kommunikation/Nachrichten & Presse; Il y a une grande image dans le journal.; In der Zeitung ist ein großes Bild.
-fr-mk-0021; Nachrichten; les informations; les infos, le journal télévisé; A2; Medien/Kommunikation/Nachrichten & Presse; Nous regardons les informations tous les soirs à huit heures.; Wir schauen jeden Abend um acht die Nachrichten.
+fr-mk-0020; Bild; l'image; la photo, le tableau; A1; Medien/Kommunikation/Nachrichten & Presse; Il y a une grande image dans le journal.; In der Zeitung ist ein großes Bild.
+fr-mk-0021; Nachrichten; les informations; les infos, le journal télévisé, le journal; A2; Medien/Kommunikation/Nachrichten & Presse; Nous regardons les informations tous les soirs à huit heures.; Wir schauen jeden Abend um acht die Nachrichten.
 fr-mk-0022; Zeitschrift; le magazine; la revue; A2; Medien/Kommunikation/Nachrichten & Presse; Ce magazine paraît une fois par mois.; Diese Zeitschrift erscheint einmal im Monat.
-fr-mk-0023; Artikel; l'article; ; A2; Medien/Kommunikation/Nachrichten & Presse; J'ai lu un article intéressant sur l'alimentation saine.; Ich habe einen interessanten Artikel über gesundes Essen gelesen.
+fr-mk-0023; Artikel; l'article; la marchandise, l'objet; A2; Medien/Kommunikation/Nachrichten & Presse; J'ai lu un article intéressant sur l'alimentation saine.; Ich habe einen interessanten Artikel über gesundes Essen gelesen.
 fr-mk-0024; Werbung; la publicité; la pub; A2; Medien/Kommunikation/Werbung; Il y a trop de publicité à la télévision.; Im Fernsehen gibt es zu viel Werbung.
 fr-mk-0025; Plakat; l'affiche; ; A2; Medien/Kommunikation/Werbung; L'affiche du concert est accrochée partout.; Das Plakat für das Konzert hängt überall.
 fr-mk-0026; Sender; la station; la chaîne, l'émetteur; A2; Medien/Kommunikation/Fernsehen & Radio; Cette station passe de vieilles chansons la nuit.; Dieser Sender spielt nachts alte Lieder.
 fr-mk-0027; Sendung; l'émission; le programme; A2; Medien/Kommunikation/Fernsehen & Radio; L'émission sur les animaux commence à sept heures.; Die Sendung über Tiere beginnt um sieben.
-fr-mk-0028; Serie; la série; ; A2; Medien/Kommunikation/Fernsehen & Radio; Nous avons regardé toute la série en un week-end.; Wir haben die ganze Serie an einem Wochenende geschaut.
+fr-mk-0028; Serie; la série; la suite; A2; Medien/Kommunikation/Fernsehen & Radio; Nous avons regardé toute la série en un week-end.; Wir haben die ganze Serie an einem Wochenende geschaut.
 fr-mk-0029; Schauspieler; l'acteur; le comédien, l'actrice; A2; Medien/Kommunikation/Fernsehen & Radio; L'acteur est célèbre dans le monde entier.; Der Schauspieler ist auf der ganzen Welt berühmt.
 fr-mk-0030; Interview; l'interview; l'entretien; A2; Medien/Kommunikation/Nachrichten & Presse; La chanteuse a donné une interview après le concert.; Die Sängerin gab nach dem Konzert ein Interview.
 fr-mk-0031; Reporter; le reporter; la reporter; A2; Medien/Kommunikation/Nachrichten & Presse; Le reporter a posé des questions difficiles au ministre.; Der Reporter stellte dem Minister schwierige Fragen.
-fr-mk-0032; Journalist; le journaliste; la journaliste; A2; Medien/Kommunikation/Nachrichten & Presse; Le journaliste écrit pour un grand journal.; Der Journalist schreibt für eine große Zeitung.
+fr-mk-0032; Journalist; le journaliste; la journaliste, le reporter; A2; Medien/Kommunikation/Nachrichten & Presse; Le journaliste écrit pour un grand journal.; Der Journalist schreibt für eine große Zeitung.
 fr-mk-0033; Kino; le cinéma; ; A2; Medien/Kommunikation/Fernsehen & Radio, Freizeit/Ausgehen; Nous allons au cinéma vendredi.; Wir gehen am Freitag ins Kino.
 fr-mk-0034; erzählen; raconter; ; A2; Medien/Kommunikation/Gespräch & Meinung; Papi nous raconte des histoires de son enfance.; Opa erzählt uns Geschichten aus seiner Kindheit.
 fr-mk-0035; erklären; expliquer; ; A2; Medien/Kommunikation/Gespräch & Meinung; Tu peux m'expliquer ce mot ?; Kannst du mir dieses Wort erklären?
 fr-mk-0036; verstehen; comprendre; ; A2; Medien/Kommunikation/Gespräch & Meinung; Je n'ai pas compris la dernière phrase.; Ich habe den letzten Satz nicht verstanden.
 fr-mk-0037; wiederholen; répéter; ; A2; Medien/Kommunikation/Gespräch & Meinung; Tu pourrais répéter la question plus lentement, s'il te plaît ?; Könntest du die Frage bitte langsamer wiederholen?
-fr-mk-0038; diskutieren; discuter; ; A2; Medien/Kommunikation/Gespräch & Meinung; Nous avons longtemps discuté du film.; Wir haben lange über den Film diskutiert.
+fr-mk-0038; diskutieren; discuter; débattre, discuter de; A2; Medien/Kommunikation/Gespräch & Meinung; Nous avons longtemps discuté du film.; Wir haben lange über den Film diskutiert.
 fr-mk-0039; Meinung; l'opinion; l'avis; A2; Medien/Kommunikation/Gespräch & Meinung; Chacun a une opinion différente sur ce sujet.; Jeder hat eine andere Meinung zu diesem Thema.
-fr-mk-0040; Gespräch; la conversation; l'entretien; A2; Medien/Kommunikation/Gespräch & Meinung; Nous avons eu une longue conversation sur le voyage.; Wir hatten ein langes Gespräch über die Reise.
-fr-mk-0041; Anruf; l'appel; le coup de fil, l'appel téléphonique; A2; Medien/Kommunikation/Telefon & Post; J'ai reçu un appel de mon vieil ami.; Ich bekam einen Anruf von meinem alten Freund.
+fr-mk-0040; Gespräch; la conversation; l'entretien, la discussion; A2; Medien/Kommunikation/Gespräch & Meinung; Nous avons eu une longue conversation sur le voyage.; Wir hatten ein langes Gespräch über die Reise.
+fr-mk-0041; Anruf; l'appel; le coup de fil, l'appel téléphonique, le coup de téléphone; A2; Medien/Kommunikation/Telefon & Post; J'ai reçu un appel de mon vieil ami.; Ich bekam einen Anruf von meinem alten Freund.
 fr-mk-0042; Postkarte; la carte postale; ; A2; Medien/Kommunikation/Telefon & Post, Reisen/Urlaub; Elle nous a envoyé une carte postale de la mer.; Sie hat uns eine Postkarte vom Meer geschickt.
 fr-mk-0043; Briefmarke; le timbre; ; A2; Medien/Kommunikation/Telefon & Post; Tu as besoin d'un timbre pour cette lettre.; Du brauchst eine Briefmarke für diesen Brief.
 fr-mk-0044; schicken; envoyer; ; A2; Medien/Kommunikation/Telefon & Post; Je t'envoie les photos demain.; Ich schicke dir die Fotos morgen.
@@ -53,10 +53,10 @@ fr-mk-0050; teilen; partager; ; A2; Medien/Kommunikation/Social Media; Elle part
 fr-mk-0051; Schlagzeile; le gros titre; le titre, la une; B1; Medien/Kommunikation/Nachrichten & Presse; L'accident a fait le gros titre du jour.; Der Unfall war die Schlagzeile des Tages.
 fr-mk-0052; Presse; la presse; ; B1; Medien/Kommunikation/Nachrichten & Presse; La presse a parlé de l'incendie en détail.; Die Presse berichtete ausführlich über den Brand.
 fr-mk-0053; Pressekonferenz; la conférence de presse; ; B1; Medien/Kommunikation/Nachrichten & Presse; L'entraîneur a répondu aux questions lors de la conférence de presse.; Der Trainer beantwortete Fragen auf der Pressekonferenz.
-fr-mk-0054; Bericht; le rapport; le compte rendu, le reportage; B1; Medien/Kommunikation/Nachrichten & Presse; Le rapport décrit la situation dans les écoles.; Der Bericht beschreibt die Lage an den Schulen.
-fr-mk-0055; berichten; rapporter; relater, rendre compte; B1; Medien/Kommunikation/Nachrichten & Presse; Plusieurs journaux ont rapporté l'adoption de la nouvelle loi.; Mehrere Zeitungen berichteten über das neue Gesetz.
+fr-mk-0054; Bericht; le rapport; le compte rendu, le reportage, l'enregistrement, le procès-verbal; B1; Medien/Kommunikation/Nachrichten & Presse; Le rapport décrit la situation dans les écoles.; Der Bericht beschreibt die Lage an den Schulen.
+fr-mk-0055; berichten; rapporter; relater, rendre compte, faire un rapport, signaler; B1; Medien/Kommunikation/Nachrichten & Presse; Plusieurs journaux ont rapporté l'adoption de la nouvelle loi.; Mehrere Zeitungen berichteten über das neue Gesetz.
 fr-mk-0056; Nachrichtensprecher; le présentateur du journal; le présentateur, la présentatrice; B1; Medien/Kommunikation/Fernsehen & Radio; Le présentateur du journal a lu les gros titres très calmement.; Der Nachrichtensprecher las die Schlagzeilen ganz ruhig vor.
-fr-mk-0057; Zuschauer; le téléspectateur; le spectateur, la téléspectatrice; B1; Medien/Kommunikation/Fernsehen & Radio; Des millions de téléspectateurs ont regardé la finale à la télévision.; Millionen Zuschauer sahen das Finale im Fernsehen.
+fr-mk-0057; Zuschauer; le téléspectateur; le spectateur, la téléspectatrice, la spectatrice, les spectateurs, le public, l'auditoire; B1; Medien/Kommunikation/Fernsehen & Radio; Des millions de téléspectateurs ont regardé la finale à la télévision.; Millionen Zuschauer sahen das Finale im Fernsehen.
 fr-mk-0058; Zuhörer; l'auditeur; l'auditrice; B1; Medien/Kommunikation/Fernsehen & Radio; Les auditeurs peuvent appeler directement la station de radio.; Die Zuhörer können direkt beim Radiosender anrufen.
 fr-mk-0059; Leser; le lecteur; la lectrice; B1; Medien/Kommunikation/Nachrichten & Presse; Beaucoup de lecteurs ont écrit des lettres au journal.; Viele Leser schrieben Briefe an die Zeitung.
 fr-mk-0060; veröffentlichen; publier; ; B1; Medien/Kommunikation/Nachrichten & Presse; Le journal a publié l'histoire lundi.; Die Zeitung veröffentlichte die Geschichte am Montag.
@@ -67,10 +67,10 @@ fr-mk-0064; Kanal (ein Kanal auf YouTube); la chaîne; ; B1; Medien/Kommunikatio
 fr-mk-0065; Liveübertragung; la retransmission en direct; le direct; B1; Medien/Kommunikation/Fernsehen & Radio; La retransmission en direct du match commence bientôt.; Die Liveübertragung des Spiels beginnt bald.
 fr-mk-0066; Dokumentarfilm; le documentaire; le film documentaire; B1; Medien/Kommunikation/Fernsehen & Radio; Nous avons regardé un documentaire sur l'océan.; Wir haben einen Dokumentarfilm über den Ozean gesehen.
 fr-mk-0067; Untertitel; les sous-titres; le sous-titre; B1; Medien/Kommunikation/Fernsehen & Radio; Je regarde les films anglais avec des sous-titres allemands.; Ich schaue englische Filme mit deutschen Untertiteln.
-fr-mk-0068; Werbespot; le spot publicitaire; la pub; B1; Medien/Kommunikation/Werbung; Le spot publicitaire amusant passe avant chaque vidéo.; Der lustige Werbespot läuft vor jedem Video.
-fr-mk-0069; Anzeige (eine Anzeige in der Zeitung); l'annonce; l'annonce publicitaire; B1; Medien/Kommunikation/Werbung; L'entreprise a passé une annonce dans le journal.; Die Firma schaltete eine Anzeige in der Zeitung.
+fr-mk-0068; Werbespot; le spot publicitaire; la pub, le spot; B1; Medien/Kommunikation/Werbung; Le spot publicitaire amusant passe avant chaque vidéo.; Der lustige Werbespot läuft vor jedem Video.
+fr-mk-0069; Anzeige (eine Anzeige in der Zeitung); l'annonce; l'annonce publicitaire, la pub; B1; Medien/Kommunikation/Werbung; L'entreprise a passé une annonce dans le journal.; Die Firma schaltete eine Anzeige in der Zeitung.
 fr-mk-0070; werben; faire de la publicité; promouvoir; B1; Medien/Kommunikation/Werbung; La marque fait surtout de la publicité sur les réseaux sociaux.; Die Marke wirbt hauptsächlich in den sozialen Medien.
-fr-mk-0071; Zielgruppe; le public cible; la cible; B1; Medien/Kommunikation/Werbung; Les jeunes parents sont le public cible de ce produit.; Junge Eltern sind die Zielgruppe dieses Produkts.
+fr-mk-0071; Zielgruppe; le public cible; la cible, le groupe cible; B1; Medien/Kommunikation/Werbung; Les jeunes parents sont le public cible de ce produit.; Junge Eltern sind die Zielgruppe dieses Produkts.
 fr-mk-0072; Marke; la marque; ; B1; Medien/Kommunikation/Werbung; Cette marque est particulièrement appréciée des adolescents.; Diese Marke ist besonders bei Teenagern beliebt.
 fr-mk-0073; soziale Medien; les réseaux sociaux; les médias sociaux; B1; Medien/Kommunikation/Social Media; Beaucoup de gens s'informent sur les réseaux sociaux.; Viele Menschen bekommen ihre Nachrichten aus den sozialen Medien.
 fr-mk-0074; soziales Netzwerk; le réseau social; ; B1; Medien/Kommunikation/Social Media; Le réseau social a supprimé des milliers de faux comptes.; Das soziale Netzwerk löschte Tausende gefälschte Konten.
@@ -89,7 +89,7 @@ fr-mk-0086; Blog; le blog; ; B1; Medien/Kommunikation/Social Media; Elle écrit 
 fr-mk-0087; Umfrage; le sondage; l'enquête; B1; Medien/Kommunikation/Gespräch & Meinung; Le sondage montre ce que pensent vraiment les jeunes.; Die Umfrage zeigt, was junge Leute wirklich denken.
 fr-mk-0088; Diskussion; la discussion; ; B1; Medien/Kommunikation/Gespräch & Meinung; Après le film, il y a eu une discussion animée.; Nach dem Film gab es eine lebhafte Diskussion.
 fr-mk-0089; überzeugen; convaincre; persuader; B1; Medien/Kommunikation/Gespräch & Meinung; Ses arguments m'ont finalement convaincu.; Ihre Argumente haben mich am Ende überzeugt.
-fr-mk-0090; zustimmen; être d'accord; approuver; B1; Medien/Kommunikation/Gespräch & Meinung; Sur ce point, je suis d'accord avec toi.; In diesem Punkt stimme ich dir zu.
+fr-mk-0090; zustimmen; être d'accord; approuver, accepter, donner son accord, consentir; B1; Medien/Kommunikation/Gespräch & Meinung; Sur ce point, je suis d'accord avec toi.; In diesem Punkt stimme ich dir zu.
 fr-mk-0091; widersprechen; contredire; ; B2; Medien/Kommunikation/Gespräch & Meinung; Je dois te contredire sur cette question.; Ich muss dir in dieser Frage widersprechen.
 fr-mk-0092; Debatte; le débat; ; B2; Medien/Kommunikation/Gespräch & Meinung; Le débat sur le nouvel aéroport a duré des heures.; Die Debatte über den neuen Flughafen dauerte Stunden.
 fr-mk-0093; Pressefreiheit; la liberté de la presse; ; B2; Medien/Kommunikation/Nachrichten & Presse; La liberté de la presse est protégée par la Constitution.; Die Pressefreiheit ist durch die Verfassung geschützt.
@@ -102,11 +102,11 @@ fr-mk-0099; Desinformation; la désinformation; ; B2; Medien/Kommunikation/Socia
 fr-mk-0100; Quelle (eine Quelle angeben); la source; ; B2; Medien/Kommunikation/Nachrichten & Presse; Un bon journaliste vérifie toujours soigneusement ses sources.; Ein guter Journalist prüft seine Quellen immer sorgfältig.
 fr-mk-0101; Glaubwürdigkeit; la crédibilité; ; B2; Medien/Kommunikation/Nachrichten & Presse; Le scandale a nui à la crédibilité du journal.; Der Skandal beschädigte die Glaubwürdigkeit der Zeitung.
 fr-mk-0102; glaubwürdig; crédible; ; B2; Medien/Kommunikation/Nachrichten & Presse; Le témoin a fait une impression très crédible.; Der Zeuge machte einen sehr glaubwürdigen Eindruck.
-fr-mk-0103; voreingenommen; partial; de parti pris, biaisé; B2; Medien/Kommunikation/Gespräch & Meinung; Les critiques disent que le reportage est clairement partial.; Kritiker sagen, der Bericht ist eindeutig voreingenommen.
+fr-mk-0103; voreingenommen; partial; de parti pris, biaisé, prévenu; B2; Medien/Kommunikation/Gespräch & Meinung; Les critiques disent que le reportage est clairement partial.; Kritiker sagen, der Bericht ist eindeutig voreingenommen.
 fr-mk-0104; Berichterstattung; la couverture médiatique; la couverture; B2; Medien/Kommunikation/Nachrichten & Presse; La couverture médiatique de l'élection était très équilibrée.; Die Berichterstattung über die Wahl war sehr ausgewogen.
 fr-mk-0105; Auflage (die Auflage einer Zeitung); le tirage; ; B2; Medien/Kommunikation/Nachrichten & Presse; Le tirage des journaux imprimés continue de baisser.; Die Auflage gedruckter Zeitungen sinkt weiter.
 fr-mk-0106; Einschaltquote; l'audience; l'audimat, les audiences; B2; Medien/Kommunikation/Fernsehen & Radio; L'émission a été supprimée à cause d'une mauvaise audience.; Die Sendung wurde wegen schlechter Einschaltquoten abgesetzt.
-fr-mk-0107; Öffentlichkeit; le public; le grand public; B2; Medien/Kommunikation/Nachrichten & Presse; Les résultats ont été présentés au public aujourd'hui.; Die Ergebnisse wurden heute der Öffentlichkeit vorgestellt.
+fr-mk-0107; Öffentlichkeit; le public; le grand public, l'opinion publique; B2; Medien/Kommunikation/Nachrichten & Presse; Les résultats ont été présentés au public aujourd'hui.; Die Ergebnisse wurden heute der Öffentlichkeit vorgestellt.
 fr-mk-0108; öffentlich-rechtlicher Rundfunk; l'audiovisuel public; le service public audiovisuel; B2; Medien/Kommunikation/Fernsehen & Radio; L'audiovisuel public est financé par une redevance mensuelle.; Der öffentlich-rechtliche Rundfunk wird durch monatliche Beiträge finanziert.
 fr-mk-0109; Boulevardzeitung; le journal à scandale; le tabloïd, la presse à scandale; B2; Medien/Kommunikation/Nachrichten & Presse; Le journal à scandale a publié des histoires folles sur le chanteur.; Die Boulevardzeitung druckte wilde Geschichten über den Sänger.
 fr-mk-0110; Pressemitteilung; le communiqué de presse; le communiqué; B2; Medien/Kommunikation/Nachrichten & Presse; L'entreprise a publié aujourd'hui un bref communiqué de presse.; Das Unternehmen veröffentlichte heute eine kurze Pressemitteilung.
@@ -116,16 +116,16 @@ fr-mk-0113; Kritik; la critique; les critiques; B2; Medien/Kommunikation/Gesprä
 fr-mk-0114; Rezension; le compte rendu; la critique; B2; Medien/Kommunikation/Bücher & Lesen; Le roman a reçu aujourd'hui un compte rendu enthousiaste.; Der Roman erhielt heute eine begeisterte Rezension.
 fr-mk-0115; Werbekampagne; la campagne publicitaire; la campagne de publicité; B2; Medien/Kommunikation/Werbung; La campagne publicitaire a coûté plusieurs millions d'euros.; Die Werbekampagne kostete mehrere Millionen Euro.
 fr-mk-0116; Verbraucher; le consommateur; la consommatrice; B2; Medien/Kommunikation/Werbung; La publicité influence les consommateurs plus qu'ils ne le pensent.; Werbung beeinflusst Verbraucher mehr, als sie denken.
-fr-mk-0117; beeinflussen; influencer; ; B2; Medien/Kommunikation/Werbung; Les réseaux sociaux influencent la façon dont les jeunes se voient.; Soziale Medien beeinflussen, wie junge Menschen sich selbst sehen.
+fr-mk-0117; beeinflussen; influencer; affecter, avoir un effet sur; B2; Medien/Kommunikation/Werbung; Les réseaux sociaux influencent la façon dont les jeunes se voient.; Soziale Medien beeinflussen, wie junge Menschen sich selbst sehen.
 fr-mk-0118; Manipulation; la manipulation; ; B2; Medien/Kommunikation/Werbung; Les experts mettent en garde contre la manipulation par la publicité ciblée.; Experten warnen vor Manipulation durch gezielte Werbung.
 fr-mk-0119; manipulieren; manipuler; ; B2; Medien/Kommunikation/Social Media; Certains comptes essaient de manipuler l'opinion publique.; Manche Konten versuchen, die öffentliche Meinung zu manipulieren.
-fr-mk-0120; Öffentlichkeitsarbeit; les relations publiques; la communication; B2; Medien/Kommunikation/Werbung, Arbeit/Beruf; Elle est responsable des relations publiques du musée.; Sie ist für die Öffentlichkeitsarbeit des Museums verantwortlich.
+fr-mk-0120; Öffentlichkeitsarbeit; les relations publiques; la communication, les RP; B2; Medien/Kommunikation/Werbung, Arbeit/Beruf; Elle est responsable des relations publiques du musée.; Sie ist für die Öffentlichkeitsarbeit des Museums verantwortlich.
 fr-mk-0121; Reichweite (die Reichweite einer Anzeige); la portée; la visibilité, l'audience; B2; Medien/Kommunikation/Social Media; Les vidéos drôles augmentent vite la portée d'une chaîne.; Lustige Videos erhöhen schnell die Reichweite eines Kanals.
 fr-mk-0122; viral gehen; devenir viral; faire le buzz; B2; Medien/Kommunikation/Social Media; La vidéo de danse est devenue virale en une journée.; Das Tanzvideo ging innerhalb eines Tages viral.
 fr-mk-0123; argumentieren; argumenter; ; B2; Medien/Kommunikation/Gespräch & Meinung; Elle argumente clairement et reste calme dans les débats.; Sie argumentiert klar und bleibt in Debatten ruhig.
 fr-mk-0124; Argument; l'argument; ; B2; Medien/Kommunikation/Gespräch & Meinung; Son argument le plus fort a convaincu même ses critiques.; Sein stärkstes Argument überzeugte sogar seine Kritiker.
 fr-mk-0125; Missverständnis; le malentendu; ; B2; Medien/Kommunikation/Gespräch & Meinung; Un petit malentendu a causé beaucoup d'ennuis.; Ein kleines Missverständnis verursachte viel Ärger.
-fr-mk-0126; andeuten; laisser entendre; suggérer, insinuer; C1; Medien/Kommunikation/Gespräch & Meinung; Le ministre a laissé entendre que les impôts pourraient bientôt augmenter.; Der Minister deutete an, dass die Steuern bald steigen könnten.
+fr-mk-0126; andeuten; laisser entendre; suggérer, insinuer, sous-entendre, indiquer, signaler; C1; Medien/Kommunikation/Gespräch & Meinung; Le ministre a laissé entendre que les impôts pourraient bientôt augmenter.; Der Minister deutete an, dass die Steuern bald steigen könnten.
 fr-mk-0127; Stellung nehmen; prendre position; se prononcer; C1; Medien/Kommunikation/Gespräch & Meinung; L'entreprise a refusé de prendre position sur le scandale.; Das Unternehmen weigerte sich, zu dem Skandal Stellung zu nehmen.
 fr-mk-0128; Medienkompetenz; l'éducation aux médias; la culture médiatique; C1; Medien/Kommunikation/Social Media; Les écoles devraient enseigner l'éducation aux médias dès le plus jeune âge.; Schulen sollten Medienkompetenz von klein auf vermitteln.
 fr-mk-0129; Meinungsbildung; la formation de l'opinion; ; C1; Medien/Kommunikation/Gespräch & Meinung; Des médias indépendants sont indispensables à la libre formation de l'opinion.; Unabhängige Medien sind für die freie Meinungsbildung unverzichtbar.

@@ -2,7 +2,7 @@
 id; Deutsch; Italienisch; Weitere Antworten; Niveau; Themen; Beispiel Italienisch; Beispiel Deutsch
 it-fh-0001; Hobby; l'hobby; il passatempo; A1; Freizeit/Hobbys; Il mio nuovo hobby è dipingere piccoli quadri.; Mein neues Hobby ist das Malen kleiner Bilder.
 it-fh-0002; spielen; giocare; ; A1; Freizeit/Spiele; I bambini giocano in giardino ogni pomeriggio.; Die Kinder spielen jeden Nachmittag im Garten.
-it-fh-0003; Spiel; il gioco; la partita; A1; Freizeit/Spiele; Ci serve ancora un giocatore per questo gioco.; Wir brauchen noch einen Spieler für dieses Spiel.
+it-fh-0003; Spiel; il gioco; la partita, il videogioco; A1; Freizeit/Spiele; Ci serve ancora un giocatore per questo gioco.; Wir brauchen noch einen Spieler für dieses Spiel.
 it-fh-0004; Musik; la musica; ; A1; Freizeit/Musik; Ascolta la musica mentre torna a casa.; Sie hört Musik auf dem Weg nach Hause.
 it-fh-0005; singen; cantare; ; A1; Freizeit/Musik; Ogni mattina cantiamo insieme in cucina.; Wir singen jeden Morgen zusammen in der Küche.
 it-fh-0006; tanzen; ballare; danzare; A1; Freizeit/Ausgehen; Ballano tutta la notte nel piccolo locale.; Sie tanzen die ganze Nacht in dem kleinen Club.
@@ -21,7 +21,7 @@ it-fh-0018; Kino; il cinema; ; A1; Freizeit/Ausgehen; Venerdì sera andiamo al c
 it-fh-0019; Geburtstag; il compleanno; ; A1; Freizeit/Feste & Feiern; Quest'anno il suo compleanno è a maggio.; Ihr Geburtstag ist dieses Jahr im Mai.
 it-fh-0020; Geschenk; il regalo; il dono; A1; Freizeit/Feste & Feiern; Questo regalo è per la tua sorellina.; Dieses Geschenk ist für deine kleine Schwester.
 it-fh-0021; Spaß; il divertimento; ; A1; Freizeit/Hobbys; Al lago è stato un gran divertimento.; Wir hatten viel Spaß am See.
-it-fh-0022; hören; ascoltare; sentire; A1; Freizeit/Musik; Ascolto vecchie canzoni alla radio.; Ich höre alte Lieder im Radio.
+it-fh-0022; hören; ascoltare; sentire, udire; A1; Freizeit/Musik; Ascolto vecchie canzoni alla radio.; Ich höre alte Lieder im Radio.
 it-fh-0023; fernsehen; guardare la televisione; guardare la tv, guardare la TV; A1; Freizeit/Hobbys; La sera guardiamo spesso la televisione insieme.; Abends sehen wir oft zusammen fern.
 it-fh-0024; kochen; cucinare; ; A1; Freizeit/Hobbys, Alltag/Essen/Kochen; La domenica cucino per tutta la famiglia.; Sonntags koche ich für die ganze Familie.
 it-fh-0025; Garten; il giardino; l'orto; A1; Freizeit/Hobbys; Ogni fine settimana lavora nel suo giardino.; Sie arbeitet jedes Wochenende in ihrem Garten.
@@ -32,18 +32,18 @@ it-fh-0029; verlieren; perdere; ; A2; Freizeit/Spiele; A nessuno piace perdere d
 it-fh-0030; Konzert; il concerto; ; A2; Freizeit/Musik; Il concerto comincia alle otto nel parco.; Das Konzert beginnt um acht im Park.
 it-fh-0031; Lied; la canzone; ; A2; Freizeit/Musik; Questa canzone mi ricorda le nostre vacanze.; Dieses Lied erinnert mich an unseren Urlaub.
 it-fh-0032; Klavier; il pianoforte; il piano; A2; Freizeit/Musik; Suona il pianoforte da quando aveva sei anni.; Sie spielt Klavier, seit sie sechs Jahre alt ist.
-it-fh-0033; üben; esercitarsi; fare esercizio; A2; Freizeit/Musik; Si esercita con la chitarra un'ora al giorno.; Er übt täglich eine Stunde Gitarre.
+it-fh-0033; üben; esercitarsi; fare esercizio, fare pratica, allenarsi, praticare; A2; Freizeit/Musik; Si esercita con la chitarra un'ora al giorno.; Er übt täglich eine Stunde Gitarre.
 it-fh-0034; sammeln; collezionare; raccogliere; A2; Freizeit/Hobbys; Mio zio colleziona vecchie monete di molti paesi.; Mein Onkel sammelt alte Münzen aus vielen Ländern.
-it-fh-0035; Sammlung; la collezione; ; A2; Freizeit/Hobbys; La sua collezione di francobolli riempie tre album spessi.; Seine Sammlung von Briefmarken füllt drei dicke Alben.
+it-fh-0035; Sammlung; la collezione; la raccolta; A2; Freizeit/Hobbys; La sua collezione di francobolli riempie tre album spessi.; Seine Sammlung von Briefmarken füllt drei dicke Alben.
 it-fh-0036; zeichnen; disegnare; ; A2; Freizeit/Basteln & Handwerk; Disegna piccoli animali sul suo quaderno.; Sie zeichnet kleine Tiere in ihr Heft.
 it-fh-0037; basteln; fare lavoretti; fare bricolage, fare il fai da te; A2; Freizeit/Basteln & Handwerk; I bambini fanno lavoretti con carta e colla.; Die Kinder basteln mit Papier und Kleber.
-it-fh-0038; Ausflug; la gita; l'escursione; A2; Freizeit/Hobbys; Domenica facciamo una gita in collina.; Am Sonntag machen wir einen Ausflug in die Hügel.
+it-fh-0038; Ausflug; la gita; l'escursione, il viaggio; A2; Freizeit/Hobbys; Domenica facciamo una gita in collina.; Am Sonntag machen wir einen Ausflug in die Hügel.
 it-fh-0039; Picknick; il picnic; ; A2; Freizeit/Hobbys; Abbiamo fatto un bel picnic vicino al fiume.; Wir machten ein schönes Picknick am Fluss.
-it-fh-0040; Verein; il circolo; il club, l'associazione; A2; Freizeit/Hobbys; Fa parte del circolo degli scacchi da anni.; Er ist seit Jahren im Schachverein.
+it-fh-0040; Verein; il circolo; il club, l'associazione, la società sportiva; A2; Freizeit/Hobbys; Fa parte del circolo degli scacchi da anni.; Er ist seit Jahren im Schachverein.
 it-fh-0041; Mitglied; il socio; la socia, il membro; A2; Freizeit/Hobbys; Ogni socio paga ogni anno una piccola quota.; Jedes Mitglied zahlt jedes Jahr einen kleinen Beitrag.
 it-fh-0042; ausgehen; uscire; ; A2; Freizeit/Ausgehen; Ogni sabato sera usciamo con gli amici.; Wir gehen jeden Samstagabend mit Freunden aus.
 it-fh-0043; Feier; i festeggiamenti; la festa, la celebrazione; A2; Freizeit/Feste & Feiern; I festeggiamenti sono durati fino a tarda notte.; Die Feier dauerte bis spät in die Nacht.
-it-fh-0044; feiern; festeggiare; celebrare; A2; Freizeit/Feste & Feiern; Festeggiamo la fine dell'anno scolastico.; Wir feiern das Ende des Schuljahres.
+it-fh-0044; feiern; festeggiare; celebrare, fare festa; A2; Freizeit/Feste & Feiern; Festeggiamo la fine dell'anno scolastico.; Wir feiern das Ende des Schuljahres.
 it-fh-0045; Hochzeit; il matrimonio; le nozze; A2; Freizeit/Feste & Feiern; Il matrimonio si celebra in un piccolo paese.; Die Hochzeit findet in einem kleinen Dorf statt.
 it-fh-0046; einladen; invitare; ; A2; Freizeit/Feste & Feiern; Invitano trenta ospiti alla festa in giardino.; Sie laden dreißig Gäste zur Gartenparty ein.
 it-fh-0047; Einladung; l'invito; ; A2; Freizeit/Feste & Feiern; L'invito è arrivato due settimane prima della festa.; Die Einladung kam zwei Wochen vor der Party.
@@ -65,9 +65,9 @@ it-fh-0062; Kartenspiel; il gioco di carte; ; B1; Freizeit/Spiele; Questo gioco 
 it-fh-0063; Wettbewerb; il concorso; la gara, la competizione; B1; Freizeit/Spiele; Ha vinto il primo premio al concorso fotografico.; Sie gewann den ersten Preis beim Fotowettbewerb.
 it-fh-0064; Turnier; il torneo; ; B1; Freizeit/Spiele; Il circolo organizza un torneo di scacchi ogni primavera.; Der Verein organisiert jedes Frühjahr ein Schachturnier.
 it-fh-0065; Preis (einen Preis gewinnen); il premio; ; B1; Freizeit/Spiele; Il premio per il vincitore è un viaggio di un fine settimana.; Der Preis für den Sieger ist eine Wochenendreise.
-it-fh-0066; Bühne; il palco; il palcoscenico; B1; Freizeit/Musik; La band è salita sul palco alle nove.; Die Band betrat um neun die Bühne.
+it-fh-0066; Bühne; il palco; il palcoscenico, la scena; B1; Freizeit/Musik; La band è salita sul palco alle nove.; Die Band betrat um neun die Bühne.
 it-fh-0067; Auftritt; l'esibizione; la performance; B1; Freizeit/Musik; La sua prima esibizione ha reso orgogliosa tutta la famiglia.; Ihr erster Auftritt machte die ganze Familie stolz.
-it-fh-0068; Publikum; il pubblico; ; B1; Freizeit/Musik; Il pubblico ha applaudito per quasi dieci minuti.; Das Publikum klatschte fast zehn ganze Minuten.
+it-fh-0068; Publikum; il pubblico; gli spettatori; B1; Freizeit/Musik; Il pubblico ha applaudito per quasi dieci minuti.; Das Publikum klatschte fast zehn ganze Minuten.
 it-fh-0069; Eintrittskarte; il biglietto; il biglietto d'ingresso; B1; Freizeit/Ausgehen; Ho comprato due biglietti per lo spettacolo serale.; Ich habe zwei Eintrittskarten für die Spätvorstellung gekauft.
 it-fh-0070; Veranstaltung; l'evento; la manifestazione; B1; Freizeit/Ausgehen; L'evento si svolge nella vecchia fabbrica.; Die Veranstaltung findet in der alten Fabrik statt.
 it-fh-0071; stattfinden; avere luogo; svolgersi, tenersi; B1; Freizeit/Feste & Feiern; La festa avrà luogo alla fine di agosto.; Das Fest findet Ende August statt.
@@ -78,7 +78,7 @@ it-fh-0075; proben; provare; fare le prove; B1; Freizeit/Musik; Il gruppo prova 
 it-fh-0076; Melodie; la melodia; ; B1; Freizeit/Musik; La melodia mi è rimasta in testa per giorni.; Die Melodie blieb mir tagelang im Kopf.
 it-fh-0077; Roman; il romanzo; ; B1; Freizeit/Lesen; Sta scrivendo un romanzo su sua nonna.; Sie schreibt einen Roman über ihre Großmutter.
 it-fh-0078; Krimi; il giallo; il romanzo giallo, il poliziesco; B1; Freizeit/Lesen; Ho finito il giallo in una notte.; Ich habe den Krimi in einer Nacht ausgelesen.
-it-fh-0079; Gedicht; la poesia; ; B1; Freizeit/Lesen; Ha scritto una breve poesia per il suo compleanno.; Er schrieb ein kurzes Gedicht zu ihrem Geburtstag.
+it-fh-0079; Gedicht; la poesia; il componimento; B1; Freizeit/Lesen; Ha scritto una breve poesia per il suo compleanno.; Er schrieb ein kurzes Gedicht zu ihrem Geburtstag.
 it-fh-0080; Lesezeichen; il segnalibro; ; B1; Freizeit/Lesen; Il mio segnalibro è una vecchia cartolina di Roma.; Mein Lesezeichen ist eine alte Postkarte aus Rom.
 it-fh-0081; Handlung (die Handlung eines Films); la trama; ; B1; Freizeit/Lesen; La trama del libro è piena di sorprese.; Die Handlung des Buches ist voller Überraschungen.
 it-fh-0082; stricken; lavorare a maglia; fare la maglia; B1; Freizeit/Basteln & Handwerk; Mia zia lavora a maglia calzini caldi per tutta la famiglia.; Meine Tante strickt warme Socken für die ganze Familie.
@@ -88,7 +88,7 @@ it-fh-0085; Feuerwerk; i fuochi d'artificio; ; B1; Freizeit/Feste & Feiern; I fu
 it-fh-0086; Umzug (der Umzug an Karneval); la sfilata; il corteo; B1; Freizeit/Feste & Feiern; La sfilata colorata attraversa lentamente il centro storico.; Der bunte Umzug zieht langsam durch die Altstadt.
 it-fh-0087; Kostüm; il costume; il travestimento; B1; Freizeit/Feste & Feiern; Il suo costume ha vinto un piccolo premio alla festa.; Ihr Kostüm gewann einen kleinen Preis auf der Party.
 it-fh-0088; Kneipe; il pub; il bar, l'osteria; B1; Freizeit/Ausgehen; Ci troviamo al pub dietro l'angolo.; Wir treffen uns in der Kneipe um die Ecke.
-it-fh-0089; Zuschauer; lo spettatore; la spettatrice; B1; Freizeit/Ausgehen; Ogni spettatore ha ricevuto una bevanda gratis prima dello spettacolo.; Jeder Zuschauer bekam vor der Show ein Freigetränk.
+it-fh-0089; Zuschauer; lo spettatore; la spettatrice, gli spettatori, il pubblico, il telespettatore; B1; Freizeit/Ausgehen; Ogni spettatore ha ricevuto una bevanda gratis prima dello spettacolo.; Jeder Zuschauer bekam vor der Show ein Freigetränk.
 it-fh-0090; unterhalten; intrattenere; divertire; B1; Freizeit/Ausgehen; Il mago ha intrattenuto i bambini per un'ora.; Der Zauberer unterhielt die Kinder eine Stunde lang.
 it-fh-0091; Unterhaltung (gute Unterhaltung im Kino); l'intrattenimento; lo svago; B1; Freizeit/Ausgehen; L'albergo offre intrattenimento per grandi e piccini.; Das Hotel bietet Unterhaltung für Jung und Alt.
 it-fh-0092; Entspannung; il relax; il rilassamento; B1; Freizeit/Hobbys; Il giardinaggio è puro relax per mia madre sempre impegnata.; Gartenarbeit ist für meine beschäftigte Mutter pure Entspannung.
@@ -117,13 +117,13 @@ it-fh-0114; Jubiläum; l'anniversario; ; B2; Freizeit/Feste & Feiern; L'anno pro
 it-fh-0115; Brauch; l'usanza; l'usanza popolare; B2; Freizeit/Feste & Feiern; Questa antica usanza è ancora viva nel nostro paese.; Dieser alte Brauch lebt in unserem Dorf noch.
 it-fh-0116; Tradition; la tradizione; ; B2; Freizeit/Feste & Feiern; Fare i dolci insieme a Natale è una tradizione di famiglia.; Gemeinsames Backen an Weihnachten ist eine Familientradition.
 it-fh-0117; Töpferei; la ceramica; la lavorazione della ceramica; B2; Freizeit/Basteln & Handwerk; Ha scoperto la ceramica durante un lungo inverno freddo.; Sie entdeckte die Töpferei in einem langen kalten Winter.
-it-fh-0118; schnitzen; intagliare; ; B2; Freizeit/Basteln & Handwerk; Mio nonno intaglia piccoli uccelli nel legno.; Mein Großvater schnitzt kleine Vögel aus Holz.
+it-fh-0118; schnitzen; intagliare; scolpire; B2; Freizeit/Basteln & Handwerk; Mio nonno intaglia piccoli uccelli nel legno.; Mein Großvater schnitzt kleine Vögel aus Holz.
 it-fh-0119; Stickerei; il ricamo; ; B2; Freizeit/Basteln & Handwerk; Il ricamo su questo cuscino ha richiesto molte serate.; Die Stickerei auf diesem Kissen brauchte viele Abende.
 it-fh-0120; Heimwerker; l'appassionato di fai da te; l'appassionata di fai da te, il bricoleur; B2; Freizeit/Basteln & Handwerk; Da appassionato di fai da te ha costruito gli scaffali da solo.; Als Heimwerker baute er die Regale selbst.
 it-fh-0121; Bastelbedarf; il materiale per il bricolage; gli articoli per il fai da te; B2; Freizeit/Basteln & Handwerk; Il negozio vende materiale per il bricolage e attrezzi economici.; Der Laden verkauft Bastelbedarf und günstiges Werkzeug.
 it-fh-0122; Geschicklichkeit; l'abilità; la destrezza, la manualità; B2; Freizeit/Basteln & Handwerk; Questo modellino richiede pazienza e grande abilità.; Dieses Modell erfordert Geduld und große Geschicklichkeit.
 it-fh-0123; Zeitvertreib; il passatempo; ; B2; Freizeit/Hobbys; Risolvere enigmi è il suo passatempo preferito in treno.; Rätsel lösen ist im Zug sein liebster Zeitvertreib.
-it-fh-0124; Feierabend; la fine del lavoro; il dopolavoro; B2; Freizeit/Ausgehen; Dopo la fine del lavoro si vede con gli amici.; Nach Feierabend trifft er sich mit Freunden.
+it-fh-0124; Feierabend; la fine del lavoro; il dopolavoro, la fine della giornata lavorativa; B2; Freizeit/Ausgehen; Dopo la fine del lavoro si vede con gli amici.; Nach Feierabend trifft er sich mit Freunden.
 it-fh-0125; sich verabreden; darsi appuntamento; prendere un appuntamento; B2; Freizeit/Ausgehen; Ci siamo dati appuntamento davanti al cinema.; Wir verabredeten uns vor dem Kino.
 it-fh-0126; Muße; il tempo libero; la tranquillità, il riposo; C1; Freizeit/Hobbys; Il vero tempo libero è tempo senza alcun programma.; Echte Muße bedeutet Zeit ganz ohne Pläne.
 it-fh-0127; Zerstreuung; il diversivo; la distrazione, lo svago; C1; Freizeit/Hobbys; Il vecchio cinema offriva un gradito diversivo nei tempi duri.; Das alte Kino bot willkommene Zerstreuung in harten Zeiten.

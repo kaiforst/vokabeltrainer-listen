@@ -41,7 +41,7 @@ no-tc-0038; Nachricht (eine Nachricht schicken); en melding; ei melding; A2; Tec
 no-tc-0039; Benutzer; en bruker; ; A2; Technik/Computer/Software; Den nye brukeren trenger først et passord.; Der neue Benutzer braucht zuerst ein Passwort.
 no-tc-0040; Benutzername; et brukernavn; ; A2; Technik/Computer/Sicherheit; Skriv inn brukernavnet og passordet ditt, er du snill.; Bitte gib deinen Benutzernamen und dein Passwort ein.
 no-tc-0041; Suchmaschine; en søkemotor; ; A2; Technik/Computer/Internet; Jeg fant svaret ved hjelp av en søkemotor.; Ich habe die Antwort mit einer Suchmaschine gefunden.
-no-tc-0042; suchen; å søke; ; A2; Technik/Computer/Internet; Jeg vil søke på nettet etter billige flyreiser.; Ich will im Internet nach günstigen Flügen suchen.
+no-tc-0042; suchen; å søke; å lete etter, å søke etter; A2; Technik/Computer/Internet; Jeg vil søke på nettet etter billige flyreiser.; Ich will im Internet nach günstigen Flügen suchen.
 no-tc-0043; senden; å sende; ; A2; Technik/Computer/Internet; Han sender mange e-poster på jobb hver dag.; Er sendet bei der Arbeit jeden Tag viele E-Mails.
 no-tc-0044; empfangen; å motta; ; A2; Technik/Computer/Internet; Mottok du meldingen min i går kveld?; Hast du gestern Abend meine Nachricht empfangen?
 no-tc-0045; Verbindung (keine Verbindung zum Internet); en forbindelse; en tilkobling; A2; Technik/Computer/Internet; Internettforbindelsen er veldig treg i dag.; Die Internetverbindung ist heute sehr langsam.
@@ -61,7 +61,7 @@ no-tc-0058; aktualisieren; å oppdatere; ; B1; Technik/Computer/Software; Oppdat
 no-tc-0059; Einstellung (die Einstellungen am Handy); en innstilling; ; B1; Technik/Computer/Software; Du kan endre denne innstillingen i menyen.; Du kannst diese Einstellung im Menü ändern.
 no-tc-0060; Virus; et virus; ; B1; Technik/Computer/Sicherheit; Et virus kan raskt ødelegge viktige filer.; Ein Virus kann wichtige Dateien schnell zerstören.
 no-tc-0061; Sicherheit; en sikkerhet; ; B1; Technik/Computer/Sicherheit; Sikkerhet er veldig viktig på internett.; Sicherheit ist im Internet sehr wichtig.
-no-tc-0062; sicher; sikker; ; B1; Technik/Computer/Sicherheit; Velg et sikkert passord med mange tegn.; Wähle ein sicheres Passwort mit vielen Zeichen.
+no-tc-0062; sicher; sikker; trygg; B1; Technik/Computer/Sicherheit; Velg et sikkert passord med mange tegn.; Wähle ein sicheres Passwort mit vielen Zeichen.
 no-tc-0063; Netzwerk; et nettverk; ; B1; Technik/Computer/Internet; Alle datamaskinene på kontoret deler ett nettverk.; Alle Computer im Büro teilen sich ein Netzwerk.
 no-tc-0064; Server; en server; ; B1; Technik/Computer/Internet; Serveren var nede i to timer.; Der Server war zwei Stunden lang ausgefallen.
 no-tc-0065; Browser; en nettleser; ; B1; Technik/Computer/Internet; Åpne nettsiden i en annen nettleser.; Öffne die Webseite in einem anderen Browser.

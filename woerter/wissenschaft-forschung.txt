@@ -1,9 +1,9 @@
 id; Deutsch; Englisch; Weitere Antworten; Niveau; Themen; Beispiel Englisch; Beispiel Deutsch
 wi-0001; Frage; question; ; A1; Wissenschaft/Forschung & Methode; Every good experiment starts with a simple question.; Jedes gute Experiment beginnt mit einer einfachen Frage.
 wi-0002; Antwort; answer; reply, response; A1; Wissenschaft/Forschung & Methode; Science does not always give a quick answer.; Die Wissenschaft gibt nicht immer eine schnelle Antwort.
-wi-0003; Test; test; ; A1; Wissenschaft/Forschung & Methode; The new material passed every test in the lab.; Das neue Material bestand jeden Test im Labor.
-wi-0004; Wissenschaft; science; ; A2; Wissenschaft/Forschung & Methode; Science helps us understand the world better.; Die Wissenschaft hilft uns, die Welt besser zu verstehen.
-wi-0005; Wissenschaftler; scientist; researcher; A2; Wissenschaft/Forschung & Methode; The scientist explained his results in simple words.; Der Wissenschaftler erklärte seine Ergebnisse in einfachen Worten.
+wi-0003; Test; test; quiz; A1; Wissenschaft/Forschung & Methode; The new material passed every test in the lab.; Das neue Material bestand jeden Test im Labor.
+wi-0004; Wissenschaft; science; scholarship, academia; A2; Wissenschaft/Forschung & Methode; Science helps us understand the world better.; Die Wissenschaft hilft uns, die Welt besser zu verstehen.
+wi-0005; Wissenschaftler; scientist; researcher, scholar; A2; Wissenschaft/Forschung & Methode; The scientist explained his results in simple words.; Der Wissenschaftler erklärte seine Ergebnisse in einfachen Worten.
 wi-0006; Forschung; research; ; A2; Wissenschaft/Forschung & Methode; Research on new batteries is making fast progress.; Die Forschung an neuen Batterien macht schnelle Fortschritte.
 wi-0007; forschen; to research; to do research; B1; Wissenschaft/Forschung & Methode; She wants to research tropical diseases in Africa.; Sie möchte in Afrika zu Tropenkrankheiten forschen.
 wi-0008; Experiment; experiment; ; B1; Wissenschaft/Forschung & Methode; The experiment was repeated more than twenty times.; Das Experiment wurde mehr als zwanzigmal wiederholt.
@@ -16,7 +16,7 @@ wi-0014; Ergebnis; result; outcome; A2; Wissenschaft/Forschung & Methode; The re
 wi-0015; untersuchen; to examine; to investigate; B1; Wissenschaft/Forschung & Methode; The team will examine the water samples tomorrow.; Das Team wird die Wasserproben morgen untersuchen.
 wi-0016; Fachzeitschrift; scientific journal; academic journal; C1; Wissenschaft/Forschung & Methode; The study appeared in a leading scientific journal.; Die Studie erschien in einer führenden Fachzeitschrift.
 wi-0017; Theorie; theory; ; B1; Wissenschaft/Forschung & Methode; A good theory can be tested by experiments.; Eine gute Theorie lässt sich durch Experimente prüfen.
-wi-0018; Methode; method; ; B1; Wissenschaft/Forschung & Methode; The new method delivers much more accurate values.; Die neue Methode liefert viel genauere Werte.
+wi-0018; Methode; method; system; B1; Wissenschaft/Forschung & Methode; The new method delivers much more accurate values.; Die neue Methode liefert viel genauere Werte.
 wi-0019; Beweis; proof; evidence; B1; Wissenschaft/Forschung & Methode; There is still no proof for this claim.; Für diese Behauptung gibt es noch keinen Beweis.
 wi-0020; beweisen; to prove; ; B1; Wissenschaft/Forschung & Methode; The data clearly prove that the method works.; Die Daten beweisen eindeutig, dass die Methode funktioniert.
 wi-0021; Hypothese; hypothesis; ; B2; Wissenschaft/Forschung & Methode; The results do not support the original hypothesis.; Die Ergebnisse stützen die ursprüngliche Hypothese nicht.
@@ -25,8 +25,8 @@ wi-0023; messen; to measure; ; A2; Wissenschaft/Forschung & Methode; We measure 
 wi-0024; Messgenauigkeit; measurement accuracy; precision; C2; Wissenschaft/Forschung & Methode; The new instrument doubles the measurement accuracy of the system.; Das neue Instrument verdoppelt die Messgenauigkeit des Systems.
 wi-0025; vergleichen; to compare; ; A2; Wissenschaft/Forschung & Methode; The students compare the results of both groups.; Die Schüler vergleichen die Ergebnisse beider Gruppen.
 wi-0026; Annahme (Vermutung); assumption; supposition; B2; Wissenschaft/Forschung & Methode; The model is based on a simple assumption.; Das Modell beruht auf einer einfachen Annahme.
-wi-0027; Erkenntnis; insight; finding; C1; Wissenschaft/Forschung & Methode; The study led to a surprising insight about sleep.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
-wi-0028; Gutachten; expert report; expert opinion; C1; Wissenschaft/Forschung & Methode; The court requested an expert report from the university.; Das Gericht forderte ein Gutachten der Universität an.
+wi-0027; Erkenntnis; insight; finding, realization; C1; Wissenschaft/Forschung & Methode; The study led to a surprising insight about sleep.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
+wi-0028; Gutachten; expert report; expert opinion, review; C1; Wissenschaft/Forschung & Methode; The court requested an expert report from the university.; Das Gericht forderte ein Gutachten der Universität an.
 wi-0029; Versuchsreihe; series of experiments; test series; C1; Wissenschaft/Forschung & Methode; The long series of experiments confirmed the first results.; Die lange Versuchsreihe bestätigte die ersten Ergebnisse.
 wi-0030; Grundlagenforschung; basic research; fundamental research; C2; Wissenschaft/Forschung & Methode; Basic research often pays off only after decades.; Grundlagenforschung zahlt sich oft erst nach Jahrzehnten aus.
 wi-0031; Licht; light; ; A1; Wissenschaft/Physik; Light travels faster than anything else we know.; Licht ist schneller als alles andere, das wir kennen.
@@ -35,7 +35,7 @@ wi-0033; Kraft (Physik); force; ; B1; Wissenschaft/Physik; A strong force pulls 
 wi-0034; Geschwindigkeit; speed; velocity; B2; Wissenschaft/Physik; The rocket reaches an enormous speed within minutes.; Die Rakete erreicht innerhalb von Minuten eine enorme Geschwindigkeit.
 wi-0035; Temperatur; temperature; ; A2; Wissenschaft/Physik; The temperature in the lab must stay constant.; Die Temperatur im Labor muss konstant bleiben.
 wi-0036; Trägheit; inertia; ; C2; Wissenschaft/Physik; Because of its inertia the heavy ball keeps rolling.; Wegen seiner Trägheit rollt der schwere Ball weiter.
-wi-0037; Strom; electricity; electric current; A2; Wissenschaft/Physik; Wind turbines produce electricity for thousands of homes.; Windräder erzeugen Strom für tausende Haushalte.
+wi-0037; Strom; electricity; electric current, power; A2; Wissenschaft/Physik; Wind turbines produce electricity for thousands of homes.; Windräder erzeugen Strom für tausende Haushalte.
 wi-0038; Magnet; magnet; ; B1; Wissenschaft/Physik; The magnet holds the notes on the fridge.; Der Magnet hält die Notizen am Kühlschrank.
 wi-0039; Welle (Licht- und Schallwellen); wave; ; B1; Wissenschaft/Physik; Sound spreads through the air as a wave.; Schall breitet sich als Welle in der Luft aus.
 wi-0040; Teilchen; particle; ; B2; Wissenschaft/Physik; Each tiny particle carries an electric charge.; Jedes winzige Teilchen trägt eine elektrische Ladung.
@@ -50,7 +50,7 @@ wi-0048; Quantenmechanik; quantum mechanics; ; C1; Wissenschaft/Physik; Quantum 
 wi-0049; Relativitätstheorie; theory of relativity; relativity; C1; Wissenschaft/Physik; Einstein published his theory of relativity in 1905.; Einstein veröffentlichte seine Relativitätstheorie im Jahr 1905.
 wi-0050; Spannung (elektrische Spannung); voltage; ; B2; Wissenschaft/Physik; The voltage in this cable is dangerously high.; Die Spannung in diesem Kabel ist gefährlich hoch.
 wi-0051; Brechung; refraction; ; C2; Wissenschaft/Physik; The refraction of light makes the straw look bent.; Die Brechung des Lichts lässt den Strohhalm gebogen aussehen.
-wi-0052; Wechselwirkung; interaction; interplay; C1; Wissenschaft/Physik; Researchers study the interaction between light and matter.; Forscher untersuchen die Wechselwirkung zwischen Licht und Materie.
+wi-0052; Wechselwirkung; interaction; interplay, drug interaction; C1; Wissenschaft/Physik; Researchers study the interaction between light and matter.; Forscher untersuchen die Wechselwirkung zwischen Licht und Materie.
 wi-0053; Wasser; water; ; A1; Wissenschaft/Chemie; Water boils at one hundred degrees Celsius.; Wasser kocht bei hundert Grad Celsius.
 wi-0054; Luft; air; ; A1; Wissenschaft/Chemie; The air in the mountains is clean and fresh.; Die Luft in den Bergen ist sauber und frisch.
 wi-0055; Feuer; fire; ; A1; Wissenschaft/Chemie; Fire needs oxygen to keep on burning.; Feuer braucht Sauerstoff, um weiterzubrennen.
@@ -79,12 +79,12 @@ wi-0077; Gehirn; brain; ; A2; Wissenschaft/Biologie; The human brain never reall
 wi-0078; Herz; heart; ; A2; Wissenschaft/Biologie; A healthy heart beats about seventy times per minute.; Ein gesundes Herz schlägt etwa siebzigmal pro Minute.
 wi-0079; Blut; blood; ; A2; Wissenschaft/Biologie; Blood transports oxygen to every part of the body.; Das Blut transportiert Sauerstoff in jeden Teil des Körpers.
 wi-0080; Bakterie; bacterium; germ; B1; Wissenschaft/Biologie; A single bacterium can multiply very quickly.; Eine einzelne Bakterie kann sich sehr schnell vermehren.
-wi-0081; Virus; virus; ; B1; Wissenschaft/Biologie; The virus spreads mainly through the air.; Das Virus verbreitet sich hauptsächlich über die Luft.
+wi-0081; Virus; virus; computer virus; B1; Wissenschaft/Biologie; The virus spreads mainly through the air.; Das Virus verbreitet sich hauptsächlich über die Luft.
 wi-0082; Gen; gene; ; B2; Wissenschaft/Biologie; A single gene can influence eye color.; Ein einzelnes Gen kann die Augenfarbe beeinflussen.
 wi-0083; Vererbung; heredity; inheritance; B2; Wissenschaft/Biologie; Heredity explains why children resemble their parents.; Die Vererbung erklärt, warum Kinder ihren Eltern ähneln.
 wi-0084; Evolution; evolution; ; B2; Wissenschaft/Biologie; Evolution works over many millions of years.; Die Evolution wirkt über viele Millionen Jahre.
 wi-0085; Art (eine bedrohte Tierart); species; ; B1; Wissenschaft/Biologie; This rare species lives only on one island.; Diese seltene Art lebt nur auf einer Insel.
-wi-0086; Lebensraum; habitat; ; B2; Wissenschaft/Biologie; The frogs are losing their natural habitat.; Die Frösche verlieren ihren natürlichen Lebensraum.
+wi-0086; Lebensraum; habitat; living space; B2; Wissenschaft/Biologie; The frogs are losing their natural habitat.; Die Frösche verlieren ihren natürlichen Lebensraum.
 wi-0087; Ökosystem; ecosystem; ; B2; Wissenschaft/Biologie; A forest is a complex ecosystem with countless species.; Ein Wald ist ein komplexes Ökosystem mit unzähligen Arten.
 wi-0088; Stoffwechsel; metabolism; ; C1; Wissenschaft/Biologie; Regular exercise speeds up the human metabolism.; Regelmäßige Bewegung beschleunigt den menschlichen Stoffwechsel.
 wi-0089; Photosynthese; photosynthesis; ; B2; Wissenschaft/Biologie; Green plants produce oxygen and sugar through photosynthesis.; Grüne Pflanzen erzeugen durch Photosynthese Sauerstoff und Zucker.
@@ -94,7 +94,7 @@ wi-0092; Artenvielfalt; biodiversity; species diversity; C1; Wissenschaft/Biolog
 wi-0093; Erbgut; genetic material; genome; C1; Wissenschaft/Biologie; The virus inserts its genetic material into the cell.; Das Virus schleust sein Erbgut in die Zelle ein.
 wi-0094; Zellkern; cell nucleus; nucleus; C1; Wissenschaft/Biologie; The cell nucleus contains almost all genetic information.; Der Zellkern enthält fast die gesamte Erbinformation.
 wi-0095; Zahl; number; ; A1; Wissenschaft/Mathematik; Seven is my favorite number in every game.; Sieben ist in jedem Spiel meine Lieblingszahl.
-wi-0096; rechnen; to calculate; to do arithmetic; A2; Wissenschaft/Mathematik; The pupils calculate without a calculator today.; Die Schüler rechnen heute ohne Taschenrechner.
+wi-0096; rechnen; to calculate; to do arithmetic, to do sums; A2; Wissenschaft/Mathematik; The pupils calculate without a calculator today.; Die Schüler rechnen heute ohne Taschenrechner.
 wi-0097; zählen; to count; ; A2; Wissenschaft/Mathematik; The little boy can count to one hundred.; Der kleine Junge kann bis hundert zählen.
 wi-0098; Prozent; percent; percentage; A2; Wissenschaft/Mathematik; About seventy percent of the earth is covered by water.; Etwa siebzig Prozent der Erde sind von Wasser bedeckt.
 wi-0099; Hälfte; half; ; A2; Wissenschaft/Mathematik; Half of the students chose the second answer.; Die Hälfte der Schüler wählte die zweite Antwort.
@@ -116,7 +116,7 @@ wi-0114; Primzahl; prime number; ; C1; Wissenschaft/Mathematik; Seventeen is a p
 wi-0115; Arzt; doctor; physician; A1; Wissenschaft/Medizin; The doctor examines the patient very carefully.; Der Arzt untersucht den Patienten sehr gründlich.
 wi-0116; Krankheit; illness; disease, sickness; A2; Wissenschaft/Medizin; The illness spread quickly through the school.; Die Krankheit verbreitete sich schnell in der Schule.
 wi-0117; Medikament; medication; medicine, drug; A2; Wissenschaft/Medizin; Take the medication twice a day after meals.; Nimm das Medikament zweimal täglich nach dem Essen.
-wi-0118; Impfung; vaccination; immunization; B1; Wissenschaft/Medizin; The vaccination protects children against dangerous diseases.; Die Impfung schützt Kinder vor gefährlichen Krankheiten.
+wi-0118; Impfung; vaccination; immunization, jab; B1; Wissenschaft/Medizin; The vaccination protects children against dangerous diseases.; Die Impfung schützt Kinder vor gefährlichen Krankheiten.
 wi-0119; Heilung; cure; healing; B2; Wissenschaft/Medizin; Researchers are still looking for a cure for the disease.; Forscher suchen noch nach einer Heilung für die Krankheit.
 wi-0120; heilen; to heal; to cure; B1; Wissenschaft/Medizin; This small wound will heal within two weeks.; Diese kleine Wunde heilt innerhalb von zwei Wochen.
 wi-0121; Diagnose; diagnosis; ; B1; Wissenschaft/Medizin; The doctor made the correct diagnosis very quickly.; Der Arzt stellte die richtige Diagnose sehr schnell.

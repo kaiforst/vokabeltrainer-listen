@@ -17,13 +17,13 @@ it-sf-0014; tanzen; ballare; danzare; A1; Freizeit/Sport/Sportarten; Ogni venerd
 it-sf-0015; Fahrrad; la bicicletta; la bici; A1; Freizeit/Sport/Ausrüstung; La mia nuova bicicletta è leggera e veloce.; Mein neues Fahrrad ist leicht und schnell.
 it-sf-0016; Rad fahren; andare in bicicletta; andare in bici, pedalare; A1; Freizeit/Sport/Sportarten; D'estate andiamo in bicicletta fino al lago.; Im Sommer fahren wir mit dem Rad zum See.
 it-sf-0017; Schwimmbad; la piscina; ; A1; Freizeit/Sport/Sportarten; La piscina apre alle sette di mattina.; Das Schwimmbad öffnet morgens um sieben.
-it-sf-0018; schnell; veloce; rapido; A1; Freizeit/Sport/Training; Sulle brevi distanze è molto veloce.; Er ist auf kurzen Strecken sehr schnell.
+it-sf-0018; schnell; veloce; rapido, velocemente, rapidamente, in fretta; A1; Freizeit/Sport/Training; Sulle brevi distanze è molto veloce.; Er ist auf kurzen Strecken sehr schnell.
 it-sf-0019; langsam; lento; lentamente, piano; A1; Freizeit/Sport/Training; Parti lento e poi accelera.; Beginne langsam und werde später schneller.
-it-sf-0020; stark; forte; ; A1; Freizeit/Sport/Training; Ha le braccia forti grazie al nuoto.; Ihre Arme sind vom Schwimmen stark.
+it-sf-0020; stark; forte; robusto, stabile; A1; Freizeit/Sport/Training; Ha le braccia forti grazie al nuoto.; Ihre Arme sind vom Schwimmen stark.
 it-sf-0021; Trainer; l'allenatore; l'allenatrice; A1; Freizeit/Sport/Verein; Il nostro allenatore spiega molto bene ogni esercizio.; Unser Trainer erklärt jede Übung sehr gut.
 it-sf-0022; Training; l'allenamento; ; A1; Freizeit/Sport/Training; L'allenamento inizia alle sei di sera.; Das Training beginnt um sechs Uhr abends.
 it-sf-0023; Punkt; il punto; ; A1; Freizeit/Sport/Wettkampf; Ci serve ancora un punto per vincere.; Wir brauchen noch einen Punkt zum Sieg.
-it-sf-0024; werfen; lanciare; tirare, gettare; A1; Freizeit/Sport/Training; Sa lanciare la palla molto lontano.; Er kann den Ball sehr weit werfen.
+it-sf-0024; werfen; lanciare; tirare, gettare, buttare; A1; Freizeit/Sport/Training; Sa lanciare la palla molto lontano.; Er kann den Ball sehr weit werfen.
 it-sf-0025; Basketball; la pallacanestro; il basket; A1; Freizeit/Sport/Sportarten; Giocano a pallacanestro nella palestra della scuola.; Sie spielen Basketball in der Schulturnhalle.
 it-sf-0026; Handball; la pallamano; ; A2; Freizeit/Sport/Sportarten; In Germania la pallamano è molto popolare.; Handball ist in Deutschland sehr beliebt.
 it-sf-0027; Volleyball; la pallavolo; il volley; A2; Freizeit/Sport/Sportarten; Ieri abbiamo giocato a pallavolo sulla spiaggia.; Wir haben gestern am Strand Volleyball gespielt.
@@ -35,18 +35,18 @@ it-sf-0032; wandern; fare escursioni; fare trekking, camminare; A2; Freizeit/Spo
 it-sf-0033; reiten; andare a cavallo; cavalcare; A2; Freizeit/Sport/Sportarten; Ha imparato ad andare a cavallo a sei anni.; Sie lernte mit sechs Jahren reiten.
 it-sf-0034; Ski fahren; sciare; ; A2; Freizeit/Sport/Sportarten; Ogni inverno sciamo in Austria.; Wir fahren jeden Winter in Österreich Ski.
 it-sf-0035; Schlittschuh laufen; pattinare sul ghiaccio; pattinare; A2; Freizeit/Sport/Sportarten; I bambini pattinano sul ghiaccio del lago gelato.; Die Kinder laufen auf dem zugefrorenen See Schlittschuh.
-it-sf-0036; klettern; arrampicarsi; scalare, fare arrampicata; A2; Freizeit/Sport/Sportarten; Ogni martedì si arrampica nella nuova palestra.; Er klettert jeden Dienstag in der neuen Halle.
+it-sf-0036; klettern; arrampicarsi; scalare, fare arrampicata, salire; A2; Freizeit/Sport/Sportarten; Ogni martedì si arrampica nella nuova palestra.; Er klettert jeden Dienstag in der neuen Halle.
 it-sf-0037; trainieren; allenarsi; ; A2; Freizeit/Sport/Training; La squadra si allena duramente per la nuova stagione.; Die Mannschaft trainiert hart für die neue Saison.
 it-sf-0038; sich aufwärmen; riscaldarsi; fare riscaldamento; A2; Freizeit/Sport/Training; Riscaldati sempre prima di cominciare a correre.; Wärm dich immer auf, bevor du läufst.
 it-sf-0039; sich dehnen; fare stretching; allungarsi; A2; Freizeit/Sport/Training; Dopo la corsa fai bene stretching alle gambe.; Dehne nach dem Lauf deine Beine gut.
 it-sf-0040; Übung; l'esercizio; ; A2; Freizeit/Sport/Training; Questo esercizio fa bene alla schiena.; Diese Übung ist gut für deinen Rücken.
-it-sf-0041; Verein; la società sportiva; il club, l'associazione; A2; Freizeit/Sport/Verein; La nostra società sportiva ha più di cinquecento soci.; Unser Verein hat mehr als fünfhundert Mitglieder.
+it-sf-0041; Verein; la società sportiva; il club, l'associazione, il circolo; A2; Freizeit/Sport/Verein; La nostra società sportiva ha più di cinquecento soci.; Unser Verein hat mehr als fünfhundert Mitglieder.
 it-sf-0042; Mitglied; il socio; la socia, il membro; A2; Freizeit/Sport/Verein; È socio del club da dieci anni.; Er ist seit zehn Jahren Vereinsmitglied.
 it-sf-0043; Turnhalle; la palestra; il palazzetto dello sport; A2; Freizeit/Sport/Verein; Durante le vacanze la palestra è chiusa.; Die Turnhalle ist in den Ferien geschlossen.
 it-sf-0044; Fitnessstudio; il centro fitness; la palestra; A2; Freizeit/Sport/Fitnessstudio; Prima del lavoro vado al centro fitness.; Ich gehe vor der Arbeit ins Fitnessstudio.
 it-sf-0045; Spieler; il giocatore; la giocatrice; A2; Freizeit/Sport/Wettkampf; Il miglior giocatore ha ricevuto un piccolo premio.; Der beste Spieler bekam einen kleinen Preis.
 it-sf-0046; Schiedsrichter; l'arbitro; l'arbitra; A2; Freizeit/Sport/Wettkampf; L'arbitro ha mostrato il cartellino giallo al giocatore.; Der Schiedsrichter zeigte dem Spieler eine Gelbe Karte.
-it-sf-0047; Zuschauer; lo spettatore; la spettatrice; A2; Freizeit/Sport/Wettkampf; Migliaia di spettatori hanno visto l'ultima partita.; Tausende Zuschauer sahen das letzte Spiel.
+it-sf-0047; Zuschauer; lo spettatore; la spettatrice, gli spettatori, il pubblico, il telespettatore; A2; Freizeit/Sport/Wettkampf; Migliaia di spettatori hanno visto l'ultima partita.; Tausende Zuschauer sahen das letzte Spiel.
 it-sf-0048; Wettkampf; la gara; la competizione; A2; Freizeit/Sport/Wettkampf; Ha vinto la sua prima gara a dodici anni.; Sie gewann ihren ersten Wettkampf mit zwölf.
 it-sf-0049; Rennen; la corsa; ; A2; Freizeit/Sport/Wettkampf; La corsa parte domenica mattina presto.; Das Rennen startet früh am Sonntagmorgen.
 it-sf-0050; Sieg; la vittoria; ; A2; Freizeit/Sport/Wettkampf; La squadra ha festeggiato la vittoria tutta la notte.; Die Mannschaft feierte den Sieg die ganze Nacht.
@@ -57,7 +57,7 @@ it-sf-0054; Sportplatz; il campo sportivo; ; A2; Freizeit/Sport/Verein; Quest'an
 it-sf-0055; Stadion; lo stadio; ; A2; Freizeit/Sport/Wettkampf; Lo stadio era pieno molto prima della partita.; Das Stadion war lange vor dem Spiel voll.
 it-sf-0056; Sportschuhe; le scarpe da ginnastica; le scarpe sportive, le sneakers; A2; Freizeit/Sport/Ausrüstung; Le mie vecchie scarpe da ginnastica sono completamente consumate.; Meine alten Sportschuhe sind völlig abgenutzt.
 it-sf-0057; Trikot; la maglia; la divisa; A2; Freizeit/Sport/Ausrüstung; Indossa la maglia della sua squadra del cuore.; Er trägt das Trikot seiner Lieblingsmannschaft.
-it-sf-0058; Badeanzug; il costume da bagno; il costume; A2; Freizeit/Sport/Ausrüstung; Non dimenticare il costume da bagno per la piscina.; Vergiss deinen Badeanzug fürs Schwimmbad nicht.
+it-sf-0058; Badeanzug; il costume da bagno; il costume, il costume intero; A2; Freizeit/Sport/Ausrüstung; Non dimenticare il costume da bagno per la piscina.; Vergiss deinen Badeanzug fürs Schwimmbad nicht.
 it-sf-0059; Helm; il casco; ; A2; Freizeit/Sport/Ausrüstung; In bicicletta porta sempre il casco.; Trag auf dem Fahrrad immer einen Helm.
 it-sf-0060; fit; in forma; allenato; A2; Freizeit/Sport/Fitnessstudio; Un allenamento regolare ti mantiene in forma e forte.; Regelmäßiges Training hält dich fit und stark.
 it-sf-0061; Ausdauer; la resistenza; ; B1; Freizeit/Sport/Training; Le corse lunghe aumentano la resistenza nel corso dei mesi.; Lange Läufe bauen über Monate Ausdauer auf.
@@ -95,12 +95,12 @@ it-sf-0092; Schläger; la racchetta; ; B1; Freizeit/Sport/Ausrüstung; La mia nu
 it-sf-0093; Netz; la rete; ; B1; Freizeit/Sport/Ausrüstung; La palla ha toccato la rete ed è ricaduta indietro.; Der Ball berührte das Netz und fiel zurück.
 it-sf-0094; Pfeife; il fischietto; ; B1; Freizeit/Sport/Ausrüstung; L'allenatore ha soffiato forte due volte nel fischietto.; Der Trainer blies zweimal laut in seine Pfeife.
 it-sf-0095; Matte; il materassino; il tappetino; B1; Freizeit/Sport/Ausrüstung; Mettete via i materassini dopo la lezione.; Räumt die Matten nach der Stunde weg.
-it-sf-0096; Leistung; la prestazione; il rendimento; B2; Freizeit/Sport/Training; Durante l'inverno la sua prestazione è migliorata nettamente.; Ihre Leistung verbesserte sich über den Winter deutlich.
+it-sf-0096; Leistung; la prestazione; il rendimento, la performance, il risultato, il successo; B2; Freizeit/Sport/Training; Durante l'inverno la sua prestazione è migliorata nettamente.; Ihre Leistung verbesserte sich über den Winter deutlich.
 it-sf-0097; Ehrgeiz; l'ambizione; ; B2; Freizeit/Sport/Training; La sua ambizione lo spinge ad allenarsi ogni giorno.; Sein Ehrgeiz treibt ihn zu täglichem Training.
 it-sf-0098; Disziplin; la disciplina; ; B2; Freizeit/Sport/Training; Il successo nello sport richiede disciplina e pazienza.; Erfolg im Sport braucht Disziplin und Geduld.
 it-sf-0099; Taktik; la tattica; ; B2; Freizeit/Sport/Wettkampf; All'intervallo l'allenatore ha cambiato tattica.; Der Trainer änderte zur Halbzeit die Taktik.
 it-sf-0100; Strategie; la strategia; ; B2; Freizeit/Sport/Wettkampf; La loro strategia era semplice ma molto efficace.; Ihre Strategie war einfach, aber sehr wirkungsvoll.
-it-sf-0101; Gegner; l'avversario; l'avversaria; B2; Freizeit/Sport/Wettkampf; Non si dovrebbe mai sottovalutare un avversario sconosciuto.; Man sollte einen unbekannten Gegner nie unterschätzen.
+it-sf-0101; Gegner; l'avversario; l'avversaria, il rivale; B2; Freizeit/Sport/Wettkampf; Non si dovrebbe mai sottovalutare un avversario sconosciuto.; Man sollte einen unbekannten Gegner nie unterschätzen.
 it-sf-0102; Rivale; il rivale; la rivale; B2; Freizeit/Sport/Wettkampf; I due rivali si incontrano di nuovo in finale.; Die beiden Rivalen treffen im Finale wieder aufeinander.
 it-sf-0103; Favorit; il favorito; la favorita; B2; Freizeit/Sport/Wettkampf; Il favorito ha perso a sorpresa al primo turno.; Der Favorit verlor überraschend in der ersten Runde.
 it-sf-0104; Außenseiter; lo sfavorito; l'outsider; B2; Freizeit/Sport/Wettkampf; Lo sfavorito ha sorpreso tutti con una vittoria netta.; Der Außenseiter überraschte alle mit einem klaren Sieg.
@@ -132,11 +132,11 @@ it-sf-0129; Doping; il doping; ; C1; Freizeit/Sport/Wettkampf; Il doping distrug
 it-sf-0130; Dopingkontrolle; il controllo antidoping; il test antidoping; C1; Freizeit/Sport/Wettkampf; Il vincitore ha dovuto sottoporsi al controllo antidoping.; Der Sieger musste zur Dopingkontrolle gehen.
 it-sf-0131; Sportsgeist; lo spirito sportivo; la sportività, il fair play; C1; Freizeit/Sport/Wettkampf; Dopo l'amara sconfitta ha mostrato un vero spirito sportivo.; Nach der bitteren Niederlage zeigte er wahren Sportsgeist.
 it-sf-0132; Ehrenamt; il volontariato; ; C1; Freizeit/Sport/Verein; La società funziona solo grazie al volontariato.; Der Verein funktioniert nur dank des Ehrenamts.
-it-sf-0133; Vorstand; il consiglio direttivo; il direttivo; C1; Freizeit/Sport/Verein; Il consiglio direttivo ha deciso di ristrutturare la palestra.; Der Vorstand beschloss, die Turnhalle zu renovieren.
+it-sf-0133; Vorstand; il consiglio direttivo; il direttivo, il consiglio di amministrazione, il CdA; C1; Freizeit/Sport/Verein; Il consiglio direttivo ha deciso di ristrutturare la palestra.; Der Vorstand beschloss, die Turnhalle zu renovieren.
 it-sf-0134; Satzung; lo statuto; ; C1; Freizeit/Sport/Verein; Lo statuto stabilisce lo scopo della società.; Die Satzung legt den Zweck des Vereins fest.
 it-sf-0135; Jahreshauptversammlung; l'assemblea annuale dei soci; l'assemblea generale annuale, l'assemblea dei soci; C1; Freizeit/Sport/Verein; L'assemblea annuale dei soci elegge un nuovo consiglio direttivo.; Die Jahreshauptversammlung wählt einen neuen Vorstand.
 it-sf-0136; Nachwuchsförderung; il settore giovanile; la promozione dei giovani, la formazione dei giovani; C1; Freizeit/Sport/Verein; La società investe molto nel settore giovanile.; Der Verein investiert stark in die Nachwuchsförderung.
-it-sf-0137; Sponsoring; la sponsorizzazione; ; C1; Freizeit/Sport/Verein; Senza sponsorizzazione il torneo non potrebbe svolgersi.; Ohne Sponsoring könnte das Turnier nicht stattfinden.
+it-sf-0137; Sponsoring; la sponsorizzazione; lo sponsoring; C1; Freizeit/Sport/Verein; Senza sponsorizzazione il torneo non potrebbe svolgersi.; Ohne Sponsoring könnte das Turnier nicht stattfinden.
 it-sf-0138; Übertragung; la trasmissione; la diretta; C1; Freizeit/Sport/Wettkampf; Milioni di persone hanno visto la trasmissione in diretta della finale.; Millionen sahen die Live-Übertragung des Endspiels.
 it-sf-0139; Zerrung; lo stiramento; lo stiramento muscolare; C1; Freizeit/Sport/Training; Ha saltato due partite a causa di uno stiramento.; Er verpasste wegen einer Zerrung zwei Spiele.
 it-sf-0140; Verstauchung; la distorsione; la storta; C1; Freizeit/Sport/Training; La distorsione l'ha tenuta lontana dal campo per settimane.; Die Verstauchung hielt sie wochenlang vom Platz fern.

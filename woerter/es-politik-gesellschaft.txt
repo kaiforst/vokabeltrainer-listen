@@ -1,7 +1,7 @@
 # Spanisch: Politik & Gesellschaft
 id; Deutsch; Spanisch; Weitere Antworten; Niveau; Themen; Beispiel Spanisch; Beispiel Deutsch
 es-pg-0001; Land (ein fremdes Land); el país; la nación; A1; Gesellschaft/Politik/Staat & Wahlen; Alemania es un país grande de Europa.; Deutschland ist ein großes Land in Europa.
-es-pg-0002; Stadt; la ciudad; el pueblo; A1; Gesellschaft/Soziales; Nuestra ciudad está construyendo una biblioteca nueva.; Unsere Stadt baut eine neue Bibliothek.
+es-pg-0002; Stadt; la ciudad; el pueblo, la gran ciudad; A1; Gesellschaft/Soziales; Nuestra ciudad está construyendo una biblioteca nueva.; Unsere Stadt baut eine neue Bibliothek.
 es-pg-0003; Mensch; el ser humano; la persona, el hombre; A1; Gesellschaft/Soziales; Todo ser humano merece respeto y dignidad.; Jeder Mensch verdient Respekt und Würde.
 es-pg-0004; Leute; la gente; las personas; A1; Gesellschaft/Soziales; Mucha gente vino a la asamblea vecinal.; Viele Leute kamen zur Bürgerversammlung.
 es-pg-0005; Familie; la familia; ; A1; Gesellschaft/Soziales; Mi familia vive en una ciudad pequeña.; Meine Familie wohnt in einer kleinen Stadt.
@@ -9,7 +9,7 @@ es-pg-0006; helfen; ayudar; ; A1; Gesellschaft/Ehrenamt; Ayudamos a las personas
 es-pg-0007; Nachbar; el vecino; la vecina; A1; Gesellschaft/Soziales; Nuestro vecino riega las flores todas las mañanas.; Unser Nachbar gießt jeden Morgen die Blumen.
 es-pg-0008; Schule; el colegio; la escuela; A1; Gesellschaft/Soziales; Los niños van andando al colegio todos los días.; Die Kinder gehen jeden Tag zu Fuß zur Schule.
 es-pg-0009; wohnen; vivir; residir; A1; Gesellschaft/Soziales; Vivimos en una calle pequeña y tranquila.; Wir wohnen in einer ruhigen kleinen Straße.
-es-pg-0010; Kind; el niño; la niña; A1; Gesellschaft/Soziales; Todo niño tiene derecho a la educación.; Jedes Kind hat ein Recht auf Bildung.
+es-pg-0010; Kind; el niño; la niña, el crío; A1; Gesellschaft/Soziales; Todo niño tiene derecho a la educación.; Jedes Kind hat ein Recht auf Bildung.
 es-pg-0011; Politik; la política; ; A2; Gesellschaft/Politik/Demokratie; A muchos jóvenes les interesa la política.; Viele junge Leute interessieren sich für Politik.
 es-pg-0012; Politiker; el político; la política; A2; Gesellschaft/Politik/Parteien; El político respondió a las preguntas del público.; Der Politiker beantwortete Fragen aus dem Publikum.
 es-pg-0013; Wahl; las elecciones; la elección; A2; Gesellschaft/Politik/Staat & Wahlen; Las próximas elecciones son en septiembre.; Die nächste Wahl findet im September statt.
@@ -32,7 +32,7 @@ es-pg-0029; Gericht (vor Gericht gehen); el tribunal; el juzgado; A2; Gesellscha
 es-pg-0030; Verein; la asociación; el club; A2; Gesellschaft/Ehrenamt; Nuestra asociación organiza una fiesta de verano cada año.; Unser Verein organisiert jedes Jahr ein Sommerfest.
 es-pg-0031; Mitglied; el miembro; el socio, la socia, la miembro; A2; Gesellschaft/Ehrenamt; Es miembro desde hace diez años.; Sie ist seit zehn Jahren Mitglied.
 es-pg-0032; Nachrichten; las noticias; el telediario, el informativo; A2; Gesellschaft/Politik/Demokratie; Veo las noticias todas las noches a las ocho.; Ich schaue jeden Abend um acht die Nachrichten.
-es-pg-0033; diskutieren; discutir; debatir; A2; Gesellschaft/Politik/Demokratie; Discutimos de política en la mesa.; Wir diskutieren am Esstisch über Politik.
+es-pg-0033; diskutieren; discutir; debatir, hablar de; A2; Gesellschaft/Politik/Demokratie; Discutimos de política en la mesa.; Wir diskutieren am Esstisch über Politik.
 es-pg-0034; Hilfe; la ayuda; la asistencia; A2; Gesellschaft/Ehrenamt; Muchas familias necesitan ayuda después de la inundación.; Viele Familien brauchen nach der Flut Hilfe.
 es-pg-0035; Grenze; la frontera; el límite; A2; Gesellschaft/Politik/Staat & Wahlen; Cruzamos la frontera temprano por la mañana.; Wir überquerten die Grenze früh am Morgen.
 es-pg-0036; Demokratie; la democracia; ; B1; Gesellschaft/Politik/Demokratie; En una democracia el pueblo elige a sus dirigentes.; In einer Demokratie wählt das Volk seine Führung.
@@ -74,11 +74,11 @@ es-pg-0071; Ehrenamt; el voluntariado; el trabajo voluntario; B1; Gesellschaft/E
 es-pg-0072; Freiwilliger; el voluntario; la voluntaria; B1; Gesellschaft/Ehrenamt; Cada voluntario trabaja cuatro horas a la semana.; Jeder Freiwillige arbeitet vier Stunden pro Woche.
 es-pg-0073; spenden; donar; ; B1; Gesellschaft/Ehrenamt; Donamos dinero al banco de alimentos de la zona.; Wir spenden Geld an die örtliche Tafel.
 es-pg-0074; Spende; la donación; el donativo; B1; Gesellschaft/Ehrenamt; La asociación recibió una gran donación el mes pasado.; Der Verein erhielt letzten Monat eine große Spende.
-es-pg-0075; unterstützen; apoyar; respaldar; B1; Gesellschaft/Ehrenamt; Muchos padres apoyan al colegio con su tiempo.; Viele Eltern unterstützen die Schule mit ihrer Zeit.
+es-pg-0075; unterstützen; apoyar; respaldar, ayudar; B1; Gesellschaft/Ehrenamt; Muchos padres apoyan al colegio con su tiempo.; Viele Eltern unterstützen die Schule mit ihrer Zeit.
 es-pg-0076; Gesellschaft; la sociedad; ; B2; Gesellschaft/Soziales; Nuestra sociedad es cada vez más mayor y más diversa.; Unsere Gesellschaft wird älter und vielfältiger.
 es-pg-0077; Bevölkerung; la población; ; B2; Gesellschaft/Soziales; La población de la región crece lentamente.; Die Bevölkerung der Region wächst langsam.
 es-pg-0078; Öffentlichkeit; el público; la opinión pública; B2; Gesellschaft/Politik/Demokratie; El informe se ha presentado hoy al público.; Der Bericht wurde heute der Öffentlichkeit vorgestellt.
-es-pg-0079; Behörde; la autoridad; el organismo, la administración pública; B2; Gesellschaft/Politik/Staat & Wahlen; La autoridad tramitó mi solicitud en dos semanas.; Die Behörde bearbeitete meinen Antrag innerhalb von zwei Wochen.
+es-pg-0079; Behörde; la autoridad; el organismo, la administración pública, el organismo oficial; B2; Gesellschaft/Politik/Staat & Wahlen; La autoridad tramitó mi solicitud en dos semanas.; Die Behörde bearbeitete meinen Antrag innerhalb von zwei Wochen.
 es-pg-0080; Verwaltung; la administración; ; B2; Gesellschaft/Politik/Staat & Wahlen; La administración municipal quiere digitalizar sus servicios.; Die Stadtverwaltung will ihre Dienstleistungen digitalisieren.
 es-pg-0081; Beamter; el funcionario; la funcionaria; B2; Gesellschaft/Politik/Staat & Wahlen; El funcionario revisó mis documentos con cuidado.; Der Beamte prüfte meine Unterlagen sorgfältig.
 es-pg-0082; Gemeinde; el municipio; el ayuntamiento, la comunidad; B2; Gesellschaft/Politik/Staat & Wahlen; El municipio está renovando el antiguo ayuntamiento.; Die Gemeinde renoviert das alte Rathaus.
@@ -87,7 +87,7 @@ es-pg-0084; Außenpolitik; la política exterior; ; B2; Gesellschaft/Politik/Sta
 es-pg-0085; Botschafter; el embajador; la embajadora; B2; Gesellschaft/Politik/Staat & Wahlen; El embajador se reunió con el presidente esta mañana.; Der Botschafter traf den Präsidenten heute Morgen.
 es-pg-0086; Verhandlung; la negociación; la vista; B2; Gesellschaft/Politik/Staat & Wahlen; La negociación duró hasta bien entrada la noche.; Die Verhandlung dauerte bis tief in die Nacht.
 es-pg-0087; Abkommen; el acuerdo; el pacto, el convenio; B2; Gesellschaft/Politik/Staat & Wahlen; Ambos países firmaron el acuerdo en Ginebra.; Beide Länder unterzeichneten das Abkommen in Genf.
-es-pg-0088; Vertrag; el tratado; el contrato; B2; Gesellschaft/Politik/Staat & Wahlen; El tratado puso fin al conflicto entre los vecinos.; Der Vertrag beendete den Konflikt zwischen den Nachbarn.
+es-pg-0088; Vertrag; el tratado; el contrato, el acuerdo; B2; Gesellschaft/Politik/Staat & Wahlen; El tratado puso fin al conflicto entre los vecinos.; Der Vertrag beendete den Konflikt zwischen den Nachbarn.
 es-pg-0089; Bündnis; la alianza; ; B2; Gesellschaft/Politik/Staat & Wahlen; La alianza se fundó después de la guerra.; Das Bündnis wurde nach dem Krieg gegründet.
 es-pg-0090; Macht; el poder; ; B2; Gesellschaft/Politik/Demokratie; Demasiado poder en pocas manos es peligroso.; Zu viel Macht in wenigen Händen ist gefährlich.
 es-pg-0091; Einfluss; la influencia; ; B2; Gesellschaft/Politik/Demokratie; Los grupos de presión tienen mucha influencia en las nuevas leyes.; Lobbygruppen haben großen Einfluss auf neue Gesetze.
@@ -107,13 +107,13 @@ es-pg-0104; Korruption; la corrupción; ; B2; Gesellschaft/Politik/Demokratie; L
 es-pg-0105; Skandal; el escándalo; ; B2; Gesellschaft/Politik/Demokratie; El escándalo obligó al senador a dimitir.; Der Skandal zwang den Senator zum Rücktritt.
 es-pg-0106; Rücktritt (vom Amt); la dimisión; la renuncia; B2; Gesellschaft/Politik/Demokratie; El ministro anunció su dimisión el lunes.; Der Minister erklärte am Montag seinen Rücktritt.
 es-pg-0107; zurücktreten; dimitir; renunciar; B2; Gesellschaft/Politik/Demokratie; El alcalde dimitió tras perder el referéndum.; Der Bürgermeister trat nach der verlorenen Volksabstimmung zurück.
-es-pg-0108; Klage; la demanda; la denuncia; B2; Gesellschaft/Recht; La empresa presentó una demanda contra el ayuntamiento.; Die Firma reichte eine Klage gegen die Stadt ein.
+es-pg-0108; Klage; la demanda; la denuncia, la acción judicial; B2; Gesellschaft/Recht; La empresa presentó una demanda contra el ayuntamiento.; Die Firma reichte eine Klage gegen die Stadt ein.
 es-pg-0109; verklagen; demandar; denunciar; B2; Gesellschaft/Recht; Demandó a la empresa por salarios no pagados.; Sie verklagte die Firma wegen ausstehender Löhne.
 es-pg-0110; Berufung (in Berufung gehen); la apelación; el recurso de apelación; B2; Gesellschaft/Recht; Su abogado anunció una apelación contra la sentencia.; Sein Anwalt kündigte Berufung gegen das Urteil an.
-es-pg-0111; Beweis; la prueba; ; B2; Gesellschaft/Recht; El tribunal no encontró ninguna prueba contra el conductor.; Das Gericht fand keinen Beweis gegen den Fahrer.
+es-pg-0111; Beweis; la prueba; las pruebas, la evidencia, la demostración; B2; Gesellschaft/Recht; El tribunal no encontró ninguna prueba contra el conductor.; Das Gericht fand keinen Beweis gegen den Fahrer.
 es-pg-0112; Staatsanwalt; el fiscal; la fiscal; B2; Gesellschaft/Recht; El fiscal pidió una larga pena de prisión.; Der Staatsanwalt forderte eine lange Haftstrafe.
 es-pg-0113; Angeklagter; el acusado; la acusada; B2; Gesellschaft/Recht; El acusado guardó silencio durante el juicio.; Der Angeklagte schwieg während des Prozesses.
-es-pg-0114; Sozialleistungen; las prestaciones sociales; las ayudas sociales; B2; Gesellschaft/Soziales; Las prestaciones sociales ayudan a las familias con pocos ingresos.; Sozialleistungen helfen Familien mit geringem Einkommen.
+es-pg-0114; Sozialleistungen; las prestaciones sociales; las ayudas sociales, los beneficios sociales; B2; Gesellschaft/Soziales; Las prestaciones sociales ayudan a las familias con pocos ingresos.; Sozialleistungen helfen Familien mit geringem Einkommen.
 es-pg-0115; Integration; la integración; ; B2; Gesellschaft/Soziales; Los cursos de idiomas son la clave de una buena integración.; Sprachkurse sind der Schlüssel zu gelungener Integration.
 es-pg-0116; Rechtsstaatlichkeit; el Estado de derecho; el estado de derecho; C1; Gesellschaft/Recht; El Estado de derecho protege a los ciudadanos de la arbitrariedad.; Die Rechtsstaatlichkeit schützt Bürger vor staatlicher Willkür.
 es-pg-0117; Gewaltenteilung; la separación de poderes; la división de poderes; C1; Gesellschaft/Politik/Demokratie; La separación de poderes impide el abuso de poder.; Die Gewaltenteilung verhindert den Missbrauch von Macht.

@@ -1,5 +1,5 @@
 id; Deutsch; Englisch; Weitere Antworten; Niveau; Themen; Beispiel Englisch; Beispiel Deutsch
-gc-0001; glücklich; happy; ; A1; Mensch/Gefühle/Emotionen; I am very happy about your visit.; Ich bin sehr glücklich über deinen Besuch.
+gc-0001; glücklich; happy; glad; A1; Mensch/Gefühle/Emotionen; I am very happy about your visit.; Ich bin sehr glücklich über deinen Besuch.
 gc-0002; traurig; sad; unhappy; A1; Mensch/Gefühle/Emotionen; She was sad when her friend left.; Sie war traurig, als ihre Freundin ging.
 gc-0003; müde; tired; sleepy; A1; Mensch/Gefühle/Stimmungen; After work I am always very tired.; Nach der Arbeit bin ich immer sehr müde.
 gc-0004; froh; glad; ; A1; Mensch/Gefühle/Emotionen; I am glad that you are here.; Ich bin froh, dass du hier bist.
@@ -9,8 +9,8 @@ gc-0007; lieben; to love; ; A1; Mensch/Gefühle/Emotionen; I love my family more
 gc-0008; lachen; to laugh; ; A1; Mensch/Gefühle/Emotionen; We laugh a lot when we are together.; Wir lachen viel, wenn wir zusammen sind.
 gc-0009; weinen; to cry; to weep; A1; Mensch/Gefühle/Emotionen; The baby cries when it is hungry.; Das Baby weint, wenn es Hunger hat.
 gc-0010; lächeln; to smile; ; A1; Mensch/Gefühle/Emotionen; She smiles every time she sees him.; Sie lächelt jedes Mal, wenn sie ihn sieht.
-gc-0011; nett; nice; ; A1; Mensch/Gefühle/Charakter; Our new neighbor is really nice.; Unser neuer Nachbar ist wirklich nett.
-gc-0012; freundlich; friendly; ; A1; Mensch/Gefühle/Charakter; The staff in this shop is very friendly.; Das Personal in diesem Laden ist sehr freundlich.
+gc-0011; nett; nice; kind, friendly; A1; Mensch/Gefühle/Charakter; Our new neighbor is really nice.; Unser neuer Nachbar ist wirklich nett.
+gc-0012; freundlich; friendly; kind; A1; Mensch/Gefühle/Charakter; The staff in this shop is very friendly.; Das Personal in diesem Laden ist sehr freundlich.
 gc-0013; wütend; angry; furious; A1; Mensch/Gefühle/Emotionen; He gets angry when the bus is late.; Er wird wütend, wenn der Bus zu spät kommt.
 gc-0014; Spaß; fun; ; A1; Mensch/Gefühle/Stimmungen; The children had a lot of fun today.; Die Kinder hatten heute viel Spaß.
 gc-0015; mögen; to like; ; A1; Mensch/Gefühle/Emotionen; I like people who can listen well.; Ich mag Menschen, die gut zuhören können.
@@ -20,7 +20,7 @@ gc-0018; langweilig; boring; dull; A1; Mensch/Gefühle/Stimmungen; The movie was
 gc-0019; lustig; funny; amusing; A1; Mensch/Gefühle/Charakter; My uncle is funny and tells great jokes.; Mein Onkel ist lustig und erzählt tolle Witze.
 gc-0020; ruhig; calm; quiet; A1; Mensch/Gefühle/Stimmungen; Please stay calm, everything is fine.; Bitte bleib ruhig, alles ist in Ordnung.
 gc-0021; Gefühl; feeling; emotion; A1; Mensch/Gefühle/Emotionen; I have a good feeling about this plan.; Ich habe ein gutes Gefühl bei diesem Plan.
-gc-0022; fühlen; to feel; ; A1; Mensch/Gefühle/Emotionen; How do you feel about the news today?; Wie fühlst du dich heute nach den Neuigkeiten?
+gc-0022; fühlen; to feel; to sense; A1; Mensch/Gefühle/Emotionen; How do you feel about the news today?; Wie fühlst du dich heute nach den Neuigkeiten?
 gc-0023; Herz; heart; ; A1; Mensch/Gefühle/Emotionen, Gesundheit/Körper; Her heart beats faster when she is nervous.; Ihr Herz schlägt schneller, wenn sie nervös ist.
 gc-0024; stark; strong; ; A1; Mensch/Gefühle/Charakter; You have to be strong in hard times.; In schweren Zeiten muss man stark sein.
 gc-0025; schwach; weak; ; A1; Mensch/Gefühle/Charakter; He felt weak after the long illness.; Nach der langen Krankheit fühlte er sich schwach.
@@ -46,10 +46,10 @@ gc-0044; Mut; courage; bravery; A2; Mensch/Gefühle/Charakter; It takes courage 
 gc-0045; schüchtern; shy; timid; A2; Mensch/Gefühle/Charakter; The shy boy rarely speaks in class.; Der schüchterne Junge spricht selten im Unterricht.
 gc-0046; höflich; polite; courteous; A2; Mensch/Gefühle/Verhalten; It is polite to say thank you.; Es ist höflich, sich zu bedanken.
 gc-0047; unhöflich; impolite; rude; A2; Mensch/Gefühle/Verhalten; It is impolite to interrupt other people.; Es ist unhöflich, andere Menschen zu unterbrechen.
-gc-0048; ehrlich; honest; truthful; A2; Mensch/Gefühle/Charakter; Be honest with me, even if it hurts.; Sei ehrlich zu mir, auch wenn es wehtut.
+gc-0048; ehrlich; honest; truthful, candid; A2; Mensch/Gefühle/Charakter; Be honest with me, even if it hurts.; Sei ehrlich zu mir, auch wenn es wehtut.
 gc-0049; lügen; to lie; ; A2; Mensch/Gefühle/Verhalten; You should never lie to your friends.; Du solltest deine Freunde niemals anlügen.
 gc-0050; klug; smart; clever, intelligent; A2; Mensch/Gefühle/Charakter; She is smart and learns languages quickly.; Sie ist klug und lernt Sprachen schnell.
-gc-0051; dumm; stupid; dumb; A2; Mensch/Gefühle/Charakter; It was stupid to leave without a jacket.; Es war dumm, ohne Jacke loszugehen.
+gc-0051; dumm; stupid; dumb, silly; A2; Mensch/Gefühle/Charakter; It was stupid to leave without a jacket.; Es war dumm, ohne Jacke loszugehen.
 gc-0052; faul (zu faul zum Lernen); lazy; idle; A2; Mensch/Gefühle/Charakter; On Sundays we are all a bit lazy.; Sonntags sind wir alle ein bisschen faul.
 gc-0053; fleißig; hard-working; diligent, hardworking; A2; Mensch/Gefühle/Charakter; The hard-working student finished the project early.; Der fleißige Student beendete das Projekt früh.
 gc-0054; geduldig; patient; ; A2; Mensch/Gefühle/Charakter; A good teacher is patient with beginners.; Ein guter Lehrer ist geduldig mit Anfängern.
@@ -57,12 +57,12 @@ gc-0055; ungeduldig; impatient; ; A2; Mensch/Gefühle/Charakter; He gets impatie
 gc-0056; Humor; humor; humour; A2; Mensch/Gefühle/Charakter; Her dry humor makes everyone laugh.; Ihr trockener Humor bringt alle zum Lachen.
 gc-0057; Charakter; character; personality; A2; Mensch/Gefühle/Charakter; A person's character shows in difficult moments.; Der Charakter eines Menschen zeigt sich in schwierigen Momenten.
 gc-0058; Verhalten; behavior; behaviour, conduct; A2; Mensch/Gefühle/Verhalten; His behavior at the meeting surprised everyone.; Sein Verhalten in der Besprechung überraschte alle.
-gc-0059; streiten; to argue; to quarrel; A2; Mensch/Gefühle/Verhalten, Mensch/Gefühle/Beziehungen; The brothers argue about small things daily.; Die Brüder streiten täglich über Kleinigkeiten.
+gc-0059; streiten; to argue; to quarrel, to fight; A2; Mensch/Gefühle/Verhalten, Mensch/Gefühle/Beziehungen; The brothers argue about small things daily.; Die Brüder streiten täglich über Kleinigkeiten.
 gc-0060; lieb; kind; sweet; A2; Mensch/Gefühle/Charakter; It was very kind of her to help.; Es war sehr lieb von ihr zu helfen.
 gc-0061; enttäuscht; disappointed; ; B1; Mensch/Gefühle/Emotionen; He was disappointed by the test results.; Er war von den Testergebnissen enttäuscht.
 gc-0062; Enttäuschung; disappointment; ; B1; Mensch/Gefühle/Emotionen; The canceled concert was a big disappointment.; Das abgesagte Konzert war eine große Enttäuschung.
 gc-0063; eifersüchtig; jealous; ; B1; Mensch/Gefühle/Beziehungen; He gets jealous when she talks to others.; Er wird eifersüchtig, wenn sie mit anderen redet.
-gc-0064; Eifersucht; jealousy; ; B1; Mensch/Gefühle/Beziehungen; Jealousy can destroy even strong relationships.; Eifersucht kann selbst starke Beziehungen zerstören.
+gc-0064; Eifersucht; jealousy; envy; B1; Mensch/Gefühle/Beziehungen; Jealousy can destroy even strong relationships.; Eifersucht kann selbst starke Beziehungen zerstören.
 gc-0065; neidisch; envious; ; B1; Mensch/Gefühle/Emotionen; She is envious of her colleague's success.; Sie ist neidisch auf den Erfolg ihrer Kollegin.
 gc-0066; Neid; envy; ; B1; Mensch/Gefühle/Emotionen; His new car caused envy among the neighbors.; Sein neues Auto sorgte für Neid unter den Nachbarn.
 gc-0067; stolz; proud; ; B1; Mensch/Gefühle/Emotionen; The parents are proud of their daughter.; Die Eltern sind stolz auf ihre Tochter.
@@ -80,10 +80,10 @@ gc-0078; verliebt; in love; smitten; B1; Mensch/Gefühle/Beziehungen; The two ha
 gc-0079; vertrauen; to trust; ; B1; Mensch/Gefühle/Beziehungen; You can trust her with every secret.; Du kannst ihr jedes Geheimnis anvertrauen.
 gc-0080; Dankbarkeit; gratitude; thankfulness; B1; Mensch/Gefühle/Emotionen; She expressed her gratitude with a long letter.; Sie drückte ihre Dankbarkeit mit einem langen Brief aus.
 gc-0081; Mitleid; pity; sympathy; B1; Mensch/Gefühle/Emotionen; He felt pity for the freezing stray cat.; Er hatte Mitleid mit der frierenden Streunerkatze.
-gc-0082; Mitgefühl; compassion; ; B1; Mensch/Gefühle/Emotionen; True compassion means listening without judging others.; Wahres Mitgefühl bedeutet zuzuhören, ohne andere zu verurteilen.
+gc-0082; Mitgefühl; compassion; sympathy; B1; Mensch/Gefühle/Emotionen; True compassion means listening without judging others.; Wahres Mitgefühl bedeutet zuzuhören, ohne andere zu verurteilen.
 gc-0083; zuverlässig; reliable; dependable; B1; Mensch/Gefühle/Charakter; A reliable friend keeps his promises.; Ein zuverlässiger Freund hält seine Versprechen.
 gc-0084; selbstbewusst; self-confident; confident; B1; Mensch/Gefühle/Charakter; She gave a self-confident answer in the interview.; Sie gab im Vorstellungsgespräch eine selbstbewusste Antwort.
-gc-0085; bescheiden; modest; unassuming; B1; Mensch/Gefühle/Charakter; Despite his success he stayed modest and friendly.; Trotz seines Erfolgs blieb er bescheiden und freundlich.
+gc-0085; bescheiden; modest; unassuming, humble; B1; Mensch/Gefühle/Charakter; Despite his success he stayed modest and friendly.; Trotz seines Erfolgs blieb er bescheiden und freundlich.
 gc-0086; großzügig; generous; ; B1; Mensch/Gefühle/Charakter; Our generous aunt always brings us presents.; Unsere großzügige Tante bringt uns immer Geschenke mit.
 gc-0087; geizig; stingy; miserly; B1; Mensch/Gefühle/Charakter; He is too stingy to buy a round.; Er ist zu geizig, um eine Runde auszugeben.
 gc-0088; egoistisch; selfish; egotistic; B1; Mensch/Gefühle/Charakter; It is selfish to think only of yourself.; Es ist egoistisch, nur an sich selbst zu denken.
@@ -106,10 +106,10 @@ gc-0104; Verachtung; contempt; disdain; B2; Mensch/Gefühle/Emotionen; His voice
 gc-0105; bewundern; to admire; ; B2; Mensch/Gefühle/Emotionen; I admire her patience with difficult customers.; Ich bewundere ihre Geduld mit schwierigen Kunden.
 gc-0106; Bewunderung; admiration; ; B2; Mensch/Gefühle/Emotionen; The students looked at their coach with admiration.; Die Schüler sahen ihren Trainer mit Bewunderung an.
 gc-0107; Begeisterung; enthusiasm; ; B2; Mensch/Gefühle/Emotionen; Her enthusiasm for the idea convinced the team.; Ihre Begeisterung für die Idee überzeugte das Team.
-gc-0108; begeistert; enthusiastic; delighted; B2; Mensch/Gefühle/Emotionen; The audience was enthusiastic about the new play.; Das Publikum war von dem neuen Stück begeistert.
+gc-0108; begeistert; enthusiastic; delighted, thrilled; B2; Mensch/Gefühle/Emotionen; The audience was enthusiastic about the new play.; Das Publikum war von dem neuen Stück begeistert.
 gc-0109; Zorn; wrath; rage; B2; Mensch/Gefühle/Emotionen; His wrath faded as quickly as it came.; Sein Zorn verflog so schnell, wie er gekommen war.
 gc-0110; Furcht; dread; fear; B2; Mensch/Gefühle/Emotionen; A quiet dread of failure kept him awake.; Eine stille Furcht vor dem Scheitern hielt ihn wach.
-gc-0111; einfühlsam; empathetic; empathic; B2; Mensch/Gefühle/Charakter; The empathetic nurse calmed the frightened patient.; Die einfühlsame Pflegerin beruhigte den verängstigten Patienten.
+gc-0111; einfühlsam; empathetic; empathic, sensitive, understanding; B2; Mensch/Gefühle/Charakter; The empathetic nurse calmed the frightened patient.; Die einfühlsame Pflegerin beruhigte den verängstigten Patienten.
 gc-0112; Einfühlungsvermögen; empathy; ; B2; Mensch/Gefühle/Charakter; Good leaders need empathy for their teams.; Gute Führungskräfte brauchen Einfühlungsvermögen für ihre Teams.
 gc-0113; reizbar; irritable; touchy; B2; Mensch/Gefühle/Stimmungen; Without enough sleep he becomes very irritable.; Ohne genug Schlaf wird er sehr reizbar.
 gc-0114; launisch; moody; temperamental; B2; Mensch/Gefühle/Stimmungen; April weather is as moody as a teenager.; Das Aprilwetter ist so launisch wie ein Teenager.

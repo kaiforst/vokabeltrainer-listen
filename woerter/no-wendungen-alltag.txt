@@ -66,7 +66,7 @@ no-wa-0063; zweimal pro Woche; to ganger i uka; to ganger i uken; A2; Wendungen/
 no-wa-0064; einmal im Monat; en gang i måneden; en gang per måned; A2; Wendungen/Alltag/Zeitangaben; Vi besøker besteforeldrene våre en gang i måneden.; Wir besuchen einmal im Monat unsere Großeltern.
 no-wa-0065; den ganzen Tag; hele dagen; ; A1; Wendungen/Alltag/Zeitangaben; Det regnet hele dagen, så vi ble inne.; Es hat den ganzen Tag geregnet, also sind wir drinnen geblieben.
 no-wa-0066; die ganze Nacht; hele natten; ; A2; Wendungen/Alltag/Zeitangaben; Babyen ved siden av gråt hele natten.; Das Baby nebenan hat die ganze Nacht geweint.
-no-wa-0067; die ganze Zeit; hele tiden; ; A2; Wendungen/Alltag/Zeitangaben; Lillebroren min snakker nesten hele tiden.; Mein kleiner Bruder redet fast die ganze Zeit.
+no-wa-0067; die ganze Zeit; hele tiden; gjennomgående; A2; Wendungen/Alltag/Zeitangaben; Lillebroren min snakker nesten hele tiden.; Mein kleiner Bruder redet fast die ganze Zeit.
 no-wa-0068; heute Morgen; i morges; i dag tidlig; A1; Wendungen/Alltag/Zeitangaben; Jeg rakk ikke bussen i morges.; Ich habe heute Morgen den Bus verpasst.
 no-wa-0069; heute Nachmittag; i ettermiddag; ; A1; Wendungen/Alltag/Zeitangaben; Skal vi gå i parken i ettermiddag?; Sollen wir heute Nachmittag in den Park gehen?
 no-wa-0070; heute Abend; i kveld; ; A1; Wendungen/Alltag/Zeitangaben; Hva skal du gjøre i kveld etter middagen?; Was machst du heute Abend nach dem Essen?
@@ -83,7 +83,7 @@ no-wa-0080; seit Montag; siden mandag; ; A2; Wendungen/Alltag/Zeitangaben; Det h
 no-wa-0081; im Moment; for øyeblikket; i øyeblikket, akkurat nå; A1; Wendungen/Alltag/Zeitangaben; For øyeblikket er jeg veldig opptatt.; Im Moment bin ich sehr beschäftigt.
 no-wa-0082; zum ersten Mal; for første gang; ; A2; Wendungen/Alltag/Zeitangaben; Sist sommer så jeg havet for første gang.; Letzten Sommer habe ich zum ersten Mal das Meer gesehen.
 no-wa-0083; zum letzten Mal; for siste gang; ; A2; Wendungen/Alltag/Zeitangaben; Jeg spør deg for siste gang.; Ich frage dich zum letzten Mal.
-no-wa-0084; noch einmal; en gang til; igjen; A1; Wendungen/Alltag/Zeitangaben; Kaka ble mislykket, så vi prøver en gang til.; Der Kuchen ist nichts geworden, also versuchen wir es noch einmal.
+no-wa-0084; noch einmal; en gang til; igjen, på nytt; A1; Wendungen/Alltag/Zeitangaben; Kaka ble mislykket, så vi prøver en gang til.; Der Kuchen ist nichts geworden, also versuchen wir es noch einmal.
 no-wa-0085; ab und zu; av og til; nå og da; A2; Wendungen/Alltag/Zeitangaben; Av og til spiser vi på restaurant.; Ab und zu essen wir im Restaurant.
 no-wa-0086; von Zeit zu Zeit; fra tid til annen; ; B1; Wendungen/Alltag/Zeitangaben; Fra tid til annen skriver jeg et brev til tanten min.; Von Zeit zu Zeit schreibe ich meiner Tante einen Brief.
 no-wa-0087; früher oder später; før eller siden; ; B1; Wendungen/Alltag/Zeitangaben; Før eller siden må vi kjøpe en ny bil.; Früher oder später müssen wir ein neues Auto kaufen.
@@ -286,7 +286,7 @@ no-wa-0283; geradeaus gehen; å gå rett frem; å gå rett fram; A1; Wendungen/A
 no-wa-0284; auf der linken Seite; på venstre side; til venstre; A1; Wendungen/Alltag/Unterwegs; Banken ligger på venstre side, ved siden av kafeen.; Die Bank ist auf der linken Seite, neben dem Café.
 no-wa-0285; auf der rechten Seite; på høyre side; til høyre; A1; Wendungen/Alltag/Unterwegs; Du ser museet på høyre side av veien.; Du siehst das Museum auf der rechten Seite.
 no-wa-0286; an der Ecke; på hjørnet; ; A1; Wendungen/Alltag/Unterwegs; På hjørnet av gaten vår ligger det et bakeri.; An der Ecke unserer Straße gibt es eine Bäckerei.
-no-wa-0287; in der Nähe; i nærheten; ; A1; Wendungen/Alltag/Unterwegs; Unnskyld, er det en butikk her i nærheten?; Entschuldigung, gibt es hier in der Nähe einen Supermarkt?
+no-wa-0287; in der Nähe; i nærheten; nær; A1; Wendungen/Alltag/Unterwegs; Unnskyld, er det en butikk her i nærheten?; Entschuldigung, gibt es hier in der Nähe einen Supermarkt?
 no-wa-0288; weit weg; langt unna; langt borte; A1; Wendungen/Alltag/Unterwegs; Stranden er ikke langt unna, så vi kan gå.; Der Strand ist nicht weit weg, also können wir zu Fuß gehen.
 no-wa-0289; gegenüber von; overfor; rett overfor; A2; Wendungen/Alltag/Unterwegs; Bussholdeplassen ligger overfor banken, ved siden av apoteket.; Die Bushaltestelle ist gegenüber von der Bank.
 no-wa-0290; in der Innenstadt; i sentrum; ; A2; Wendungen/Alltag/Unterwegs; Vi møttes på en kafé i sentrum.; Wir haben uns in einem Café in der Innenstadt getroffen.

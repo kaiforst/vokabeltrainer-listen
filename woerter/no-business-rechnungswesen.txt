@@ -9,7 +9,7 @@ no-rc-0006; Rechnung; en regning; en faktura; A2; Business/Rechnungswesen/Rechnu
 no-rc-0007; Kosten; kostnader; utgifter; A2; Business/Rechnungswesen/Budget; Kostnadene ved turen ble høyere enn planlagt.; Die Kosten für das Projekt sind zu hoch.
 no-rc-0008; Steuer; en skatt; ; A2; Business/Rechnungswesen/Steuern; Hver bedrift må betale skatt av overskuddet.; Jedes Unternehmen muss Steuern auf seinen Gewinn zahlen.
 no-rc-0009; Gehalt; en lønn; ei lønn; A2; Business/Rechnungswesen/Buchhaltung; Lønnen din utbetales den siste arbeidsdagen.; Ihr Gehalt wird am letzten Arbeitstag gezahlt.
-no-rc-0010; Betrag; et beløp; ; A2; Business/Rechnungswesen/Rechnung & Zahlung; Vennligst sjekk beløpet på fakturaen nøye.; Bitte prüfen Sie den Betrag auf der Rechnung genau.
+no-rc-0010; Betrag; et beløp; en mengde, et omfang; A2; Business/Rechnungswesen/Rechnung & Zahlung; Vennligst sjekk beløpet på fakturaen nøye.; Bitte prüfen Sie den Betrag auf der Rechnung genau.
 no-rc-0011; Summe; en sum; en totalsum; A2; Business/Rechnungswesen/Rechnung & Zahlung; Summen av alle kostnadene var høyere enn planlagt.; Die Summe aller Kosten war höher als geplant.
 no-rc-0012; Quittung; en kvittering; ; A2; Business/Rechnungswesen/Rechnung & Zahlung; Ta vare på kvitteringen for reiseutgiftene dine.; Bewahren Sie die Quittung für Ihre Reisekosten auf.
 no-rc-0013; Kunde; en kunde; ; A2; Business/Rechnungswesen/Rechnung & Zahlung; Kunden har ennå ikke betalt regningen.; Der Kunde hat die Rechnung noch nicht bezahlt.
@@ -23,9 +23,9 @@ no-rc-0020; Gewinn; en fortjeneste; en profitt; A2; Business/Rechnungswesen/Bila
 no-rc-0021; Verlust; et tap; ; A2; Business/Rechnungswesen/Bilanz & GuV; Selskapet gikk med tap i første kvartal.; Das Unternehmen machte im ersten Quartal einen Verlust.
 no-rc-0022; Budget; et budsjett; ; A2; Business/Rechnungswesen/Budget; Markedsføringsbudsjettet vårt er veldig lite i år.; Unser Budget für Marketing ist dieses Jahr sehr klein.
 no-rc-0023; sparen; å spare; å spare penger; A2; Business/Rechnungswesen/Budget; Vi må spare penger på reisekostnadene.; Wir müssen bei den Reisekosten Geld sparen.
-no-rc-0024; ausgeben; å bruke penger; ; A2; Business/Rechnungswesen/Budget; Teamet bruker for mye penger på prosjektet.; Das Team gibt zu viel Geld für das Projekt aus.
+no-rc-0024; ausgeben; å bruke penger; å bruke; A2; Business/Rechnungswesen/Budget; Teamet bruker for mye penger på prosjektet.; Das Team gibt zu viel Geld für das Projekt aus.
 no-rc-0025; Währung; en valuta; ; A2; Business/Rechnungswesen/Rechnung & Zahlung; Regningen viser prisen i en utenlandsk valuta.; Die Rechnung zeigt den Preis in einer fremden Währung.
-no-rc-0026; Mahnung; en purring; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vi sendte en purring etter fire uker.; Wir haben nach vier Wochen eine Mahnung geschickt.
+no-rc-0026; Mahnung; en purring; en betalingspåminnelse, en påminnelse, et purrebrev; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vi sendte en purring etter fire uker.; Wir haben nach vier Wochen eine Mahnung geschickt.
 no-rc-0027; Zahlungsbedingungen; betalingsbetingelser; betalingsvilkår; B1; Business/Rechnungswesen/Rechnung & Zahlung; Betalingsbetingelsene våre er tretti dager etter fakturadato.; Unsere Zahlungsbedingungen sind dreißig Tage nach Rechnungsdatum.
 no-rc-0028; Fälligkeitsdatum; en forfallsdato; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Forfallsdatoen på fakturaen er neste fredag.; Das Fälligkeitsdatum der Rechnung ist nächsten Freitag.
 no-rc-0029; Zahlungsfrist; en betalingsfrist; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Betalingsfristen ble forlenget med to uker.; Die Zahlungsfrist wurde um zwei Wochen verlängert.
@@ -35,24 +35,24 @@ no-rc-0032; Umsatz; en omsetning; ; B1; Business/Rechnungswesen/Controlling & Ke
 no-rc-0033; Einnahmen; inntekter; ; B1; Business/Rechnungswesen/Buchhaltung; Inntektene fra nettsalget øker hver måned.; Die Einnahmen aus dem Onlineverkauf steigen jeden Monat.
 no-rc-0034; Ausgaben; utgifter; ; B1; Business/Rechnungswesen/Budget; Vi må kutte utgiftene våre neste år.; Wir müssen unsere Ausgaben im nächsten Jahr reduzieren.
 no-rc-0035; Bilanz; en balanse; ; B1; Business/Rechnungswesen/Bilanz & GuV; Balansen viser eiendeler og gjeld i et selskap.; Die Bilanz zeigt Vermögen und Schulden eines Unternehmens.
-no-rc-0036; Schulden; ei gjeld; en gjeld; B1; Business/Rechnungswesen/Bilanz & GuV; Firmaet betalte tilbake gjelden sin i løpet av tre år.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
+no-rc-0036; Schulden; ei gjeld; en gjeld, gjeld; B1; Business/Rechnungswesen/Bilanz & GuV; Firmaet betalte tilbake gjelden sin i løpet av tre år.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
 no-rc-0037; Kredit; et lån; en kreditt; B1; Business/Rechnungswesen/Buchhaltung; Selskapet tok opp et lån til nye maskiner.; Das Unternehmen nahm einen Kredit für neue Maschinen auf.
 no-rc-0038; Zinsen; renter; ; B1; Business/Rechnungswesen/Buchhaltung; Banken tar fem prosent renter på lånet.; Die Bank verlangt fünf Prozent Zinsen auf den Kredit.
 no-rc-0039; Anzahlung; et depositum; en forskuddsbetaling; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vi krever et depositum på tjue prosent.; Wir verlangen eine Anzahlung von zwanzig Prozent.
-no-rc-0040; Ratenzahlung; en avbetaling; en avbetalingsordning; B1; Business/Rechnungswesen/Rechnung & Zahlung; Kunden valgte avbetaling over tolv måneder.; Der Kunde wählte eine Ratenzahlung über zwölf Monate.
+no-rc-0040; Ratenzahlung; en avbetaling; en avbetalingsordning, en delbetaling; B1; Business/Rechnungswesen/Rechnung & Zahlung; Kunden valgte avbetaling over tolv måneder.; Der Kunde wählte eine Ratenzahlung über zwölf Monate.
 no-rc-0041; Mehrwertsteuer; en merverdiavgift; en moms; B1; Business/Rechnungswesen/Steuern; Prisen inneholder tjuefem prosent merverdiavgift for alle varer.; Der Preis enthält fünfundzwanzig Prozent Mehrwertsteuer für alle Waren.
 no-rc-0042; Nettobetrag; et nettobeløp; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Nettobeløpet inkluderer ikke noen avgifter eller skatter.; Der Nettobetrag enthält keine Steuern.
 no-rc-0043; Bruttobetrag; et bruttobeløp; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vennligst overfør bruttobeløpet til bankkontoen vår.; Bitte überweisen Sie den Bruttobetrag auf unser Bankkonto.
 no-rc-0044; Skonto; en kontantrabatt; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vi tilbyr to prosent kontantrabatt ved rask betaling.; Wir bieten zwei Prozent Skonto bei schneller Zahlung.
 no-rc-0045; Angebot; et tilbud; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Send oss et tilbud på det nye prosjektet.; Bitte senden Sie uns ein Angebot für das neue Projekt.
-no-rc-0046; Auftrag; en ordre; et oppdrag; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vi fikk en stor ordre fra en ny kunde.; Wir erhielten einen großen Auftrag von einem neuen Kunden.
+no-rc-0046; Auftrag; en ordre; et oppdrag, en kontrakt; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vi fikk en stor ordre fra en ny kunde.; Wir erhielten einen großen Auftrag von einem neuen Kunden.
 no-rc-0047; Lieferschein; en følgeseddel; ; B1; Business/Rechnungswesen/Buchhaltung; Følgeseddelen viser alle varene i pakken.; Der Lieferschein listet alle Artikel im Paket auf.
 no-rc-0048; Beleg; et bilag; ; B1; Business/Rechnungswesen/Buchhaltung; Hver postering i systemet krever et bilag.; Jede Buchung im System braucht einen Beleg.
 no-rc-0049; Kostenstelle; et kostnadssted; ; B1; Business/Rechnungswesen/Controlling & Kennzahlen; Hver avdeling har sitt eget kostnadssted i systemet vårt.; Jede Abteilung hat eine eigene Kostenstelle in unserem System.
 no-rc-0050; Gebühr; et gebyr; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Banken tar et lite gebyr for hver overføring.; Die Bank berechnet eine kleine Gebühr für jede Überweisung.
-no-rc-0051; berechnen; å beregne; å regne ut; B1; Business/Rechnungswesen/Controlling & Kennzahlen; Vi beregner totalkostnadene ved slutten av hver måned.; Wir berechnen die Gesamtkosten am Ende jedes Monats.
+no-rc-0051; berechnen; å beregne; å regne ut, å ta betalt, å belaste; B1; Business/Rechnungswesen/Controlling & Kennzahlen; Vi beregner totalkostnadene ved slutten av hver måned.; Wir berechnen die Gesamtkosten am Ende jedes Monats.
 no-rc-0052; buchen (eine Rechnung buchen); å bokføre; å postere; B1; Business/Rechnungswesen/Buchhaltung; Regnskapsføreren bokfører hver betaling på riktig konto.; Der Buchhalter bucht jede Zahlung auf das richtige Konto.
-no-rc-0053; überweisen; å overføre; ; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vennligst overfør pengene til kontoen under.; Bitte überweisen Sie das Geld auf das untenstehende Konto.
+no-rc-0053; überweisen; å overføre; å overføre penger; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vennligst overfør pengene til kontoen under.; Bitte überweisen Sie das Geld auf das untenstehende Konto.
 no-rc-0054; erstatten; å refundere; å betale tilbake; B1; Business/Rechnungswesen/Rechnung & Zahlung; Firmaet vil refundere reiseutgiftene dine neste uke.; Das Unternehmen erstattet Ihre Reisekosten nächste Woche.
 no-rc-0055; Rückerstattung; en refusjon; en tilbakebetaling; B1; Business/Rechnungswesen/Rechnung & Zahlung; Kunden ba om en refusjon etter avbestillingen.; Der Kunde bat nach der Stornierung um eine Rückerstattung.
 no-rc-0056; Girokonto; en brukskonto; ; B1; Business/Rechnungswesen/Buchhaltung; Selskapet åpnet en brukskonto i en lokal bank.; Das Unternehmen eröffnete ein Girokonto bei einer lokalen Bank.
@@ -73,7 +73,7 @@ no-rc-0070; Liquidität; en likviditet; ; B2; Business/Rechnungswesen/Controllin
 no-rc-0071; Forderungen; fordringer; ; B2; Business/Rechnungswesen/Bilanz & GuV; Fordringene våre økte fordi mange kunder betaler sent.; Unsere Forderungen stiegen, weil viele Kunden spät zahlen.
 no-rc-0072; Verbindlichkeiten; forpliktelser; ; B2; Business/Rechnungswesen/Bilanz & GuV; Balansen viser alle forpliktelsene til selskapet.; Die Bilanz führt alle Verbindlichkeiten der Firma auf.
 no-rc-0073; Eigenkapital; en egenkapital; ; B2; Business/Rechnungswesen/Bilanz & GuV; Eierne økte egenkapitalen i selskapet betydelig.; Die Eigentümer erhöhten das Eigenkapital des Unternehmens.
-no-rc-0074; Fremdkapital; en fremmedkapital; et lånekapital; B2; Business/Rechnungswesen/Bilanz & GuV; Firmaet bruker fremmedkapital for å finansiere veksten sin.; Die Firma nutzt Fremdkapital, um ihr Wachstum zu finanzieren.
+no-rc-0074; Fremdkapital; en fremmedkapital; et lånekapital, en lånekapital; B2; Business/Rechnungswesen/Bilanz & GuV; Firmaet bruker fremmedkapital for å finansiere veksten sin.; Die Firma nutzt Fremdkapital, um ihr Wachstum zu finanzieren.
 no-rc-0075; Vermögenswert; en eiendel; ; B2; Business/Rechnungswesen/Bilanz & GuV; Bygningen er selskapets mest verdifulle eiendel.; Das Gebäude ist der wertvollste Vermögenswert des Unternehmens.
 no-rc-0076; Umsatzerlöse; salgsinntekter; ; B2; Business/Rechnungswesen/Bilanz & GuV; Salgsinntektene nådde ny rekord i år.; Die Umsatzerlöse erreichten dieses Jahr einen Rekordwert.
 no-rc-0077; Jahresabschluss; et årsregnskap; et årsoppgjør; B2; Business/Rechnungswesen/Bilanz & GuV; Årsregnskapet må være ferdig innen mars.; Der Jahresabschluss muss bis März fertig sein.
@@ -87,7 +87,7 @@ no-rc-0084; Haben; en kreditside; ; B2; Business/Rechnungswesen/Buchhaltung; Bet
 no-rc-0085; Inventur; en varetelling; en lagertelling; B2; Business/Rechnungswesen/Buchhaltung; Vi gjør en fullstendig varetelling ved årsskiftet.; Wir machen am Jahresende eine komplette Inventur.
 no-rc-0086; Lagerbestand; en lagerbeholdning; ; B2; Business/Rechnungswesen/Bilanz & GuV; En høy lagerbeholdning binder mye kapital i bedriften.; Ein hoher Lagerbestand bindet viel Kapital.
 no-rc-0087; Rückstellung; en avsetning; ; B2; Business/Rechnungswesen/Bilanz & GuV; Vi gjorde en avsetning for mulige saksomkostninger.; Wir bildeten eine Rückstellung für mögliche Prozesskosten.
-no-rc-0088; Rücklage; en reserve; ; B2; Business/Rechnungswesen/Bilanz & GuV; Selskapet satte av en reserve til vanskelige tider.; Das Unternehmen bildete eine Rücklage für schwierige Zeiten.
+no-rc-0088; Rücklage; en reserve; en buffer, en sparebuffer; B2; Business/Rechnungswesen/Bilanz & GuV; Selskapet satte av en reserve til vanskelige tider.; Das Unternehmen bildete eine Rücklage für schwierige Zeiten.
 no-rc-0089; Kennzahl; et nøkkeltall; ; B2; Business/Rechnungswesen/Controlling & Kennzahlen; Dette nøkkeltallet måler effektiviteten i produksjonen vår.; Diese Kennzahl misst die Effizienz unserer Produktion.
 no-rc-0090; Rentabilität; en lønnsomhet; en rentabilitet; B2; Business/Rechnungswesen/Controlling & Kennzahlen; Lønnsomheten til den nye produktlinjen er fremragende.; Die Rentabilität der neuen Produktlinie ist hervorragend.
 no-rc-0091; Deckungsbeitrag; et dekningsbidrag; ; B2; Business/Rechnungswesen/Controlling & Kennzahlen; Dekningsbidraget dekker de faste kostnadene i produksjonen.; Der Deckungsbeitrag deckt die Fixkosten der Produktion.

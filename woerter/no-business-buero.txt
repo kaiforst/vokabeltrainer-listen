@@ -20,22 +20,22 @@ no-bb-0017; Kunde; en kunde; ; A1; Business/Büro/Geschäftspartner; Kunden er f
 no-bb-0018; Frage; et spørsmål; ; A1; Business/Büro/Meetings; Har dere et spørsmål om planen?; Haben Sie eine Frage zum Plan?
 no-bb-0019; Antwort; et svar; ; A1; Business/Büro/E-Mail & Telefon; Jeg trenger svaret deres innen i morgen tidlig.; Ich brauche Ihre Antwort bis morgen früh.
 no-bb-0020; Meeting; et møte; ; A1; Business/Büro/Meetings; Møtet begynner klokka ti i rom to.; Das Meeting beginnt um zehn in Raum zwei.
-no-bb-0021; Unternehmen; en bedrift; en virksomhet, et selskap; A2; Business/Büro/Geschäftspartner; Bedriften åpner et nytt kontor i Hamburg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
+no-bb-0021; Unternehmen; en bedrift; en virksomhet, et selskap, et foretak; A2; Business/Büro/Geschäftspartner; Bedriften åpner et nytt kontor i Hamburg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
 no-bb-0022; Besprechungsraum; et møterom; ; A2; Business/Büro/Meetings; Møterommet blir ledig etter lunsj i dag.; Der Besprechungsraum wird heute nach dem Mittagessen frei.
 no-bb-0023; Projekt; et prosjekt; ; A2; Business/Büro/Projekte; Prosjektet vårt starter i begynnelsen av mai.; Unser Projekt startet Anfang Mai.
 no-bb-0024; Plan; en plan; ; A2; Business/Büro/Projekte; Planen for neste år er nesten ferdig.; Der Plan für nächstes Jahr ist fast fertig.
 no-bb-0025; planen; å planlegge; ; A2; Business/Büro/Projekte; Vi planlegger prosjektet sammen med kunden.; Wir planen das Projekt zusammen mit dem Kunden.
 no-bb-0026; Team; et team; et lag; A2; Business/Büro/Projekte; Teamet vårt møtes hver mandag morgen.; Unser Team trifft sich jeden Montagmorgen.
-no-bb-0027; Auftrag; en ordre; et oppdrag; A2; Business/Büro/Geschäftspartner; Vi har fått en stor ordre fra Frankrike.; Wir haben einen großen Auftrag aus Frankreich erhalten.
+no-bb-0027; Auftrag; en ordre; et oppdrag, en kontrakt; A2; Business/Büro/Geschäftspartner; Vi har fått en stor ordre fra Frankrike.; Wir haben einen großen Auftrag aus Frankreich erhalten.
 no-bb-0028; Rechnung; en regning; en faktura; A2; Business/Büro/Finanzen; Betal regningen innen to uker, takk.; Bitte bezahlen Sie die Rechnung innerhalb von zwei Wochen.
 no-bb-0029; Angebot; et tilbud; ; A2; Business/Büro/Verhandlung; Vi sender deg tilbudet vårt på fredag.; Wir schicken Ihnen unser Angebot am Freitag.
 no-bb-0030; Preis (ein günstiger Preis); en pris; ; A2; Business/Büro/Verhandlung; Prisen inkluderer både levering og montering.; Der Preis beinhaltet Lieferung und Montage.
-no-bb-0031; Vertrag; en kontrakt; en avtale; A2; Business/Büro/Verhandlung; Begge partnere signerer kontrakten i dag.; Beide Partner unterschreiben heute den Vertrag.
+no-bb-0031; Vertrag; en kontrakt; en avtale, en traktat; A2; Business/Büro/Verhandlung; Begge partnere signerer kontrakten i dag.; Beide Partner unterschreiben heute den Vertrag.
 no-bb-0032; unterschreiben; å signere; å skrive under; A2; Business/Büro/Verhandlung; Vennligst signer dokumentet på siste side.; Bitte unterschreiben Sie das Dokument auf der letzten Seite.
 no-bb-0033; senden; å sende; ; A2; Business/Büro/E-Mail & Telefon; Jeg sender deg filen med en gang.; Ich sende Ihnen die Datei sofort.
 no-bb-0034; empfangen; å motta; ; A2; Business/Büro/E-Mail & Telefon; Har du mottatt meldingen min fra i går?; Haben Sie meine Nachricht von gestern empfangen?
 no-bb-0035; Nachricht (eine Nachricht schicken); en melding; ei melding; A2; Business/Büro/E-Mail & Telefon; Legg igjen en melding etter pipetonen.; Bitte hinterlassen Sie eine Nachricht nach dem Ton.
-no-bb-0036; Anruf; et anrop; en telefonsamtale; A2; Business/Büro/E-Mail & Telefon; Jeg venter et viktig anrop fra partneren vår.; Ich erwarte einen wichtigen Anruf von unserem Partner.
+no-bb-0036; Anruf; et anrop; en telefonsamtale, en oppringning, en telefon; A2; Business/Büro/E-Mail & Telefon; Jeg venter et viktig anrop fra partneren vår.; Ich erwarte einen wichtigen Anruf von unserem Partner.
 no-bb-0037; zurückrufen; å ringe tilbake; ; A2; Business/Büro/E-Mail & Telefon; Kan du ringe tilbake om en time?; Könnten Sie bitte in einer Stunde zurückrufen?
 no-bb-0038; Kopierer; en kopimaskin; en kopiator; A2; Business/Büro/Ausstattung; Kopimaskinen i andre etasje er ødelagt.; Der Kopierer im zweiten Stock ist kaputt.
 no-bb-0039; drucken; å skrive ut; ; A2; Business/Büro/Ausstattung; Skriv ut rapporten til møtet, takk.; Bitte drucken Sie den Bericht für das Meeting.
@@ -84,9 +84,9 @@ no-bb-0081; Folie (die Folien einer Präsentation); et lysbilde; en slide; B1; B
 no-bb-0082; Diagramm; et diagram; en graf; B1; Business/Büro/Präsentation; Diagrammet sammenligner resultatene fra tre år.; Das Diagramm vergleicht die Ergebnisse von drei Jahren.
 no-bb-0083; Zusammenfassung; et sammendrag; en oppsummering; B1; Business/Büro/Präsentation; Et kort sammendrag følger på slutten.; Eine kurze Zusammenfassung folgt am Ende.
 no-bb-0084; zusammenfassen; å oppsummere; ; B1; Business/Büro/Präsentation; La meg oppsummere de viktigste punktene.; Lassen Sie mich die wichtigsten Punkte zusammenfassen.
-no-bb-0085; Ziel; et mål; ; B1; Business/Büro/Projekte; Målet vårt er å avslutte prosjektet i juni.; Unser Ziel ist es, das Projekt im Juni abzuschließen.
+no-bb-0085; Ziel; et mål; en målsetting, et formål, en hensikt; B1; Business/Büro/Projekte; Målet vårt er å avslutte prosjektet i juni.; Unser Ziel ist es, das Projekt im Juni abzuschließen.
 no-bb-0086; Ergebnis; et resultat; ; B1; Business/Büro/Projekte; Resultatet av testen var veldig positivt.; Das Ergebnis des Tests war sehr positiv.
-no-bb-0087; Bericht; en rapport; ; B1; Business/Büro/Projekte; Den månedlige rapporten skal leveres den første.; Der monatliche Bericht ist am Ersten fällig.
+no-bb-0087; Bericht; en rapport; en registrering; B1; Business/Büro/Projekte; Den månedlige rapporten skal leveres den første.; Der monatliche Bericht ist am Ersten fällig.
 no-bb-0088; Budget; et budsjett; ; B1; Business/Büro/Finanzen; Budsjettet for markedsføring ble økt i år.; Das Budget für Marketing wurde dieses Jahr erhöht.
 no-bb-0089; Kosten; kostnader; utgifter; B1; Business/Büro/Finanzen; Kostnadene for prosjektet stiger veldig raskt.; Die Kosten für das Projekt steigen schnell.
 no-bb-0090; Gewinn; en fortjeneste; en profitt; B1; Business/Büro/Finanzen; Selskapet hadde en god fortjeneste i fjor.; Das Unternehmen machte letztes Jahr einen guten Gewinn.
@@ -108,17 +108,17 @@ no-bb-0105; Rücksprache; et samråd; ; B2; Business/Büro/Meetings; Ikke gi noe
 no-bb-0106; Entscheidung; en beslutning; en avgjørelse; B2; Business/Büro/Meetings; Den endelige beslutningen tas på fredag.; Die endgültige Entscheidung fällt am Freitag.
 no-bb-0107; entscheiden; å bestemme seg; ; B2; Business/Büro/Meetings; Vi må bestemme oss for tilbudet denne uken.; Wir müssen diese Woche über das Angebot entscheiden.
 no-bb-0108; Stellungnahme; en uttalelse; ; B2; Business/Büro/Meetings; Selskapet publiserte en kort uttalelse i går.; Das Unternehmen veröffentlichte gestern eine kurze Stellungnahme.
-no-bb-0109; Ausschreibung; en anbudskonkurranse; ; B2; Business/Büro/Verhandlung; Kommunen lyste ut en anbudskonkurranse for brua.; Die Stadt startete eine Ausschreibung für die Brücke.
+no-bb-0109; Ausschreibung; en anbudskonkurranse; en utlysning; B2; Business/Büro/Verhandlung; Kommunen lyste ut en anbudskonkurranse for brua.; Die Stadt startete eine Ausschreibung für die Brücke.
 no-bb-0110; Auftraggeber; en oppdragsgiver; ; B2; Business/Büro/Geschäftspartner; Oppdragsgiveren godkjente utkastet uten noen endringer.; Der Auftraggeber genehmigte den Entwurf ohne Änderungen.
 no-bb-0111; Auftragnehmer; en oppdragstaker; ; B2; Business/Büro/Geschäftspartner; Oppdragstakeren må være ferdig med arbeidet innen oktober.; Der Auftragnehmer muss die Arbeiten bis Oktober abschließen.
-no-bb-0112; Vereinbarung; en avtale; ; B2; Business/Büro/Verhandlung; Begge selskapene signerte avtalen i Berlin.; Beide Unternehmen unterzeichneten die Vereinbarung in Berlin.
+no-bb-0112; Vereinbarung; en avtale; en overenskomst, en enighet; B2; Business/Büro/Verhandlung; Begge selskapene signerte avtalen i Berlin.; Beide Unternehmen unterzeichneten die Vereinbarung in Berlin.
 no-bb-0113; Klausel; en klausul; ; B2; Business/Büro/Verhandlung; Denne klausulen beskytter begge partene i kontrakten.; Diese Klausel schützt beide Partner im Vertrag.
 no-bb-0114; Haftung; et ansvar; et erstatningsansvar; B2; Business/Büro/Verhandlung; Avtalen begrenser leverandørens ansvar for eventuelle skader.; Der Vertrag begrenzt die Haftung des Lieferanten für eventuelle Schäden.
-no-bb-0115; Gewährleistung; en garanti; ; B2; Business/Büro/Verhandlung; Garantien dekker alle deler i to år.; Die Gewährleistung deckt alle Teile für zwei Jahre ab.
+no-bb-0115; Gewährleistung; en garanti; en lovfestet garanti, et mangelsansvar, en reklamasjonsrett; B2; Business/Büro/Verhandlung; Garantien dekker alle deler i to år.; Die Gewährleistung deckt alle Teile für zwei Jahre ab.
 no-bb-0116; Rabatt; en rabatt; ; B2; Business/Büro/Verhandlung; Vi gir rabatt på store bestillinger.; Wir bieten einen Rabatt für große Bestellungen an.
 no-bb-0117; Zahlungsbedingungen; betalingsbetingelser; betalingsvilkår; B2; Business/Büro/Finanzen; Betalingsbetingelsene gir tretti dager etter levering.; Die Zahlungsbedingungen erlauben dreißig Tage nach Lieferung.
-no-bb-0118; Mahnung; en purring; en påminnelse; B2; Business/Büro/Finanzen; Kunden fikk en purring på den ubetalte regningen.; Der Kunde erhielt eine Mahnung für die offene Rechnung.
-no-bb-0119; überweisen; å overføre; ; B2; Business/Büro/Finanzen; Vennligst overfør beløpet til kontoen vår.; Bitte überweisen Sie den Betrag auf unser Konto.
+no-bb-0118; Mahnung; en purring; en påminnelse, en betalingspåminnelse, et purrebrev; B2; Business/Büro/Finanzen; Kunden fikk en purring på den ubetalte regningen.; Der Kunde erhielt eine Mahnung für die offene Rechnung.
+no-bb-0119; überweisen; å overføre; å overføre penger; B2; Business/Büro/Finanzen; Vennligst overfør beløpet til kontoen vår.; Bitte überweisen Sie den Betrag auf unser Konto.
 no-bb-0120; Überweisung (Geld per Überweisung); en overføring; en bankoverføring; B2; Business/Büro/Finanzen; Overføringen kom frem etter to dager.; Die Überweisung kam nach zwei Tagen an.
 no-bb-0121; Spesen; utlegg; utgifter; B2; Business/Büro/Finanzen; Han fører opp utleggene sine etter hver forretningsreise.; Er rechnet seine Spesen nach jeder Geschäftsreise ab.
 no-bb-0122; Geschäftsreise; en forretningsreise; en tjenestereise; B2; Business/Büro/Geschäftspartner; Hun er på forretningsreise i Wien.; Sie ist auf Geschäftsreise in Wien.

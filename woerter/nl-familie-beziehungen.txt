@@ -22,8 +22,8 @@ nl-fb-0019; Enkel; de kleinzoon; het kleinkind; A2; Alltag/Familie/Verwandtschaf
 nl-fb-0020; Enkelin; de kleindochter; ; A2; Alltag/Familie/Verwandtschaft; De kleindochter helpt haar oma in de tuin.; Die Enkelin hilft ihrer Oma im Garten.
 nl-fb-0021; Cousin; de neef; ; A2; Alltag/Familie/Verwandtschaft; Mijn neef en ik zijn samen opgegroeid.; Mein Cousin und ich sind zusammen aufgewachsen.
 nl-fb-0022; Familienmitglied; het familielid; het gezinslid; A2; Alltag/Familie/Verwandtschaft; Elk familielid helpt mee met koken.; Jedes Familienmitglied hilft beim Kochen.
-nl-fb-0023; Neffe; de neef; ; A2; Alltag/Familie/Verwandtschaft; Mijn neef is net vijf jaar geworden.; Mein Neffe ist gerade fünf Jahre alt geworden.
-nl-fb-0024; Nichte; de nicht; ; A2; Alltag/Familie/Verwandtschaft; Zijn nicht wil dierenarts worden.; Seine Nichte möchte Tierärztin werden.
+nl-fb-0023; Neffe; de neef; het neefje; A2; Alltag/Familie/Verwandtschaft; Mijn neef is net vijf jaar geworden.; Mein Neffe ist gerade fünf Jahre alt geworden.
+nl-fb-0024; Nichte; de nicht; het nichtje; A2; Alltag/Familie/Verwandtschaft; Zijn nicht wil dierenarts worden.; Seine Nichte möchte Tierärztin werden.
 nl-fb-0025; Zwillinge; de tweeling; ; A2; Alltag/Familie/Verwandtschaft; De tweeling ziet er precies hetzelfde uit.; Die Zwillinge sehen genau gleich aus.
 nl-fb-0026; Verwandte; de familieleden; de verwanten; A2; Alltag/Familie/Verwandtschaft; Veel familieleden kwamen naar het verjaardagsfeest.; Viele Verwandte kamen zur Geburtstagsfeier.
 nl-fb-0027; Schwiegermutter; de schoonmoeder; ; A2; Alltag/Familie/Verwandtschaft; Mijn schoonmoeder is een geweldige kokkin.; Meine Schwiegermutter ist eine wunderbare Köchin.
@@ -44,13 +44,13 @@ nl-fb-0041; Freund (mein fester Freund); de vriend; ; A1; Alltag/Familie/Partner
 nl-fb-0042; Freundin (meine feste Freundin); de vriendin; ; A1; Alltag/Familie/Partnerschaft; Hij kookt vanavond voor zijn vriendin.; Er kocht heute Abend für seine Freundin.
 nl-fb-0043; Liebe; de liefde; ; A1; Alltag/Familie/Partnerschaft; Liefde is het belangrijkste in het leven.; Liebe ist das Wichtigste im Leben.
 nl-fb-0044; lieben; houden van; liefhebben; A2; Alltag/Familie/Partnerschaft; Ik hou van je boven alles.; Ich liebe dich über alles.
-nl-fb-0045; Paar; het stel; het paar; A2; Alltag/Familie/Partnerschaft; Het jonge stel gaat samenwonen.; Das junge Paar zieht zusammen.
+nl-fb-0045; Paar; het stel; het paar, het koppel; A2; Alltag/Familie/Partnerschaft; Het jonge stel gaat samenwonen.; Das junge Paar zieht zusammen.
 nl-fb-0046; Partner; de partner; ; A2; Alltag/Familie/Partnerschaft; Ze bespreekt elke beslissing met haar partner.; Sie bespricht jede Entscheidung mit ihrem Partner.
 nl-fb-0047; küssen; kussen; zoenen; A2; Alltag/Familie/Partnerschaft; Ze kusten elkaar onder de oude eik.; Sie küssten sich unter der alten Eiche.
 nl-fb-0048; Kuss; de kus; de zoen; A2; Alltag/Familie/Partnerschaft; Ze gaf hem bij het afscheid een snelle kus.; Sie gab ihm zum Abschied einen schnellen Kuss.
 nl-fb-0049; Single; single; de vrijgezel; A2; Alltag/Familie/Partnerschaft; Hij is sinds vorige zomer single.; Er ist seit letztem Sommer Single.
 nl-fb-0050; sich verlieben; verliefd worden; ; B1; Alltag/Familie/Partnerschaft; Ze werden verliefd op vakantie in Italië.; Sie verliebten sich im Urlaub in Italien.
-nl-fb-0051; Beziehung; de relatie; ; B1; Alltag/Familie/Partnerschaft; Een goede relatie heeft vertrouwen en tijd nodig.; Eine gute Beziehung braucht Vertrauen und Zeit.
+nl-fb-0051; Beziehung; de relatie; de verhouding, de betrekking; B1; Alltag/Familie/Partnerschaft; Een goede relatie heeft vertrouwen en tijd nodig.; Eine gute Beziehung braucht Vertrauen und Zeit.
 nl-fb-0052; Ehe; het huwelijk; ; B1; Alltag/Familie/Partnerschaft; Hun huwelijk duurt al meer dan veertig jaar.; Ihre Ehe hält schon über vierzig Jahre.
 nl-fb-0053; verheiratet; getrouwd; ; B1; Alltag/Familie/Partnerschaft; Ze zijn al tien jaar getrouwd.; Sie sind seit zehn Jahren verheiratet.
 nl-fb-0054; ledig; ongehuwd; ongetrouwd; B1; Alltag/Familie/Partnerschaft; Hij bleef zijn hele leven ongehuwd.; Er blieb sein ganzes Leben ledig.
@@ -62,21 +62,21 @@ nl-fb-0059; Verlobung; de verloving; ; B2; Alltag/Familie/Partnerschaft; We vier
 nl-fb-0060; treu; trouw; ; B2; Alltag/Familie/Partnerschaft; Hij was haar altijd trouw.; Er war ihr immer treu.
 nl-fb-0061; untreu; ontrouw; ; B2; Alltag/Familie/Partnerschaft; Ze verliet hem omdat hij ontrouw was.; Sie verließ ihn, weil er untreu war.
 nl-fb-0062; eifersüchtig; jaloers; ; B2; Alltag/Familie/Partnerschaft; Hij wordt jaloers als ze met andere mannen praat.; Er wird eifersüchtig, wenn sie mit anderen Männern spricht.
-nl-fb-0063; Eifersucht; de jaloezie; ; B2; Alltag/Familie/Partnerschaft; Jaloezie kan een goede relatie langzaam kapotmaken.; Eifersucht kann eine gute Beziehung langsam zerstören.
+nl-fb-0063; Eifersucht; de jaloezie; de afgunst, de jaloersheid; B2; Alltag/Familie/Partnerschaft; Jaloezie kan een goede relatie langzaam kapotmaken.; Eifersucht kann eine gute Beziehung langsam zerstören.
 nl-fb-0064; Scheidung; de echtscheiding; de scheiding; B2; Alltag/Familie/Partnerschaft; Na de echtscheiding bleven ze vriendschappelijk met elkaar omgaan.; Nach der Scheidung blieben sie freundschaftlich verbunden.
 nl-fb-0065; sich scheiden lassen; scheiden; ; B2; Alltag/Familie/Partnerschaft; Ze gingen na twintig jaar huwelijk scheiden.; Sie ließen sich nach zwanzig Ehejahren scheiden.
-nl-fb-0066; Zuneigung; de genegenheid; ; C1; Alltag/Familie/Partnerschaft; Ze toont haar genegenheid met kleine liefdevolle gebaren.; Sie zeigt ihre Zuneigung durch kleine liebevolle Gesten.
+nl-fb-0066; Zuneigung; de genegenheid; de affectie; C1; Alltag/Familie/Partnerschaft; Ze toont haar genegenheid met kleine liefdevolle gebaren.; Sie zeigt ihre Zuneigung durch kleine liebevolle Gesten.
 nl-fb-0067; Lebensgefährte; de levenspartner; de levensgezel; C1; Alltag/Familie/Partnerschaft; Hij stelde zijn levenspartner voor aan zijn collega's.; Er stellte seinen Lebensgefährten seinen Kollegen vor.
 nl-fb-0068; Seitensprung; het slippertje; de affaire; C1; Alltag/Familie/Partnerschaft; Het slippertje had hun lange huwelijk bijna kapotgemaakt.; Der Seitensprung hätte ihre lange Ehe fast zerstört.
 nl-fb-0069; sich auseinanderleben; uit elkaar groeien; ; C1; Alltag/Familie/Partnerschaft; In de loop der jaren groeide het stel langzaam uit elkaar.; Über die Jahre lebte sich das Paar langsam auseinander.
 nl-fb-0070; Zweisamkeit; het samenzijn; ; C2; Alltag/Familie/Partnerschaft; Ze genieten van stil samenzijn op lange winteravonden.; Sie genießen stille Zweisamkeit an langen Winterabenden.
 nl-fb-0071; treffen; ontmoeten; treffen; A1; Alltag/Familie/Freundschaft; We ontmoeten onze vrienden vandaag in het park.; Wir treffen heute unsere Freunde im Park.
-nl-fb-0072; zusammen; samen; ; A1; Alltag/Familie/Freundschaft; We brengen het hele weekend samen door.; Wir verbringen das ganze Wochenende zusammen.
+nl-fb-0072; zusammen; samen; bij elkaar, tezamen; A1; Alltag/Familie/Freundschaft; We brengen het hele weekend samen door.; Wir verbringen das ganze Wochenende zusammen.
 nl-fb-0073; Nachbar; de buurman; de buur; A1; Alltag/Familie/Freundschaft; Onze buurman geeft onze planten water als we op vakantie zijn.; Unser Nachbar gießt im Urlaub unsere Pflanzen.
 nl-fb-0074; Freundschaft; de vriendschap; ; A2; Alltag/Familie/Freundschaft; Hun vriendschap begon op de basisschool.; Ihre Freundschaft begann in der Grundschule.
 nl-fb-0075; kennen; kennen; ; A2; Alltag/Familie/Freundschaft; Ik ken haar al sinds mijn kindertijd.; Ich kenne sie seit meiner Kindheit.
-nl-fb-0076; kennenlernen; leren kennen; kennismaken met; A2; Alltag/Familie/Freundschaft; Ik wil je broer graag leren kennen.; Ich möchte deinen Bruder gern kennenlernen.
-nl-fb-0077; besuchen; bezoeken; opzoeken; A2; Alltag/Familie/Freundschaft; We bezoeken mijn grootouders elke tweede zondag.; Wir besuchen meine Großeltern jeden zweiten Sonntag.
+nl-fb-0076; kennenlernen; leren kennen; kennismaken met, iemand ontmoeten, ontmoeten, iemand leren kennen; A2; Alltag/Familie/Freundschaft; Ik wil je broer graag leren kennen.; Ich möchte deinen Bruder gern kennenlernen.
+nl-fb-0077; besuchen; bezoeken; opzoeken, op bezoek gaan bij; A2; Alltag/Familie/Freundschaft; We bezoeken mijn grootouders elke tweede zondag.; Wir besuchen meine Großeltern jeden zweiten Sonntag.
 nl-fb-0078; einladen; uitnodigen; ; A2; Alltag/Familie/Freundschaft; Ze nodigde al haar vrienden uit voor het feest.; Sie lud alle ihre Freunde zur Party ein.
 nl-fb-0079; Einladung; de uitnodiging; ; A2; Alltag/Familie/Freundschaft; Hartelijk dank voor de vriendelijke uitnodiging.; Vielen Dank für die freundliche Einladung.
 nl-fb-0080; Bekannte; de kennis; ; B1; Alltag/Familie/Freundschaft; Ze is maar een kennis, geen goede vriendin.; Sie ist nur eine Bekannte, keine enge Freundin.
@@ -92,7 +92,7 @@ nl-fb-0089; Vertrauensperson; de vertrouwenspersoon; ; C1; Alltag/Familie/Freund
 nl-fb-0090; Seelenverwandte; de zielsverwant; de zielsverwante; C2; Alltag/Familie/Freundschaft; In haar beste vriendin vond ze een zielsverwant.; In ihrer besten Freundin fand sie eine Seelenverwandte.
 nl-fb-0091; Geburtstag; de verjaardag; ; A1; Alltag/Familie/Lebensereignisse, Freizeit/Feste & Feiern; We vieren haar verjaardag met een grote taart.; Wir feiern ihren Geburtstag mit einem großen Kuchen.
 nl-fb-0092; Geschenk; het cadeau; het geschenk; A1; Alltag/Familie/Lebensereignisse; Hij kocht een cadeau voor zijn beste vriend.; Er kaufte ein Geschenk für seinen besten Freund.
-nl-fb-0093; Hochzeit; de bruiloft; de trouwerij; A2; Alltag/Familie/Lebensereignisse, Freizeit/Feste & Feiern; De bruiloft vindt plaats in een kleine kerk.; Die Hochzeit findet in einer kleinen Kirche statt.
+nl-fb-0093; Hochzeit; de bruiloft; de trouwerij, het huwelijk; A2; Alltag/Familie/Lebensereignisse, Freizeit/Feste & Feiern; De bruiloft vindt plaats in een kleine kerk.; Die Hochzeit findet in einer kleinen Kirche statt.
 nl-fb-0094; heiraten; trouwen; huwen; A2; Alltag/Familie/Lebensereignisse; Ze gaan volgend voorjaar trouwen.; Sie werden nächsten Frühling heiraten.
 nl-fb-0095; Geburt; de geboorte; ; A2; Alltag/Familie/Lebensereignisse; De geboorte van hun dochter veranderde alles.; Die Geburt ihrer Tochter veränderte alles.
 nl-fb-0096; geboren werden; geboren worden; ; A2; Alltag/Familie/Lebensereignisse; Onze zoon werd geboren in een besneeuwde nacht.; Unser Sohn wurde in einer verschneiten Nacht geboren.
@@ -110,7 +110,7 @@ nl-fb-0107; Flitterwochen; de huwelijksreis; de wittebroodsweken; B2; Alltag/Fam
 nl-fb-0108; Trauzeuge; de getuige; ; B2; Alltag/Familie/Lebensereignisse; Zijn broer was getuige bij de bruiloft.; Sein Bruder war der Trauzeuge bei der Hochzeit.
 nl-fb-0109; Beerdigung; de begrafenis; de uitvaart; B2; Alltag/Familie/Lebensereignisse; Veel oude vrienden kwamen naar de begrafenis.; Viele alte Freunde kamen zur Beerdigung.
 nl-fb-0110; Trauer; de rouw; het verdriet; B2; Alltag/Familie/Lebensereignisse; Rouw heeft tijd en de steun van anderen nodig.; Trauer braucht Zeit und die Unterstützung anderer.
-nl-fb-0111; Ruhestand; het pensioen; ; B2; Alltag/Familie/Lebensereignisse; Mijn vader geniet van zijn welverdiende pensioen.; Mein Vater genießt seinen wohlverdienten Ruhestand.
+nl-fb-0111; Ruhestand; het pensioen; de pensionering; B2; Alltag/Familie/Lebensereignisse; Mijn vader geniet van zijn welverdiende pensioen.; Mein Vater genießt seinen wohlverdienten Ruhestand.
 nl-fb-0112; Erbe (das Erbe der Großeltern); de erfenis; de nalatenschap; B2; Alltag/Familie/Lebensereignisse; De broers en zussen maakten ruzie over de erfenis van hun ouders.; Die Geschwister stritten über das Erbe ihrer Eltern.
 nl-fb-0113; Standesamt; de burgerlijke stand; het gemeentehuis, het stadhuis; B2; Alltag/Familie/Lebensereignisse; Je moet de geboorte aangeven bij de burgerlijke stand.; Du musst die Geburt beim Standesamt anmelden.
 nl-fb-0114; Trauung; de huwelijksceremonie; de huwelijksvoltrekking, de trouwceremonie; C1; Alltag/Familie/Lebensereignisse; De huwelijksceremonie vond plaats in het oude stadhuis.; Die Trauung fand im alten Rathaus statt.
@@ -122,28 +122,28 @@ nl-fb-0119; Vermächtnis; de nalatenschap; het legaat; C2; Alltag/Familie/Lebens
 nl-fb-0120; entbinden; bevallen; ; C2; Alltag/Familie/Lebensereignisse; Op maandag beviel ze van een gezonde tweeling.; Am Montag entband sie gesunde Zwillinge.
 nl-fb-0121; helfen; helpen; ; A1; Alltag/Familie/Miteinander; Ik help mijn oma met boodschappen doen.; Ich helfe meiner Oma beim Einkaufen.
 nl-fb-0122; danken; bedanken; danken; A1; Alltag/Familie/Miteinander; Ik wil je bedanken voor je hulp.; Ich möchte dir für deine Hilfe danken.
-nl-fb-0123; streiten; ruziemaken; ruziën; A2; Alltag/Familie/Miteinander; De broers maken elke dag ruzie om de computer.; Die Brüder streiten jeden Tag um den Computer.
+nl-fb-0123; streiten; ruziemaken; ruziën, kibbelen; A2; Alltag/Familie/Miteinander; De broers maken elke dag ruzie om de computer.; Die Brüder streiten jeden Tag um den Computer.
 nl-fb-0124; lachen; lachen; ; A2; Alltag/Familie/Miteinander; Met oom Peter lachen we altijd veel.; Mit Onkel Peter lachen wir immer viel.
 nl-fb-0125; weinen; huilen; ; A2; Alltag/Familie/Miteinander; Het kleine meisje huilde om het kapotte speelgoed.; Das kleine Mädchen weinte wegen des kaputten Spielzeugs.
 nl-fb-0126; anrufen; bellen; opbellen; A2; Alltag/Familie/Miteinander; Bel je moeder even, ze maakt zich zorgen.; Ruf bitte deine Mutter an, sie macht sich Sorgen.
 nl-fb-0127; schenken; cadeau geven; schenken; A2; Alltag/Familie/Miteinander; We gaven opa een nieuwe radio cadeau.; Wir schenkten Opa ein neues Radio.
 nl-fb-0128; umarmen; omhelzen; knuffelen; B1; Alltag/Familie/Miteinander; Ze omhelsde haar vader op het station.; Sie umarmte ihren Vater am Bahnhof.
-nl-fb-0129; sich kümmern um; zorgen voor; ; B1; Alltag/Familie/Miteinander; Ze zorgt voor haar zieke moeder.; Sie kümmert sich um ihre kranke Mutter.
+nl-fb-0129; sich kümmern um; zorgen voor; zich bekommeren om, voor iemand zorgen; B1; Alltag/Familie/Miteinander; Ze zorgt voor haar zieke moeder.; Sie kümmert sich um ihre kranke Mutter.
 nl-fb-0130; versprechen; beloven; ; B1; Alltag/Familie/Miteinander; Hij beloofde zijn zoon een uitje naar de dierentuin.; Er versprach seinem Sohn einen Ausflug in den Zoo.
 nl-fb-0131; sich entschuldigen; zich verontschuldigen; zich excuseren, sorry zeggen; B1; Alltag/Familie/Miteinander; Hij verontschuldigde zich voor zijn harde woorden.; Er entschuldigte sich für seine harten Worte.
 nl-fb-0132; trösten; troosten; ; B1; Alltag/Familie/Miteinander; Ze troostte het huilende kind met een verhaaltje.; Sie tröstete das weinende Kind mit einer Geschichte.
 nl-fb-0133; erziehen; opvoeden; ; B1; Alltag/Familie/Miteinander; Het is niet makkelijk om drie kinderen op te voeden.; Es ist nicht leicht, drei Kinder zu erziehen.
-nl-fb-0134; Streit; de ruzie; ; B1; Alltag/Familie/Miteinander; Na de ruzie spraken ze dagenlang niet met elkaar.; Nach dem Streit sprachen sie tagelang nicht miteinander.
+nl-fb-0134; Streit; de ruzie; het geschil, het conflict, de twist; B1; Alltag/Familie/Miteinander; Na de ruzie spraken ze dagenlang niet met elkaar.; Nach dem Streit sprachen sie tagelang nicht miteinander.
 nl-fb-0135; verzeihen; vergeven; ; B2; Alltag/Familie/Miteinander; Kun je me vergeven dat ik zo laat kom?; Kannst du mir verzeihen, dass ich so spät komme?
 nl-fb-0136; sich vertragen; het weer goedmaken; ; B2; Alltag/Familie/Miteinander; De zussen maken het altijd na vijf minuten weer goed.; Die Schwestern vertragen sich immer nach fünf Minuten.
 nl-fb-0137; beleidigen; beledigen; kwetsen; B2; Alltag/Familie/Miteinander; Hij wilde je neef niet beledigen.; Er wollte deinen Cousin nicht beleidigen.
 nl-fb-0138; Missverständnis; het misverstand; ; B2; Alltag/Familie/Miteinander; De hele ruzie was maar een dom misverstand.; Der ganze Streit war nur ein dummes Missverständnis.
 nl-fb-0139; respektieren; respecteren; ; B2; Alltag/Familie/Miteinander; Kinderen moeten leren andere meningen te respecteren.; Kinder sollten lernen, andere Meinungen zu respektieren.
 nl-fb-0140; schätzen (jemandes Hilfe schätzen); waarderen; op prijs stellen; B2; Alltag/Familie/Miteinander; Ik waardeer je eerlijke advies zeer.; Ich schätze deinen ehrlichen Rat sehr.
-nl-fb-0141; vernachlässigen; verwaarlozen; ; B2; Alltag/Familie/Miteinander; Hij verwaarloosde zijn vrienden in de drukke jaren.; Er vernachlässigte seine Freunde in den stressigen Jahren.
+nl-fb-0141; vernachlässigen; verwaarlozen; veronachtzamen; B2; Alltag/Familie/Miteinander; Hij verwaarloosde zijn vrienden in de drukke jaren.; Er vernachlässigte seine Freunde in den stressigen Jahren.
 nl-fb-0142; sich versöhnen; zich verzoenen; ; C1; Alltag/Familie/Miteinander; De broers verzoenden zich na vele jaren van stilzwijgen.; Die Brüder versöhnten sich nach vielen Jahren des Schweigens.
 nl-fb-0143; Mitgefühl; het medeleven; het mededogen, de compassie; C1; Alltag/Familie/Miteinander; Ze toonde veel medeleven met de rouwende familie.; Sie zeigte großes Mitgefühl für die trauernde Familie.
-nl-fb-0144; einfühlsam; empathisch; invoelend; C1; Alltag/Familie/Miteinander; De arts sprak empathisch met de ouders.; Der Arzt sprach einfühlsam mit den Eltern.
+nl-fb-0144; einfühlsam; empathisch; invoelend, fijngevoelig, meelevend; C1; Alltag/Familie/Miteinander; De arts sprak empathisch met de ouders.; Der Arzt sprach einfühlsam mit den Eltern.
 nl-fb-0145; Rücksicht; de consideratie; rekening houden met; C1; Alltag/Familie/Miteinander; Heb alsjeblieft wat consideratie met je jongere broers en zussen.; Nimm bitte Rücksicht auf deine jüngeren Geschwister.
 nl-fb-0146; bevormunden; betuttelen; ; C1; Alltag/Familie/Miteinander; Ze haat het als haar ouders haar betuttelen.; Sie hasst es, wenn ihre Eltern sie bevormunden.
 nl-fb-0147; sich anvertrauen; in vertrouwen nemen; zich toevertrouwen aan; C1; Alltag/Familie/Miteinander; De jongen nam zijn oudere zus in vertrouwen.; Der Junge vertraute sich seiner älteren Schwester an.

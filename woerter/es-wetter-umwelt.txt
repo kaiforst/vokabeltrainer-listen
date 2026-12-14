@@ -7,7 +7,7 @@ es-wu-0004; Wind; el viento; ; A1; Natur/Umwelt/Wetter; Hoy el viento es muy fue
 es-wu-0005; Wolke; la nube; ; A1; Natur/Umwelt/Wetter; Hay una nube grande encima de la casa.; Über dem Haus ist eine große Wolke.
 es-wu-0006; Himmel (der blaue Himmel); el cielo; ; A1; Natur/Umwelt/Wetter; Esta mañana el cielo está azul.; Der Himmel ist heute Morgen blau.
 es-wu-0007; Wetter; el tiempo; el clima; A1; Natur/Umwelt/Wetter; Esta semana hace buen tiempo.; Das Wetter ist diese Woche schön.
-es-wu-0008; warm; cálido; templado; A1; Natur/Umwelt/Wetter; Hoy hace una tarde cálida en el jardín.; Es ist heute warm im Garten.
+es-wu-0008; warm; cálido; templado, caliente; A1; Natur/Umwelt/Wetter; Hoy hace una tarde cálida en el jardín.; Es ist heute warm im Garten.
 es-wu-0009; kalt; frío; ; A1; Natur/Umwelt/Wetter; En enero hace mucho frío fuera.; Draußen ist es im Januar sehr kalt.
 es-wu-0010; heiß; caluroso; caliente; A1; Natur/Umwelt/Wetter; El verano fue caluroso y largo.; Der Sommer war heiß und lang.
 es-wu-0011; Sommer; el verano; ; A1; Natur/Umwelt/Jahreszeiten; En verano nadamos en el lago.; Im Sommer schwimmen wir im See.
@@ -34,17 +34,17 @@ es-wu-0031; Regenschirm; el paraguas; ; A2; Natur/Umwelt/Wetter; Coge el paragua
 es-wu-0032; Temperatur; la temperatura; ; A2; Natur/Umwelt/Wetter; La temperatura subirá este fin de semana.; Die Temperatur wird am Wochenende steigen.
 es-wu-0033; Grad; el grado; los grados; A2; Natur/Umwelt/Wetter; A la sombra hace treinta grados.; Im Schatten sind es dreißig Grad.
 es-wu-0034; Wettervorhersage; el pronóstico del tiempo; la previsión meteorológica, el parte meteorológico; A2; Natur/Umwelt/Wetter; El pronóstico del tiempo anuncia sol para el domingo.; Die Wettervorhersage verspricht Sonnenschein für Sonntag.
-es-wu-0035; Jahreszeit; la estación; la estación del año; A2; Natur/Umwelt/Jahreszeiten; La primavera es mi estación favorita del año.; Der Frühling ist meine liebste Jahreszeit.
+es-wu-0035; Jahreszeit; la estación; la estación del año, la temporada; A2; Natur/Umwelt/Jahreszeiten; La primavera es mi estación favorita del año.; Der Frühling ist meine liebste Jahreszeit.
 es-wu-0036; Frost; la helada; ; A2; Natur/Umwelt/Wetter; La helada acabó con las plantas jóvenes.; Der Frost hat die jungen Pflanzen zerstört.
 es-wu-0037; Hagel; el granizo; ; A2; Natur/Umwelt/Wetter; Ayer el granizo dañó muchos coches.; Der Hagel beschädigte gestern viele Autos.
 es-wu-0038; Regenbogen; el arcoíris; ; A2; Natur/Umwelt/Wetter; Después de la lluvia vimos un arcoíris precioso.; Nach dem Regen sahen wir einen schönen Regenbogen.
 es-wu-0039; Schauer; el chubasco; el chaparrón; A2; Natur/Umwelt/Wetter; Por la tarde puede caer un chubasco corto.; Am Nachmittag ist ein kurzer Schauer möglich.
 es-wu-0040; wehen; soplar; ; A2; Natur/Umwelt/Wetter; Sopla un viento frío del norte.; Ein kalter Wind weht aus dem Norden.
 es-wu-0041; frieren; pasar frío; tener frío, helarse; A2; Natur/Umwelt/Wetter; Sin chaqueta vas a pasar frío fuera.; Ohne Jacke wirst du draußen frieren.
-es-wu-0042; Umwelt; el medio ambiente; el entorno; A2; Natur/Umwelt/Umweltschutz; Tenemos que proteger el medio ambiente para nuestros hijos.; Wir müssen die Umwelt für unsere Kinder schützen.
+es-wu-0042; Umwelt; el medio ambiente; el entorno, el ambiente; A2; Natur/Umwelt/Umweltschutz; Tenemos que proteger el medio ambiente para nuestros hijos.; Wir müssen die Umwelt für unsere Kinder schützen.
 es-wu-0043; Klima; el clima; ; A2; Natur/Umwelt/Klima & Klimawandel; El clima en la costa es suave.; Das Klima an der Küste ist mild.
 es-wu-0044; Energie; la energía; ; A2; Natur/Umwelt/Energie; Nuestra casa gasta mucha energía en invierno.; Unser Haus verbraucht im Winter viel Energie.
-es-wu-0045; Strom; la electricidad; la luz, la corriente; A2; Natur/Umwelt/Energie; Durante la tormenta se fue la electricidad.; Während des Sturms fiel der Strom aus.
+es-wu-0045; Strom; la electricidad; la luz, la corriente, la corriente eléctrica; A2; Natur/Umwelt/Energie; Durante la tormenta se fue la electricidad.; Während des Sturms fiel der Strom aus.
 es-wu-0046; Mülltonne; el cubo de la basura; el contenedor; A2; Natur/Umwelt/Recycling; El cubo de la basura de detrás de la casa está lleno.; Die Mülltonne hinter dem Haus ist voll.
 es-wu-0047; Plastik; el plástico; ; A2; Natur/Umwelt/Recycling; Hay demasiado plástico en el mar.; Es gibt zu viel Plastik im Meer.
 es-wu-0048; Glas (aus Glas gemacht); el vidrio; el cristal; A2; Natur/Umwelt/Recycling; El vidrio usado va en el contenedor de vidrio.; Altes Glas gehört in den Glascontainer.
@@ -77,10 +77,10 @@ es-wu-0074; Erdgas; el gas natural; el gas; B1; Natur/Umwelt/Energie; Muchas viv
 es-wu-0075; Kraftwerk; la central eléctrica; la central; B1; Natur/Umwelt/Energie; La vieja central eléctrica cerrará el año que viene.; Das alte Kraftwerk wird nächstes Jahr geschlossen.
 es-wu-0076; Umweltschutz; la protección del medio ambiente; la protección medioambiental; B1; Natur/Umwelt/Umweltschutz; La protección del medio ambiente debería empezar en la vida diaria.; Umweltschutz sollte im Alltag beginnen.
 es-wu-0077; Naturschutzgebiet; la reserva natural; el espacio protegido, el parque natural; B1; Natur/Umwelt/Umweltschutz; En esta reserva natural viven aves poco comunes.; In diesem Naturschutzgebiet leben seltene Vögel.
-es-wu-0078; Mülltrennung; la separación de residuos; la separación de la basura; B1; Natur/Umwelt/Recycling; La separación de residuos facilita mucho el reciclaje.; Mülltrennung macht das Recycling viel einfacher.
+es-wu-0078; Mülltrennung; la separación de residuos; la separación de la basura, el reciclaje, la separación de basura; B1; Natur/Umwelt/Recycling; La separación de residuos facilita mucho el reciclaje.; Mülltrennung macht das Recycling viel einfacher.
 es-wu-0079; Recyclinghof; el punto limpio; el centro de reciclaje; B1; Natur/Umwelt/Recycling; Puedes llevar los aparatos eléctricos viejos al punto limpio.; Alte Elektrogeräte kannst du zum Recyclinghof bringen.
 es-wu-0080; Pfand; el depósito; la fianza; B1; Natur/Umwelt/Recycling; Por cada botella te devuelven el depósito.; Für jede Flasche bekommst du das Pfand zurück.
-es-wu-0081; Verpackung; el embalaje; el envase, el envoltorio; B1; Natur/Umwelt/Recycling; Este producto usa demasiado embalaje.; Dieses Produkt verwendet viel zu viel Verpackung.
+es-wu-0081; Verpackung; el embalaje; el envase, el envoltorio, el packaging; B1; Natur/Umwelt/Recycling; Este producto usa demasiado embalaje.; Dieses Produkt verwendet viel zu viel Verpackung.
 es-wu-0082; verschmutzen; contaminar; ensuciar; B1; Natur/Umwelt/Umweltschutz; Las fábricas ya no pueden contaminar los ríos.; Fabriken dürfen die Flüsse nicht mehr verschmutzen.
 es-wu-0083; vermeiden; evitar; ; B1; Natur/Umwelt/Umweltschutz; Al hacer la compra intentamos evitar los residuos de plástico.; Beim Einkaufen versuchen wir, Plastikmüll zu vermeiden.
 es-wu-0084; verbrauchen; consumir; gastar; B1; Natur/Umwelt/Energie; Los frigoríficos nuevos consumen mucha menos electricidad.; Neue Kühlschränke verbrauchen viel weniger Strom.
@@ -96,7 +96,7 @@ es-wu-0093; Regenwald; la selva tropical; la selva, el bosque tropical; B1; Natu
 es-wu-0094; aussterben; extinguirse; desaparecer; B1; Natur/Umwelt/Natur; Muchos animales podrían extinguirse en este siglo.; Viele Tiere könnten in diesem Jahrhundert aussterben.
 es-wu-0095; bedroht; amenazado; en peligro; B1; Natur/Umwelt/Natur; Hoy el tigre es una especie amenazada.; Der Tiger ist heute eine bedrohte Art.
 es-wu-0096; Nachhaltigkeit; la sostenibilidad; ; B2; Natur/Umwelt/Umweltschutz; La sostenibilidad tiene un papel cada vez mayor en la economía.; Nachhaltigkeit spielt in der Wirtschaft eine wachsende Rolle.
-es-wu-0097; nachhaltig; sostenible; ; B2; Natur/Umwelt/Umweltschutz; Deberíamos pasarnos a productos más sostenibles.; Wir sollten auf nachhaltigere Produkte umsteigen.
+es-wu-0097; nachhaltig; sostenible; duradero; B2; Natur/Umwelt/Umweltschutz; Deberíamos pasarnos a productos más sostenibles.; Wir sollten auf nachhaltigere Produkte umsteigen.
 es-wu-0098; Treibhausgas; el gas de efecto invernadero; ; B2; Natur/Umwelt/Klima & Klimawandel; El metano es un gas de efecto invernadero muy potente.; Methan ist ein sehr starkes Treibhausgas.
 es-wu-0099; Kohlendioxid; el dióxido de carbono; el CO2; B2; Natur/Umwelt/Klima & Klimawandel; Los coches emiten grandes cantidades de dióxido de carbono.; Autos stoßen große Mengen Kohlendioxid aus.
 es-wu-0100; Emission; la emisión; las emisiones; B2; Natur/Umwelt/Klima & Klimawandel; La fábrica ha reducido sus emisiones a la mitad.; Die Fabrik hat ihre Emissionen um die Hälfte reduziert.

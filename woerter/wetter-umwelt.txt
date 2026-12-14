@@ -4,7 +4,7 @@ wu-0002; Regen; rain; ; A1; Natur/Umwelt/Wetter; We need more rain for the garde
 wu-0003; Schnee; snow; ; A1; Natur/Umwelt/Wetter; The snow is white and very cold.; Der Schnee ist weiß und sehr kalt.
 wu-0004; Wind; wind; ; A1; Natur/Umwelt/Wetter; The wind is very strong today.; Der Wind ist heute sehr stark.
 wu-0005; Wolke; cloud; ; A1; Natur/Umwelt/Wetter; There is a big cloud over the house.; Über dem Haus ist eine große Wolke.
-wu-0006; Himmel (der blaue Himmel); sky; ; A1; Natur/Umwelt/Wetter; The sky is blue this morning.; Der Himmel ist heute Morgen blau.
+wu-0006; Himmel (der blaue Himmel); sky; heavens; A1; Natur/Umwelt/Wetter; The sky is blue this morning.; Der Himmel ist heute Morgen blau.
 wu-0007; Wetter; weather; ; A1; Natur/Umwelt/Wetter; The weather is nice this week.; Das Wetter ist diese Woche schön.
 wu-0008; warm; warm; ; A1; Natur/Umwelt/Wetter; It is warm in the garden today.; Es ist heute warm im Garten.
 wu-0009; kalt; cold; ; A1; Natur/Umwelt/Wetter; It is very cold outside in January.; Draußen ist es im Januar sehr kalt.
@@ -43,7 +43,7 @@ wu-0041; frieren; to freeze; ; A2; Natur/Umwelt/Wetter; Without a jacket you wil
 wu-0042; Umwelt; environment; ; A2; Natur/Umwelt/Umweltschutz; We must protect the environment for our children.; Wir müssen die Umwelt für unsere Kinder schützen.
 wu-0043; Klima; climate; ; A2; Natur/Umwelt/Klima & Klimawandel; The climate on the coast is mild.; Das Klima an der Küste ist mild.
 wu-0044; Energie; energy; ; A2; Natur/Umwelt/Energie; Our house uses a lot of energy in winter.; Unser Haus verbraucht im Winter viel Energie.
-wu-0045; Strom; electricity; power; A2; Natur/Umwelt/Energie; The electricity went out during the storm.; Während des Sturms fiel der Strom aus.
+wu-0045; Strom; electricity; power, electric current; A2; Natur/Umwelt/Energie; The electricity went out during the storm.; Während des Sturms fiel der Strom aus.
 wu-0046; Mülltonne; rubbish bin; garbage can, trash can; A2; Natur/Umwelt/Recycling; The rubbish bin behind the house is full.; Die Mülltonne hinter dem Haus ist voll.
 wu-0047; Plastik; plastic; ; A2; Natur/Umwelt/Recycling; There is too much plastic in the sea.; Es gibt zu viel Plastik im Meer.
 wu-0048; Glas (aus Glas gemacht); glass; ; A2; Natur/Umwelt/Recycling; Old glass belongs in the glass container.; Altes Glas gehört in den Glascontainer.
@@ -52,8 +52,8 @@ wu-0050; Dose; can; tin; A2; Natur/Umwelt/Recycling; He threw the empty can into
 wu-0051; Flasche; bottle; ; A2; Natur/Umwelt/Recycling; Please bring the empty bottles back to the shop.; Bitte bring die leeren Flaschen zum Laden zurück.
 wu-0052; Plastiktüte; plastic bag; ; A2; Natur/Umwelt/Recycling; I never take a plastic bag at the supermarket.; Im Supermarkt nehme ich nie eine Plastiktüte.
 wu-0053; recyceln; to recycle; ; A2; Natur/Umwelt/Recycling; We recycle glass, paper and plastic at home.; Zu Hause recyceln wir Glas, Papier und Plastik.
-wu-0054; wegwerfen; to throw away; to discard; A2; Natur/Umwelt/Recycling; Do not throw away food that is still good.; Wirf kein Essen weg, das noch gut ist.
-wu-0055; sparen; to save; ; A2; Natur/Umwelt/Energie; We try to save water and electricity.; Wir versuchen, Wasser und Strom zu sparen.
+wu-0054; wegwerfen; to throw away; to discard, to throw out; A2; Natur/Umwelt/Recycling; Do not throw away food that is still good.; Wirf kein Essen weg, das noch gut ist.
+wu-0055; sparen; to save; to save money; A2; Natur/Umwelt/Energie; We try to save water and electricity.; Wir versuchen, Wasser und Strom zu sparen.
 wu-0056; trennen; to separate; to sort; A2; Natur/Umwelt/Recycling; In Germany people separate their rubbish carefully.; In Deutschland trennen die Leute ihren Müll sorgfältig.
 wu-0057; schützen; to protect; ; A2; Natur/Umwelt/Umweltschutz; We want to protect the forests and rivers.; Wir wollen die Wälder und Flüsse schützen.
 wu-0058; trocken; dry; ; A2; Natur/Umwelt/Wetter; The summer was too dry for the farmers.; Der Sommer war zu trocken für die Bauern.
@@ -76,14 +76,14 @@ wu-0074; Erdgas; natural gas; ; B1; Natur/Umwelt/Energie; Many homes are still h
 wu-0075; Kraftwerk; power plant; power station; B1; Natur/Umwelt/Energie; The old power plant will close next year.; Das alte Kraftwerk wird nächstes Jahr geschlossen.
 wu-0076; Umweltschutz; environmental protection; conservation; B1; Natur/Umwelt/Umweltschutz; Environmental protection should start in everyday life.; Umweltschutz sollte im Alltag beginnen.
 wu-0077; Naturschutzgebiet; nature reserve; protected area; B1; Natur/Umwelt/Umweltschutz; Rare birds live in this nature reserve.; In diesem Naturschutzgebiet leben seltene Vögel.
-wu-0078; Mülltrennung; waste separation; waste sorting; B1; Natur/Umwelt/Recycling; Waste separation makes recycling much easier.; Mülltrennung macht das Recycling viel einfacher.
+wu-0078; Mülltrennung; waste separation; waste sorting, recycling; B1; Natur/Umwelt/Recycling; Waste separation makes recycling much easier.; Mülltrennung macht das Recycling viel einfacher.
 wu-0079; Recyclinghof; recycling centre; recycling center; B1; Natur/Umwelt/Recycling; You can bring old electronics to the recycling centre.; Alte Elektrogeräte kannst du zum Recyclinghof bringen.
 wu-0080; Pfand; deposit; ; B1; Natur/Umwelt/Recycling; You get the deposit back for every bottle.; Für jede Flasche bekommst du das Pfand zurück.
 wu-0081; Verpackung; packaging; wrapping; B1; Natur/Umwelt/Recycling; This product uses far too much packaging.; Dieses Produkt verwendet viel zu viel Verpackung.
 wu-0082; verschmutzen; to pollute; to contaminate; B1; Natur/Umwelt/Umweltschutz; Factories must not pollute the rivers anymore.; Fabriken dürfen die Flüsse nicht mehr verschmutzen.
 wu-0083; vermeiden; to avoid; ; B1; Natur/Umwelt/Umweltschutz; We try to avoid plastic waste when shopping.; Beim Einkaufen versuchen wir, Plastikmüll zu vermeiden.
 wu-0084; verbrauchen; to consume; to use up; B1; Natur/Umwelt/Energie; New fridges consume much less electricity.; Neue Kühlschränke verbrauchen viel weniger Strom.
-wu-0085; Verbrauch; consumption; usage; B1; Natur/Umwelt/Energie; Consumption fell by ten percent this year.; Der Verbrauch ist dieses Jahr um zehn Prozent gesunken.
+wu-0085; Verbrauch; consumption; usage, fuel consumption; B1; Natur/Umwelt/Energie; Consumption fell by ten percent this year.; Der Verbrauch ist dieses Jahr um zehn Prozent gesunken.
 wu-0086; Niederschlag; precipitation; rainfall; B1; Natur/Umwelt/Wetter; Heavy precipitation is expected in the south.; Im Süden wird starker Niederschlag erwartet.
 wu-0087; Luftfeuchtigkeit; humidity; air humidity; B1; Natur/Umwelt/Wetter; The humidity is very high before a thunderstorm.; Vor einem Gewitter ist die Luftfeuchtigkeit sehr hoch.
 wu-0088; Klimaanlage; air conditioning; air conditioner; B1; Natur/Umwelt/Energie; The air conditioning uses a lot of power.; Die Klimaanlage verbraucht sehr viel Strom.
@@ -95,7 +95,7 @@ wu-0093; Regenwald; rainforest; ; B1; Natur/Umwelt/Natur; The rainforest is home
 wu-0094; aussterben; to die out; to become extinct; B1; Natur/Umwelt/Natur; Many animals could die out in this century.; Viele Tiere könnten in diesem Jahrhundert aussterben.
 wu-0095; bedroht; endangered; threatened; B1; Natur/Umwelt/Natur; The tiger is an endangered species today.; Der Tiger ist heute eine bedrohte Art.
 wu-0096; Nachhaltigkeit; sustainability; ; B2; Natur/Umwelt/Umweltschutz; Sustainability plays a growing role in business.; Nachhaltigkeit spielt in der Wirtschaft eine wachsende Rolle.
-wu-0097; nachhaltig; sustainable; ; B2; Natur/Umwelt/Umweltschutz; We should switch to more sustainable products.; Wir sollten auf nachhaltigere Produkte umsteigen.
+wu-0097; nachhaltig; sustainable; lasting; B2; Natur/Umwelt/Umweltschutz; We should switch to more sustainable products.; Wir sollten auf nachhaltigere Produkte umsteigen.
 wu-0098; Treibhausgas; greenhouse gas; ; B2; Natur/Umwelt/Klima & Klimawandel; Methane is a very powerful greenhouse gas.; Methan ist ein sehr starkes Treibhausgas.
 wu-0099; Kohlendioxid; carbon dioxide; CO2; B2; Natur/Umwelt/Klima & Klimawandel; Cars release large amounts of carbon dioxide.; Autos stoßen große Mengen Kohlendioxid aus.
 wu-0100; Emission; emission; ; B2; Natur/Umwelt/Klima & Klimawandel; The factory reduced its emissions by half.; Die Fabrik hat ihre Emissionen um die Hälfte reduziert.

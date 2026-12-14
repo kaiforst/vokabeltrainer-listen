@@ -8,7 +8,7 @@ fr-nt-0005; Pferd; le cheval; ; A1; Natur/Tiere/Haustiere; Le cheval brun court 
 fr-nt-0006; Kuh; la vache; ; A1; Natur/Tiere/Haustiere; La vache nous donne du lait frais tous les jours.; Die Kuh gibt uns jeden Tag frische Milch.
 fr-nt-0007; Schwein; le cochon; le porc; A1; Natur/Tiere/Haustiere; Le cochon est couché tout content dans la boue.; Das Schwein liegt zufrieden im Schlamm.
 fr-nt-0008; Maus; la souris; ; A1; Natur/Tiere/Wildtiere; Une petite souris habite sous notre cabane.; Eine kleine Maus wohnt unter unserem Schuppen.
-fr-nt-0009; Tier; l'animal; ; A1; Natur/Tiere/Wildtiere; Quel animal est-ce que tu préfères ?; Welches Tier magst du am liebsten?
+fr-nt-0009; Tier; l'animal; la bête; A1; Natur/Tiere/Wildtiere; Quel animal est-ce que tu préfères ?; Welches Tier magst du am liebsten?
 fr-nt-0010; Ente; le canard; la cane; A1; Natur/Tiere/Vögel; Une maman canard nage avec ses petits sur l'étang.; Die Ente schwimmt mit ihren Jungen auf dem Teich.
 fr-nt-0011; Huhn; la poule; ; A1; Natur/Tiere/Haustiere; La poule pond un œuf presque tous les jours.; Das Huhn legt fast jeden Tag ein Ei.
 fr-nt-0012; Schaf; le mouton; la brebis; A1; Natur/Tiere/Haustiere; Le mouton mange de l'herbe sur la colline verte.; Das Schaf frisst Gras auf dem grünen Hügel.
@@ -76,7 +76,7 @@ fr-nt-0073; Herde; le troupeau; ; B1; Natur/Tiere/Wildtiere; Un troupeau de vach
 fr-nt-0074; Schwarm; l'essaim; la nuée, le banc; B1; Natur/Tiere/Insekten; Un essaim d'abeilles s'est installé dans le vieil arbre.; Ein Bienenschwarm ließ sich im alten Baum nieder.
 fr-nt-0075; Art (eine bedrohte Tierart); l'espèce; ; B1; Natur/Tiere/Wildtiere; Cette espèce de papillon est très rare ici.; Diese Schmetterlingsart ist hier sehr selten.
 fr-nt-0076; Lebensraum; l'habitat; le milieu de vie; B1; Natur/Tiere/Wildtiere; Les zones humides sont un habitat important pour de nombreux oiseaux.; Feuchtgebiete sind ein wichtiger Lebensraum für viele Vögel.
-fr-nt-0077; Umwelt; l'environnement; ; B1; Natur/Landschaft; Nous devrions tous mieux protéger notre environnement.; Wir sollten alle unsere Umwelt besser schützen.
+fr-nt-0077; Umwelt; l'environnement; le milieu, les alentours; B1; Natur/Landschaft; Nous devrions tous mieux protéger notre environnement.; Wir sollten alle unsere Umwelt besser schützen.
 fr-nt-0078; Naturschutz; la protection de la nature; ; B1; Natur/Landschaft; La protection de la nature commence dans son propre jardin.; Naturschutz beginnt im eigenen Garten.
 fr-nt-0079; Gebirge; la chaîne de montagnes; le massif, les montagnes; B1; Natur/Landschaft; La chaîne de montagnes sépare les deux pays.; Das Gebirge trennt die beiden Länder.
 fr-nt-0080; Tal; la vallée; ; B1; Natur/Landschaft; Un petit village se trouve au fond de la vallée.; Tief im Tal liegt ein kleines Dorf.
@@ -107,7 +107,7 @@ fr-nt-0104; Greifvogel; le rapace; l'oiseau de proie; B2; Natur/Tiere/Vögel; No
 fr-nt-0105; Zugvogel; l'oiseau migrateur; ; B2; Natur/Tiere/Vögel; Beaucoup d'oiseaux migrateurs font une halte ici en automne.; Viele Zugvögel rasten hier im Herbst.
 fr-nt-0106; Winterschlaf; l'hibernation; ; B2; Natur/Tiere/Wildtiere; Les hérissons entrent en hibernation en novembre.; Igel gehen im November in den Winterschlaf.
 fr-nt-0107; brüten; couver; ; B2; Natur/Tiere/Vögel; Les cygnes couvent sur la petite île.; Die Schwäne brüten auf der kleinen Insel.
-fr-nt-0108; jagen; chasser; ; B2; Natur/Tiere/Wildtiere; Les renards chassent surtout au crépuscule et la nuit.; Füchse jagen meist in der Dämmerung und nachts.
+fr-nt-0108; jagen; chasser; poursuivre, courir après; B2; Natur/Tiere/Wildtiere; Les renards chassent surtout au crépuscule et la nuit.; Füchse jagen meist in der Dämmerung und nachts.
 fr-nt-0109; Köder; l'appât; le leurre, l'amorce; B2; Natur/Tiere/Wildtiere; Le pêcheur a mis un appât frais sur l'hameçon.; Der Angler steckte frischen Köder an den Haken.
 fr-nt-0110; Falle; le piège; ; B2; Natur/Tiere/Wildtiere; Les chercheurs ont installé un piège inoffensif avec une caméra.; Die Forscher stellten eine harmlose Falle mit Kamera auf.
 fr-nt-0111; Aussterben; l'extinction; la disparition; B2; Natur/Tiere/Wildtiere; De nombreuses espèces d'insectes sont menacées d'extinction.; Viele Insektenarten sind vom Aussterben bedroht.

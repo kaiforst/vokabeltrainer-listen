@@ -19,7 +19,7 @@ es-wa-0016; ins Bett gehen; irse a la cama; acostarse; A1; Wendungen/Alltag/Tage
 es-wa-0017; gut schlafen; dormir bien; ; A1; Wendungen/Alltag/Tagesablauf; ¿Has dormido bien en la cama nueva?; Hast du im neuen Bett gut geschlafen?
 es-wa-0018; einen Mittagsschlaf machen; echar la siesta; dormir la siesta, echarse la siesta; A2; Wendungen/Alltag/Tagesablauf; El abuelo echa la siesta todos los días después de comer.; Opa macht jeden Tag nach dem Mittagessen einen Mittagsschlaf.
 es-wa-0019; sich die Zeit vertreiben; pasar el rato; matar el tiempo; B1; Wendungen/Alltag/Tagesablauf; Jugamos a las cartas en el tren para pasar el rato.; Wir haben Karten gespielt, um uns im Zug die Zeit zu vertreiben.
-es-wa-0020; eine Pause machen; hacer una pausa; hacer un descanso; A1; Wendungen/Alltag/Tagesablauf; Vamos a hacer una pausa y a tomar algo.; Lass uns eine Pause machen und etwas trinken.
+es-wa-0020; eine Pause machen; hacer una pausa; hacer un descanso, tomarse un descanso; A1; Wendungen/Alltag/Tagesablauf; Vamos a hacer una pausa y a tomar algo.; Lass uns eine Pause machen und etwas trinken.
 es-wa-0021; nach Hause gehen; irse a casa; ir a casa; A1; Wendungen/Alltag/Tagesablauf; Es tarde, así que quiero irme a casa ya.; Es ist spät, deshalb will ich jetzt nach Hause gehen.
 es-wa-0022; nach Hause kommen; llegar a casa; volver a casa; A1; Wendungen/Alltag/Tagesablauf; Mi madre llega a casa del trabajo a las seis.; Meine Mutter kommt um sechs von der Arbeit nach Hause.
 es-wa-0023; zu Hause sein; estar en casa; ; A1; Wendungen/Alltag/Tagesablauf; ¿Hay alguien en casa esta tarde?; Ist heute Nachmittag jemand zu Hause?
@@ -66,7 +66,7 @@ es-wa-0063; zweimal pro Woche; dos veces por semana; dos veces a la semana; A2; 
 es-wa-0064; einmal im Monat; una vez al mes; ; A2; Wendungen/Alltag/Zeitangaben; Visitamos a nuestros abuelos una vez al mes.; Wir besuchen einmal im Monat unsere Großeltern.
 es-wa-0065; den ganzen Tag; todo el día; ; A1; Wendungen/Alltag/Zeitangaben; Llovió todo el día, así que nos quedamos dentro.; Es hat den ganzen Tag geregnet, also sind wir drinnen geblieben.
 es-wa-0066; die ganze Nacht; toda la noche; ; A2; Wendungen/Alltag/Zeitangaben; El bebé de al lado lloró toda la noche.; Das Baby nebenan hat die ganze Nacht geweint.
-es-wa-0067; die ganze Zeit; todo el rato; todo el tiempo; A2; Wendungen/Alltag/Zeitangaben; Mi hermano pequeño habla todo el rato.; Mein kleiner Bruder redet die ganze Zeit.
+es-wa-0067; die ganze Zeit; todo el rato; todo el tiempo, durante todo, a lo largo de; A2; Wendungen/Alltag/Zeitangaben; Mi hermano pequeño habla todo el rato.; Mein kleiner Bruder redet die ganze Zeit.
 es-wa-0068; heute Morgen; esta mañana; ; A1; Wendungen/Alltag/Zeitangaben; Esta mañana he perdido el autobús.; Ich habe heute Morgen den Bus verpasst.
 es-wa-0069; heute Nachmittag; esta tarde; ; A1; Wendungen/Alltag/Zeitangaben; ¿Por qué no vamos al parque esta tarde?; Sollen wir heute Nachmittag in den Park gehen?
 es-wa-0070; heute Abend; esta noche; ; A1; Wendungen/Alltag/Zeitangaben; ¿Qué haces esta noche después de cenar?; Was machst du heute Abend nach dem Essen?
@@ -83,7 +83,7 @@ es-wa-0080; seit Montag; desde el lunes; ; A2; Wendungen/Alltag/Zeitangaben; Llu
 es-wa-0081; im Moment; en este momento; ahora mismo, de momento; A1; Wendungen/Alltag/Zeitangaben; En este momento estoy muy ocupado.; Im Moment bin ich sehr beschäftigt.
 es-wa-0082; zum ersten Mal; por primera vez; ; A2; Wendungen/Alltag/Zeitangaben; El verano pasado vi el mar por primera vez.; Letzten Sommer habe ich zum ersten Mal das Meer gesehen.
 es-wa-0083; zum letzten Mal; por última vez; ; A2; Wendungen/Alltag/Zeitangaben; Te lo pregunto por última vez.; Ich frage dich zum letzten Mal.
-es-wa-0084; noch einmal; otra vez; una vez más, de nuevo; A1; Wendungen/Alltag/Zeitangaben; El pastel no ha salido bien, así que lo intentamos otra vez.; Der Kuchen ist nichts geworden, also versuchen wir es noch einmal.
+es-wa-0084; noch einmal; otra vez; una vez más, de nuevo, nuevamente; A1; Wendungen/Alltag/Zeitangaben; El pastel no ha salido bien, así que lo intentamos otra vez.; Der Kuchen ist nichts geworden, also versuchen wir es noch einmal.
 es-wa-0085; ab und zu; de vez en cuando; ; A2; Wendungen/Alltag/Zeitangaben; De vez en cuando comemos en un restaurante.; Ab und zu essen wir im Restaurant.
 es-wa-0086; von Zeit zu Zeit; de vez en cuando; de cuando en cuando; B1; Wendungen/Alltag/Zeitangaben; De vez en cuando le escribo una carta a mi tía.; Von Zeit zu Zeit schreibe ich meiner Tante einen Brief.
 es-wa-0087; früher oder später; tarde o temprano; ; B1; Wendungen/Alltag/Zeitangaben; Tarde o temprano tendremos que comprar un coche nuevo.; Früher oder später müssen wir ein neues Auto kaufen.
@@ -286,7 +286,7 @@ es-wa-0283; geradeaus gehen; seguir recto; ir todo recto, seguir todo recto; A1;
 es-wa-0284; auf der linken Seite; a la izquierda; a mano izquierda; A1; Wendungen/Alltag/Unterwegs; El banco está a la izquierda, al lado del bar.; Die Bank ist auf der linken Seite, neben der Bar.
 es-wa-0285; auf der rechten Seite; a la derecha; a mano derecha; A1; Wendungen/Alltag/Unterwegs; Al final de la calle verás el museo a la derecha.; Am Ende der Straße siehst du das Museum auf der rechten Seite.
 es-wa-0286; an der Ecke; en la esquina; ; A1; Wendungen/Alltag/Unterwegs; En la esquina de nuestra calle hay una panadería.; An der Ecke unserer Straße gibt es eine Bäckerei.
-es-wa-0287; in der Nähe; cerca; por aquí cerca, cerca de aquí; A1; Wendungen/Alltag/Unterwegs; Perdone, ¿hay un supermercado por aquí cerca?; Entschuldigung, gibt es hier in der Nähe einen Supermarkt?
+es-wa-0287; in der Nähe; cerca; por aquí cerca, cerca de aquí, cercano, cerca de; A1; Wendungen/Alltag/Unterwegs; Perdone, ¿hay un supermercado por aquí cerca?; Entschuldigung, gibt es hier in der Nähe einen Supermarkt?
 es-wa-0288; weit weg; lejos; muy lejos; A1; Wendungen/Alltag/Unterwegs; La playa no está lejos, así que podemos ir andando.; Der Strand ist nicht weit weg, also können wir zu Fuß gehen.
 es-wa-0289; gegenüber von; enfrente de; frente a; A2; Wendungen/Alltag/Unterwegs; La parada del autobús está enfrente del banco.; Die Bushaltestelle ist gegenüber von der Bank.
 es-wa-0290; in der Innenstadt; en el centro; en el centro de la ciudad; A2; Wendungen/Alltag/Unterwegs; Nos vimos en una cafetería en el centro.; Wir haben uns in einem Café in der Innenstadt getroffen.

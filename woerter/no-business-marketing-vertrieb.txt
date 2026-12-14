@@ -7,7 +7,7 @@ no-mv-0004; Geschäft (im Geschäft einkaufen); en butikk; en forretning; A1; Bu
 no-mv-0005; verkaufen; å selge; ; A1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Vi selger produktene våre på nett og i butikk.; Wir verkaufen unsere Produkte online und im Geschäft.
 no-mv-0006; Werbung; en reklame; ; A2; Business/Marketing & Vertrieb/Kampagne & Werbung; God reklame forteller en enkel historie.; Gute Werbung erzählt eine einfache Geschichte.
 no-mv-0007; Marke; et merke; et varemerke; A2; Business/Marketing & Vertrieb/Marke; Dette merket er kjent over hele verden.; Diese Marke ist auf der ganzen Welt bekannt.
-no-mv-0008; Sonderangebot; et spesialtilbud; et særtilbud; A2; Business/Marketing & Vertrieb/Preis; Denne uken har vi et spesialtilbud på bærbare datamaskiner.; Diese Woche haben wir ein Sonderangebot für Laptops.
+no-mv-0008; Sonderangebot; et spesialtilbud; et særtilbud, et tilbud; A2; Business/Marketing & Vertrieb/Preis; Denne uken har vi et spesialtilbud på bærbare datamaskiner.; Diese Woche haben wir ein Sonderangebot für Laptops.
 no-mv-0009; Plakat; en plakat; ; A2; Business/Marketing & Vertrieb/Kampagne & Werbung; Plakaten på veggen viser vår nye sommerkolleksjon.; Das Plakat an der Wand zeigt unsere neue Sommerkollektion.
 no-mv-0010; Prospekt; en brosjyre; et prospekt; A2; Business/Marketing & Vertrieb/Kampagne & Werbung; Du finner alle prisene i brosjyren.; Alle Preise finden Sie im Prospekt.
 no-mv-0011; Preisliste; ei prisliste; en prisliste; A2; Business/Marketing & Vertrieb/Preis; Vi sender deg vår nyeste prisliste.; Wir schicken Ihnen unsere aktuelle Preisliste.
@@ -17,14 +17,14 @@ no-mv-0014; Bestellung; en bestilling; en ordre; A2; Business/Marketing & Vertri
 no-mv-0015; bestellen; å bestille; ; A2; Business/Marketing & Vertrieb/Vertrieb & Akquise; Du kan bestille produktet på nettsiden vår.; Sie können das Produkt auf unserer Website bestellen.
 no-mv-0016; liefern; å levere; ; A2; Business/Marketing & Vertrieb/Vertrieb & Akquise; Vi leverer til hele landet innen to virkedager.; Wir liefern im ganzen Land innerhalb von zwei Werktagen.
 no-mv-0017; Qualität; en kvalitet; ; A2; Business/Marketing & Vertrieb/Marke; Kundene våre setter pris på den høye kvaliteten.; Unsere Kunden schätzen die hohe Qualität.
-no-mv-0018; günstig; billig; rimelig, gunstig; A2; Business/Marketing & Vertrieb/Preis; Dette tilbudet er veldig billig akkurat nå.; Dieses Angebot ist im Moment sehr günstig.
+no-mv-0018; günstig; billig; rimelig, gunstig, prisgunstig; A2; Business/Marketing & Vertrieb/Preis; Dette tilbudet er veldig billig akkurat nå.; Dieses Angebot ist im Moment sehr günstig.
 no-mv-0019; teuer; dyr; ; A2; Business/Marketing & Vertrieb/Preis; Den nye modellen er dyrere enn den gamle.; Das neue Modell ist teurer als das alte.
 no-mv-0020; Katalog; en katalog; ; A2; Business/Marketing & Vertrieb/Kampagne & Werbung; Den nye katalogen kommer ut i oktober.; Der neue Katalog erscheint im Oktober.
 no-mv-0021; Webseite; en nettside; et nettsted; A2; Business/Marketing & Vertrieb/Online-Marketing; Nettsiden vår viser alle gjeldende tilbud.; Unsere Webseite zeigt alle aktuellen Angebote.
 no-mv-0022; Anzeige (eine Anzeige in der Zeitung); en annonse; ; A2; Business/Marketing & Vertrieb/Kampagne & Werbung; Vi satte inn en annonse i lokalavisen.; Wir schalteten eine Anzeige in der Lokalzeitung.
 no-mv-0023; Logo; en logo; ; A2; Business/Marketing & Vertrieb/Marke; Alle kjenner igjen logoen til dette firmaet.; Jeder erkennt das Logo dieser Firma.
 no-mv-0024; Slogan; et slagord; en slogan; A2; Business/Marketing & Vertrieb/Marke; Et godt slagord er kort og lett å huske.; Ein guter Slogan ist kurz und leicht zu merken.
-no-mv-0025; Umfrage; en spørreundersøkelse; en meningsmåling; A2; Business/Marketing & Vertrieb/Marktforschung; Vi gjennomførte en spørreundersøkelse blant kundene våre.; Wir machten eine Umfrage unter unseren Kunden.
+no-mv-0025; Umfrage; en spørreundersøkelse; en meningsmåling, en måling; A2; Business/Marketing & Vertrieb/Marktforschung; Vi gjennomførte en spørreundersøkelse blant kundene våre.; Wir machten eine Umfrage unter unseren Kunden.
 no-mv-0026; Zielgruppe; en målgruppe; ; B1; Business/Marketing & Vertrieb/Marktforschung; Unge familier er vår viktigste målgruppe.; Junge Familien sind unsere wichtigste Zielgruppe.
 no-mv-0027; Kampagne; en kampanje; ; B1; Business/Marketing & Vertrieb/Kampagne & Werbung; Den nye kampanjen starter om to uker.; Die neue Kampagne startet in zwei Wochen.
 no-mv-0028; Marktforschung; en markedsundersøkelse; ; B1; Business/Marketing & Vertrieb/Marktforschung; Markedsundersøkelser hjelper oss med å forstå kundene våre.; Marktforschung hilft uns, unsere Kunden zu verstehen.
@@ -61,8 +61,8 @@ no-mv-0058; Statistik; en statistikk; ; B1; Business/Marketing & Vertrieb/Marktf
 no-mv-0059; Fragebogen; et spørreskjema; ; B1; Business/Marketing & Vertrieb/Marktforschung; Vennligst fyll ut spørreskjemaet etter at du har handlet.; Bitte füllen Sie nach dem Kauf den Fragebogen aus.
 no-mv-0060; Interview; et intervju; ; B1; Business/Marketing & Vertrieb/Marktforschung; Vi gjennomførte intervjuer med femti kunder.; Wir führten Interviews mit fünfzig Kunden.
 no-mv-0061; Bewertung (von Kunden); en vurdering; en anmeldelse; B1; Business/Marketing & Vertrieb/Online-Marketing; Produktet har en gjennomsnittlig vurdering på fire stjerner.; Das Produkt hat eine durchschnittliche Bewertung von vier Sternen.
-no-mv-0062; Gutschein; et gavekort; ; B1; Business/Marketing & Vertrieb/Kundenbindung; Hver deltaker får et gavekort på hundre kroner.; Jeder Teilnehmer erhält einen Gutschein über hundert Kronen.
-no-mv-0063; Schlussverkauf; et utsalg; ; B1; Business/Marketing & Vertrieb/Preis; Utsalget begynner like etter jul i Oslo.; Der Schlussverkauf beginnt direkt nach Weihnachten.
+no-mv-0062; Gutschein; et gavekort; en kupong, et tilgodebevis; B1; Business/Marketing & Vertrieb/Kundenbindung; Hver deltaker får et gavekort på hundre kroner.; Jeder Teilnehmer erhält einen Gutschein über hundert Kronen.
+no-mv-0063; Schlussverkauf; et utsalg; et sluttsalg; B1; Business/Marketing & Vertrieb/Preis; Utsalget begynner like etter jul i Oslo.; Der Schlussverkauf beginnt direkt nach Weihnachten.
 no-mv-0064; Verpackung; en emballasje; ; B1; Business/Marketing & Vertrieb/Marke; Attraktiv emballasje kan øke salget betydelig.; Attraktive Verpackung kann den Verkauf deutlich steigern.
 no-mv-0065; Filiale; en filial; ; B1; Business/Marketing & Vertrieb/Vertrieb & Akquise; Vi åpnet en ny filial i Stavanger.; Wir eröffneten eine neue Filiale in Stavanger.
 no-mv-0066; Marketingstrategie; en markedsføringsstrategi; ; B2; Business/Marketing & Vertrieb/Marke; Markedsføringsstrategien vår retter seg mot unge yrkesaktive.; Unsere Marketingstrategie konzentriert sich auf junge Berufstätige.

@@ -10,7 +10,7 @@ nl-kg-0007; Ohr; het oor; ; A1; Gesundheit/Körper; Het kind heeft pijn in één
 nl-kg-0008; Nase; de neus; ; A1; Gesundheit/Körper; Mijn neus zit verstopt door de verkoudheid.; Meine Nase ist wegen der Erkältung verstopft.
 nl-kg-0009; Mund; de mond; ; A1; Gesundheit/Körper; Doe alstublieft uw mond open voor de dokter.; Bitte öffnen Sie den Mund für den Arzt.
 nl-kg-0010; Zahn; de tand; ; A1; Gesundheit/Körper; Een tand doet sinds gisteren pijn.; Ein Zahn tut seit gestern weh.
-nl-kg-0011; Haar; het haar; ; A1; Gesundheit/Körper; Haar haar is lang en heel donker.; Ihr Haar ist lang und sehr dunkel.
+nl-kg-0011; Haar; het haar; de haren; A1; Gesundheit/Körper; Haar haar is lang en heel donker.; Ihr Haar ist lang und sehr dunkel.
 nl-kg-0012; Bauch; de buik; ; A1; Gesundheit/Körper; Mijn buik doet pijn na de grote maaltijd.; Mein Bauch tut nach dem großen Essen weh.
 nl-kg-0013; Rücken; de rug; ; A1; Gesundheit/Körper; Zijn rug doet pijn van het lange zitten.; Sein Rücken schmerzt vom langen Sitzen.
 nl-kg-0014; Finger; de vinger; ; A1; Gesundheit/Körper; Ik heb in de keuken in mijn vinger gesneden.; Ich habe mir in der Küche in den Finger geschnitten.
@@ -24,7 +24,7 @@ nl-kg-0021; Tablette; de tablet; de pil; A1; Gesundheit/Apotheke & Medikamente; 
 nl-kg-0022; schlafen; slapen; ; A1; Gesundheit/Gesunde Lebensweise; Je zou elke nacht acht uur moeten slapen.; Du solltest jede Nacht acht Stunden schlafen.
 nl-kg-0023; Krankenhaus; het ziekenhuis; ; A1; Gesundheit/Krankenhaus; Mijn opa ligt deze week in het ziekenhuis.; Mein Großvater ist diese Woche im Krankenhaus.
 nl-kg-0024; Apotheke; de apotheek; ; A1; Gesundheit/Apotheke & Medikamente; De apotheek is vandaag tot acht uur open.; Die Apotheke hat heute bis acht Uhr geöffnet.
-nl-kg-0025; müde; moe; ; A1; Gesundheit/Symptome; Ik ben heel moe na de lange dag.; Ich bin nach dem langen Tag sehr müde.
+nl-kg-0025; müde; moe; vermoeid; A1; Gesundheit/Symptome; Ik ben heel moe na de lange dag.; Ich bin nach dem langen Tag sehr müde.
 nl-kg-0026; Magen; de maag; ; A2; Gesundheit/Körper; Mijn maag voelt raar na de vis.; Mein Magen fühlt sich nach dem Fisch komisch an.
 nl-kg-0027; Hals; de keel; de hals; A2; Gesundheit/Körper; Mijn keel doet pijn bij het slikken.; Mein Hals tut beim Schlucken weh.
 nl-kg-0028; Schulter; de schouder; ; A2; Gesundheit/Körper; Haar schouder is stijf van het computerwerk.; Ihre Schulter ist von der Computerarbeit steif.
@@ -41,7 +41,7 @@ nl-kg-0038; Zahnschmerzen; de kiespijn; de tandpijn; A2; Gesundheit/Symptome; Hi
 nl-kg-0039; Bauchschmerzen; de buikpijn; ; A2; Gesundheit/Symptome; Het meisje heeft voor elke toets buikpijn.; Das Mädchen hat vor jedem Test Bauchschmerzen.
 nl-kg-0040; Halsschmerzen; de keelpijn; ; A2; Gesundheit/Symptome; Warme thee helpt goed tegen keelpijn.; Warmer Tee hilft gegen Halsschmerzen.
 nl-kg-0041; Grippe; de griep; ; A2; Gesundheit/Krankheiten; Veel mensen krijgen in januari de griep.; Viele Menschen bekommen im Januar die Grippe.
-nl-kg-0042; Medikament; het medicijn; het geneesmiddel; A2; Gesundheit/Apotheke & Medikamente; Dit medicijn helpt snel tegen de pijn.; Dieses Medikament hilft schnell gegen die Schmerzen.
+nl-kg-0042; Medikament; het medicijn; het geneesmiddel, het medicament; A2; Gesundheit/Apotheke & Medikamente; Dit medicijn helpt snel tegen de pijn.; Dieses Medikament hilft schnell gegen die Schmerzen.
 nl-kg-0043; Rezept (ein Rezept vom Arzt); het recept; ; A2; Gesundheit/Apotheke & Medikamente; Voor deze tabletten heeft u een recept nodig.; Für diese Tabletten brauchen Sie ein Rezept.
 nl-kg-0044; Termin; de afspraak; ; A2; Gesundheit/Beim Arzt; Ik heb een afspraak gemaakt voor vrijdagochtend.; Ich habe einen Termin für Freitagmorgen gemacht.
 nl-kg-0045; Krankenschwester; de verpleegster; de verpleegkundige, de zuster; A2; Gesundheit/Krankenhaus; De verpleegster kijkt elk uur naar de patiënten.; Die Krankenschwester sieht jede Stunde nach den Patienten.
@@ -96,25 +96,25 @@ nl-kg-0093; Krankenversicherung; de zorgverzekering; de ziektekostenverzekering;
 nl-kg-0094; Überweisung (zum Facharzt); de verwijzing; de verwijsbrief; B1; Gesundheit/Beim Arzt; Ik heb een verwijzing naar de specialist nodig.; Ich brauche eine Überweisung zum Facharzt.
 nl-kg-0095; Notaufnahme; de spoedeisende hulp; de eerste hulp; B1; Gesundheit/Krankenhaus; Ze reden rechtstreeks naar de spoedeisende hulp.; Sie fuhren direkt in die Notaufnahme.
 nl-kg-0096; Diagnose; de diagnose; ; B2; Gesundheit/Beim Arzt; De diagnose kwam volkomen onverwacht.; Die Diagnose kam völlig überraschend.
-nl-kg-0097; Behandlung; de behandeling; ; B2; Gesundheit/Beim Arzt; De behandeling duurt in totaal ongeveer drie maanden.; Die Behandlung dauert insgesamt etwa drei Monate.
+nl-kg-0097; Behandlung; de behandeling; de therapie; B2; Gesundheit/Beim Arzt; De behandeling duurt in totaal ongeveer drie maanden.; Die Behandlung dauert insgesamt etwa drei Monate.
 nl-kg-0098; Therapie; de therapie; ; B2; Gesundheit/Krankenhaus; De nieuwe therapie laat heel goede resultaten zien.; Die neue Therapie zeigt sehr gute Ergebnisse.
 nl-kg-0099; Operation; de operatie; ; B2; Gesundheit/Krankenhaus; De operatie duurde langer dan verwacht.; Die Operation dauerte länger als erwartet.
 nl-kg-0100; Chirurg; de chirurg; ; B2; Gesundheit/Krankenhaus; De chirurg legde elke stap van de ingreep uit.; Der Chirurg erklärte jeden Schritt des Eingriffs.
-nl-kg-0101; Narkose; de narcose; de verdoving; B2; Gesundheit/Krankenhaus; Ze werd langzaam wakker uit de narcose.; Sie wachte langsam aus der Narkose auf.
+nl-kg-0101; Narkose; de narcose; de verdoving, de anesthesie; B2; Gesundheit/Krankenhaus; Ze werd langzaam wakker uit de narcose.; Sie wachte langsam aus der Narkose auf.
 nl-kg-0102; Röntgenbild; de röntgenfoto; ; B2; Gesundheit/Krankenhaus; De röntgenfoto toonde een kleine scheur in het bot.; Das Röntgenbild zeigte einen kleinen Riss im Knochen.
 nl-kg-0103; Ultraschall; de echo; de echografie; B2; Gesundheit/Beim Arzt; De echo liet zien dat alles in orde was.; Der Ultraschall zeigte, dass alles in Ordnung war.
 nl-kg-0104; Blutdruck; de bloeddruk; ; B2; Gesundheit/Symptome; Zijn bloeddruk is een beetje te hoog.; Sein Blutdruck ist etwas zu hoch.
 nl-kg-0105; Puls; de hartslag; de pols, de polsslag; B2; Gesundheit/Symptome; De zuster mat elk uur zijn hartslag.; Die Schwester maß stündlich seinen Puls.
 nl-kg-0106; Kreislauf; de bloedsomloop; de bloedcirculatie; B2; Gesundheit/Körper; Koud douchen is goed voor de bloedsomloop.; Kalte Duschen sind gut für den Kreislauf.
 nl-kg-0107; Immunsystem; het immuunsysteem; het afweersysteem; B2; Gesundheit/Gesunde Lebensweise; Genoeg slaap versterkt het immuunsysteem.; Genug Schlaf stärkt das Immunsystem.
-nl-kg-0108; Stoffwechsel; de stofwisseling; ; B2; Gesundheit/Gesunde Lebensweise; Regelmatige maaltijden houden de stofwisseling op gang.; Regelmäßige Mahlzeiten halten den Stoffwechsel in Schwung.
+nl-kg-0108; Stoffwechsel; de stofwisseling; het metabolisme; B2; Gesundheit/Gesunde Lebensweise; Regelmatige maaltijden houden de stofwisseling op gang.; Regelmäßige Mahlzeiten halten den Stoffwechsel in Schwung.
 nl-kg-0109; Erreger; de ziekteverwekker; de ziektekiem; B2; Gesundheit/Krankheiten; De ziekteverwekker verspreidt zich snel in gesloten ruimtes.; Der Erreger verbreitet sich schnell in geschlossenen Räumen.
 nl-kg-0110; Infektion; de infectie; ; B2; Gesundheit/Krankheiten; De infectie werd met antibiotica behandeld.; Die Infektion wurde mit Antibiotika behandelt.
 nl-kg-0111; ansteckend; besmettelijk; ; B2; Gesundheit/Krankheiten; Deze ziekte is voor kinderen erg besmettelijk.; Diese Krankheit ist für Kinder hoch ansteckend.
 nl-kg-0112; chronisch; chronisch; ; B2; Gesundheit/Krankheiten; Hij lijdt al jaren aan chronische pijn.; Er leidet seit Jahren unter chronischen Schmerzen.
 nl-kg-0113; Nebenwirkung; de bijwerking; ; B2; Gesundheit/Apotheke & Medikamente; Dit medicijn heeft heel weinig bijwerkingen.; Dieses Medikament hat sehr wenige Nebenwirkungen.
 nl-kg-0114; Dosierung; de dosering; ; B2; Gesundheit/Apotheke & Medikamente; Houd u alstublieft precies aan de aanbevolen dosering.; Bitte halten Sie sich genau an die empfohlene Dosierung.
-nl-kg-0115; Wirkstoff; de werkzame stof; ; B2; Gesundheit/Apotheke & Medikamente; Beide tabletten bevatten dezelfde werkzame stof.; Beide Tabletten enthalten den gleichen Wirkstoff.
+nl-kg-0115; Wirkstoff; de werkzame stof; het werkzame bestanddeel; B2; Gesundheit/Apotheke & Medikamente; Beide tabletten bevatten dezelfde werkzame stof.; Beide Tabletten enthalten den gleichen Wirkstoff.
 nl-kg-0116; verschreiben; voorschrijven; ; B2; Gesundheit/Beim Arzt; De arts schreef een lichte pijnstiller voor.; Der Arzt verschrieb ein leichtes Schmerzmittel.
 nl-kg-0117; sich erholen; herstellen; ; B2; Gesundheit/Gesunde Lebensweise; Ze herstelde snel na de operatie.; Sie erholte sich nach der Operation schnell.
 nl-kg-0118; vorbeugen; voorkomen; ; B2; Gesundheit/Gesunde Lebensweise; Bewegen helpt om veel ziektes te voorkomen.; Bewegung hilft, vielen häufigen Krankheiten vorzubeugen.

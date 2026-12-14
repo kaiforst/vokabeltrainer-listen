@@ -14,7 +14,7 @@ mk-0012; hören; to hear; to listen; A1; Medien/Kommunikation/Fernsehen & Radio;
 mk-0013; lesen; to read; ; A1; Medien/Kommunikation/Bücher & Lesen; The children read a story before bed.; Die Kinder lesen vor dem Schlafen eine Geschichte.
 mk-0014; schreiben; to write; ; A1; Medien/Kommunikation/Telefon & Post; I will write you a postcard from Italy.; Ich schreibe dir eine Postkarte aus Italien.
 mk-0015; sagen; to say; to tell; A1; Medien/Kommunikation/Gespräch & Meinung; What did he say about the new plan?; Was hat er über den neuen Plan gesagt?
-mk-0016; anrufen; to call; to phone; A1; Medien/Kommunikation/Telefon & Post; I will call you tomorrow after work.; Ich rufe dich morgen nach der Arbeit an.
+mk-0016; anrufen; to call; to phone, to ring; A1; Medien/Kommunikation/Telefon & Post; I will call you tomorrow after work.; Ich rufe dich morgen nach der Arbeit an.
 mk-0017; Wort; word; ; A1; Medien/Kommunikation/Gespräch & Meinung; I learn ten new words every day.; Ich lerne jeden Tag zehn neue Wörter.
 mk-0018; Sprache; language; ; A1; Medien/Kommunikation/Gespräch & Meinung; English is an important language for work.; Englisch ist eine wichtige Sprache für die Arbeit.
 mk-0019; Musik; music; ; A1; Medien/Kommunikation/Fernsehen & Radio; The radio plays music all day long.; Das Radio spielt den ganzen Tag Musik.
@@ -30,13 +30,13 @@ mk-0028; Serie; series; TV series; A2; Medien/Kommunikation/Fernsehen & Radio; W
 mk-0029; Schauspieler; actor; ; A2; Medien/Kommunikation/Fernsehen & Radio; The actor is famous all over the world.; Der Schauspieler ist auf der ganzen Welt berühmt.
 mk-0030; Interview; interview; ; A2; Medien/Kommunikation/Nachrichten & Presse; The singer gave an interview after the concert.; Die Sängerin gab nach dem Konzert ein Interview.
 mk-0031; Reporter; reporter; ; A2; Medien/Kommunikation/Nachrichten & Presse; The reporter asked the minister difficult questions.; Der Reporter stellte dem Minister schwierige Fragen.
-mk-0032; Journalist; journalist; ; A2; Medien/Kommunikation/Nachrichten & Presse; The journalist writes for a big newspaper.; Der Journalist schreibt für eine große Zeitung.
+mk-0032; Journalist; journalist; reporter; A2; Medien/Kommunikation/Nachrichten & Presse; The journalist writes for a big newspaper.; Der Journalist schreibt für eine große Zeitung.
 mk-0033; Kino; cinema; movie theater; A2; Medien/Kommunikation/Fernsehen & Radio, Freizeit/Ausgehen; We are going to the cinema on Friday.; Wir gehen am Freitag ins Kino.
 mk-0034; erzählen; to tell; to narrate; A2; Medien/Kommunikation/Gespräch & Meinung; Grandpa tells us stories from his childhood.; Opa erzählt uns Geschichten aus seiner Kindheit.
 mk-0035; erklären; to explain; ; A2; Medien/Kommunikation/Gespräch & Meinung; Can you explain this word to me?; Kannst du mir dieses Wort erklären?
 mk-0036; verstehen; to understand; ; A2; Medien/Kommunikation/Gespräch & Meinung; I did not understand the last sentence.; Ich habe den letzten Satz nicht verstanden.
 mk-0037; wiederholen; to repeat; ; A2; Medien/Kommunikation/Gespräch & Meinung; Could you repeat the question more slowly, please?; Könntest du die Frage bitte langsamer wiederholen?
-mk-0038; diskutieren; to discuss; ; A2; Medien/Kommunikation/Gespräch & Meinung; We discussed the film for a long time.; Wir haben lange über den Film diskutiert.
+mk-0038; diskutieren; to discuss; to debate; A2; Medien/Kommunikation/Gespräch & Meinung; We discussed the film for a long time.; Wir haben lange über den Film diskutiert.
 mk-0039; Meinung; opinion; view; A2; Medien/Kommunikation/Gespräch & Meinung; Everyone has a different opinion about this topic.; Jeder hat eine andere Meinung zu diesem Thema.
 mk-0040; Gespräch; conversation; talk; A2; Medien/Kommunikation/Gespräch & Meinung; We had a long conversation about the trip.; Wir hatten ein langes Gespräch über die Reise.
 mk-0041; Anruf; phone call; call; A2; Medien/Kommunikation/Telefon & Post; I got a phone call from my old friend.; Ich bekam einen Anruf von meinem alten Freund.
@@ -52,13 +52,13 @@ mk-0050; teilen; to share; ; A2; Medien/Kommunikation/Social Media; She shares h
 mk-0051; Schlagzeile; headline; ; B1; Medien/Kommunikation/Nachrichten & Presse; The accident was the headline of the day.; Der Unfall war die Schlagzeile des Tages.
 mk-0052; Presse; press; ; B1; Medien/Kommunikation/Nachrichten & Presse; The press reported about the fire in detail.; Die Presse berichtete ausführlich über den Brand.
 mk-0053; Pressekonferenz; press conference; ; B1; Medien/Kommunikation/Nachrichten & Presse; The coach answered questions at the press conference.; Der Trainer beantwortete Fragen auf der Pressekonferenz.
-mk-0054; Bericht; report; ; B1; Medien/Kommunikation/Nachrichten & Presse; The report describes the situation in the schools.; Der Bericht beschreibt die Lage an den Schulen.
+mk-0054; Bericht; report; record; B1; Medien/Kommunikation/Nachrichten & Presse; The report describes the situation in the schools.; Der Bericht beschreibt die Lage an den Schulen.
 mk-0055; berichten; to report; ; B1; Medien/Kommunikation/Nachrichten & Presse; Several newspapers reported about the new law.; Mehrere Zeitungen berichteten über das neue Gesetz.
-mk-0056; Nachrichtensprecher; news anchor; newsreader, newscaster; B1; Medien/Kommunikation/Fernsehen & Radio; The news anchor read the headlines very calmly.; Der Nachrichtensprecher las die Schlagzeilen ganz ruhig vor.
-mk-0057; Zuschauer; viewer; spectator; B1; Medien/Kommunikation/Fernsehen & Radio; Millions of viewers watched the final on television.; Millionen Zuschauer sahen das Finale im Fernsehen.
+mk-0056; Nachrichtensprecher; news anchor; newsreader, newscaster, anchor, anchorman; B1; Medien/Kommunikation/Fernsehen & Radio; The news anchor read the headlines very calmly.; Der Nachrichtensprecher las die Schlagzeilen ganz ruhig vor.
+mk-0057; Zuschauer; viewer; spectator, audience; B1; Medien/Kommunikation/Fernsehen & Radio; Millions of viewers watched the final on television.; Millionen Zuschauer sahen das Finale im Fernsehen.
 mk-0058; Zuhörer; listener; ; B1; Medien/Kommunikation/Fernsehen & Radio; The listeners can call the radio station directly.; Die Zuhörer können direkt beim Radiosender anrufen.
 mk-0059; Leser; reader; ; B1; Medien/Kommunikation/Nachrichten & Presse; Many readers wrote letters to the newspaper.; Viele Leser schrieben Briefe an die Zeitung.
-mk-0060; veröffentlichen; to publish; to release; B1; Medien/Kommunikation/Nachrichten & Presse; The newspaper published the story on Monday.; Die Zeitung veröffentlichte die Geschichte am Montag.
+mk-0060; veröffentlichen; to publish; to release, to announce; B1; Medien/Kommunikation/Nachrichten & Presse; The newspaper published the story on Monday.; Die Zeitung veröffentlichte die Geschichte am Montag.
 mk-0061; Verlag; publishing house; publisher; B1; Medien/Kommunikation/Bücher & Lesen; The publishing house prints mainly children's books.; Der Verlag druckt hauptsächlich Kinderbücher.
 mk-0062; Redaktion; editorial office; editorial team, newsroom; B1; Medien/Kommunikation/Nachrichten & Presse; The editorial office decides which topics appear tomorrow.; Die Redaktion entscheidet, welche Themen morgen erscheinen.
 mk-0063; Redakteur; editor; ; B1; Medien/Kommunikation/Nachrichten & Presse; The editor shortened the article by half.; Der Redakteur kürzte den Artikel um die Hälfte.
@@ -70,7 +70,7 @@ mk-0068; Werbespot; commercial; ad spot, TV ad; B1; Medien/Kommunikation/Werbung
 mk-0069; Anzeige (eine Anzeige in der Zeitung); advertisement; ad; B1; Medien/Kommunikation/Werbung; The company placed an advertisement in the newspaper.; Die Firma schaltete eine Anzeige in der Zeitung.
 mk-0070; werben; to advertise; to promote; B1; Medien/Kommunikation/Werbung; The brand advertises mainly on social media.; Die Marke wirbt hauptsächlich in den sozialen Medien.
 mk-0071; Zielgruppe; target group; target audience; B1; Medien/Kommunikation/Werbung; Young parents are the target group of this product.; Junge Eltern sind die Zielgruppe dieses Produkts.
-mk-0072; Marke; brand; ; B1; Medien/Kommunikation/Werbung; This brand is especially popular with teenagers.; Diese Marke ist besonders bei Teenagern beliebt.
+mk-0072; Marke; brand; label; B1; Medien/Kommunikation/Werbung; This brand is especially popular with teenagers.; Diese Marke ist besonders bei Teenagern beliebt.
 mk-0073; soziale Medien; social media; ; B1; Medien/Kommunikation/Social Media; Many people get their news from social media.; Viele Menschen bekommen ihre Nachrichten aus den sozialen Medien.
 mk-0074; soziales Netzwerk; social network; ; B1; Medien/Kommunikation/Social Media; The social network deleted thousands of fake accounts.; Das soziale Netzwerk löschte Tausende gefälschte Konten.
 mk-0075; Profil; profile; ; B1; Medien/Kommunikation/Social Media; She updated her profile with a new photo.; Sie aktualisierte ihr Profil mit einem neuen Foto.
@@ -85,11 +85,11 @@ mk-0083; folgen; to follow; ; B1; Medien/Kommunikation/Social Media; I follow se
 mk-0084; Influencer; influencer; ; B1; Medien/Kommunikation/Social Media; The influencer shows new products to his fans.; Der Influencer zeigt seinen Fans neue Produkte.
 mk-0085; Podcast; podcast; ; B1; Medien/Kommunikation/Fernsehen & Radio; I listen to a podcast on my way to work.; Ich höre auf dem Weg zur Arbeit einen Podcast.
 mk-0086; Blog; blog; weblog; B1; Medien/Kommunikation/Social Media; She writes a blog about life in Japan.; Sie schreibt einen Blog über das Leben in Japan.
-mk-0087; Umfrage; survey; poll; B1; Medien/Kommunikation/Gespräch & Meinung; The survey shows what young people really think.; Die Umfrage zeigt, was junge Leute wirklich denken.
+mk-0087; Umfrage; survey; poll, opinion poll; B1; Medien/Kommunikation/Gespräch & Meinung; The survey shows what young people really think.; Die Umfrage zeigt, was junge Leute wirklich denken.
 mk-0088; Diskussion; discussion; debate; B1; Medien/Kommunikation/Gespräch & Meinung; After the film there was a lively discussion.; Nach dem Film gab es eine lebhafte Diskussion.
 mk-0089; überzeugen; to convince; to persuade; B1; Medien/Kommunikation/Gespräch & Meinung; Her arguments convinced me in the end.; Ihre Argumente haben mich am Ende überzeugt.
-mk-0090; zustimmen; to agree; ; B1; Medien/Kommunikation/Gespräch & Meinung; I agree with you on this point.; In diesem Punkt stimme ich dir zu.
-mk-0091; widersprechen; to contradict; to disagree; B2; Medien/Kommunikation/Gespräch & Meinung; I have to contradict you on this question.; Ich muss dir in dieser Frage widersprechen.
+mk-0090; zustimmen; to agree; to consent, to agree to, to agree with; B1; Medien/Kommunikation/Gespräch & Meinung; I agree with you on this point.; In diesem Punkt stimme ich dir zu.
+mk-0091; widersprechen; to contradict; to disagree, to object; B2; Medien/Kommunikation/Gespräch & Meinung; I have to contradict you on this question.; Ich muss dir in dieser Frage widersprechen.
 mk-0092; Debatte; debate; ; B2; Medien/Kommunikation/Gespräch & Meinung; The debate about the new airport lasted hours.; Die Debatte über den neuen Flughafen dauerte Stunden.
 mk-0093; Pressefreiheit; freedom of the press; press freedom; B2; Medien/Kommunikation/Nachrichten & Presse; Freedom of the press is protected by the constitution.; Die Pressefreiheit ist durch die Verfassung geschützt.
 mk-0094; Meinungsfreiheit; freedom of speech; freedom of expression; B2; Medien/Kommunikation/Gespräch & Meinung; Freedom of speech also protects uncomfortable opinions.; Die Meinungsfreiheit schützt auch unbequeme Meinungen.
@@ -119,12 +119,12 @@ mk-0117; beeinflussen; to influence; to affect; B2; Medien/Kommunikation/Werbung
 mk-0118; Manipulation; manipulation; ; B2; Medien/Kommunikation/Werbung; Experts warn against manipulation through targeted advertising.; Experten warnen vor Manipulation durch gezielte Werbung.
 mk-0119; manipulieren; to manipulate; ; B2; Medien/Kommunikation/Social Media; Some accounts try to manipulate public opinion.; Manche Konten versuchen, die öffentliche Meinung zu manipulieren.
 mk-0120; Öffentlichkeitsarbeit; public relations; PR; B2; Medien/Kommunikation/Werbung, Arbeit/Beruf; She is responsible for the museum's public relations.; Sie ist für die Öffentlichkeitsarbeit des Museums verantwortlich.
-mk-0121; Reichweite (die Reichweite einer Anzeige); reach; ; B2; Medien/Kommunikation/Social Media; Funny videos quickly increase the reach of a channel.; Lustige Videos erhöhen schnell die Reichweite eines Kanals.
+mk-0121; Reichweite (die Reichweite einer Anzeige); reach; coverage; B2; Medien/Kommunikation/Social Media; Funny videos quickly increase the reach of a channel.; Lustige Videos erhöhen schnell die Reichweite eines Kanals.
 mk-0122; viral gehen; to go viral; ; B2; Medien/Kommunikation/Social Media; The dance video went viral within one day.; Das Tanzvideo ging innerhalb eines Tages viral.
 mk-0123; argumentieren; to argue; to reason; B2; Medien/Kommunikation/Gespräch & Meinung; She argues clearly and stays calm in debates.; Sie argumentiert klar und bleibt in Debatten ruhig.
 mk-0124; Argument; argument; ; B2; Medien/Kommunikation/Gespräch & Meinung; His strongest argument convinced even his critics.; Sein stärkstes Argument überzeugte sogar seine Kritiker.
 mk-0125; Missverständnis; misunderstanding; ; B2; Medien/Kommunikation/Gespräch & Meinung; A small misunderstanding caused a lot of trouble.; Ein kleines Missverständnis verursachte viel Ärger.
-mk-0126; andeuten; to imply; to hint at; C1; Medien/Kommunikation/Gespräch & Meinung; The minister implied that taxes could rise soon.; Der Minister deutete an, dass die Steuern bald steigen könnten.
+mk-0126; andeuten; to imply; to hint at, to indicate; C1; Medien/Kommunikation/Gespräch & Meinung; The minister implied that taxes could rise soon.; Der Minister deutete an, dass die Steuern bald steigen könnten.
 mk-0127; Stellung nehmen; to take a stand; to comment on; C1; Medien/Kommunikation/Gespräch & Meinung; The company refused to take a stand on the scandal.; Das Unternehmen weigerte sich, zu dem Skandal Stellung zu nehmen.
 mk-0128; Medienkompetenz; media literacy; ; C1; Medien/Kommunikation/Social Media; Schools should teach media literacy from an early age.; Schulen sollten Medienkompetenz von klein auf vermitteln.
 mk-0129; Meinungsbildung; opinion formation; formation of opinion; C1; Medien/Kommunikation/Gespräch & Meinung; Independent media are essential for free opinion formation.; Unabhängige Medien sind für die freie Meinungsbildung unverzichtbar.

@@ -9,7 +9,7 @@ it-vm-0006; Ampel; il semaforo; ; A1; Reisen/Verkehr/Straße & Regeln; Per favor
 it-vm-0007; Haltestelle; la fermata; la fermata dell'autobus; A1; Reisen/Verkehr/Bus & Bahn; La fermata è proprio dietro l'angolo.; Die Haltestelle ist gleich um die Ecke.
 it-vm-0008; Bahnhof; la stazione; la stazione ferroviaria; A1; Reisen/Verkehr/Bus & Bahn; Ci vediamo a mezzogiorno alla stazione.; Wir treffen uns mittags am Bahnhof.
 it-vm-0009; Fahrkarte; il biglietto; ; A1; Reisen/Verkehr/Bus & Bahn; Ho comprato un biglietto per il treno notturno.; Ich habe eine Fahrkarte für den Nachtzug gekauft.
-it-vm-0010; fahren; guidare; andare; A1; Reisen/Verkehr/Auto; Ogni mattina guida fino in ufficio.; Sie fährt jeden Morgen ins Büro.
+it-vm-0010; fahren; guidare; andare, viaggiare; A1; Reisen/Verkehr/Auto; Ogni mattina guida fino in ufficio.; Sie fährt jeden Morgen ins Büro.
 it-vm-0011; zu Fuß gehen; andare a piedi; camminare; A1; Reisen/Verkehr/Wegbeschreibung; La domenica andiamo a piedi in panetteria.; Wir gehen sonntags zu Fuß zum Bäcker.
 it-vm-0012; links; a sinistra; sinistra; A1; Reisen/Verkehr/Wegbeschreibung; Al prossimo angolo giri a sinistra, per favore.; Biegen Sie an der nächsten Ecke bitte links ab.
 it-vm-0013; rechts; a destra; destra; A1; Reisen/Verkehr/Wegbeschreibung; L'ufficio postale è a destra.; Die Post ist auf der rechten Seite.
@@ -19,8 +19,8 @@ it-vm-0016; U-Bahn; la metropolitana; la metro; A1; Reisen/Verkehr/Bus & Bahn; Q
 it-vm-0017; Weg; la via; la strada, il percorso; A1; Reisen/Verkehr/Wegbeschreibung; Mi sa indicare la via per il porto?; Können Sie mir den Weg zum Hafen zeigen?
 it-vm-0018; Brücke; il ponte; ; A1; Reisen/Verkehr/Straße & Regeln; Il vecchio ponte attraversa il fiume largo.; Die alte Brücke führt über den breiten Fluss.
 it-vm-0019; Karte (auf der Karte nachsehen); la cartina; la mappa; A1; Reisen/Verkehr/Wegbeschreibung; Prima del viaggio abbiamo guardato la cartina.; Wir haben uns vor der Fahrt die Karte angesehen.
-it-vm-0020; schnell; veloce; rapido; A1; Reisen/Verkehr/Straße & Regeln; Questo treno nuovo è molto veloce e comodo.; Dieser neue Zug ist sehr schnell und bequem.
-it-vm-0021; langsam; lento; lentamente; A1; Reisen/Verkehr/Straße & Regeln; Oggi il traffico in centro è molto lento.; Der Verkehr in der Innenstadt ist heute sehr langsam.
+it-vm-0020; schnell; veloce; rapido, velocemente, rapidamente, in fretta; A1; Reisen/Verkehr/Straße & Regeln; Questo treno nuovo è molto veloce e comodo.; Dieser neue Zug ist sehr schnell und bequem.
+it-vm-0021; langsam; lento; lentamente, piano; A1; Reisen/Verkehr/Straße & Regeln; Oggi il traffico in centro è molto lento.; Der Verkehr in der Innenstadt ist heute sehr langsam.
 it-vm-0022; halten (der Bus hält hier); fermarsi; fermare; A1; Reisen/Verkehr/Bus & Bahn; L'autobus si ferma proprio davanti al museo.; Der Bus hält direkt am Museum.
 it-vm-0023; Stadtplan; la pianta della città; la mappa della città, la cartina della città; A1; Reisen/Verkehr/Wegbeschreibung; La pianta della città mostra tutte le linee degli autobus.; Der Stadtplan zeigt alle Buslinien.
 it-vm-0024; Fahrer; l'autista; il conducente, la conducente; A1; Reisen/Verkehr/Auto; L'autista ci ha aspettato all'albergo.; Der Fahrer hat am Hotel auf uns gewartet.

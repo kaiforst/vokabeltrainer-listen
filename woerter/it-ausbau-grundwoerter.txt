@@ -26,7 +26,7 @@ it-xe-0023; belohnen; premiare; ricompensare; B1; Allgemein/Verben; Il cane è s
 it-xe-0024; verwenden; utilizzare; usare; B1; Allgemein/Verben; Per questa zuppa utilizziamo solo verdure fresche.; Für diese Suppe verwenden wir nur frisches Gemüse.
 it-xe-0025; nutzen; sfruttare; utilizzare; B1; Allgemein/Verben; Sfrutta il tempo libero per rilassarti un po'.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
 it-xe-0026; beobachten; osservare; ; B1; Allgemein/Verben; Abbiamo osservato gli uccelli dalla finestra della cucina.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
-it-xe-0027; bestimmen; decidere; stabilire; B1; Allgemein/Verben; Chi decide cosa facciamo questo fine settimana?; Wer bestimmt, was wir am Wochenende machen?
+it-xe-0027; bestimmen; decidere; stabilire, determinare; B1; Allgemein/Verben; Chi decide cosa facciamo questo fine settimana?; Wer bestimmt, was wir am Wochenende machen?
 it-xe-0028; bieten; offrire; ; B1; Allgemein/Verben; L'albergo offre una splendida vista sul mare.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
 it-xe-0029; erstellen; creare; compilare; B1; Allgemein/Verben; Per favore, crea un elenco di tutti i partecipanti.; Bitte erstelle eine Liste aller Teilnehmer.
 it-xe-0030; garantieren; garantire; ; B1; Allgemein/Verben; Non posso garantire che funzioni.; Ich kann nicht garantieren, dass es funktioniert.
@@ -49,7 +49,7 @@ it-xe-0046; interessieren; interessare; ; B1; Allgemein/Verben; La politica non 
 it-xe-0047; ausreichen; essere sufficiente; bastare; B1; Allgemein/Verben; I soldi non saranno sufficienti per una macchina nuova.; Das Geld wird für ein neues Auto nicht ausreichen.
 it-xe-0048; beschädigen; danneggiare; ; B1; Allgemein/Verben; La tempesta ha danneggiato il tetto della nostra casa.; Der Sturm hat das Dach unseres Hauses beschädigt.
 it-xe-0049; biegen; piegare; ; B1; Allgemein/Verben; Ha piegato il filo di ferro a mani nude.; Er bog den Draht mit bloßen Händen.
-it-xe-0050; erledigen; sbrigare; ; B1; Allgemein/Verben; Oggi devo ancora sbrigare un paio di cose.; Ich muss heute noch ein paar Sachen erledigen.
+it-xe-0050; erledigen; sbrigare; fare; B1; Allgemein/Verben; Oggi devo ancora sbrigare un paio di cose.; Ich muss heute noch ein paar Sachen erledigen.
 it-xe-0051; ergänzen; aggiungere; completare; B1; Allgemein/Verben; Vuoi aggiungere ancora qualcosa alla lista?; Möchtest du noch etwas auf der Liste ergänzen?
 it-xe-0052; festhalten; tenersi forte; reggersi; B1; Allgemein/Verben; Tieniti forte, l'autobus sta per partire.; Halt dich gut fest, der Bus fährt gleich los.
 it-xe-0053; lehnen; appoggiare; ; B1; Allgemein/Verben; Ha appoggiato la bicicletta contro il muro.; Er lehnte sein Fahrrad an die Wand.
@@ -64,7 +64,7 @@ it-xe-0061; klappen; andare bene; funzionare; B1; Allgemein/Verben; Spero che co
 it-xe-0062; sich kümmern; occuparsi; prendersi cura; B1; Allgemein/Verben; Chi si occupa del tuo gatto quando sei via?; Wer kümmert sich um deine Katze, wenn du weg bist?
 it-xe-0063; sich anstrengen; impegnarsi; sforzarsi; B1; Allgemein/Verben; Se ti impegni, supererai la verifica.; Wenn du dich anstrengst, bestehst du den Test.
 it-xe-0064; sich trauen; avere il coraggio; osare; B1; Allgemein/Verben; Non ho avuto il coraggio di chiedere alla professoressa.; Ich habe mich nicht getraut, die Lehrerin zu fragen.
-it-xe-0065; sich wundern; stupirsi; meravigliarsi; B1; Allgemein/Verben; Mi sono stupito che nessuno sia venuto alla festa.; Ich habe mich gewundert, dass niemand zur Party kam.
+it-xe-0065; sich wundern; stupirsi; meravigliarsi, chiedersi, domandarsi; B1; Allgemein/Verben; Mi sono stupito che nessuno sia venuto alla festa.; Ich habe mich gewundert, dass niemand zur Party kam.
 it-xe-0066; betreffen; riguardare; ; B2; Allgemein/Verben; Le nuove regole riguardano tutti gli studenti della scuola.; Die neuen Regeln betreffen alle Schüler der Schule.
 it-xe-0067; darstellen; rappresentare; raffigurare; B2; Allgemein/Verben; Il quadro rappresenta un tranquillo paese in riva a un lago.; Das Gemälde stellt ein ruhiges Dorf an einem See dar.
 it-xe-0068; entsprechen; corrispondere; ; B2; Allgemein/Verben; Il risultato corrisponde esattamente alle nostre aspettative.; Das Ergebnis entspricht genau unseren Erwartungen.
@@ -99,7 +99,7 @@ it-xe-0096; wach; sveglio; ; A2; Allgemein/Adjektive; Sono rimasto sveglio metà
 it-xe-0097; wild; selvaggio; scatenato; A2; Allgemein/Adjektive; In questo parco nazionale vivono molti animali selvaggi.; In diesem Nationalpark leben viele wilde Tiere.
 it-xe-0098; normal; normale; ; A2; Allgemein/Adjektive; È normale essere nervosi prima di una verifica.; Es ist normal, vor einer Prüfung nervös zu sein.
 it-xe-0099; schlimm; brutto; grave; A2; Allgemein/Adjektive; Stamattina il traffico era davvero brutto.; Der Verkehr war heute Morgen wirklich schlimm.
-it-xe-0100; echt; vero; autentico; A2; Allgemein/Adjektive; È un diamante vero o un falso?; Ist das ein echter Diamant oder eine Fälschung?
+it-xe-0100; echt; vero; autentico, genuino; A2; Allgemein/Adjektive; È un diamante vero o un falso?; Ist das ein echter Diamant oder eine Fälschung?
 it-xe-0101; nötig; necessario; ; A2; Allgemein/Adjektive; È davvero necessario chiamarlo adesso?; Ist es wirklich nötig, ihn jetzt anzurufen?
 it-xe-0102; witzig; divertente; spiritoso; A2; Allgemein/Adjektive; Ci ha raccontato una storia molto divertente.; Er hat uns eine sehr witzige Geschichte erzählt.
 it-xe-0103; unfair; ingiusto; ; A2; Allgemein/Adjektive; È ingiusto che debba sempre lavare i piatti io.; Es ist unfair, dass ich immer abwaschen muss.
@@ -134,7 +134,7 @@ it-xe-0131; negativ; negativo; ; B1; Allgemein/Adjektive; Non pensare sempre all
 it-xe-0132; ideal; ideale; ; B1; Allgemein/Adjektive; Il tempo era ideale per un giro in bicicletta.; Das Wetter war ideal für eine Radtour.
 it-xe-0133; fein; fine; ; B1; Allgemein/Adjektive; La sabbia di questa spiaggia è molto fine.; Der Sand an diesem Strand ist sehr fein.
 it-xe-0134; gemischt; misto; ; B1; Allgemein/Adjektive; A pranzo ho ordinato un'insalata mista.; Zum Mittagessen habe ich einen gemischten Salat bestellt.
-it-xe-0135; vollständig; completo; ; B1; Allgemein/Adjektive; Per favore, porta un elenco completo dei tuoi libri.; Bitte bring eine vollständige Liste deiner Bücher mit.
+it-xe-0135; vollständig; completo; intero, tutto; B1; Allgemein/Adjektive; Per favore, porta un elenco completo dei tuoi libri.; Bitte bring eine vollständige Liste deiner Bücher mit.
 it-xe-0136; hervorragend; eccezionale; eccellente; B2; Allgemein/Adjektive; Nello spettacolo teatrale ha dato una prova eccezionale.; Sie hat in dem Theaterstück eine hervorragende Leistung gezeigt.
 it-xe-0137; gewaltig; enorme; immenso; B2; Allgemein/Adjektive; Un'onda enorme colpì la piccola barca.; Eine gewaltige Welle traf das kleine Boot.
 it-xe-0138; eindeutig; chiaro; inequivocabile; B2; Allgemein/Adjektive; Il risultato della votazione è stato chiaro.; Das Ergebnis der Abstimmung war eindeutig.
@@ -143,10 +143,10 @@ it-xe-0140; ausreichend; sufficiente; ; B2; Allgemein/Adjektive; Non c'era tempo
 it-xe-0141; indirekt; indiretto; ; B2; Allgemein/Adjektive; La sua risposta era una critica indiretta al progetto.; Seine Antwort war eine indirekte Kritik am Plan.
 it-xe-0142; konkret; concreto; ; B2; Allgemein/Adjektive; Puoi farmi un esempio concreto?; Kannst du mir ein konkretes Beispiel geben?
 it-xe-0143; sinnlos; senza senso; insensato, inutile; B2; Allgemein/Adjektive; Questa è proprio una discussione senza senso.; Das ist wirklich eine sinnlose Diskussion.
-it-xe-0144; sanft; dolce; delicato; B2; Allgemein/Adjektive; Ha svegliato il bambino con voce dolce.; Sie weckte das Baby mit sanfter Stimme.
+it-xe-0144; sanft; dolce; delicato, morbido, soffice; B2; Allgemein/Adjektive; Ha svegliato il bambino con voce dolce.; Sie weckte das Baby mit sanfter Stimme.
 it-xe-0145; gleichmäßig; uniforme; regolare; B2; Allgemein/Adjektive; Spalma il burro sul pane in modo uniforme.; Verteile die Butter gleichmäßig auf dem Brot.
 it-xe-0146; in; in; ; A1; Allgemein/Kleine Wörter; Abito in una piccola città vicino a Bologna.; Ich wohne in einer kleinen Stadt bei Bologna.
-it-xe-0147; an; a; su; A1; Allgemein/Kleine Wörter; C'è qualcuno che aspetta alla porta.; An der Tür wartet jemand.
+it-xe-0147; an; a; su, sopra; A1; Allgemein/Kleine Wörter; C'è qualcuno che aspetta alla porta.; An der Tür wartet jemand.
 it-xe-0148; bei; da; presso; A1; Allgemein/Kleine Wörter; Questo fine settimana sto da mia zia.; Ich bin dieses Wochenende bei meiner Tante.
 it-xe-0149; so; così; ; A1; Allgemein/Kleine Wörter; Sono così stanco dopo la lunga giornata.; Ich bin nach dem langen Tag so müde.
 it-xe-0150; denn; perché; infatti, poiché; A1; Allgemein/Kleine Wörter; Resto a casa, perché sono malato.; Ich bleibe zu Hause, denn ich bin krank.
@@ -176,7 +176,7 @@ it-xe-0173; entweder; o; oppure; B1; Allgemein/Kleine Wörter; Possiamo o prende
 it-xe-0174; weder; né; ; B1; Allgemein/Kleine Wörter; Non mi piace né il pesce né la carne.; Ich mag weder Fisch noch Fleisch.
 it-xe-0175; allerdings; però; tuttavia; B1; Allgemein/Kleine Wörter; L'albergo era bello, il cibo però era terribile.; Das Hotel war schön, das Essen war allerdings schrecklich.
 it-xe-0176; außerdem; inoltre; per di più; B1; Allgemein/Kleine Wörter; È troppo tardi e inoltre sono stanco.; Es ist zu spät, und außerdem bin ich müde.
-it-xe-0177; genauso; altrettanto; allo stesso modo; B1; Allgemein/Kleine Wörter; Il mio nuovo cellulare funziona altrettanto bene quanto quello vecchio.; Mein neues Handy funktioniert genauso gut wie das alte.
+it-xe-0177; genauso; altrettanto; allo stesso modo, così, come; B1; Allgemein/Kleine Wörter; Il mio nuovo cellulare funziona altrettanto bene quanto quello vecchio.; Mein neues Handy funktioniert genauso gut wie das alte.
 it-xe-0178; bloß; solo; soltanto; B1; Allgemein/Kleine Wörter; Non arrabbiarti, volevo solo aiutarti.; Sei nicht sauer, ich wollte dir bloß helfen.
 it-xe-0179; eher; piuttosto; ; B1; Allgemein/Kleine Wörter; Stasera resterei piuttosto a casa.; Ich bleibe heute Abend eher zu Hause.
 it-xe-0180; höchstens; al massimo; ; B1; Allgemein/Kleine Wörter; Il film dura al massimo un'ora e mezza.; Der Film dauert höchstens eineinhalb Stunden.
@@ -198,7 +198,7 @@ it-xe-0195; dank; grazie a; ; B2; Allgemein/Kleine Wörter; Grazie al tuo aiuto 
 it-xe-0196; sodass; cosicché; tanto che; B2; Allgemein/Kleine Wörter; C'era molta nebbia, cosicché non si vedeva quasi niente.; Es war sehr neblig, sodass wir kaum etwas sehen konnten.
 it-xe-0198; ebenfalls; anche; pure; B2; Allgemein/Kleine Wörter; Anche mio fratello studia medicina.; Mein Bruder studiert ebenfalls Medizin.
 it-xe-0199; möglicherweise; forse; magari; B2; Allgemein/Kleine Wörter; Forse il treno arriverà con un po' di ritardo.; Der Zug wird möglicherweise etwas Verspätung haben.
-it-xe-0200; offenbar; a quanto pare; evidentemente; B2; Allgemein/Kleine Wörter; A quanto pare nessuno gli aveva detto della riunione.; Offenbar hatte ihm niemand von dem Treffen erzählt.
+it-xe-0200; offenbar; a quanto pare; evidentemente, ovviamente; B2; Allgemein/Kleine Wörter; A quanto pare nessuno gli aveva detto della riunione.; Offenbar hatte ihm niemand von dem Treffen erzählt.
 it-xe-0201; jedenfalls; in ogni caso; comunque; B2; Allgemein/Kleine Wörter; Non so cosa fanno gli altri, ma io in ogni caso vengo.; Ich weiß nicht, was die anderen machen, ich komme jedenfalls.
 it-xe-0202; nämlich; cioè; ossia, vale a dire; B2; Allgemein/Kleine Wörter; Mancavano due alunni, cioè Anna e Tim.; Zwei Schüler fehlten, nämlich Anna und Tim.
 it-xe-0203; beispielsweise; per esempio; ad esempio; B2; Allgemein/Kleine Wörter; Qui crescono molti tipi di frutta, per esempio le mele.; Viele Obstsorten, beispielsweise Äpfel, wachsen hier.
@@ -221,7 +221,7 @@ it-xe-0219; Nachmittag; il pomeriggio; ; A2; Allgemein/Zeit; Abbiamo passato tut
 it-xe-0220; Viertelstunde; il quarto d'ora; ; A2; Allgemein/Zeit; L'autobus passa ogni quarto d'ora.; Der Bus kommt jede Viertelstunde.
 it-xe-0221; früher (früher war alles anders); una volta; in passato; A2; Allgemein/Zeit; Una volta nella nostra strada c'era un cinema.; Früher gab es in unserer Straße ein Kino.
 it-xe-0222; damals; allora; a quel tempo; A2; Allgemein/Zeit; Allora non avevamo ancora il cellulare.; Damals hatten wir keine Handys.
-it-xe-0223; danach; dopo; poi, in seguito; A2; Allgemein/Zeit; Siamo andati a fare la spesa e dopo abbiamo pranzato.; Wir waren einkaufen und haben danach zu Mittag gegessen.
+it-xe-0223; danach; dopo; poi, in seguito, allora; A2; Allgemein/Zeit; Siamo andati a fare la spesa e dopo abbiamo pranzato.; Wir waren einkaufen und haben danach zu Mittag gegessen.
 it-xe-0224; täglich; ogni giorno; quotidianamente, quotidiano; A2; Allgemein/Zeit; Mi esercito al pianoforte mezz'ora ogni giorno.; Ich übe täglich eine halbe Stunde Klavier.
 it-xe-0225; mittags; a mezzogiorno; a pranzo; A2; Allgemein/Zeit; A mezzogiorno mangiamo nella mensa della scuola.; Mittags essen wir in der Schulkantine.
 it-xe-0226; nachmittags; di pomeriggio; il pomeriggio; A2; Allgemein/Zeit; Di pomeriggio di solito faccio i compiti.; Nachmittags mache ich meistens meine Hausaufgaben.
@@ -267,7 +267,7 @@ it-xe-0265; neben; accanto a; vicino a; A1; Allgemein/Raum; Vieni a sederti acca
 it-xe-0266; vor (vor dem Haus); davanti a; ; A1; Allgemein/Raum; Davanti a casa nostra c'è un grande albero.; Vor unserem Haus steht ein großer Baum.
 it-xe-0267; nach (nach Berlin fahren); in; a, per; A1; Allgemein/Raum; Domani andiamo in Spagna in aereo.; Morgen fliegen wir nach Spanien.
 it-xe-0268; oben; sopra; di sopra, in alto; A2; Allgemein/Raum; Il bagno è di sopra a sinistra.; Das Badezimmer ist oben links.
-it-xe-0269; unten; sotto; di sotto, in basso; A2; Allgemein/Raum; La cucina è di sotto, accanto al soggiorno.; Die Küche ist unten neben dem Wohnzimmer.
+it-xe-0269; unten; sotto; di sotto, in basso, giù; A2; Allgemein/Raum; La cucina è di sotto, accanto al soggiorno.; Die Küche ist unten neben dem Wohnzimmer.
 it-xe-0270; vorne; davanti; ; A2; Allgemein/Raum; Sull'autobus mi piace sedermi davanti.; Ich sitze im Bus gern vorne.
 it-xe-0271; hinten; dietro; in fondo; A2; Allgemein/Raum; Gli alunni seduti dietro non sentono la professoressa.; Die Schüler hinten können die Lehrerin nicht hören.
 it-xe-0272; drinnen; dentro; al chiuso; A2; Allgemein/Raum; Quando piove, giochiamo dentro casa.; Wenn es regnet, spielen wir drinnen.
@@ -293,9 +293,9 @@ it-xe-0291; nirgends; da nessuna parte; ; B1; Allgemein/Raum; La mia chiave non 
 it-xe-0292; woanders; altrove; da un'altra parte; B1; Allgemein/Raum; Andiamo altrove, qui c'è troppa gente.; Lass uns woanders hingehen, hier ist es zu voll.
 it-xe-0293; unterwegs; per strada; in viaggio; B1; Allgemein/Raum; Ti chiamo quando sono per strada.; Ich rufe dich an, wenn ich unterwegs bin.
 it-xe-0294; rückwärts; all'indietro; in retromarcia; B1; Allgemein/Raum; Per lo spavento ha fatto un passo all'indietro.; Vor Schreck hat sie einen Schritt rückwärts gemacht.
-it-xe-0295; Zentrum; il centro; ; B1; Allgemein/Raum; Il nostro albergo si trova proprio nel centro della città.; Unser Hotel liegt direkt im Zentrum der Stadt.
+it-xe-0295; Zentrum; il centro; il mezzo; B1; Allgemein/Raum; Il nostro albergo si trova proprio nel centro della città.; Unser Hotel liegt direkt im Zentrum der Stadt.
 it-xe-0296; Abstand; la distanza; ; B1; Allgemein/Raum; Per favore, mantieni la distanza dall'auto davanti.; Bitte halte Abstand zum vorderen Auto.
-it-xe-0297; Umgebung; i dintorni; la zona; B1; Allgemein/Raum; Nei dintorni ci sono molte belle passeggiate.; In der Umgebung gibt es viele schöne Spazierwege.
+it-xe-0297; Umgebung; i dintorni; la zona, l'ambiente; B1; Allgemein/Raum; Nei dintorni ci sono molte belle passeggiate.; In der Umgebung gibt es viele schöne Spazierwege.
 it-xe-0298; Lage (eine ruhige Lage); la posizione; ; B1; Allgemein/Raum; L'albergo è in una posizione perfetta sul mare.; Das Hotel hat eine perfekte Lage am Meer.
 it-xe-0299; Kurve; la curva; ; B1; Allgemein/Raum; Vai piano, più avanti c'è una curva stretta.; Fahr langsam, vorne kommt eine scharfe Kurve.
 it-xe-0300; Hintergrund; lo sfondo; ; B1; Allgemein/Raum; Sullo sfondo della foto si vedono le montagne.; Im Hintergrund des Fotos sieht man die Berge.
@@ -303,14 +303,14 @@ it-xe-0301; Lücke; il varco; la lacuna; B1; Allgemein/Raum; Il gatto si è infi
 it-xe-0302; Ordnung; l'ordine; ; B1; Allgemein/Raum; Per favore, tieni in ordine la tua camera.; Bitte halte in deinem Zimmer Ordnung.
 it-xe-0303; sich befinden; trovarsi; ; B1; Allgemein/Raum; I bagni si trovano al primo piano.; Die Toiletten befinden sich im ersten Stock.
 it-xe-0304; krumm; storto; curvo; B1; Allgemein/Raum; Il vecchio camminava con un bastone storto.; Der alte Mann ging an einem krummen Stock.
-it-xe-0305; spitz; appuntito; aguzzo; B1; Allgemein/Raum; La matita è molto appuntita.; Der Bleistift ist sehr spitz.
+it-xe-0305; spitz; appuntito; aguzzo, affilato, tagliente; B1; Allgemein/Raum; La matita è molto appuntita.; Der Bleistift ist sehr spitz.
 it-xe-0306; eckig; squadrato; spigoloso; B1; Allgemein/Raum; Per la cucina abbiamo comprato un tavolo squadrato.; Wir haben einen eckigen Tisch für die Küche gekauft.
 it-xe-0307; quadratisch; quadrato; ; B1; Allgemein/Raum; Il giardino dietro casa nostra è quasi quadrato.; Der Garten hinter unserem Haus ist fast quadratisch.
 it-xe-0308; Nähe; la vicinanza; ; B2; Allgemein/Raum; La vicinanza all'aeroporto è un grande vantaggio.; Die Nähe zum Flughafen ist ein großer Vorteil.
 it-xe-0309; umgeben; circondare; ; B2; Allgemein/Raum; Il castello è circondato da un fossato profondo.; Das Schloss ist von einem tiefen Graben umgeben.
 it-xe-0310; hohl; cavo; vuoto; B2; Allgemein/Raum; Il vecchio albero è completamente cavo all'interno.; Der alte Baum ist innen völlig hohl.
 it-xe-0311; gebogen; curvo; piegato; B2; Allgemein/Raum; Il ponte ha una forma leggermente curva.; Die Brücke hat eine leicht gebogene Form.
-it-xe-0312; schräg; inclinato; obliquo, spiovente; B2; Allgemein/Raum; La mia camera in mansarda ha il soffitto inclinato.; Mein Dachzimmer hat eine schräge Decke.
+it-xe-0312; schräg; inclinato; obliquo, spiovente, storto; B2; Allgemein/Raum; La mia camera in mansarda ha il soffitto inclinato.; Mein Dachzimmer hat eine schräge Decke.
 it-xe-0313; senkrecht; verticale; ; B2; Allgemein/Raum; Traccia una linea verticale nel mezzo.; Zieh eine senkrechte Linie in der Mitte nach unten.
 it-xe-0314; waagerecht; orizzontale; ; B2; Allgemein/Raum; La mensola deve essere perfettamente orizzontale.; Das Regal muss ganz waagerecht sein.
 it-xe-0315; unterhalb; al di sotto di; sotto; B2; Allgemein/Raum; Il lago si trova al di sotto del castello.; Der See liegt unterhalb der Burg.
@@ -326,7 +326,7 @@ it-xe-0324; Gramm; il grammo; ; A2; Allgemein/Mengen; Ti servono duecento grammi
 it-xe-0325; Kilo; il chilo; ; A2; Allgemein/Mengen; Al mercato un chilo di mele costa due euro.; Ein Kilo Äpfel kostet auf dem Markt zwei Euro.
 it-xe-0326; Kilogramm; il chilogrammo; ; A2; Allgemein/Mengen; La valigia non deve pesare più di venti chilogrammi.; Der Koffer darf nicht mehr als zwanzig Kilogramm wiegen.
 it-xe-0327; Liter; il litro; ; A2; Allgemein/Mengen; Beviamo circa due litri d'acqua al giorno.; Wir trinken etwa zwei Liter Wasser am Tag.
-it-xe-0328; Reihe; la fila; ; A2; Allgemein/Mengen; Al cinema eravamo seduti in terza fila.; Wir saßen im Kino in der dritten Reihe.
+it-xe-0328; Reihe; la fila; la serie; A2; Allgemein/Mengen; Al cinema eravamo seduti in terza fila.; Wir saßen im Kino in der dritten Reihe.
 it-xe-0329; doppelt; doppio; ; A2; Allgemein/Mengen; Online questa camicia ha un prezzo doppio.; Online kostet dieses Hemd den doppelten Preis.
 it-xe-0330; mehrere; parecchi; diversi, vari; A2; Allgemein/Mengen; Ho provato a chiamarti parecchie volte.; Ich habe mehrere Male versucht, dich anzurufen.
 it-xe-0331; weniger; meno; ; A2; Allgemein/Mengen; Voglio passare meno tempo al cellulare.; Ich will weniger Zeit am Handy verbringen.
@@ -347,7 +347,7 @@ it-xe-0345; pro; a; per; B1; Allgemein/Mengen; I biglietti costano dieci euro a 
 it-xe-0346; teilweise; in parte; parzialmente; B1; Allgemein/Mengen; La strada era in parte bloccata dalla neve.; Die Straße war teilweise durch Schnee blockiert.
 it-xe-0347; Ziffer; la cifra; ; B1; Allgemein/Mengen; Il codice segreto della porta ha quattro cifre.; Der Geheimcode für die Tür hat vier Ziffern.
 it-xe-0348; verdoppeln; raddoppiare; ; B1; Allgemein/Mengen; Quest'anno il numero dei visitatori è raddoppiato.; Die Zahl der Besucher hat sich dieses Jahr verdoppelt.
-it-xe-0349; gesamt; intero; complessivo; B1; Allgemein/Mengen; L'intera classe è andata in gita.; Die gesamte Klasse ist mit auf den Ausflug gefahren.
+it-xe-0349; gesamt; intero; complessivo, totale, completo; B1; Allgemein/Mengen; L'intera classe è andata in gita.; Die gesamte Klasse ist mit auf den Ausflug gefahren.
 it-xe-0350; Stapel; la pila; ; B2; Allgemein/Mengen; Sulla cattedra c'era una pila di libri.; Auf dem Lehrerpult lag ein Stapel Bücher.
 it-xe-0351; Maximum; il massimo; ; B2; Allgemein/Mengen; La temperatura ha raggiunto un massimo di 35 gradi.; Die Temperatur erreichte ein Maximum von 35 Grad.
 it-xe-0352; Minimum; il minimo; ; B2; Allgemein/Mengen; Per il gioco ci serve un minimo di dieci giocatori.; Für das Spiel brauchen wir ein Minimum von zehn Spielern.
@@ -379,7 +379,7 @@ it-xe-0377; besprechen; discutere; parlare di; B1; Allgemein/Denken & Sprechen; 
 it-xe-0378; ansprechen; rivolgere la parola; rivolgersi a; B1; Allgemein/Denken & Sprechen; Alla fermata dell'autobus uno sconosciuto mi ha rivolto la parola.; An der Bushaltestelle hat mich ein Fremder angesprochen.
 it-xe-0379; zweifeln; dubitare; ; B1; Allgemein/Denken & Sprechen; Non ho mai dubitato di te nemmeno per un attimo.; Ich habe keinen Moment an dir gezweifelt.
 it-xe-0380; nennen; chiamare; nominare; B1; Allgemein/Denken & Sprechen; Hanno chiamato il figlio come il nonno.; Sie nannten ihren Sohn nach seinem Großvater.
-it-xe-0381; mitteilen; comunicare; informare; B1; Allgemein/Denken & Sprechen; Per favore, ci comunichi il suo nuovo indirizzo.; Bitte teilen Sie uns Ihre neue Adresse mit.
+it-xe-0381; mitteilen; comunicare; informare, raccontare, dire; B1; Allgemein/Denken & Sprechen; Per favore, ci comunichi il suo nuovo indirizzo.; Bitte teilen Sie uns Ihre neue Adresse mit.
 it-xe-0382; schweigen; tacere; stare zitto; B1; Allgemein/Denken & Sprechen; Non disse nulla e tacque a lungo.; Sie sagte nichts und schwieg lange.
 it-xe-0383; loben; lodare; elogiare; B1; Allgemein/Denken & Sprechen; L'insegnante l'ha lodata per il suo buon lavoro.; Die Lehrerin lobte sie für ihre gute Arbeit.
 it-xe-0384; schimpfen; sgridare; rimproverare; B1; Allgemein/Denken & Sprechen; La mamma mi ha sgridato perché sono tornato a casa tardi.; Meine Mama hat geschimpft, weil ich zu spät nach Hause kam.
@@ -449,7 +449,7 @@ it-xe-0447; Trost; il conforto; la consolazione; C1; Mensch/Gefühle; Le sue par
 it-xe-0448; Reue; il pentimento; il rimorso; C1; Mensch/Gefühle; Il ladro non ha mostrato alcun pentimento.; Der Dieb zeigte überhaupt keine Reue.
 it-xe-0449; Kummer; il dispiacere; la pena; C1; Mensch/Gefühle; Cercava di nascondere il suo dispiacere ai bambini.; Sie versuchte, ihren Kummer vor den Kindern zu verbergen.
 it-xe-0450; gerührt; commosso; ; C1; Mensch/Gefühle; Siamo rimasti profondamente commossi dal suo discorso.; Wir waren von seiner Rede tief gerührt.
-it-xe-0451; frech; sfacciato; impertinente; A2; Mensch/Charakter; Non essere così sfacciato con la nonna!; Sei nicht so frech zu deiner Oma!
+it-xe-0451; frech; sfacciato; impertinente, sfrontato; A2; Mensch/Charakter; Non essere così sfacciato con la nonna!; Sei nicht so frech zu deiner Oma!
 it-xe-0452; unordentlich; disordinato; ; A2; Mensch/Charakter; La camera di mio fratello è sempre molto disordinata.; Das Zimmer meines Bruders ist immer sehr unordentlich.
 it-xe-0453; gemein; cattivo; meschino; A2; Mensch/Charakter; È stato davvero cattivo da parte tua ridere di lui.; Es war echt gemein von dir, ihn auszulachen.
 it-xe-0454; unfreundlich; scortese; sgarbato; A2; Mensch/Charakter; Il cameriere del bar era molto scortese.; Der Kellner im Café war sehr unfreundlich.
@@ -482,7 +482,7 @@ it-xe-0480; sparsam; parsimonioso; economo; B1; Mensch/Charakter; Mia nonna è m
 it-xe-0481; nachdenklich; pensieroso; riflessivo; B2; Mensch/Charakter; Dopo il film era silenzioso e pensieroso.; Nach dem Film war er still und nachdenklich.
 it-xe-0482; Fleiß; la diligenza; l'impegno; B2; Mensch/Charakter; Ha superato l'esame grazie alla sua diligenza.; Sie hat die Prüfung dank ihres Fleißes bestanden.
 it-xe-0483; ausgeglichen; equilibrato; ; C1; Mensch/Charakter; Lo yoga mi aiuta a rimanere calmo ed equilibrato.; Yoga hilft mir, ruhig und ausgeglichen zu bleiben.
-it-xe-0484; aufrichtig; sincero; ; C1; Mensch/Charakter; La prego di accettare le mie sincere scuse per il ritardo.; Bitte nehmen Sie meine aufrichtige Entschuldigung für die Verspätung an.
+it-xe-0484; aufrichtig; sincero; franco, onesto, schietto; C1; Mensch/Charakter; La prego di accettare le mie sincere scuse per il ritardo.; Bitte nehmen Sie meine aufrichtige Entschuldigung für die Verspätung an.
 it-xe-0485; taktvoll; pieno di tatto; discreto; C1; Mensch/Charakter; Gli ha dato una risposta piena di tatto.; Sie gab ihm eine taktvolle Antwort.
 it-xe-0486; Tugend; la virtù; ; C1; Mensch/Charakter; La pazienza non è una delle mie virtù.; Geduld gehört nicht zu meinen Tugenden.
 it-xe-0487; gutmütig; bonario; di buon cuore; C1; Mensch/Charakter; Il nostro vecchio cane è pigro ma molto bonario.; Unser alter Hund ist faul, aber sehr gutmütig.

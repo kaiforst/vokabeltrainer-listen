@@ -41,14 +41,14 @@ es-et-0038; Schokolade; el chocolate; ; A2; Alltag/Essen/Lebensmittel; El chocol
 es-et-0039; Eis (ein Eis essen); el helado; ; A2; Alltag/Essen/Lebensmittel; Los niños quieren helado después de la cena.; Die Kinder wollen nach dem Abendessen Eis.
 es-et-0040; Honig; la miel; ; A2; Alltag/Essen/Lebensmittel; Se pone miel en el té.; Sie gibt Honig in ihren Tee.
 es-et-0041; Mehl; la harina; ; A2; Alltag/Essen/Kochen; Para la masa necesitamos harina y huevos.; Wir brauchen Mehl und Eier für den Teig.
-es-et-0042; Öl; el aceite; ; A2; Alltag/Essen/Kochen; Primero calienta un poco de aceite en la sartén.; Erhitze zuerst etwas Öl in der Pfanne.
+es-et-0042; Öl; el aceite; el petróleo; A2; Alltag/Essen/Kochen; Primero calienta un poco de aceite en la sartén.; Erhitze zuerst etwas Öl in der Pfanne.
 es-et-0043; Pfeffer; la pimienta; ; A2; Alltag/Essen/Kochen; Echa sal y pimienta a la salsa.; Gib Salz und Pfeffer in die Soße.
 es-et-0044; kochen; cocinar; hacer la comida; A2; Alltag/Essen/Kochen; Me encanta cocinar para mis amigos.; Ich liebe es für meine Freunde zu kochen.
 es-et-0045; backen; hornear; hacer; A2; Alltag/Essen/Kochen; Este fin de semana queremos hornear pan.; Wir wollen am Wochenende Brot backen.
 es-et-0046; braten; freír; asar; A2; Alltag/Essen/Kochen; Fríe las cebollas hasta que estén doradas, por favor.; Brate die Zwiebeln bitte goldbraun an.
 es-et-0047; schneiden; cortar; ; A2; Alltag/Essen/Kochen; ¿Me puedes cortar el pan?; Kannst du das Brot für mich schneiden?
 es-et-0048; Pfanne; la sartén; ; A2; Alltag/Essen/Kochen; Los huevos todavía están en la sartén.; Die Eier sind noch in der Pfanne.
-es-et-0049; Topf; la olla; la cacerola, el cazo; A2; Alltag/Essen/Kochen; Pon las patatas en una olla grande.; Gib die Kartoffeln in einen großen Topf.
+es-et-0049; Topf; la olla; la cacerola, el cazo, la cazuela; A2; Alltag/Essen/Kochen; Pon las patatas en una olla grande.; Gib die Kartoffeln in einen großen Topf.
 es-et-0050; Messer; el cuchillo; ; A2; Alltag/Essen/Kochen; Este cuchillo está muy afilado, así que ten cuidado.; Dieses Messer ist sehr scharf also sei vorsichtig.
 es-et-0051; Gabel; el tenedor; ; A2; Alltag/Essen/Mahlzeiten; La pasta se come con tenedor.; Nudeln isst man mit einer Gabel.
 es-et-0052; Löffel; la cuchara; ; A2; Alltag/Essen/Mahlzeiten; Necesito una cuchara para la sopa.; Ich brauche einen Löffel für meine Suppe.
@@ -56,9 +56,9 @@ es-et-0053; Teller; el plato; ; A2; Alltag/Essen/Mahlzeiten; A los cinco minutos
 es-et-0054; Tasse; la taza; ; A2; Alltag/Essen/Getränke; Toma una taza de té todas las noches.; Er trinkt jeden Abend eine Tasse Tee.
 es-et-0055; Glas; el vaso; la copa; A2; Alltag/Essen/Getränke; Llenó el vaso de agua fría.; Sie füllte das Glas mit kaltem Wasser.
 es-et-0056; Flasche; la botella; ; A2; Alltag/Essen/Getränke; Abrimos una botella de vino blanco.; Wir haben eine Flasche Weißwein geöffnet.
-es-et-0057; Kellner; el camarero; la camarera, el mesero, la mesera; A2; Alltag/Essen/Restaurant; El camarero nos trajo la carta enseguida.; Der Kellner brachte uns schnell die Speisekarte.
+es-et-0057; Kellner; el camarero; la camarera, el mesero, la mesera, el mozo; A2; Alltag/Essen/Restaurant; El camarero nos trajo la carta enseguida.; Der Kellner brachte uns schnell die Speisekarte.
 es-et-0058; Speisekarte; la carta; el menú; A2; Alltag/Essen/Restaurant; ¿Nos trae la carta, por favor?; Können wir bitte die Speisekarte sehen?
-es-et-0059; bestellen; pedir; encargar; A2; Alltag/Essen/Restaurant; Quería pedir el pescado, por favor.; Ich möchte bitte den Fisch bestellen.
+es-et-0059; bestellen; pedir; encargar, hacer un pedido; A2; Alltag/Essen/Restaurant; Quería pedir el pescado, por favor.; Ich möchte bitte den Fisch bestellen.
 es-et-0060; Rechnung (die Rechnung im Restaurant); la cuenta; ; A2; Alltag/Essen/Restaurant; ¿Nos trae la cuenta, por favor?; Könnten wir bitte die Rechnung haben?
 es-et-0061; Vorspeise; el entrante; el primer plato, la entrada; B1; Alltag/Essen/Restaurant; De entrante le recomiendo la sopa de tomate.; Als Vorspeise empfehle ich die Tomatensuppe.
 es-et-0062; Hauptgericht; el plato principal; el segundo plato, el plato fuerte; B1; Alltag/Essen/Restaurant; El plato principal fue pescado a la plancha con verduras.; Das Hauptgericht war gegrillter Fisch mit Gemüse.
@@ -69,14 +69,14 @@ es-et-0066; empfehlen; recomendar; ; B1; Alltag/Essen/Restaurant; ¿Me puedes re
 es-et-0067; Rezept (ein Rezept für Kuchen); la receta; ; B1; Alltag/Essen/Kochen; Esta receta es de mi abuela italiana.; Dieses Rezept stammt von meiner italienischen Großmutter.
 es-et-0068; Zutat; el ingrediente; ; B1; Alltag/Essen/Kochen; El ingrediente más importante es el ajo fresco.; Die wichtigste Zutat ist frischer Knoblauch.
 es-et-0069; würzen; condimentar; sazonar, aliñar; B1; Alltag/Essen/Kochen; Condimenta bien la carne antes de freírla.; Würze das Fleisch gut bevor du es brätst.
-es-et-0070; probieren; probar; ; B1; Alltag/Essen/Geschmack; Tienes que probar este queso fantástico.; Du musst diesen fantastischen Käse probieren.
-es-et-0071; schmecken; saber; ; B1; Alltag/Essen/Geschmack; La salsa debería saber un poco dulce.; Die Soße sollte leicht süß schmecken.
+es-et-0070; probieren; probar; intentar; B1; Alltag/Essen/Geschmack; Tienes que probar este queso fantástico.; Du musst diesen fantastischen Käse probieren.
+es-et-0071; schmecken; saber; estar rico; B1; Alltag/Essen/Geschmack; La salsa debería saber un poco dulce.; Die Soße sollte leicht süß schmecken.
 es-et-0072; süß; dulce; ; B1; Alltag/Essen/Geschmack; Este postre es demasiado dulce para mí.; Dieser Nachtisch ist mir zu süß.
 es-et-0073; sauer (saure Zitronen); ácido; agrio; B1; Alltag/Essen/Geschmack; La salsa de limón es agradablemente ácida.; Die Zitronensoße ist angenehm sauer.
 es-et-0074; salzig; salado; ; B1; Alltag/Essen/Geschmack; Las patatas fritas estaban demasiado saladas.; Die Pommes waren viel zu salzig.
 es-et-0075; bitter; amargo; ; B1; Alltag/Essen/Geschmack; El buen chocolate negro sabe un poco amargo.; Gute dunkle Schokolade schmeckt leicht bitter.
 es-et-0076; scharf (scharfes Essen); picante; ; B1; Alltag/Essen/Geschmack; Me encanta la comida picante de Tailandia.; Ich liebe scharfes Essen aus Thailand.
-es-et-0077; lecker; rico; delicioso, sabroso; B1; Alltag/Essen/Geschmack; La pizza casera estaba muy rica.; Die selbstgemachte Pizza war absolut lecker.
+es-et-0077; lecker; rico; delicioso, sabroso, bueno; B1; Alltag/Essen/Geschmack; La pizza casera estaba muy rica.; Die selbstgemachte Pizza war absolut lecker.
 es-et-0078; frisch; fresco; ; B1; Alltag/Essen/Lebensmittel; El pescado de este mercado siempre está fresco.; Der Fisch auf diesem Markt ist immer frisch.
 es-et-0079; roh; crudo; ; B1; Alltag/Essen/Kochen; Las zanahorias se pueden comer crudas o cocidas.; Man kann Karotten roh oder gekocht essen.
 es-et-0080; reif; maduro; ; B1; Alltag/Essen/Lebensmittel; El aguacate todavía no está maduro.; Die Avocado ist noch nicht reif.
@@ -118,7 +118,7 @@ es-et-0115; Mahlzeit; la comida; ; B2; Alltag/Essen/Mahlzeiten; Una comida calie
 es-et-0116; Imbiss (eine Wurst am Imbiss); el puesto de comida; el local de comida rápida, el quiosco; B2; Alltag/Essen/Restaurant; Cerca de la estación hay un buen puesto de comida.; In der Nähe des Bahnhofs gibt es einen guten Imbiss.
 es-et-0117; Feinschmecker; el gourmet; la gourmet, el sibarita, el gastrónomo; B2; Alltag/Essen/Geschmack; Mi tío es un auténtico gourmet.; Mein Onkel ist ein echter Feinschmecker.
 es-et-0118; herzhaft; salado; sustancioso, contundente; B2; Alltag/Essen/Geschmack; Prefiero los desayunos salados y contundentes a los dulces.; Ich mag herzhaftes Frühstück lieber als süßes.
-es-et-0119; zart; tierno; ; B2; Alltag/Essen/Geschmack; La carne estaba tan tierna que se deshacía.; Das Fleisch war so zart dass es zerging.
+es-et-0119; zart; tierno; suave, blando; B2; Alltag/Essen/Geschmack; La carne estaba tan tierna que se deshacía.; Das Fleisch war so zart dass es zerging.
 es-et-0120; knusprig; crujiente; ; B2; Alltag/Essen/Geschmack; La piel del pato estaba perfectamente crujiente.; Die Haut der Ente war perfekt knusprig.
 es-et-0121; saftig; jugoso; ; B2; Alltag/Essen/Geschmack; La naranja estaba maravillosamente jugosa y dulce.; Die Orange war wunderbar saftig und süß.
 es-et-0122; fade; soso; insípido; B2; Alltag/Essen/Geschmack; Sin hierbas, la salsa está bastante sosa.; Ohne Kräuter schmeckt die Soße ziemlich fade.
@@ -130,7 +130,7 @@ es-et-0127; Gaumen; el paladar; ; C1; Alltag/Essen/Geschmack; Este vino convence
 es-et-0128; Aroma; el aroma; el olor; C1; Alltag/Essen/Geschmack; El aroma del café recién hecho llenaba la cocina.; Das Aroma von frischem Kaffee erfüllte die Küche.
 es-et-0129; Konsistenz; la textura; la consistencia; C1; Alltag/Essen/Geschmack; La textura de la mousse era perfectamente suave.; Die Konsistenz der Mousse war perfekt glatt.
 es-et-0130; anrichten; emplatar; presentar; C1; Alltag/Essen/Kochen; Al cocinero le gusta emplatar cada plato con arte.; Der Koch richtet jedes Gericht gerne kunstvoll an.
-es-et-0131; verfeinern; enriquecer; refinar, mejorar, realzar; C1; Alltag/Essen/Kochen; Enriquece la salsa con un poco de nata.; Verfeinere die Soße mit etwas Sahne.
+es-et-0131; verfeinern; enriquecer; refinar, mejorar, realzar, perfeccionar, pulir; C1; Alltag/Essen/Kochen; Enriquece la salsa con un poco de nata.; Verfeinere die Soße mit etwas Sahne.
 es-et-0132; einkochen; reducir; ; C1; Alltag/Essen/Kochen; Reduce el caldo hasta que espese bien.; Koche den Fond ein bis er schön eindickt.
 es-et-0133; marinieren; marinar; adobar; C1; Alltag/Essen/Kochen; Marina el pollo toda la noche con limón y hierbas.; Mariniere das Hähnchen über Nacht in Zitrone und Kräutern.
 es-et-0134; pürieren; triturar; hacer puré, licuar; C1; Alltag/Essen/Kochen; Tritura la sopa hasta que quede muy fina.; Püriere die Suppe bis sie ganz glatt ist.

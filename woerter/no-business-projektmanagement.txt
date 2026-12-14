@@ -3,13 +3,13 @@ id; Deutsch; Norwegisch; Weitere Antworten; Niveau; Themen; Beispiel Norwegisch;
 no-pm-0001; Projekt; et prosjekt; ; A1; Business/Projektmanagement/Planung; Det nye prosjektet starter om to uker.; Das neue Projekt beginnt in zwei Wochen.
 no-pm-0002; Plan; en plan; ; A1; Business/Projektmanagement/Planung; Vi trenger en tydelig plan for neste år.; Wir brauchen einen klaren Plan für nächstes Jahr.
 no-pm-0003; Team; et team; et lag; A1; Business/Projektmanagement/Team & Rollen; Teamet vårt møtes hver mandag morgen.; Unser Team trifft sich jeden Montagmorgen.
-no-pm-0004; Ziel; et mål; ; A1; Business/Projektmanagement/Planung; Målet med prosjektet er helt klart.; Das Ziel des Projekts ist sehr klar.
+no-pm-0004; Ziel; et mål; en målsetting, et formål, en hensikt; A1; Business/Projektmanagement/Planung; Målet med prosjektet er helt klart.; Das Ziel des Projekts ist sehr klar.
 no-pm-0005; beginnen; å begynne; å starte; A1; Business/Projektmanagement/Zeitplan & Meilensteine; Vi begynner arbeidet med prosjektet på mandag.; Wir beginnen die Arbeit am Montag.
 no-pm-0006; Aufgabe; en oppgave; ; A2; Business/Projektmanagement/Planung; Hvert medlem av teamet har en tydelig oppgave.; Jedes Teammitglied hat eine klare Aufgabe.
 no-pm-0007; Besprechung; et møte; ; A2; Business/Projektmanagement/Team & Rollen, Arbeit/Beruf/Arbeitsalltag; Møtet begynner klokka ni i rom fire.; Die Besprechung beginnt um neun in Raum vier.
 no-pm-0008; planen; å planlegge; ; A2; Business/Projektmanagement/Planung; Vi planlegger de neste stegene sammen.; Wir planen die nächsten Schritte gemeinsam.
 no-pm-0009; Kosten; kostnader; utgifter; A2; Business/Projektmanagement/Budget & Ressourcen; Kostnadene for prosjektet er altfor høye.; Die Kosten für das Projekt sind zu hoch.
-no-pm-0010; Bericht; en rapport; ; A2; Business/Projektmanagement/Berichtswesen; Kan du skrive en kort rapport hver fredag?; Bitte schreiben Sie jeden Freitag einen kurzen Bericht.
+no-pm-0010; Bericht; en rapport; en registrering; A2; Business/Projektmanagement/Berichtswesen; Kan du skrive en kort rapport hver fredag?; Bitte schreiben Sie jeden Freitag einen kurzen Bericht.
 no-pm-0011; Problem; et problem; ; A2; Business/Projektmanagement/Risiken; Vi fant et problem med programvaren.; Wir haben ein Problem mit der Software gefunden.
 no-pm-0012; Lösung; en løsning; ; A2; Business/Projektmanagement/Risiken; Teamet fant raskt en god løsning.; Das Team fand schnell eine gute Lösung.
 no-pm-0013; Ergebnis; et resultat; ; A2; Business/Projektmanagement/Abschluss; Resultatet av testen var veldig bra.; Das Ergebnis des Tests war sehr gut.
@@ -18,7 +18,7 @@ no-pm-0015; Liste; ei liste; en liste; A2; Business/Projektmanagement/Planung; H
 no-pm-0016; Chef; en sjef; ; A2; Business/Projektmanagement/Team & Rollen; Sjefen min vil ha planen innen torsdag.; Mein Chef möchte den Plan bis Donnerstag.
 no-pm-0017; Mitarbeiter; en medarbeider; en ansatt; A2; Business/Projektmanagement/Team & Rollen; Hver enkelt medarbeider kan se prosjektplanen.; Jeder Mitarbeiter kann den Projektplan sehen.
 no-pm-0018; Kunde; en kunde; ; A2; Business/Projektmanagement/Team & Rollen; Kunden vil ha en presentasjon neste uke.; Der Kunde möchte nächste Woche eine Präsentation.
-no-pm-0019; beenden; å avslutte; ; A2; Business/Projektmanagement/Abschluss; Vi vil avslutte arbeidet før jul.; Wir wollen die Arbeit vor Weihnachten beenden.
+no-pm-0019; beenden; å avslutte; å fullføre, å gjøre ferdig; A2; Business/Projektmanagement/Abschluss; Vi vil avslutte arbeidet før jul.; Wir wollen die Arbeit vor Weihnachten beenden.
 no-pm-0020; Fehler; en feil; ; A2; Business/Projektmanagement/Risiken; En feil i planen kostet oss to dager.; Ein Fehler im Plan kostete uns zwei Tage.
 no-pm-0021; Frage; et spørsmål; ; A2; Business/Projektmanagement/Team & Rollen; Har du et spørsmål om planen?; Haben Sie eine Frage zum Plan?
 no-pm-0022; Antwort; et svar; ; A2; Business/Projektmanagement/Team & Rollen; Vi trenger et svar fra kunden i dag.; Wir brauchen heute eine Antwort vom Kunden.
@@ -36,9 +36,9 @@ no-pm-0033; Abteilung; en avdeling; ; B1; Business/Projektmanagement/Team & Roll
 no-pm-0034; Verantwortung; et ansvar; ; B1; Business/Projektmanagement/Team & Rollen; Hun har ansvaret for hele budsjettet.; Sie hat die Verantwortung für das gesamte Budget.
 no-pm-0035; verantwortlich; ansvarlig; ; B1; Business/Projektmanagement/Team & Rollen; Han er ansvarlig for hele testfasen i prosjektet.; Er ist für die Testphase verantwortlich.
 no-pm-0036; Teammitglied; et teammedlem; ; B1; Business/Projektmanagement/Team & Rollen; Hvert teammedlem rapporterer ukentlig om fremdriften.; Jedes Teammitglied berichtet wöchentlich über den Fortschritt.
-no-pm-0037; Rolle; ei rolle; en rolle; B1; Business/Projektmanagement/Team & Rollen; Rollen din i prosjektet endret seg forrige måned.; Ihre Rolle im Projekt änderte sich letzten Monat.
+no-pm-0037; Rolle; ei rolle; en rolle, en funksjon; B1; Business/Projektmanagement/Team & Rollen; Rollen din i prosjektet endret seg forrige måned.; Ihre Rolle im Projekt änderte sich letzten Monat.
 no-pm-0038; Aufgabenliste; ei oppgaveliste; en oppgaveliste, ei gjøremålsliste; B1; Business/Projektmanagement/Planung; Oppgavelista for denne uka er veldig lang.; Die Aufgabenliste für diese Woche ist sehr lang.
-no-pm-0039; Fortschritt; en fremdrift; en framdrift; B1; Business/Projektmanagement/Berichtswesen; Vi diskuterer fremdriften i hvert møte.; Wir besprechen den Fortschritt in jeder Besprechung.
+no-pm-0039; Fortschritt; en fremdrift; en framdrift, et framskritt, et fremskritt, en framgang; B1; Business/Projektmanagement/Berichtswesen; Vi diskuterer fremdriften i hvert møte.; Wir besprechen den Fortschritt in jeder Besprechung.
 no-pm-0040; Phase; en fase; ; B1; Business/Projektmanagement/Planung; Prosjektet har fire faser til sammen.; Das Projekt hat insgesamt vier Phasen.
 no-pm-0041; Projektstart; en prosjektstart; en oppstart; B1; Business/Projektmanagement/Zeitplan & Meilensteine; Prosjektstarten er planlagt til begynnelsen av mars.; Der Projektstart ist für Anfang März geplant.
 no-pm-0042; Anforderung; et krav; ; B1; Business/Projektmanagement/Planung; Kunden la til et nytt krav i går.; Der Kunde fügte gestern eine neue Anforderung hinzu.
@@ -48,7 +48,7 @@ no-pm-0045; entscheiden; å bestemme seg; ; B1; Business/Projektmanagement/Planu
 no-pm-0046; Priorität; en prioritet; ; B1; Business/Projektmanagement/Planung; Sikkerhet har høyest prioritet i dette prosjektet.; Sicherheit hat in diesem Projekt die höchste Priorität.
 no-pm-0047; verschieben; å utsette; ; B1; Business/Projektmanagement/Zeitplan & Meilensteine; Vi må utsette møtet til neste uke.; Wir müssen die Besprechung auf nächste Woche verschieben.
 no-pm-0048; Verzögerung; en forsinkelse; ; B1; Business/Projektmanagement/Zeitplan & Meilensteine; Forsinkelsen i leveransen koster oss en uke.; Die Verzögerung bei der Lieferung kostet uns eine Woche.
-no-pm-0049; pünktlich; i tide; i rute, til rett tid; B1; Business/Projektmanagement/Zeitplan & Meilensteine; Teamet fullførte den første fasen i tide.; Das Team beendete die erste Phase pünktlich.
+no-pm-0049; pünktlich; i tide; i rute, til rett tid, punktlig, presis; B1; Business/Projektmanagement/Zeitplan & Meilensteine; Teamet fullførte den første fasen i tide.; Das Team beendete die erste Phase pünktlich.
 no-pm-0050; Dauer; en varighet; ; B1; Business/Projektmanagement/Zeitplan & Meilensteine; Varigheten av testfasen er seks uker.; Die Dauer der Testphase beträgt sechs Wochen.
 no-pm-0051; dauern; å vare; å ta; B1; Business/Projektmanagement/Zeitplan & Meilensteine; Planleggingsfasen vil vare i omtrent to måneder.; Die Planungsphase wird etwa zwei Monate dauern.
 no-pm-0052; Teilnehmer; en deltaker; ; B1; Business/Projektmanagement/Team & Rollen; Alle deltakerne fikk sakslisten på forhånd.; Alle Teilnehmer erhielten die Tagesordnung im Voraus.
@@ -65,7 +65,7 @@ no-pm-0062; Genehmigung; en godkjenning; en tillatelse; B1; Business/Projektmana
 no-pm-0063; Telefonkonferenz; en telefonkonferanse; ; B1; Business/Projektmanagement/Team & Rollen; Telefonkonferansen med kunden begynner klokka ti.; Die Telefonkonferenz mit dem Kunden beginnt um zehn.
 no-pm-0064; Zusammenarbeit; et samarbeid; ; B1; Business/Projektmanagement/Team & Rollen; Godt samarbeid mellom teamene sparer mye tid.; Gute Zusammenarbeit zwischen den Teams spart viel Zeit.
 no-pm-0065; abschließen (ein Projekt abschließen); å fullføre; å gjøre ferdig; B1; Business/Projektmanagement/Abschluss; Vi fullførte den første fasen uten store problemer.; Wir haben die erste Phase ohne größere Probleme abgeschlossen.
-no-pm-0066; Umfang; et omfang; ; B2; Business/Projektmanagement/Planung; Omfanget av prosjektet økte i løpet av året.; Der Umfang des Projekts wuchs im Laufe des Jahres.
+no-pm-0066; Umfang; et omfang; en mengde, et beløp; B2; Business/Projektmanagement/Planung; Omfanget av prosjektet økte i løpet av året.; Der Umfang des Projekts wuchs im Laufe des Jahres.
 no-pm-0067; Meilensteinplan; en milepælsplan; ; B2; Business/Projektmanagement/Zeitplan & Meilensteine; Milepælsplanen henger på veggen på kontoret vårt.; Der Meilensteinplan hängt an der Wand unseres Büros.
 no-pm-0068; Puffer; en buffer; ; B2; Business/Projektmanagement/Zeitplan & Meilensteine; Vi planla en buffer på to uker før oppstart.; Wir planten einen Puffer von zwei Wochen vor dem Start.
 no-pm-0069; Vorlaufzeit; en ledetid; ; B2; Business/Projektmanagement/Zeitplan & Meilensteine; Ledetiden for disse delene er åtte uker.; Die Vorlaufzeit für diese Teile beträgt acht Wochen.
@@ -76,13 +76,13 @@ no-pm-0073; Ausgaben; utgifter; ; B2; Business/Projektmanagement/Budget & Ressou
 no-pm-0074; Mittel (finanzielle Mittel); midler; ; B2; Business/Projektmanagement/Budget & Ressourcen; Midlene til andre fase er allerede godkjent.; Die Mittel für die zweite Phase sind bereits genehmigt.
 no-pm-0075; zuweisen; å tildele; ; B2; Business/Projektmanagement/Budget & Ressourcen; Vi tildeler budsjettet til de ulike arbeidspakkene.; Wir weisen das Budget den verschiedenen Arbeitspaketen zu.
 no-pm-0076; Ressourcenplanung; en ressursplanlegging; ; B2; Business/Projektmanagement/Budget & Ressourcen; God ressursplanlegging hindrer stress på slutten av prosjektet.; Eine gute Ressourcenplanung vermeidet Stress am Ende.
-no-pm-0077; Personal; et personale; ; B2; Business/Projektmanagement/Team & Rollen; Vi trenger mer personale i de travle sommermånedene.; Wir brauchen mehr Personal für die arbeitsreichen Sommermonate.
+no-pm-0077; Personal; et personale; et personell; B2; Business/Projektmanagement/Team & Rollen; Vi trenger mer personale i de travle sommermånedene.; Wir brauchen mehr Personal für die arbeitsreichen Sommermonate.
 no-pm-0078; einstellen (neue Mitarbeiter einstellen); å ansette; ; B2; Business/Projektmanagement/Team & Rollen; Firmaet planlegger å ansette to ingeniører til.; Die Firma plant, zwei weitere Ingenieure einzustellen.
 no-pm-0079; auslagern; å outsource; å sette ut; B2; Business/Projektmanagement/Budget & Ressourcen; Vi bestemte oss for å outsource testingen til en partner.; Wir beschlossen, die Tests an einen Partner auszulagern.
 no-pm-0080; Dienstleister; en tjenesteleverandør; ; B2; Business/Projektmanagement/Team & Rollen; En ekstern tjenesteleverandør støtter IT-teamet vårt.; Ein externer Dienstleister unterstützt unser IT-Team.
 no-pm-0081; Risikobewertung; en risikovurdering; ; B2; Business/Projektmanagement/Risiken; Risikovurderingen av prosjektet viste tre kritiske punkter.; Die Risikobewertung zeigte drei kritische Punkte.
 no-pm-0082; Risikomanagement; en risikostyring; ; B2; Business/Projektmanagement/Risiken; Risikostyring er en del av hver prosjektfase.; Risikomanagement ist Teil jeder Projektphase.
-no-pm-0083; Auswirkung; en innvirkning; ; B2; Business/Projektmanagement/Risiken; Forsinkelsen har stor innvirkning på budsjettet.; Die Verzögerung hat eine große Auswirkung auf das Budget.
+no-pm-0083; Auswirkung; en innvirkning; en virkning, en effekt, en konsekvens, en påvirkning; B2; Business/Projektmanagement/Risiken; Forsinkelsen har stor innvirkning på budsjettet.; Die Verzögerung hat eine große Auswirkung auf das Budget.
 no-pm-0084; Notfallplan; en beredskapsplan; ; B2; Business/Projektmanagement/Risiken; Vi lagde en beredskapsplan for systemsvikt.; Wir erstellten einen Notfallplan für einen Systemausfall.
 no-pm-0085; Interessenvertreter; en interessent; en stakeholder; B2; Business/Projektmanagement/Team & Rollen; Hver interessent får den månedlige statusrapporten.; Jeder Interessenvertreter erhält den monatlichen Statusbericht.
 no-pm-0086; Projektsponsor; en prosjekteier; en prosjektsponsor; B2; Business/Projektmanagement/Team & Rollen; Prosjekteieren godkjente det ekstra budsjettet for prosjektet.; Der Projektsponsor genehmigte das zusätzliche Budget.
@@ -91,7 +91,7 @@ no-pm-0088; Tagesordnung; en dagsorden; en agenda; B2; Business/Projektmanagemen
 no-pm-0089; Statusbericht; en statusrapport; ; B2; Business/Projektmanagement/Berichtswesen; Den ukentlige statusrapporten går til styringsgruppen.; Der wöchentliche Statusbericht geht an den Lenkungsausschuss.
 no-pm-0090; Fortschrittsbericht; en fremdriftsrapport; ; B2; Business/Projektmanagement/Berichtswesen; Fremdriftsrapporten viser en forsinkelse på fem dager.; Der Fortschrittsbericht zeigt eine Verzögerung von fünf Tagen.
 no-pm-0091; Kennzahl; et nøkkeltall; ; B2; Business/Projektmanagement/Berichtswesen; Dette nøkkeltallet måler kvaliteten på arbeidet vårt.; Diese Kennzahl misst die Qualität unserer Arbeit.
-no-pm-0092; berichten; å rapportere; å melde fra; B2; Business/Projektmanagement/Berichtswesen; Teamlederne rapporterer til prosjektlederen hver uke.; Die Teamleiter berichten dem Projektleiter wöchentlich.
+no-pm-0092; berichten; å rapportere; å melde fra, å melde; B2; Business/Projektmanagement/Berichtswesen; Teamlederne rapporterer til prosjektlederen hver uke.; Die Teamleiter berichten dem Projektleiter wöchentlich.
 no-pm-0093; Abweichung; et avvik; ; B2; Business/Projektmanagement/Berichtswesen; Hvert avvik fra planen må forklares.; Jede Abweichung vom Plan muss erklärt werden.
 no-pm-0094; Prognose; en prognose; ; B2; Business/Projektmanagement/Berichtswesen; Prognosen viser høyere kostnader i sluttfasen.; Die Prognose zeigt höhere Kosten in der Schlussphase.
 no-pm-0095; Schätzung; et estimat; et overslag; B2; Business/Projektmanagement/Budget & Ressourcen; Det første estimatet var altfor optimistisk.; Die erste Schätzung war viel zu optimistisch.
@@ -114,7 +114,7 @@ no-pm-0111; kritischer Pfad; en kritisk linje; en kritisk bane; C1; Business/Pro
 no-pm-0112; Projektauftrag; et prosjektmandat; ; C1; Business/Projektmanagement/Planung; Prosjektmandatet definerer mål, budsjett og ansvar.; Der Projektauftrag definiert Ziele, Budget und Verantwortlichkeiten.
 no-pm-0113; Machbarkeitsstudie; en mulighetsstudie; ; C1; Business/Projektmanagement/Planung; Mulighetsstudien bekreftet den tekniske tilnærmingen vår.; Die Machbarkeitsstudie bestätigte den technischen Ansatz.
 no-pm-0114; Lastenheft; en kravspesifikasjon; ; C1; Business/Projektmanagement/Planung; Kravspesifikasjonen beskriver tydelig hva kunden egentlig trenger.; Das Lastenheft beschreibt, was der Kunde benötigt.
-no-pm-0115; Pflichtenheft; en funksjonell spesifikasjon; en teknisk spesifikasjon; C1; Business/Projektmanagement/Planung; Den funksjonelle spesifikasjonen forklarer hvordan vi oppfyller kravene.; Das Pflichtenheft erklärt, wie wir die Anforderungen umsetzen.
+no-pm-0115; Pflichtenheft; en funksjonell spesifikasjon; en teknisk spesifikasjon, en funksjonsspesifikasjon; C1; Business/Projektmanagement/Planung; Den funksjonelle spesifikasjonen forklarer hvordan vi oppfyller kravene.; Das Pflichtenheft erklärt, wie wir die Anforderungen umsetzen.
 no-pm-0116; Auslastung; en utnyttelsesgrad; en kapasitetsutnyttelse; C1; Business/Projektmanagement/Budget & Ressourcen; Utnyttelsesgraden i teamet ligger over nitti prosent.; Die Auslastung des Teams liegt über neunzig Prozent.
 no-pm-0117; Lenkungsausschuss; en styringsgruppe; ; C1; Business/Projektmanagement/Team & Rollen; Styringsgruppen møtes én gang i måneden.; Der Lenkungsausschuss tagt einmal im Monat.
 no-pm-0118; Liefergegenstand; en leveranse; ; C1; Business/Projektmanagement/Planung; Hver leveranse kontrolleres mot de avtalte kriteriene.; Jeder Liefergegenstand wird anhand der vereinbarten Kriterien geprüft.

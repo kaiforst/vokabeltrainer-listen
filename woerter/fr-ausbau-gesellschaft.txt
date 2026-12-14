@@ -62,7 +62,7 @@ fr-xd-0059; Toleranz; la tolérance; ; B1; Gesellschaft/Soziales; La tolérance 
 fr-xd-0060; Mittelschicht; la classe moyenne; ; B2; Gesellschaft/Soziales; La classe moyenne paie la plus grande partie des impôts.; Die Mittelschicht zahlt den größten Teil der Steuern.
 fr-xd-0061; Arbeiterklasse; la classe ouvrière; ; B2; Gesellschaft/Soziales; Son grand-père venait de la classe ouvrière du Nord.; Sein Großvater stammte aus der Arbeiterklasse im Norden.
 fr-xd-0062; Oberschicht; la classe supérieure; la haute société; C1; Gesellschaft/Soziales; Ses parents appartiennent à la classe supérieure de la ville.; Seine Eltern gehören zur Oberschicht der Stadt.
-fr-xd-0063; Privatsphäre; la vie privée; ; B2; Gesellschaft/Soziales; Les réseaux sociaux menacent souvent notre vie privée.; Soziale Netzwerke bedrohen oft unsere Privatsphäre.
+fr-xd-0063; Privatsphäre; la vie privée; la confidentialité; B2; Gesellschaft/Soziales; Les réseaux sociaux menacent souvent notre vie privée.; Soziale Netzwerke bedrohen oft unsere Privatsphäre.
 fr-xd-0064; Feminismus; le féminisme; ; C1; Gesellschaft/Soziales; Le féminisme a changé la place des femmes dans la société.; Der Feminismus hat die Stellung der Frauen in der Gesellschaft verändert.
 fr-xd-0065; Flucht; la fuite; ; B1; Gesellschaft/Soziales; Après leur fuite, ils ont vécu deux ans dans un camp.; Nach ihrer Flucht lebten sie zwei Jahre in einem Lager.
 fr-xd-0066; auswandern; émigrer; ; B1; Gesellschaft/Soziales; Ses grands-parents ont émigré au Canada en 1950.; Seine Großeltern sind 1950 nach Kanada ausgewandert.
@@ -81,7 +81,7 @@ fr-xd-0078; Räuber; le braqueur; le brigand, le bandit; B1; Gesellschaft/Recht;
 fr-xd-0079; Mord; le meurtre; l'assassinat; B1; Gesellschaft/Recht; La police enquête sur un meurtre dans le quartier.; Die Polizei ermittelt wegen eines Mordes im Viertel.
 fr-xd-0080; Mörder; le meurtrier; la meurtrière, l'assassin; B1; Gesellschaft/Recht; Le meurtrier a été arrêté deux jours plus tard.; Der Mörder wurde zwei Tage später verhaftet.
 fr-xd-0081; ermorden; assassiner; ; B2; Gesellschaft/Recht; Le président américain a été assassiné en 1963.; Der amerikanische Präsident wurde 1963 ermordet.
-fr-xd-0082; töten; tuer; ; B1; Gesellschaft/Recht; L'accident a tué trois personnes sur l'autoroute.; Der Unfall hat drei Menschen auf der Autobahn getötet.
+fr-xd-0082; töten; tuer; assassiner, tuer quelqu'un; B1; Gesellschaft/Recht; L'accident a tué trois personnes sur l'autoroute.; Der Unfall hat drei Menschen auf der Autobahn getötet.
 fr-xd-0083; Betrug; la fraude; l'escroquerie; B2; Gesellschaft/Recht; La banque a découvert une fraude sur mon compte.; Die Bank hat einen Betrug auf meinem Konto entdeckt.
 fr-xd-0084; Betrüger; l'escroc; l'arnaqueur; B2; Gesellschaft/Recht; Un escroc a volé les données bancaires de ma grand-mère.; Ein Betrüger hat die Bankdaten meiner Großmutter gestohlen.
 fr-xd-0085; Verdächtiger; le suspect; la suspecte; B2; Gesellschaft/Recht; La police interroge le suspect depuis ce matin.; Die Polizei verhört den Verdächtigen seit heute Morgen.
@@ -174,7 +174,7 @@ fr-xd-0171; Muttertag; la fête des Mères; ; A2; Freizeit/Feste & Feiern; Pour 
 fr-xd-0172; Valentinstag; la Saint-Valentin; ; A2; Freizeit/Feste & Feiern; Pour la Saint-Valentin, il l'a invitée au restaurant.; Zum Valentinstag hat er sie ins Restaurant eingeladen.
 fr-xd-0173; Halloween; Halloween; ; A2; Freizeit/Feste & Feiern; Pour Halloween, les enfants se déguisent en sorcières.; An Halloween verkleiden sich die Kinder als Hexen.
 fr-xd-0174; Fest (ein Fest feiern); la fête; la célébration; A2; Freizeit/Feste & Feiern; Nous organisons une grande fête pour les soixante ans de papa.; Wir organisieren ein großes Fest zu Papas sechzigstem Geburtstag.
-fr-xd-0175; Gastgeber; l'hôte; ; B1; Freizeit/Feste & Feiern; L'hôte a accueilli ses invités avec un verre de champagne.; Der Gastgeber begrüßte seine Gäste mit einem Glas Champagner.
+fr-xd-0175; Gastgeber; l'hôte; l'hôtesse; B1; Freizeit/Feste & Feiern; L'hôte a accueilli ses invités avec un verre de champagne.; Der Gastgeber begrüßte seine Gäste mit einem Glas Champagner.
 fr-xd-0176; Luftballon; le ballon; le ballon de baudruche; A1; Freizeit/Feste & Feiern; Les enfants ont gonflé des ballons pour la fête.; Die Kinder haben Luftballons für das Fest aufgeblasen.
 fr-xd-0177; gratulieren; féliciter; ; A2; Freizeit/Feste & Feiern; Nous l'avons félicité pour son nouveau travail.; Wir haben ihm zu seiner neuen Arbeit gratuliert.
 fr-xd-0178; Glückwunsch; les félicitations; ; A2; Freizeit/Feste & Feiern; Toutes mes félicitations pour ton examen réussi !; Herzlichen Glückwunsch zu deiner bestandenen Prüfung!
@@ -241,7 +241,7 @@ fr-xd-0238; Schlacht; la bataille; ; B1; Kultur/Geschichte; La bataille de Water
 fr-xd-0239; Eroberung; la conquête; ; C1; Kultur/Geschichte; La conquête de la Gaule par César a duré huit ans.; Die Eroberung Galliens durch Cäsar dauerte acht Jahre.
 fr-xd-0240; Wikinger; le Viking; ; B1; Kultur/Geschichte; Les Vikings sont arrivés en Normandie en bateau.; Die Wikinger kamen mit dem Schiff in die Normandie.
 fr-xd-0241; Pest; la peste; ; B2; Kultur/Geschichte; Au Moyen Âge, la peste a tué des millions de personnes.; Im Mittelalter tötete die Pest Millionen von Menschen.
-fr-xd-0242; Ruine; la ruine; ; B1; Kultur/Geschichte; Les ruines du château attirent beaucoup de touristes.; Die Ruinen der Burg ziehen viele Touristen an.
+fr-xd-0242; Ruine; la ruine; les ruines; B1; Kultur/Geschichte; Les ruines du château attirent beaucoup de touristes.; Die Ruinen der Burg ziehen viele Touristen an.
 fr-xd-0243; Schatz; le trésor; ; A2; Kultur/Geschichte; Les pirates ont caché le trésor sur une île.; Die Piraten haben den Schatz auf einer Insel versteckt.
 fr-xd-0244; Entdecker; l'explorateur; l'exploratrice; B1; Kultur/Geschichte; L'explorateur a traversé l'Afrique à pied.; Der Entdecker hat Afrika zu Fuß durchquert.
 fr-xd-0245; Renaissance; la Renaissance; ; B2; Kultur/Geschichte; Léonard de Vinci est un grand artiste de la Renaissance.; Leonardo da Vinci ist ein großer Künstler der Renaissance.
@@ -273,7 +273,7 @@ fr-xd-0270; begabt; doué; talentueux; B1; Kultur/Kunst & Museum; Ce jeune piani
 fr-xd-0271; kreativ; créatif; ; B1; Kultur/Kunst & Museum; Pendant le cours de dessin, les enfants peuvent être créatifs.; Im Zeichenkurs können die Kinder kreativ sein.
 fr-xd-0272; Kreativität; la créativité; ; B2; Kultur/Kunst & Museum; Ce métier demande beaucoup de créativité.; Dieser Beruf verlangt viel Kreativität.
 fr-xd-0273; Inspiration; l'inspiration; ; B2; Kultur/Kunst & Museum; Le peintre trouve son inspiration dans la nature.; Der Maler findet seine Inspiration in der Natur.
-fr-xd-0274; Eintritt; l'entrée; le prix d'entrée; A2; Kultur/Kunst & Museum; L'entrée du musée est gratuite le dimanche.; Der Eintritt ins Museum ist sonntags kostenlos.
+fr-xd-0274; Eintritt; l'entrée; le prix d'entrée, le droit d'entrée; A2; Kultur/Kunst & Museum; L'entrée du musée est gratuite le dimanche.; Der Eintritt ins Museum ist sonntags kostenlos.
 fr-xd-0275; Graffiti; le graffiti; le tag; B1; Kultur/Kunst & Museum; Les murs de la gare sont couverts de graffitis.; Die Wände des Bahnhofs sind voller Graffiti.
 fr-xd-0276; Held; le héros; l'héroïne; A2; Kultur/Literatur; Le héros du roman sauve toute la ville.; Der Held des Romans rettet die ganze Stadt.
 fr-xd-0277; Bösewicht; le méchant; ; B1; Kultur/Literatur; Dans ce film, le méchant porte toujours du noir.; In diesem Film trägt der Bösewicht immer Schwarz.
@@ -357,8 +357,8 @@ fr-xd-0354; plus; plus; ; A1; Wissenschaft/Mathematik; Deux plus trois égale ci
 fr-xd-0355; minus; moins; ; A1; Wissenschaft/Mathematik; Dix moins quatre égale six.; Zehn minus vier ist sechs.
 fr-xd-0356; mal (drei mal vier); fois; ; A1; Wissenschaft/Mathematik; Trois fois quatre égale douze.; Drei mal vier ist zwölf.
 fr-xd-0357; geteilt durch; divisé par; ; A1; Wissenschaft/Mathematik; Vingt divisé par cinq égale quatre.; Zwanzig geteilt durch fünf ist vier.
-fr-xd-0358; addieren; additionner; ; A2; Wissenschaft/Mathematik; Additionne tous les prix pour connaître le total.; Addiere alle Preise, um die Summe zu erhalten.
-fr-xd-0359; subtrahieren; soustraire; ; A2; Wissenschaft/Mathematik; Il faut soustraire les frais du prix total.; Man muss die Kosten vom Gesamtpreis subtrahieren.
+fr-xd-0358; addieren; additionner; ajouter; A2; Wissenschaft/Mathematik; Additionne tous les prix pour connaître le total.; Addiere alle Preise, um die Summe zu erhalten.
+fr-xd-0359; subtrahieren; soustraire; retrancher, enlever; A2; Wissenschaft/Mathematik; Il faut soustraire les frais du prix total.; Man muss die Kosten vom Gesamtpreis subtrahieren.
 fr-xd-0360; multiplizieren; multiplier; ; A2; Wissenschaft/Mathematik; Pour trouver la surface, multiplie la longueur par la largeur.; Um die Fläche zu finden, multipliziere die Länge mit der Breite.
 fr-xd-0361; dividieren; diviser; ; A2; Wissenschaft/Mathematik; Divise cent par quatre pour trouver la réponse.; Dividiere hundert durch vier, um die Antwort zu finden.
 fr-xd-0362; Berechnung; le calcul; ; B2; Wissenschaft/Mathematik; Le calcul du prix final est assez compliqué.; Die Berechnung des Endpreises ist ziemlich kompliziert.

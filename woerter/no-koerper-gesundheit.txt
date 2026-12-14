@@ -16,7 +16,7 @@ no-kg-0013; Rücken; en rygg; ; A1; Gesundheit/Körper; Ryggen hans verker etter
 no-kg-0014; Finger; en finger; ; A1; Gesundheit/Körper; Jeg skar meg i fingeren på kjøkkenet.; Ich habe mir in der Küche in den Finger geschnitten.
 no-kg-0015; Herz; et hjerte; ; A1; Gesundheit/Körper; Hjertet hennes slår fort etter løpeturen.; Ihr Herz schlägt nach dem Laufen schnell.
 no-kg-0016; krank; syk; ; A1; Gesundheit/Krankheiten; Han er syk og blir i sengen i dag.; Er ist krank und bleibt heute im Bett.
-no-kg-0017; gesund; sunn; ; A1; Gesundheit/Gesunde Lebensweise; Epler er sunne og smaker veldig godt.; Äpfel sind gesund und schmecken sehr gut.
+no-kg-0017; gesund; sunn; frisk; A1; Gesundheit/Gesunde Lebensweise; Epler er sunne og smaker veldig godt.; Äpfel sind gesund und schmecken sehr gut.
 no-kg-0018; Arzt; en lege; en doktor; A1; Gesundheit/Beim Arzt; Jeg må til legen tidlig i morgen.; Ich muss morgen früh zum Arzt.
 no-kg-0019; Fieber; en feber; ; A1; Gesundheit/Symptome; Babyen hadde høy feber i natt.; Das Baby hat heute Nacht hohes Fieber.
 no-kg-0020; Schmerz; en smerte; ; A1; Gesundheit/Symptome; Smerten i kneet mitt blir stadig verre.; Der Schmerz in meinem Knie wird schlimmer.
@@ -41,7 +41,7 @@ no-kg-0038; Zahnschmerzen; en tannpine; ; A2; Gesundheit/Symptome; Han la seg ti
 no-kg-0039; Bauchschmerzen; magesmerter; vondt i magen; A2; Gesundheit/Symptome; Jenta har magesmerter før hver eneste prøve.; Das Mädchen hat vor jedem Test Bauchschmerzen.
 no-kg-0040; Halsschmerzen; vondt i halsen; ; A2; Gesundheit/Symptome; Varm te hjelper mot vondt i halsen.; Warmer Tee hilft gegen Halsschmerzen.
 no-kg-0041; Grippe; en influensa; en grippe; A2; Gesundheit/Krankheiten; Mange mennesker får influensa i januar måned.; Viele Menschen bekommen im Januar die Grippe.
-no-kg-0042; Medikament; et medikament; en medisin; A2; Gesundheit/Apotheke & Medikamente; Dette medikamentet hjelper raskt mot smertene.; Dieses Medikament hilft schnell gegen die Schmerzen.
+no-kg-0042; Medikament; et medikament; en medisin, et legemiddel; A2; Gesundheit/Apotheke & Medikamente; Dette medikamentet hjelper raskt mot smertene.; Dieses Medikament hilft schnell gegen die Schmerzen.
 no-kg-0043; Rezept (ein Rezept vom Arzt); en resept; ; A2; Gesundheit/Apotheke & Medikamente; Du trenger en resept for disse tablettene.; Für diese Tabletten brauchen Sie ein Rezept.
 no-kg-0044; Termin; en avtale; en time; A2; Gesundheit/Beim Arzt; Jeg har en avtale hos legen fredag morgen.; Ich habe einen Termin für Freitagmorgen gemacht.
 no-kg-0045; Krankenschwester; en sykepleier; ; A2; Gesundheit/Krankenhaus; Sykepleieren ser til pasientene hver time.; Die Krankenschwester sieht jede Stunde nach den Patienten.
@@ -100,7 +100,7 @@ no-kg-0097; Behandlung; en behandling; ; B2; Gesundheit/Beim Arzt; Behandlingen 
 no-kg-0098; Therapie; en terapi; ; B2; Gesundheit/Krankenhaus; Den nye terapien gir svært gode resultater.; Die neue Therapie zeigt sehr gute Ergebnisse.
 no-kg-0099; Operation; en operasjon; ; B2; Gesundheit/Krankenhaus; Operasjonen tok lengre tid enn ventet.; Die Operation dauerte länger als erwartet.
 no-kg-0100; Chirurg; en kirurg; ; B2; Gesundheit/Krankenhaus; Kirurgen forklarte hvert trinn i inngrepet.; Der Chirurg erklärte jeden Schritt des Eingriffs.
-no-kg-0101; Narkose; en narkose; ; B2; Gesundheit/Krankenhaus; Hun våknet sakte opp av narkosen.; Sie wachte langsam aus der Narkose auf.
+no-kg-0101; Narkose; en narkose; en anestesi; B2; Gesundheit/Krankenhaus; Hun våknet sakte opp av narkosen.; Sie wachte langsam aus der Narkose auf.
 no-kg-0102; Röntgenbild; et røntgenbilde; ; B2; Gesundheit/Krankenhaus; Røntgenbildet viste en liten sprekk i beinet.; Das Röntgenbild zeigte einen kleinen Riss im Knochen.
 no-kg-0103; Ultraschall; en ultralyd; ; B2; Gesundheit/Beim Arzt; Ultralyden viste at alt var i orden.; Der Ultraschall zeigte, dass alles in Ordnung war.
 no-kg-0104; Blutdruck; et blodtrykk; ; B2; Gesundheit/Symptome; Blodtrykket hans er litt for høyt.; Sein Blutdruck ist etwas zu hoch.

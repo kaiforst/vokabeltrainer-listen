@@ -1,21 +1,21 @@
 # Niederländisch: Reisen & Urlaub
 id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Niederländisch; Beispiel Deutsch
-nl-ru-0001; Reise; de reis; ; A1; Reisen/Urlaub/Planung & Buchung; Onze reis naar de kust begint op maandag.; Unsere Reise an die Küste beginnt am Montag.
+nl-ru-0001; Reise; de reis; het uitstapje, het reisje, de trip; A1; Reisen/Urlaub/Planung & Buchung; Onze reis naar de kust begint op maandag.; Unsere Reise an die Küste beginnt am Montag.
 nl-ru-0002; reisen; reizen; ; A1; Reisen/Urlaub/Planung & Buchung; Wij reizen elke zomer naar Italië.; Wir reisen jeden Sommer nach Italien.
-nl-ru-0003; Urlaub; de vakantie; ; A1; Reisen/Urlaub/Planung & Buchung; Mijn vakantie begint volgende week vrijdag na het werk.; Mein Urlaub beginnt nächsten Freitag nach der Arbeit.
+nl-ru-0003; Urlaub; de vakantie; het verlof; A1; Reisen/Urlaub/Planung & Buchung; Mijn vakantie begint volgende week vrijdag na het werk.; Mein Urlaub beginnt nächsten Freitag nach der Arbeit.
 nl-ru-0004; Hotel; het hotel; ; A1; Reisen/Urlaub/Unterkunft; Het hotel ligt direct aan het strand.; Das Hotel liegt direkt am Strand.
 nl-ru-0005; Zimmer; de kamer; ; A1; Reisen/Urlaub/Unterkunft; Onze kamer heeft uitzicht op de zee.; Unser Zimmer hat Blick auf das Meer.
 nl-ru-0006; Koffer; de koffer; ; A1; Reisen/Urlaub/Gepäck; Mijn koffer is zwaar door de boeken.; Mein Koffer ist wegen der Bücher schwer.
-nl-ru-0007; Tasche (eine Tasche tragen); de tas; ; A1; Reisen/Urlaub/Gepäck; De tas met de tickets ligt in de auto.; Die Tasche mit den Tickets liegt im Auto.
+nl-ru-0007; Tasche (eine Tasche tragen); de tas; het tasje; A1; Reisen/Urlaub/Gepäck; De tas met de tickets ligt in de auto.; Die Tasche mit den Tickets liegt im Auto.
 nl-ru-0008; Flugzeug; het vliegtuig; ; A1; Reisen/Urlaub/Flughafen; Het vliegtuig vertrekt om zes uur 's ochtends.; Das Flugzeug fliegt um sechs Uhr morgens ab.
 nl-ru-0009; fliegen; vliegen; ; A1; Reisen/Urlaub/Flughafen; Wij vliegen zaterdag vroeg naar Lissabon.; Wir fliegen am Samstag früh nach Lissabon.
 nl-ru-0010; Flughafen; het vliegveld; de luchthaven; A1; Reisen/Urlaub/Flughafen; Het vliegveld ligt dertig minuten van de stad.; Der Flughafen liegt dreißig Minuten von der Stadt entfernt.
 nl-ru-0011; Zug; de trein; ; A1; Reisen/Urlaub/Unterwegs, Reisen/Verkehr/Bus & Bahn; De trein naar Wenen vertrekt van spoor vijf.; Der Zug nach Wien fährt von Gleis fünf.
-nl-ru-0012; Bahnhof; het station; ; A1; Reisen/Urlaub/Unterwegs; Wij zien elkaar morgen om tien uur op het station.; Wir treffen uns morgen um zehn am Bahnhof.
-nl-ru-0013; Auto; de auto; ; A1; Reisen/Urlaub/Unterwegs; Wij gaan met de auto naar de bergen.; Wir fahren mit dem Auto in die Berge.
+nl-ru-0012; Bahnhof; het station; het treinstation; A1; Reisen/Urlaub/Unterwegs; Wij zien elkaar morgen om tien uur op het station.; Wir treffen uns morgen um zehn am Bahnhof.
+nl-ru-0013; Auto; de auto; de wagen; A1; Reisen/Urlaub/Unterwegs; Wij gaan met de auto naar de bergen.; Wir fahren mit dem Auto in die Berge.
 nl-ru-0014; Bus; de bus; ; A1; Reisen/Urlaub/Unterwegs; De bus naar het oude centrum komt elke tien minuten.; Der Bus in die Altstadt kommt alle zehn Minuten.
-nl-ru-0015; Fahrkarte; het kaartje; het treinkaartje, het ticket; A1; Reisen/Urlaub/Unterwegs; Een kaartje naar het meer kost vier euro.; Eine Fahrkarte zum See kostet vier Euro.
-nl-ru-0016; Stadt; de stad; ; A1; Reisen/Urlaub/Sightseeing; De oude stad is prachtig in het avondlicht.; Die alte Stadt ist im Abendlicht wunderschön.
+nl-ru-0015; Fahrkarte; het kaartje; het treinkaartje, het ticket, het vervoerbewijs; A1; Reisen/Urlaub/Unterwegs; Een kaartje naar het meer kost vier euro.; Eine Fahrkarte zum See kostet vier Euro.
+nl-ru-0016; Stadt; de stad; de grote stad; A1; Reisen/Urlaub/Sightseeing; De oude stad is prachtig in het avondlicht.; Die alte Stadt ist im Abendlicht wunderschön.
 nl-ru-0017; Land (ein fremdes Land); het land; ; A1; Reisen/Urlaub/Planung & Buchung; Portugal is een prachtig land voor een vakantie.; Portugal ist ein wunderbares Land für einen Urlaub.
 nl-ru-0018; Meer; de zee; ; A1; Reisen/Urlaub/Strand & Natur; De zee is in september warm en rustig.; Das Meer ist im September warm und ruhig.
 nl-ru-0019; Strand; het strand; ; A1; Reisen/Urlaub/Strand & Natur; De kinderen spelen de hele dag op het strand.; Die Kinder spielen den ganzen Tag am Strand.
@@ -24,13 +24,13 @@ nl-ru-0021; Karte (auf der Karte nachsehen); de kaart; de landkaart; A1; Reisen/
 nl-ru-0022; Kamera; de camera; het fototoestel; A1; Reisen/Urlaub/Sightseeing; Neem de camera mee, het licht is vandaag perfect.; Nimm die Kamera mit, das Licht ist heute perfekt.
 nl-ru-0023; Taxi; de taxi; ; A1; Reisen/Urlaub/Unterwegs; Wij nemen een taxi van de luchthaven naar het hotel.; Wir nehmen ein Taxi vom Flughafen zum Hotel.
 nl-ru-0024; Straße; de straat; de weg; A1; Reisen/Urlaub/Unterwegs; Deze straat leidt rechtstreeks naar de oude haven.; Diese Straße führt direkt zum alten Hafen.
-nl-ru-0025; ankommen; aankomen; ; A1; Reisen/Urlaub/Unterwegs; Wij komen laat in de avond in Rome aan.; Wir kommen spät am Abend in Rom an.
+nl-ru-0025; ankommen; aankomen; arriveren; A1; Reisen/Urlaub/Unterwegs; Wij komen laat in de avond in Rome aan.; Wir kommen spät am Abend in Rom an.
 nl-ru-0026; buchen; boeken; reserveren; A2; Reisen/Urlaub/Planung & Buchung; Wij hebben een kamer met zeezicht geboekt.; Wir haben ein Zimmer mit Meerblick gebucht.
 nl-ru-0027; Reisebüro; het reisbureau; ; A2; Reisen/Urlaub/Planung & Buchung; Het reisbureau vond een goedkope vlucht voor ons.; Das Reisebüro fand einen günstigen Flug für uns.
 nl-ru-0028; planen; plannen; ; A2; Reisen/Urlaub/Planung & Buchung; Wij plannen een lange reis door Spanje.; Wir planen eine lange Reise durch Spanien.
 nl-ru-0029; packen; pakken; inpakken; A2; Reisen/Urlaub/Gepäck; Ik pak mijn koffer altijd de avond ervoor.; Ich packe meinen Koffer immer am Abend vorher.
 nl-ru-0030; Gepäck; de bagage; ; A2; Reisen/Urlaub/Gepäck; Onze bagage was te zwaar voor de vlucht.; Unser Gepäck war zu schwer für den Flug.
-nl-ru-0031; Rucksack; de rugzak; ; A2; Reisen/Urlaub/Gepäck; Hij reist alleen met een rugzak door Azië.; Er reist nur mit einem Rucksack durch Asien.
+nl-ru-0031; Rucksack; de rugzak; de rugtas; A2; Reisen/Urlaub/Gepäck; Hij reist alleen met een rugzak door Azië.; Er reist nur mit einem Rucksack durch Asien.
 nl-ru-0032; Pass; het paspoort; ; A2; Reisen/Urlaub/Flughafen; Houd alstublieft uw paspoort bij de gate bij de hand.; Bitte halten Sie Ihren Pass am Gate bereit.
 nl-ru-0033; Flug; de vlucht; ; A2; Reisen/Urlaub/Flughafen; De vlucht naar Athene duurt ongeveer drie uur.; Der Flug nach Athen dauert etwa drei Stunden.
 nl-ru-0034; Abflug; het vertrek; ; A2; Reisen/Urlaub/Flughafen; Het vertrek is vandaag veertig minuten vertraagd.; Der Abflug verspätet sich heute um vierzig Minuten.
@@ -46,7 +46,7 @@ nl-ru-0043; Schloss (ein Schloss besichtigen); het kasteel; het slot, het paleis
 nl-ru-0044; Insel; het eiland; ; A2; Reisen/Urlaub/Strand & Natur; Het kleine eiland heeft maar één klein hotel.; Die kleine Insel hat nur ein kleines Hotel.
 nl-ru-0045; See; het meer; ; A2; Reisen/Urlaub/Strand & Natur; Wij zwemmen voor het ontbijt in het meer.; Wir schwimmen vor dem Frühstück im See.
 nl-ru-0046; Berg; de berg; ; A2; Reisen/Urlaub/Strand & Natur; Vanaf de berg zie je het hele dal.; Vom Berg sieht man das ganze Tal.
-nl-ru-0047; Wald; het bos; ; A2; Reisen/Urlaub/Strand & Natur; Een smal pad leidt door het donkere bos.; Ein schmaler Pfad führt durch den dunklen Wald.
+nl-ru-0047; Wald; het bos; het woud; A2; Reisen/Urlaub/Strand & Natur; Een smal pad leidt door het donkere bos.; Ein schmaler Pfad führt durch den dunklen Wald.
 nl-ru-0048; Sonnencreme; de zonnebrandcrème; de zonnecrème; A2; Reisen/Urlaub/Strand & Natur; Vergeet de zonnebrandcrème voor de kinderen niet.; Vergiss die Sonnencreme für die Kinder nicht.
 nl-ru-0049; Badeanzug; het badpak; ; A2; Reisen/Urlaub/Strand & Natur; Haar nieuwe badpak is blauw met witte strepen.; Ihr neuer Badeanzug ist blau mit weißen Streifen.
 nl-ru-0050; Handtuch; de handdoek; ; A2; Reisen/Urlaub/Strand & Natur; Wij zijn de grote handdoek weer in het hotel vergeten.; Wir haben das große Handtuch wieder im Hotel vergessen.
@@ -67,11 +67,11 @@ nl-ru-0064; Pension (in einer Pension übernachten); het pension; ; B1; Reisen/U
 nl-ru-0065; Doppelzimmer; de tweepersoonskamer; ; B1; Reisen/Urlaub/Unterkunft; Een tweepersoonskamer met ontbijt kost negentig euro.; Ein Doppelzimmer mit Frühstück kostet neunzig Euro.
 nl-ru-0066; Einzelzimmer; de eenpersoonskamer; ; B1; Reisen/Urlaub/Unterkunft; De laatste eenpersoonskamer was gisteren al verhuurd.; Das letzte Einzelzimmer war gestern schon vergeben.
 nl-ru-0067; Halbpension; het halfpension; ; B1; Reisen/Urlaub/Unterkunft; Wij kozen halfpension omdat we 's middags onderweg eten.; Wir wählten Halbpension, weil wir mittags unterwegs essen.
-nl-ru-0068; Aussicht; het uitzicht; ; B1; Reisen/Urlaub/Unterkunft; Het uitzicht vanaf het terras is gewoon fantastisch.; Die Aussicht von der Terrasse ist einfach fantastisch.
+nl-ru-0068; Aussicht; het uitzicht; de blik, het zicht; B1; Reisen/Urlaub/Unterkunft; Het uitzicht vanaf het terras is gewoon fantastisch.; Die Aussicht von der Terrasse ist einfach fantastisch.
 nl-ru-0069; Reiseziel; de reisbestemming; de bestemming; B1; Reisen/Urlaub/Planung & Buchung; Wij hebben nog geen reisbestemming voor de herfst gekozen.; Wir haben noch kein Reiseziel für den Herbst gewählt.
 nl-ru-0070; Buchung; de boeking; de reservering; B1; Reisen/Urlaub/Planung & Buchung; Uw boeking is vanmorgen per e-mail bevestigd.; Ihre Buchung wurde heute Morgen per E-Mail bestätigt.
 nl-ru-0071; stornieren; annuleren; ; B1; Reisen/Urlaub/Planung & Buchung; U kunt de reis tot mei gratis annuleren.; Sie können die Reise bis Mai kostenlos stornieren.
-nl-ru-0072; Sicherheitskontrolle; de veiligheidscontrole; de beveiligingscontrole; B1; Reisen/Urlaub/Flughafen; De rij bij de veiligheidscontrole was verrassend kort.; Die Schlange an der Sicherheitskontrolle war überraschend kurz.
+nl-ru-0072; Sicherheitskontrolle; de veiligheidscontrole; de beveiligingscontrole, de securitycontrole; B1; Reisen/Urlaub/Flughafen; De rij bij de veiligheidscontrole was verrassend kort.; Die Schlange an der Sicherheitskontrolle war überraschend kurz.
 nl-ru-0073; Bordkarte; de instapkaart; de boardingpass; B1; Reisen/Urlaub/Flughafen; Toon alstublieft uw instapkaart en uw paspoort.; Bitte zeigen Sie Ihre Bordkarte und Ihren Pass.
 nl-ru-0074; einchecken; inchecken; ; B1; Reisen/Urlaub/Flughafen; U kunt twee dagen van tevoren online inchecken.; Sie können zwei Tage vorher online einchecken.
 nl-ru-0075; Handgepäck; de handbagage; ; B1; Reisen/Urlaub/Gepäck; Slechts één stuk handbagage is toegestaan.; Nur ein Stück Handgepäck ist erlaubt.
@@ -108,7 +108,7 @@ nl-ru-0105; ausgebucht; volgeboekt; vol; B2; Reisen/Urlaub/Unterkunft; Het klein
 nl-ru-0106; Zwischenstopp; de tussenstop; de tussenlanding, de stopover; B2; Reisen/Urlaub/Flughafen; Onze lange vlucht heeft een tussenstop in Istanbul.; Unser langer Flug hat einen Zwischenstopp in Istanbul.
 nl-ru-0107; Direktflug; de directe vlucht; de rechtstreekse vlucht; B2; Reisen/Urlaub/Flughafen; Er is geen directe vlucht naar dit eiland.; Es gibt keinen Direktflug zu dieser Insel.
 nl-ru-0108; verpassen; missen; ; B2; Reisen/Urlaub/Unterwegs; Wij hadden bijna de laatste trein naar de kust gemist.; Wir hätten fast den letzten Zug zur Küste verpasst.
-nl-ru-0109; Durchsage; het omroepbericht; de mededeling, de aankondiging; B2; Reisen/Urlaub/Flughafen; Luister alstublieft goed naar het omroepbericht over uw gate.; Bitte hören Sie genau auf die Durchsage zu Ihrem Gate.
+nl-ru-0109; Durchsage; het omroepbericht; de mededeling, de aankondiging, de omroep; B2; Reisen/Urlaub/Flughafen; Luister alstublieft goed naar het omroepbericht over uw gate.; Bitte hören Sie genau auf die Durchsage zu Ihrem Gate.
 nl-ru-0110; Entschädigung; de compensatie; de schadevergoeding, de vergoeding; B2; Reisen/Urlaub/Flughafen; De luchtvaartmaatschappij bood ons een compensatie voor de geannuleerde vlucht.; Die Fluggesellschaft bot uns eine Entschädigung für den gestrichenen Flug.
 nl-ru-0111; Erstattung; de terugbetaling; de restitutie, de vergoeding; B2; Reisen/Urlaub/Planung & Buchung; Wij vroegen een terugbetaling aan voor de afgelaste tour.; Wir beantragten eine Erstattung für die abgesagte Tour.
 nl-ru-0112; Visum; het visum; ; B2; Reisen/Urlaub/Planung & Buchung; Voor een langer verblijf heb je een visum nodig.; Für einen längeren Aufenthalt braucht man ein Visum.
@@ -120,7 +120,7 @@ nl-ru-0117; Panne; de pech; de autopech; B2; Reisen/Urlaub/Unterwegs; Wij hadden
 nl-ru-0118; Umleitung; de omleiding; ; B2; Reisen/Urlaub/Unterwegs; De omleiding kostte ons bijna een heel uur.; Die Umleitung kostete uns fast eine ganze Stunde.
 nl-ru-0119; Stau; de file; ; B2; Reisen/Urlaub/Unterwegs; Wij stonden urenlang in de file.; Wir standen stundenlang im Stau.
 nl-ru-0120; Raststätte; het wegrestaurant; de verzorgingsplaats; B2; Reisen/Urlaub/Unterwegs; Wij stopten bij een wegrestaurant voor een koffie.; Wir hielten an einer Raststätte für einen Kaffee.
-nl-ru-0121; Wanderweg; het wandelpad; de wandelroute; B2; Reisen/Urlaub/Strand & Natur; Het wandelpad begint achter de kleine kapel.; Der Wanderweg beginnt hinter der kleinen Kapelle.
+nl-ru-0121; Wanderweg; het wandelpad; de wandelroute, het pad; B2; Reisen/Urlaub/Strand & Natur; Het wandelpad begint achter de kleine kapel.; Der Wanderweg beginnt hinter der kleinen Kapelle.
 nl-ru-0122; Gipfel; de top; de bergtop; B2; Reisen/Urlaub/Strand & Natur; Wij bereikten de top kort voor zonsondergang.; Wir erreichten den Gipfel kurz vor dem Sonnenuntergang.
 nl-ru-0123; schnorcheln; snorkelen; ; B2; Reisen/Urlaub/Strand & Natur; Hier kun je tussen kleurrijke vissen snorkelen.; Hier kann man zwischen bunten Fischen schnorcheln.
 nl-ru-0124; Gezeiten; de getijden; het getij, het tij; B2; Reisen/Urlaub/Strand & Natur; De getijden veranderen het strand twee keer per dag.; Die Gezeiten verändern den Strand zweimal am Tag.
@@ -129,10 +129,10 @@ nl-ru-0126; Fernweh; de reiskriebels; het reisverlangen; C1; Reisen/Urlaub/Planu
 nl-ru-0127; erkunden; verkennen; ; C1; Reisen/Urlaub/Sightseeing; Wij verkenden het eiland te voet en per boot.; Wir erkundeten die Insel zu Fuß und per Boot.
 nl-ru-0128; Abstecher; het uitstapje; de omweg; C1; Reisen/Urlaub/Unterwegs; Een kort uitstapje bracht ons naar een verborgen baai.; Ein kurzer Abstecher führte uns in eine versteckte Bucht.
 nl-ru-0129; Geheimtipp; de geheimtip; de insidertip; C1; Reisen/Urlaub/Sightseeing; Het kleine visrestaurant is een echte geheimtip.; Das kleine Fischrestaurant ist ein echter Geheimtipp.
-nl-ru-0130; abgelegen; afgelegen; ; C1; Reisen/Urlaub/Unterkunft; De hut ligt afgelegen, maar is elke stap waard.; Die Hütte liegt abgelegen, ist aber jeden Schritt wert.
+nl-ru-0130; abgelegen; afgelegen; afgezonderd; C1; Reisen/Urlaub/Unterkunft; De hut ligt afgelegen, maar is elke stap waard.; Die Hütte liegt abgelegen, ist aber jeden Schritt wert.
 nl-ru-0131; malerisch; schilderachtig; pittoresk; C1; Reisen/Urlaub/Sightseeing; Het schilderachtige dorp trekt schilders van overal aan.; Das malerische Dorf zieht Maler von überall an.
 nl-ru-0132; atemberaubend; adembenemend; ; C1; Reisen/Urlaub/Strand & Natur; De adembenemende kliffen vallen steil in zee.; Die atemberaubenden Klippen fallen steil ins Meer ab.
-nl-ru-0133; Anschlussflug; de aansluitende vlucht; de overstapvlucht; C1; Reisen/Urlaub/Flughafen; Onze aansluitende vlucht vertrekt vandaag van een andere terminal.; Unser Anschlussflug geht heute von einem anderen Terminal.
+nl-ru-0133; Anschlussflug; de aansluitende vlucht; de overstapvlucht, de aansluiting; C1; Reisen/Urlaub/Flughafen; Onze aansluitende vlucht vertrekt vandaag van een andere terminal.; Unser Anschlussflug geht heute von einem anderen Terminal.
 nl-ru-0134; Zollerklärung; de douaneaangifte; de douaneverklaring; C1; Reisen/Urlaub/Flughafen; Vul alstublieft de douaneaangifte voor de landing in.; Bitte füllen Sie die Zollerklärung vor der Landung aus.
 nl-ru-0135; Gepäckaufbewahrung; het bagagedepot; de bagagekluis, de bagageopslag; C1; Reisen/Urlaub/Gepäck; Wij lieten onze tassen in het bagagedepot achter.; Wir ließen unsere Taschen in der Gepäckaufbewahrung.
 nl-ru-0136; Proviant; de proviand; ; C1; Reisen/Urlaub/Unterwegs; Wij kochten proviand voor de lange treinreis.; Wir kauften Proviant für die lange Zugfahrt.
@@ -140,7 +140,7 @@ nl-ru-0137; Etappe; de etappe; ; C1; Reisen/Urlaub/Unterwegs; De eerste etappe v
 nl-ru-0138; beschaulich; rustig; gemoedelijk, bedaard; C1; Reisen/Urlaub/Sightseeing; Het leven in dit rustige stadje verloopt langzaam.; Das Leben in diesem beschaulichen Städtchen vergeht langsam.
 nl-ru-0139; Idylle; de idylle; ; C1; Reisen/Urlaub/Strand & Natur; De stille baai is in de herfst een perfecte idylle.; Die stille Bucht ist im Herbst eine perfekte Idylle.
 nl-ru-0140; Panorama; het panorama; het uitzicht; C1; Reisen/Urlaub/Strand & Natur; Het panorama vanaf de pas is de rit waard.; Das Panorama vom Pass ist die Fahrt wert.
-nl-ru-0141; Klippe; de klif; het klif, de rots; C1; Reisen/Urlaub/Strand & Natur; Een smal pad loopt langs de hoge klif.; Ein schmaler Pfad verläuft an der hohen Klippe entlang.
+nl-ru-0141; Klippe; de klif; het klif, de rots, de rotswand; C1; Reisen/Urlaub/Strand & Natur; Een smal pad loopt langs de hoge klif.; Ein schmaler Pfad verläuft an der hohen Klippe entlang.
 nl-ru-0142; Reiseapotheke; de reisapotheek; ; C1; Reisen/Urlaub/Gepäck; Een kleine reisapotheek hoort in elke koffer.; Eine kleine Reiseapotheke gehört in jeden Koffer.
 nl-ru-0143; verreisen; op reis gaan; ; C1; Reisen/Urlaub/Planung & Buchung; Wij gaan twee keer per jaar op reis.; Wir verreisen zweimal im Jahr.
 nl-ru-0144; Sommerfrische; het zomerverblijf; de zomervakantie; C2; Reisen/Urlaub/Unterkunft; Oma vertelt nog over het zomerverblijf aan het meer.; Großmutter erzählt noch von der Sommerfrische am See.

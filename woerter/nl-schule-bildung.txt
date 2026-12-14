@@ -1,12 +1,12 @@
 # Niederländisch: Schule & Bildung
 id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Niederländisch; Beispiel Deutsch
 nl-sb-0001; Schule; de school; ; A1; Bildung/Schule/Schulformen; De kinderen lopen elke ochtend naar school.; Die Kinder gehen jeden Morgen zu Fuß zur Schule.
-nl-sb-0002; Lehrer; de leraar; de leerkracht, de docent; A1; Bildung/Schule/Unterricht; Onze leraar legt alles heel goed uit.; Unser Lehrer erklärt alles sehr gut.
-nl-sb-0003; Schüler; de leerling; de scholier; A1; Bildung/Schule/Unterricht; Elke leerling in de klas heeft een boek.; Jeder Schüler in der Klasse hat ein Buch.
+nl-sb-0002; Lehrer; de leraar; de leerkracht, de docent, de meester; A1; Bildung/Schule/Unterricht; Onze leraar legt alles heel goed uit.; Unser Lehrer erklärt alles sehr gut.
+nl-sb-0003; Schüler; de leerling; de scholier, de student; A1; Bildung/Schule/Unterricht; Elke leerling in de klas heeft een boek.; Jeder Schüler in der Klasse hat ein Buch.
 nl-sb-0004; Klasse; de klas; ; A1; Bildung/Schule/Unterricht; In onze klas zitten vijfentwintig kinderen.; In unserer Klasse sind fünfundzwanzig Kinder.
 nl-sb-0005; Buch; het boek; ; A1; Bildung/Schule/Schulsachen; Open jullie boek alsjeblieft op bladzijde tien.; Bitte öffnet euer Buch auf Seite zehn.
 nl-sb-0006; Heft; het schrift; ; A1; Bildung/Schule/Schulsachen; Schrijf de nieuwe woorden in je schrift.; Schreib die neuen Wörter in dein Heft.
-nl-sb-0007; Stift; de pen; ; A1; Bildung/Schule/Schulsachen; Mag ik een pen van je lenen?; Kann ich mir einen Stift von dir leihen?
+nl-sb-0007; Stift; de pen; de balpen, het potlood; A1; Bildung/Schule/Schulsachen; Mag ik een pen van je lenen?; Kann ich mir einen Stift von dir leihen?
 nl-sb-0008; Bleistift; het potlood; ; A1; Bildung/Schule/Schulsachen; Ik teken de tekening met een potlood.; Ich zeichne das Bild mit einem Bleistift.
 nl-sb-0009; Tafel; het bord; het schoolbord; A1; Bildung/Schule/Unterricht; De leraar schrijft de datum op het bord.; Der Lehrer schreibt das Datum an die Tafel.
 nl-sb-0010; Schultasche; de schooltas; de boekentas; A1; Bildung/Schule/Schulsachen; Mijn schooltas is vandaag erg zwaar.; Meine Schultasche ist heute sehr schwer.
@@ -15,7 +15,7 @@ nl-sb-0012; lesen; lezen; ; A1; Bildung/Lernen; Ik lees 's avonds graag boeken.;
 nl-sb-0013; schreiben; schrijven; ; A1; Bildung/Lernen; De leerlingen schrijven een korte tekst over hun familie.; Die Schüler schreiben einen kurzen Text über ihre Familie.
 nl-sb-0014; rechnen; rekenen; ; A1; Bildung/Lernen; De kinderen rekenen eerst met kleine getallen.; Die Kinder rechnen zuerst mit kleinen Zahlen.
 nl-sb-0015; fragen; vragen; ; A1; Bildung/Schule/Unterricht; Je kunt altijd vragen als iets onduidelijk is.; Du kannst immer fragen, wenn etwas unklar ist.
-nl-sb-0016; antworten; antwoorden; ; A1; Bildung/Schule/Unterricht; Denk eerst na en antwoord dan in hele zinnen.; Denk zuerst nach und antworte dann in ganzen Sätzen.
+nl-sb-0016; antworten; antwoorden; reageren, beantwoorden; A1; Bildung/Schule/Unterricht; Denk eerst na en antwoord dan in hele zinnen.; Denk zuerst nach und antworte dann in ganzen Sätzen.
 nl-sb-0017; Frage; de vraag; ; A1; Bildung/Schule/Unterricht; Ik heb een vraag over het huiswerk.; Ich habe eine Frage zu den Hausaufgaben.
 nl-sb-0018; Antwort; het antwoord; ; A1; Bildung/Schule/Unterricht; Het juiste antwoord staat op de volgende bladzijde.; Die richtige Antwort steht auf der nächsten Seite.
 nl-sb-0019; Hausaufgaben; het huiswerk; ; A1; Bildung/Schule/Unterricht; Ik maak mijn huiswerk na de lunch.; Ich mache meine Hausaufgaben nach dem Mittagessen.
@@ -25,8 +25,8 @@ nl-sb-0022; Englisch; Engels; ; A1; Bildung/Schule/Fächer; Bij Engels zingen we
 nl-sb-0023; Deutsch; Duits; ; A1; Bildung/Schule/Fächer; Bij Duits lezen we nu een korte roman.; In Deutsch lesen wir gerade einen kurzen Roman.
 nl-sb-0024; Sport (das Schulfach Sport); gym; lichamelijke opvoeding, gymnastiek; A1; Bildung/Schule/Fächer; Bij gym spelen we vandaag basketbal.; Im Sport spielen wir heute Basketball.
 nl-sb-0025; Musik; de muziek; muziek; A1; Bildung/Schule/Fächer; Bij muziek leren we een nieuw lied.; In Musik lernen wir ein neues Lied.
-nl-sb-0026; Kunst; tekenen; kunst, beeldende vorming; A2; Bildung/Schule/Fächer; Bij tekenen schilderen we met waterverf.; In Kunst malen wir mit Wasserfarben.
-nl-sb-0027; Geschichte (die deutsche Geschichte); de geschiedenis; geschiedenis; A2; Bildung/Schule/Fächer; Bij geschiedenis leren we nu over het oude Rome.; In Geschichte lernen wir gerade etwas über das alte Rom.
+nl-sb-0026; Kunst; tekenen; kunst, beeldende vorming, de kunst; A2; Bildung/Schule/Fächer; Bij tekenen schilderen we met waterverf.; In Kunst malen wir mit Wasserfarben.
+nl-sb-0027; Geschichte (die deutsche Geschichte); de geschiedenis; geschiedenis, de historie; A2; Bildung/Schule/Fächer; Bij geschiedenis leren we nu over het oude Rome.; In Geschichte lernen wir gerade etwas über das alte Rom.
 nl-sb-0028; Erdkunde; aardrijkskunde; ; A2; Bildung/Schule/Fächer; Bij aardrijkskunde tekenen we kaarten van Europa.; In Erdkunde zeichnen wir Karten von Europa.
 nl-sb-0029; Biologie; biologie; ; A2; Bildung/Schule/Fächer; Bij biologie onderzoeken we planten en dieren.; In Biologie untersuchen wir Pflanzen und Tiere.
 nl-sb-0030; Chemie; scheikunde; chemie; A2; Bildung/Schule/Fächer; Bij scheikunde doen we spannende experimenten.; In Chemie machen wir spannende Experimente.
@@ -37,14 +37,14 @@ nl-sb-0034; Stundenplan; het rooster; het lesrooster; A2; Bildung/Schule/Unterri
 nl-sb-0035; Unterricht; de les; de lessen, het onderwijs; A2; Bildung/Schule/Unterricht; De les begint precies om acht uur.; Der Unterricht beginnt pünktlich um acht Uhr.
 nl-sb-0036; Note (eine gute Note); het cijfer; ; A2; Bildung/Schule/Prüfungen; Ze heeft een goed cijfer voor de toets gekregen.; Sie hat eine gute Note im Test bekommen.
 nl-sb-0037; Zeugnis (am Ende des Schuljahres); het rapport; het schoolrapport; A2; Bildung/Schule/Prüfungen; Hij liet zijn rapport aan zijn ouders zien.; Er zeigte seinen Eltern sein Zeugnis.
-nl-sb-0038; Prüfung; het examen; ; A2; Bildung/Schule/Prüfungen; Het examen vindt volgende week vrijdagochtend plaats.; Die Prüfung findet nächsten Freitagmorgen statt.
-nl-sb-0039; Test; de toets; het proefwerk; A2; Bildung/Schule/Prüfungen; We maken om de twee weken een korte toets.; Wir schreiben alle zwei Wochen einen kurzen Test.
+nl-sb-0038; Prüfung; het examen; de toets, het tentamen; A2; Bildung/Schule/Prüfungen; Het examen vindt volgende week vrijdagochtend plaats.; Die Prüfung findet nächsten Freitagmorgen statt.
+nl-sb-0039; Test; de toets; het proefwerk, de test, de proef; A2; Bildung/Schule/Prüfungen; We maken om de twee weken een korte toets.; Wir schreiben alle zwei Wochen einen kurzen Test.
 nl-sb-0040; bestehen (eine Prüfung bestehen); slagen; halen; A2; Bildung/Schule/Prüfungen; Ik weet zeker dat je voor het examen slaagt.; Ich bin sicher, dass du die Prüfung bestehst.
 nl-sb-0041; durchfallen; zakken; ; A2; Bildung/Schule/Prüfungen; Niemand wil voor de laatste toets zakken.; Niemand will beim letzten Test durchfallen.
 nl-sb-0042; üben; oefenen; ; A2; Bildung/Lernen; Je moet de nieuwe woorden elke dag oefenen.; Du solltest die neuen Wörter jeden Tag üben.
 nl-sb-0043; wiederholen (für die Prüfung wiederholen); herhalen; ; A2; Bildung/Lernen; Laten we de grammatica van vorige week herhalen.; Lass uns die Grammatik von letzter Woche wiederholen.
-nl-sb-0044; erklären; uitleggen; ; A2; Bildung/Schule/Unterricht; Kun je deze regel nog een keer uitleggen?; Kannst du diese Regel bitte noch einmal erklären?
-nl-sb-0045; verstehen; begrijpen; verstaan; A2; Bildung/Lernen; Ik heb de laatste zin niet begrepen.; Ich habe den letzten Satz nicht verstanden.
+nl-sb-0044; erklären; uitleggen; verklaren; A2; Bildung/Schule/Unterricht; Kun je deze regel nog een keer uitleggen?; Kannst du diese Regel bitte noch einmal erklären?
+nl-sb-0045; verstehen; begrijpen; verstaan, snappen; A2; Bildung/Lernen; Ik heb de laatste zin niet begrepen.; Ich habe den letzten Satz nicht verstanden.
 nl-sb-0046; vergessen; vergeten; ; A2; Bildung/Lernen; Vergeet je huiswerk niet thuis.; Vergiss deine Hausaufgaben nicht zu Hause.
 nl-sb-0047; Wörterbuch; het woordenboek; ; A2; Bildung/Schule/Schulsachen; Zoek het nieuwe woord op in het woordenboek.; Schlag das neue Wort im Wörterbuch nach.
 nl-sb-0048; Lineal; de liniaal; ; A2; Bildung/Schule/Schulsachen; Trek met de liniaal een rechte lijn.; Zieh mit dem Lineal eine gerade Linie.
@@ -65,7 +65,7 @@ nl-sb-0062; weiterführende Schule; de middelbare school; het voortgezet onderwi
 nl-sb-0063; Abschluss (einen Schulabschluss machen); het diploma; ; B1; Bildung/Schule/Prüfungen; Een goed diploma opent later veel deuren.; Ein guter Abschluss öffnet später viele Türen.
 nl-sb-0064; Abitur; het eindexamen; het vwo-eindexamen, het vwo-diploma; B1; Bildung/Schule/Prüfungen; Hij is met heel goede cijfers voor zijn eindexamen geslaagd.; Er hat sein Abitur mit sehr guten Noten bestanden.
 nl-sb-0065; Universität; de universiteit; ; B1; Bildung/Universität; Ze studeert rechten aan de universiteit in Mainz.; Sie studiert Jura an der Universität in Mainz.
-nl-sb-0066; Student; de student; ; B1; Bildung/Universität; Als student woonde hij in een klein appartement.; Als Student wohnte er in einer kleinen Wohnung.
+nl-sb-0066; Student; de student; de leerling, de scholier; B1; Bildung/Universität; Als student woonde hij in een klein appartement.; Als Student wohnte er in einer kleinen Wohnung.
 nl-sb-0067; Vorlesung; het college; het hoorcollege; B1; Bildung/Universität; Het college over Europese geschiedenis begint om tien uur.; Die Vorlesung über europäische Geschichte beginnt um zehn.
 nl-sb-0068; Seminar; het werkcollege; het seminar, de werkgroep; B1; Bildung/Universität; In het werkcollege bespreken we elke week een tekst.; Im Seminar besprechen wir jede Woche einen Text.
 nl-sb-0069; Semester; het semester; ; B1; Bildung/Universität; Het nieuwe semester begint in oktober.; Das neue Semester beginnt im Oktober.
@@ -117,21 +117,21 @@ nl-sb-0114; Prüfungsordnung; de examenregeling; het examenreglement; B2; Bildun
 nl-sb-0115; Leistungspunkt; het studiepunt; ; B2; Bildung/Universität; Dit werkcollege levert vijf studiepunten op.; Dieses Seminar bringt fünf Leistungspunkte.
 nl-sb-0116; Pflichtfach; het verplichte vak; het verplicht vak; B2; Bildung/Universität; Statistiek is in deze opleiding een verplicht vak.; Statistik ist in diesem Studiengang ein Pflichtfach.
 nl-sb-0117; Wahlfach; het keuzevak; ; B2; Bildung/Universität; Ze koos dit semester Spaans als keuzevak.; Sie wählte dieses Semester Spanisch als Wahlfach.
-nl-sb-0118; Weiterbildung; de bijscholing; de nascholing, de vervolgopleiding; B2; Bildung/Lernen; Het bedrijf betaalt cursussen voor bijscholing.; Die Firma bezahlt Kurse zur Weiterbildung.
+nl-sb-0118; Weiterbildung; de bijscholing; de nascholing, de vervolgopleiding, de opleiding; B2; Bildung/Lernen; Het bedrijf betaalt cursussen voor bijscholing.; Die Firma bezahlt Kurse zur Weiterbildung.
 nl-sb-0119; Fernstudium; het afstandsonderwijs; de afstandsstudie; B2; Bildung/Universität; Afstandsonderwijs laat je naast je werk studeren.; Ein Fernstudium lässt dich neben dem Beruf studieren.
 nl-sb-0120; Praktikum; de stage; ; B2; Bildung/Universität; Hij liep stage bij een ingenieursbureau.; Er machte ein Praktikum in einem Ingenieurbüro.
 nl-sb-0121; Bewerbung; de sollicitatie; de aanmelding; B2; Bildung/Universität; Haar sollicitatie voor de masteropleiding was succesvol.; Ihre Bewerbung für den Masterstudiengang war erfolgreich.
-nl-sb-0122; Lebenslauf; het cv; het curriculum vitae; B2; Bildung/Universität; Voeg bij je sollicitatie alsjeblieft je cv toe.; Bitte füge der Bewerbung deinen Lebenslauf bei.
+nl-sb-0122; Lebenslauf; het cv; het curriculum vitae, de cv; B2; Bildung/Universität; Voeg bij je sollicitatie alsjeblieft je cv toe.; Bitte füge der Bewerbung deinen Lebenslauf bei.
 nl-sb-0123; Zulassung (zum Studium); de toelating; ; B2; Bildung/Universität; Ze wacht nog op haar toelating tot de universiteit.; Sie wartet noch auf ihre Zulassung zur Universität.
 nl-sb-0124; Einschreibung; de inschrijving; ; B2; Bildung/Universität; De termijn voor de inschrijving loopt half september af.; Die Frist für die Einschreibung endet Mitte September.
 nl-sb-0125; Abschlussfeier; de diploma-uitreiking; de afstudeerceremonie; B2; Bildung/Universität; De hele familie kwam naar haar diploma-uitreiking.; Die ganze Familie kam zu ihrer Abschlussfeier.
-nl-sb-0126; Chancengleichheit; de kansengelijkheid; gelijke kansen; C1; Bildung/Bildungspolitik; Kansengelijkheid in het onderwijs blijft een ver doel.; Chancengleichheit in der Bildung bleibt ein fernes Ziel.
+nl-sb-0126; Chancengleichheit; de kansengelijkheid; gelijke kansen, de gelijke kansen; C1; Bildung/Bildungspolitik; Kansengelijkheid in het onderwijs blijft een ver doel.; Chancengleichheit in der Bildung bleibt ein fernes Ziel.
 nl-sb-0127; Bildungspolitik; het onderwijsbeleid; ; C1; Bildung/Bildungspolitik; Onderwijsbeleid wordt in Duitsland door de deelstaten bepaald.; Bildungspolitik wird von den Bundesländern entschieden.
 nl-sb-0128; Analphabetismus; het analfabetisme; ; C1; Bildung/Bildungspolitik; Analfabetisme onder volwassenen komt vaker voor dan gedacht.; Der Analphabetismus unter Erwachsenen ist verbreiteter als gedacht.
 nl-sb-0129; lebenslanges Lernen; levenslang leren; een leven lang leren; C1; Bildung/Lernen; Levenslang leren is in moderne beroepen onmisbaar geworden.; Lebenslanges Lernen ist in modernen Berufen unverzichtbar geworden.
 nl-sb-0130; Hochschulreife; het vwo-diploma; ; C1; Bildung/Schule/Prüfungen; Het vwo-diploma opent de weg naar de universiteit.; Die Hochschulreife öffnet den Weg zur Universität.
 nl-sb-0131; Habilitation; de habilitatie; ; C1; Bildung/Universität; In Duitsland is voor een hoogleraarschap vaak een habilitatie nodig.; In Deutschland erfordert eine Professur oft eine Habilitation.
-nl-sb-0132; Gutachten; het deskundigenrapport; het expertiserapport, het advies; C1; Bildung/Universität; De universiteit liet een deskundigenrapport over de fraude opstellen.; Die Universität ließ ein Gutachten über den Betrug erstellen.
+nl-sb-0132; Gutachten; het deskundigenrapport; het expertiserapport, het advies, het deskundigenbericht; C1; Bildung/Universität; De universiteit liet een deskundigenrapport over de fraude opstellen.; Die Universität ließ ein Gutachten über den Betrug erstellen.
 nl-sb-0133; Lehrstuhl; de leerstoel; ; C1; Bildung/Universität; Haar werd een leerstoel in toegepaste natuurkunde aangeboden.; Ihr wurde ein Lehrstuhl für angewandte Physik angeboten.
 nl-sb-0134; Studienabbrecher; de uitvaller; de studiestaker, de drop-out, de studie-uitvaller; C1; Bildung/Universität; Veel uitvallers zijn later succesvol in praktische beroepen.; Viele Studienabbrecher sind später in praktischen Berufen erfolgreich.
 nl-sb-0135; Leistungsdruck; de prestatiedruk; ; C1; Bildung/Schule/Prüfungen; De prestatiedruk begint voor veel leerlingen vroeg.; Der Leistungsdruck beginnt für viele Schüler früh.

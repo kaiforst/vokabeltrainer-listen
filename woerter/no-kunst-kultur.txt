@@ -3,7 +3,7 @@ id; Deutsch; Norwegisch; Weitere Antworten; Niveau; Themen; Beispiel Norwegisch;
 no-kk-0001; Museum; et museum; ; A1; Kultur/Kunst & Museum; Vi besøkte det nye museet i Oslo søndag ettermiddag.; Wir haben das Museum am Sonntagnachmittag besucht.
 no-kk-0002; Bild; et bilde; ; A1; Kultur/Kunst & Museum; Det henger et vakkert bilde på veggen.; An der Wand hängt ein schönes Bild.
 no-kk-0003; malen; å male; ; A1; Kultur/Kunst & Museum; Datteren min maler gjerne fargerike blomster.; Meine Tochter malt gern bunte Blumen.
-no-kk-0004; Kunst; en kunst; ; A1; Kultur/Kunst & Museum; Moderne kunst er ikke alltid lett å forstå.; Moderne Kunst ist nicht immer leicht zu verstehen.
+no-kk-0004; Kunst; en kunst; kunst og håndverk, kunst; A1; Kultur/Kunst & Museum; Moderne kunst er ikke alltid lett å forstå.; Moderne Kunst ist nicht immer leicht zu verstehen.
 no-kk-0005; Farbe (welche Farbe hat das?); ei farge; en farge; A2; Kultur/Kunst & Museum; Blå er den fargen jeg liker best på malerier.; Blau ist die Farbe, die ich auf Gemälden am liebsten mag.
 no-kk-0006; Künstler; en kunstner; ; A2; Kultur/Kunst & Museum; Den unge kunstneren selger verkene sine på nett.; Der junge Künstler verkauft seine Werke online.
 no-kk-0007; zeichnen; å tegne; ; A2; Kultur/Kunst & Museum; Han lærte på skolen å tegne ansikter.; Er hat in der Schule gelernt, Gesichter zu zeichnen.
@@ -34,10 +34,10 @@ no-kk-0031; Theater; et teater; ; A1; Kultur/Theater & Film; Vi går på teater 
 no-kk-0032; Kino; en kino; ; A1; Kultur/Theater & Film; Den nye kinoen viser filmer også på engelsk.; Das neue Kino zeigt Filme auch auf Englisch.
 no-kk-0033; Film; en film; ; A1; Kultur/Theater & Film; Filmen begynner klokka åtte i kveld.; Der Film beginnt um acht Uhr abends.
 no-kk-0034; Schauspieler; en skuespiller; ; A2; Kultur/Theater & Film; Skuespilleren er berømt over hele verden.; Der Schauspieler ist auf der ganzen Welt berühmt.
-no-kk-0035; Bühne; en scene; ; A2; Kultur/Theater & Film; Barna sto nervøse på den store scenen.; Die Kinder standen nervös auf der großen Bühne.
+no-kk-0035; Bühne; en scene; ei scene; A2; Kultur/Theater & Film; Barna sto nervøse på den store scenen.; Die Kinder standen nervös auf der großen Bühne.
 no-kk-0036; Komödie; en komedie; ; A2; Kultur/Theater & Film; Vi lo veldig mye under hele komedien.; Wir haben während der Komödie viel gelacht.
 no-kk-0037; Eintrittskarte; en billett; en inngangsbillett; A2; Kultur/Theater & Film; Jeg kjøpte to billetter til kveldsforestillingen.; Ich habe zwei Eintrittskarten für die Abendvorstellung gekauft.
-no-kk-0038; Publikum; et publikum; ; B1; Kultur/Theater & Film; Publikum klappet i nesten ti minutter.; Das Publikum klatschte fast zehn Minuten lang.
+no-kk-0038; Publikum; et publikum; tilskuere; B1; Kultur/Theater & Film; Publikum klappet i nesten ti minutter.; Das Publikum klatschte fast zehn Minuten lang.
 no-kk-0039; Vorstellung (die Vorstellung beginnt); en forestilling; ; B1; Kultur/Theater & Film; Den siste forestillingen var helt utsolgt.; Die letzte Vorstellung war komplett ausverkauft.
 no-kk-0040; Regisseur; en regissør; ; B1; Kultur/Theater & Film; Regissøren forklarte den neste scenen for alle skuespillerne.; Der Regisseur erklärte allen Schauspielern die nächste Szene.
 no-kk-0041; Dramaturgie; en dramaturgi; ; C2; Kultur/Theater & Film; Dramaturgien i stykket bygger opp spenningen veldig sakte.; Die Dramaturgie des Stücks baut die Spannung sehr langsam auf.
@@ -68,13 +68,13 @@ no-kk-0065; Dichter; en dikter; ; B1; Kultur/Literatur; Henrik Wergeland er Norg
 no-kk-0066; Verlag; et forlag; ; B1; Kultur/Literatur; Et lite forlag oppdaget det unge talentet.; Ein kleiner Verlag entdeckte das junge Talent.
 no-kk-0067; veröffentlichen; å publisere; å utgi; B1; Kultur/Literatur; Hun vil publisere den første romanen sin neste år.; Sie will nächstes Jahr ihren ersten Roman veröffentlichen.
 no-kk-0068; Übersetzung; en oversettelse; ; B1; Kultur/Literatur; Den engelske oversettelsen kom ut to år senere.; Die englische Übersetzung erschien zwei Jahre später.
-no-kk-0069; Figur; en figur; en karakter; B1; Kultur/Literatur; Figuren forandrer seg helt i løpet av historien.; Die Figur verändert sich im Laufe der Geschichte völlig.
+no-kk-0069; Figur; en figur; en karakter, en skikkelse; B1; Kultur/Literatur; Figuren forandrer seg helt i løpet av historien.; Die Figur verändert sich im Laufe der Geschichte völlig.
 no-kk-0070; Kapitel; et kapittel; ; A2; Kultur/Literatur; Jeg leste det første kapittelet på toget.; Ich habe das erste Kapitel im Zug gelesen.
 no-kk-0071; Gattung (eine literarische Gattung); en sjanger; ; C1; Kultur/Literatur; Novellen er en krevende litterær sjanger.; Die Kurzgeschichte ist eine anspruchsvolle literarische Gattung.
 no-kk-0072; Sinnbild; et symbol; et sinnbilde; C2; Kultur/Literatur; Den hvite duen er et symbol på fred.; Die weiße Taube dient als Sinnbild des Friedens.
 no-kk-0073; Handlung (die Handlung eines Films); en handling; ; B2; Kultur/Literatur; Handlingen i boka tar flere overraskende vendinger.; Die Handlung nimmt mehrere überraschende Wendungen.
 no-kk-0074; Lyrik; en lyrikk; ; B2; Kultur/Literatur; Moderne lyrikk klarer seg ofte helt uten rim.; Moderne Lyrik kommt oft ganz ohne Reim aus.
-no-kk-0075; Erzählung; en fortelling; ; B2; Kultur/Literatur; Fortellingen utspiller seg i en liten fiskerlandsby.; Die Erzählung spielt in einem kleinen Fischerdorf.
+no-kk-0075; Erzählung; en fortelling; en historie, ei historie; B2; Kultur/Literatur; Fortellingen utspiller seg i en liten fiskerlandsby.; Die Erzählung spielt in einem kleinen Fischerdorf.
 no-kk-0076; Sprichwort; et ordtak; ; B2; Kultur/Literatur; Et gammelt ordtak sier at tiden leger alle sår.; Ein altes Sprichwort sagt, dass Zeit alle Wunden heilt.
 no-kk-0077; Lesung; en opplesning; ; B2; Kultur/Literatur; Forfatteren holdt en opplesning på folkebiblioteket.; Der Autor hielt eine Lesung in der öffentlichen Bibliothek.
 no-kk-0078; Auflage (die zweite Auflage eines Buches); en utgave; ; C1; Kultur/Literatur; Den første utgaven var utsolgt på én uke.; Die erste Auflage war innerhalb einer Woche vergriffen.

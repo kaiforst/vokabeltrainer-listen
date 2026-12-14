@@ -16,8 +16,8 @@ sf-0014; tanzen; to dance; ; A1; Freizeit/Sport/Sportarten; She dances every Fri
 sf-0015; Fahrrad; bicycle; bike; A1; Freizeit/Sport/Ausrüstung; My new bicycle is light and fast.; Mein neues Fahrrad ist leicht und schnell.
 sf-0016; Rad fahren; to cycle; to ride a bike; A1; Freizeit/Sport/Sportarten; We cycle to the lake in summer.; Im Sommer fahren wir mit dem Rad zum See.
 sf-0017; Schwimmbad; swimming pool; ; A1; Freizeit/Sport/Sportarten; The swimming pool opens at seven in the morning.; Das Schwimmbad öffnet morgens um sieben.
-sf-0018; schnell; fast; quick; A1; Freizeit/Sport/Training; He is very fast over short distances.; Er ist auf kurzen Strecken sehr schnell.
-sf-0019; langsam; slow; ; A1; Freizeit/Sport/Training; Start slow and get faster later.; Beginne langsam und werde später schneller.
+sf-0018; schnell; fast; quick, quickly; A1; Freizeit/Sport/Training; He is very fast over short distances.; Er ist auf kurzen Strecken sehr schnell.
+sf-0019; langsam; slow; slowly; A1; Freizeit/Sport/Training; Start slow and get faster later.; Beginne langsam und werde später schneller.
 sf-0020; stark; strong; ; A1; Freizeit/Sport/Training; Her arms are strong from swimming.; Ihre Arme sind vom Schwimmen stark.
 sf-0021; Trainer; coach; trainer; A1; Freizeit/Sport/Verein; Our coach explains every exercise very well.; Unser Trainer erklärt jede Übung sehr gut.
 sf-0022; Training; training; practice; A1; Freizeit/Sport/Training; The training begins at six in the evening.; Das Training beginnt um sechs Uhr abends.
@@ -39,13 +39,13 @@ sf-0037; trainieren; to train; to work out; A2; Freizeit/Sport/Training; The tea
 sf-0038; sich aufwärmen; to warm up; ; A2; Freizeit/Sport/Training; Always warm up before you start running.; Wärm dich immer auf, bevor du läufst.
 sf-0039; sich dehnen; to stretch; ; A2; Freizeit/Sport/Training; Stretch your legs well after the run.; Dehne nach dem Lauf deine Beine gut.
 sf-0040; Übung; exercise; drill; A2; Freizeit/Sport/Training; This exercise is good for your back.; Diese Übung ist gut für deinen Rücken.
-sf-0041; Verein; club; ; A2; Freizeit/Sport/Verein; Our club has more than five hundred members.; Unser Verein hat mehr als fünfhundert Mitglieder.
+sf-0041; Verein; club; association; A2; Freizeit/Sport/Verein; Our club has more than five hundred members.; Unser Verein hat mehr als fünfhundert Mitglieder.
 sf-0042; Mitglied; member; ; A2; Freizeit/Sport/Verein; He has been a club member for ten years.; Er ist seit zehn Jahren Vereinsmitglied.
 sf-0043; Turnhalle; sports hall; gymnasium, gym; A2; Freizeit/Sport/Verein; The sports hall is closed during the holidays.; Die Turnhalle ist in den Ferien geschlossen.
 sf-0044; Fitnessstudio; gym; fitness studio; A2; Freizeit/Sport/Fitnessstudio; I go to the gym before work.; Ich gehe vor der Arbeit ins Fitnessstudio.
 sf-0045; Spieler; player; ; A2; Freizeit/Sport/Wettkampf; The best player got a small prize.; Der beste Spieler bekam einen kleinen Preis.
 sf-0046; Schiedsrichter; referee; umpire; A2; Freizeit/Sport/Wettkampf; The referee showed the player a yellow card.; Der Schiedsrichter zeigte dem Spieler eine Gelbe Karte.
-sf-0047; Zuschauer; spectator; ; A2; Freizeit/Sport/Wettkampf; Thousands of spectators watched the final game.; Tausende Zuschauer sahen das letzte Spiel.
+sf-0047; Zuschauer; spectator; viewer, audience; A2; Freizeit/Sport/Wettkampf; Thousands of spectators watched the final game.; Tausende Zuschauer sahen das letzte Spiel.
 sf-0048; Wettkampf; competition; contest; A2; Freizeit/Sport/Wettkampf; She won her first competition at twelve.; Sie gewann ihren ersten Wettkampf mit zwölf.
 sf-0049; Rennen; race; ; A2; Freizeit/Sport/Wettkampf; The race starts early on Sunday morning.; Das Rennen startet früh am Sonntagmorgen.
 sf-0050; Sieg; victory; win; A2; Freizeit/Sport/Wettkampf; The team celebrated the victory all night.; Die Mannschaft feierte den Sieg die ganze Nacht.
@@ -62,7 +62,7 @@ sf-0060; fit; fit; in shape; A2; Freizeit/Sport/Fitnessstudio; Regular training 
 sf-0061; Ausdauer; stamina; endurance; B1; Freizeit/Sport/Training; Long runs build stamina over the months.; Lange Läufe bauen über Monate Ausdauer auf.
 sf-0062; Kraft (viel Kraft in den Armen); strength; power; B1; Freizeit/Sport/Training; You need strength and technique for climbing.; Zum Klettern braucht man Kraft und Technik.
 sf-0063; Beweglichkeit; flexibility; mobility; B1; Freizeit/Sport/Training; Yoga improves flexibility and inner calm.; Yoga verbessert die Beweglichkeit und die innere Ruhe.
-sf-0064; Geschwindigkeit; speed; ; B1; Freizeit/Sport/Training; His speed on short distances is impressive.; Seine Geschwindigkeit auf kurzen Strecken ist beeindruckend.
+sf-0064; Geschwindigkeit; speed; velocity; B1; Freizeit/Sport/Training; His speed on short distances is impressive.; Seine Geschwindigkeit auf kurzen Strecken ist beeindruckend.
 sf-0065; Muskelkater; sore muscles; muscle soreness; B1; Freizeit/Sport/Training; I had sore muscles after the first lesson.; Nach der ersten Stunde hatte ich Muskelkater.
 sf-0066; Hantel; dumbbell; ; B1; Freizeit/Sport/Fitnessstudio; He lifts a heavy dumbbell with each arm.; Er hebt mit jedem Arm eine schwere Hantel.
 sf-0067; Laufband (im Fitnessstudio); treadmill; ; B1; Freizeit/Sport/Fitnessstudio; She runs on the treadmill when it rains.; Bei Regen läuft sie auf dem Laufband.
@@ -94,12 +94,12 @@ sf-0092; Schläger; racket; bat; B1; Freizeit/Sport/Ausrüstung; My new racket i
 sf-0093; Netz; net; ; B1; Freizeit/Sport/Ausrüstung; The ball touched the net and fell back.; Der Ball berührte das Netz und fiel zurück.
 sf-0094; Pfeife; whistle; ; B1; Freizeit/Sport/Ausrüstung; The coach blew his whistle twice loudly.; Der Trainer blies zweimal laut in seine Pfeife.
 sf-0095; Matte; mat; ; B1; Freizeit/Sport/Ausrüstung; Put the mats away after the lesson.; Räumt die Matten nach der Stunde weg.
-sf-0096; Leistung; performance; achievement; B2; Freizeit/Sport/Training; Her performance improved clearly over the winter.; Ihre Leistung verbesserte sich über den Winter deutlich.
+sf-0096; Leistung; performance; achievement, accomplishment; B2; Freizeit/Sport/Training; Her performance improved clearly over the winter.; Ihre Leistung verbesserte sich über den Winter deutlich.
 sf-0097; Ehrgeiz; ambition; ; B2; Freizeit/Sport/Training; His ambition drives him to train daily.; Sein Ehrgeiz treibt ihn zu täglichem Training.
 sf-0098; Disziplin; discipline; ; B2; Freizeit/Sport/Training; Success in sport needs discipline and patience.; Erfolg im Sport braucht Disziplin und Geduld.
 sf-0099; Taktik; tactics; tactic; B2; Freizeit/Sport/Wettkampf; The coach changed the tactics at half-time.; Der Trainer änderte zur Halbzeit die Taktik.
 sf-0100; Strategie; strategy; ; B2; Freizeit/Sport/Wettkampf; Their strategy was simple but very effective.; Ihre Strategie war einfach, aber sehr wirkungsvoll.
-sf-0101; Gegner; opponent; ; B2; Freizeit/Sport/Wettkampf; You should never underestimate an unknown opponent.; Man sollte einen unbekannten Gegner nie unterschätzen.
+sf-0101; Gegner; opponent; rival, adversary; B2; Freizeit/Sport/Wettkampf; You should never underestimate an unknown opponent.; Man sollte einen unbekannten Gegner nie unterschätzen.
 sf-0102; Rivale; rival; ; B2; Freizeit/Sport/Wettkampf; The two rivals meet again in the final.; Die beiden Rivalen treffen im Finale wieder aufeinander.
 sf-0103; Favorit; favourite; favorite; B2; Freizeit/Sport/Wettkampf; The favourite lost surprisingly in the first round.; Der Favorit verlor überraschend in der ersten Runde.
 sf-0104; Außenseiter; underdog; outsider; B2; Freizeit/Sport/Wettkampf; The underdog surprised everyone with a clear win.; Der Außenseiter überraschte alle mit einem klaren Sieg.
@@ -130,8 +130,8 @@ sf-0128; Breitensport; grassroots sport; recreational sport; C1; Freizeit/Sport/
 sf-0129; Doping; doping; ; C1; Freizeit/Sport/Wettkampf; Doping destroys the fairness of every competition.; Doping zerstört die Fairness jedes Wettkampfs.
 sf-0130; Dopingkontrolle; drug test; doping control; C1; Freizeit/Sport/Wettkampf; The winner had to pass a drug test.; Der Sieger musste zur Dopingkontrolle gehen.
 sf-0131; Sportsgeist; sportsmanship; fair play; C1; Freizeit/Sport/Wettkampf; He showed true sportsmanship after the bitter defeat.; Nach der bitteren Niederlage zeigte er wahren Sportsgeist.
-sf-0132; Ehrenamt; voluntary work; volunteering, volunteer work; C1; Freizeit/Sport/Verein; The club only works because of voluntary work.; Der Verein funktioniert nur dank des Ehrenamts.
-sf-0133; Vorstand; board; committee; C1; Freizeit/Sport/Verein; The board decided to renovate the sports hall.; Der Vorstand beschloss, die Turnhalle zu renovieren.
+sf-0132; Ehrenamt; voluntary work; volunteering, volunteer work, honorary post; C1; Freizeit/Sport/Verein; The club only works because of voluntary work.; Der Verein funktioniert nur dank des Ehrenamts.
+sf-0133; Vorstand; board; committee, management board, executive board; C1; Freizeit/Sport/Verein; The board decided to renovate the sports hall.; Der Vorstand beschloss, die Turnhalle zu renovieren.
 sf-0134; Satzung; statutes; constitution; C1; Freizeit/Sport/Verein; The statutes define the purpose of the club.; Die Satzung legt den Zweck des Vereins fest.
 sf-0135; Jahreshauptversammlung; annual general meeting; AGM; C1; Freizeit/Sport/Verein; The annual general meeting elects a new board.; Die Jahreshauptversammlung wählt einen neuen Vorstand.
 sf-0136; Nachwuchsförderung; youth development; ; C1; Freizeit/Sport/Verein; The club invests heavily in youth development.; Der Verein investiert stark in die Nachwuchsförderung.

@@ -2,7 +2,7 @@
 id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Niederländisch; Beispiel Deutsch
 nl-xd-0001; Wahllokal; het stembureau; ; C1; Gesellschaft/Politik/Staat & Wahlen; Het stembureau gaat om acht uur 's ochtends open.; Das Wahllokal öffnet um acht Uhr morgens.
 nl-xd-0002; Stimmzettel; het stembiljet; ; C1; Gesellschaft/Politik/Staat & Wahlen; Zet een kruisje op het stembiljet.; Mach ein Kreuz auf dem Stimmzettel.
-nl-xd-0003; abstimmen; stemmen; ; B1; Gesellschaft/Politik/Demokratie; De klas stemde over de datum van het uitje.; Die Klasse stimmte über den Termin des Ausflugs ab.
+nl-xd-0003; abstimmen; stemmen; kiezen; B1; Gesellschaft/Politik/Demokratie; De klas stemde over de datum van het uitje.; Die Klasse stimmte über den Termin des Ausflugs ab.
 nl-xd-0004; Wahlergebnis; de verkiezingsuitslag; het verkiezingsresultaat; B1; Gesellschaft/Politik/Staat & Wahlen; De verkiezingsuitslag werd laat in de nacht bekendgemaakt.; Das Wahlergebnis wurde spät in der Nacht bekannt gegeben.
 nl-xd-0005; Ministerium; het ministerie; ; B1; Gesellschaft/Politik/Staat & Wahlen; Zij werkt voor het ministerie van Onderwijs.; Sie arbeitet für das Bildungsministerium.
 nl-xd-0006; Gesetzentwurf; het wetsvoorstel; het wetsontwerp; C1; Gesellschaft/Politik/Staat & Wahlen; Het parlement bespreekt volgende week het wetsvoorstel.; Das Parlament berät nächste Woche über den Gesetzentwurf.
@@ -81,7 +81,7 @@ nl-xd-0078; Räuber; de rover; de overvaller; B1; Gesellschaft/Recht; De rovers 
 nl-xd-0079; Mord; de moord; ; B1; Gesellschaft/Recht; De commissaris probeert de moord op te lossen.; Der Kommissar versucht, den Mord aufzuklären.
 nl-xd-0080; Mörder; de moordenaar; ; B1; Gesellschaft/Recht; Aan het eind van het boek horen we wie de moordenaar is.; Am Ende des Buches erfahren wir, wer der Mörder ist.
 nl-xd-0081; ermorden; vermoorden; ; B2; Gesellschaft/Recht; De koning werd door zijn eigen broer vermoord.; Der König wurde von seinem eigenen Bruder ermordet.
-nl-xd-0082; töten; doden; ; B1; Gesellschaft/Recht; De jager wilde de ree niet doden.; Der Jäger wollte das Reh nicht töten.
+nl-xd-0082; töten; doden; iemand doden, vermoorden, iemand vermoorden, doodmaken; B1; Gesellschaft/Recht; De jager wilde de ree niet doden.; Der Jäger wollte das Reh nicht töten.
 nl-xd-0083; Betrug; het bedrog; de oplichting, de fraude; B2; Gesellschaft/Recht; Ze voelde zich door zijn bedrog diep gekwetst.; Sie fühlte sich durch seinen Betrug tief verletzt.
 nl-xd-0084; Betrüger; de oplichter; de bedrieger, de fraudeur; B2; Gesellschaft/Recht; Een oplichter belde en vroeg naar haar bankgegevens.; Ein Betrüger rief an und fragte nach ihren Bankdaten.
 nl-xd-0085; Verdächtiger; de verdachte; ; B2; Gesellschaft/Recht; De politie zoekt nog naar de verdachte.; Die Polizei sucht noch nach dem Verdächtigen.
@@ -147,7 +147,7 @@ nl-xd-0144; Seele; de ziel; ; B1; Gesellschaft/Religion; Veel religies geloven d
 nl-xd-0145; Sünde; de zonde; ; B2; Gesellschaft/Religion; In de Bijbel is liegen een zonde.; In der Bibel ist Lügen eine Sünde.
 nl-xd-0146; heilig; heilig; ; B1; Gesellschaft/Religion; Jeruzalem is voor drie religies een heilige stad.; Jerusalem ist für drei Religionen eine heilige Stadt.
 nl-xd-0147; Heiliger; de heilige; ; B2; Gesellschaft/Religion; De kerk is genoemd naar een heilige uit de streek.; Die Kirche ist nach einem Heiligen aus der Gegend benannt.
-nl-xd-0148; Kreuz; het kruis; ; A2; Gesellschaft/Religion; Boven de deur hangt een houten kruis.; Über der Tür hängt ein Kreuz aus Holz.
+nl-xd-0148; Kreuz; het kruis; het kruisje; A2; Gesellschaft/Religion; Boven de deur hangt een houten kruis.; Über der Tür hängt ein Kreuz aus Holz.
 nl-xd-0149; taufen; dopen; ; C1; Gesellschaft/Religion; De baby werd in de dorpskerk gedoopt.; Das Baby wurde in der Dorfkirche getauft.
 nl-xd-0150; Konfirmation; de belijdenis; de confirmatie; C1; Gesellschaft/Religion; Voor haar belijdenis kreeg ze van haar tante een horloge.; Zur Konfirmation bekam sie von ihrer Tante eine Uhr.
 nl-xd-0151; segnen; zegenen; ; B2; Gesellschaft/Religion; De pastoor zegende het jonge paar.; Der Pfarrer segnete das junge Paar.
@@ -273,7 +273,7 @@ nl-xd-0270; begabt; begaafd; getalenteerd; B1; Kultur/Kunst & Museum; Hij is een
 nl-xd-0271; kreativ; creatief; ; B1; Kultur/Kunst & Museum; In de tekenles mogen we creatief zijn.; Im Kunstunterricht dürfen wir kreativ sein.
 nl-xd-0272; Kreativität; de creativiteit; ; B2; Kultur/Kunst & Museum; Dit werk vereist veel creativiteit.; Diese Arbeit erfordert viel Kreativität.
 nl-xd-0273; Inspiration; de inspiratie; ; B2; Kultur/Kunst & Museum; De zee was zijn grootste inspiratie.; Das Meer war seine größte Inspiration.
-nl-xd-0274; Eintritt; de toegang; de entree; A2; Kultur/Kunst & Museum; Op zondag is de toegang tot het museum gratis.; Sonntags ist der Eintritt ins Museum frei.
+nl-xd-0274; Eintritt; de toegang; de entree, de toegangsprijs; A2; Kultur/Kunst & Museum; Op zondag is de toegang tot het museum gratis.; Sonntags ist der Eintritt ins Museum frei.
 nl-xd-0275; Graffiti; de graffiti; ; B1; Kultur/Kunst & Museum; Sommige mensen vinden graffiti echte kunst.; Manche Leute halten Graffiti für echte Kunst.
 nl-xd-0276; Held; de held; ; A2; Kultur/Literatur; De held van het verhaal is een jonge boer.; Der Held der Geschichte ist ein junger Bauer.
 nl-xd-0277; Bösewicht; de schurk; de slechterik; B1; Kultur/Literatur; Aan het einde wordt de schurk gepakt.; Am Ende wird der Bösewicht gefasst.
@@ -295,7 +295,7 @@ nl-xd-0292; Science-Fiction; de sciencefiction; ; B1; Kultur/Literatur; Mijn bro
 nl-xd-0293; Theaterstück; het toneelstuk; ; A2; Kultur/Theater & Film; Onze klas voert aan het einde van het schooljaar een toneelstuk op.; Unsere Klasse führt zum Schuljahresende ein Theaterstück auf.
 nl-xd-0294; Drama; het drama; ; B1; Kultur/Theater & Film; Het drama gaat over een gezin in crisis.; Das Drama handelt von einer Familie in der Krise.
 nl-xd-0295; Akt (der erste Akt eines Stücks); het bedrijf; de akte; B2; Kultur/Theater & Film; De held sterft in het laatste bedrijf.; Der Held stirbt im letzten Akt.
-nl-xd-0296; Szene; de scène; ; B1; Kultur/Theater & Film; De beste scène van de film speelt zich af op het strand.; Die beste Szene des Films spielt am Strand.
+nl-xd-0296; Szene; de scène; het toneel; B1; Kultur/Theater & Film; De beste scène van de film speelt zich af op het strand.; Die beste Szene des Films spielt am Strand.
 nl-xd-0297; Musical; de musical; ; A2; Kultur/Theater & Film; We hebben in Londen een musical gezien.; Wir haben in London ein Musical gesehen.
 nl-xd-0298; Ballett; het ballet; ; A2; Kultur/Theater & Film; Mijn kleine zus gaat twee keer per week naar ballet.; Meine kleine Schwester geht zweimal pro Woche zum Ballett.
 nl-xd-0299; Tänzer; de danser; ; A2; Kultur/Theater & Film; De dansers oefenden elke dag urenlang.; Die Tänzer übten jeden Tag stundenlang.
@@ -431,7 +431,7 @@ nl-xd-0428; Rutsche; de glijbaan; ; A2; Freizeit/Spiele; De glijbaan in het park
 nl-xd-0429; Verstecken; verstoppertje; ; A2; Freizeit/Spiele; Laten we in de tuin verstoppertje spelen.; Lass uns im Garten Verstecken spielen.
 nl-xd-0430; Drachen (einen Drachen steigen lassen); de vlieger; ; A2; Freizeit/Spiele; In de herfst laten we op de velden onze vlieger op.; Im Herbst lassen wir auf den Feldern unseren Drachen steigen.
 nl-xd-0431; Videospiel; het videospel; de videogame; A2; Freizeit/Spiele; Hij besteedt te veel tijd aan videospellen.; Er verbringt zu viel Zeit mit Videospielen.
-nl-xd-0432; Computerspiel; het computerspel; ; A2; Freizeit/Spiele; Dit computerspel is voor kinderen boven de twaalf.; Dieses Computerspiel ist für Kinder über zwölf.
+nl-xd-0432; Computerspiel; het computerspel; de game, de computergame; A2; Freizeit/Spiele; Dit computerspel is voor kinderen boven de twaalf.; Dieses Computerspiel ist für Kinder über zwölf.
 nl-xd-0433; Spielkonsole; de spelcomputer; de spelconsole, de gameconsole; B1; Freizeit/Spiele; Hij heeft voor kerst een nieuwe spelcomputer gekregen.; Er hat zu Weihnachten eine neue Spielkonsole bekommen.
 nl-xd-0434; würfeln (beim Brettspiel würfeln); dobbelen; met de dobbelsteen gooien; A2; Freizeit/Spiele; Nu is het jouw beurt om te dobbelen.; Jetzt bist du dran zu würfeln.
 nl-xd-0435; Rätsel; het raadsel; ; A2; Freizeit/Spiele; Kun je dit raadsel in één minuut oplossen?; Kannst du dieses Rätsel in einer Minute lösen?

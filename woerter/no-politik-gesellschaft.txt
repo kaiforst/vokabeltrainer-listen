@@ -1,7 +1,7 @@
 # Norwegisch: Politik & Gesellschaft
 id; Deutsch; Norwegisch; Weitere Antworten; Niveau; Themen; Beispiel Norwegisch; Beispiel Deutsch
 no-pg-0001; Land (ein fremdes Land); et land; ; A1; Gesellschaft/Politik/Staat & Wahlen; Tyskland er et stort land i Europa.; Deutschland ist ein großes Land in Europa.
-no-pg-0002; Stadt; en by; ; A1; Gesellschaft/Soziales; Byen vår bygger et nytt bibliotek.; Unsere Stadt baut eine neue Bibliothek.
+no-pg-0002; Stadt; en by; en storby; A1; Gesellschaft/Soziales; Byen vår bygger et nytt bibliotek.; Unsere Stadt baut eine neue Bibliothek.
 no-pg-0003; Mensch; et menneske; ; A1; Gesellschaft/Soziales; Hvert menneske fortjener respekt og verdighet.; Jeder Mensch verdient Respekt und Würde.
 no-pg-0004; Leute; folk; mennesker; A1; Gesellschaft/Soziales; Mye folk kom til borgermøtet i går.; Viele Leute kamen gestern zur Bürgerversammlung.
 no-pg-0005; Familie; en familie; ; A1; Gesellschaft/Soziales; Familien min bor i en liten by.; Meine Familie wohnt in einer kleinen Stadt.
@@ -29,7 +29,7 @@ no-pg-0026; Recht; en rett; en rettighet; A2; Gesellschaft/Recht; Alle i Norge h
 no-pg-0027; Meinung; en mening; ; A2; Gesellschaft/Politik/Demokratie; Alle kan åpent si sin mening her.; Jeder darf hier offen seine Meinung sagen.
 no-pg-0028; Demonstration; en demonstrasjon; ; A2; Gesellschaft/Politik/Demokratie; Tusenvis deltok i demonstrasjonen i hovedstaden.; Tausende nahmen an der Demonstration in der Hauptstadt teil.
 no-pg-0029; Gericht (vor Gericht gehen); en domstol; ; A2; Gesellschaft/Recht; Domstolen avgjør saken i morgen klokka ti.; Das Gericht entscheidet den Fall morgen.
-no-pg-0030; Verein; en forening; ; A2; Gesellschaft/Ehrenamt; Foreningen vår arrangerer sommerfest hvert år.; Unser Verein organisiert jedes Jahr ein Sommerfest.
+no-pg-0030; Verein; en forening; en klubb; A2; Gesellschaft/Ehrenamt; Foreningen vår arrangerer sommerfest hvert år.; Unser Verein organisiert jedes Jahr ein Sommerfest.
 no-pg-0031; Mitglied; et medlem; ; A2; Gesellschaft/Ehrenamt; Hun har vært medlem i ti år.; Sie ist seit zehn Jahren Mitglied.
 no-pg-0032; Nachrichten; nyheter; ; A2; Gesellschaft/Politik/Demokratie; Jeg ser på nyhetene hver kveld klokka åtte.; Ich schaue jeden Abend um acht die Nachrichten.
 no-pg-0033; diskutieren; å diskutere; å drøfte; A2; Gesellschaft/Politik/Demokratie; Vi diskuterer ofte politikk rundt middagsbordet.; Wir diskutieren oft am Esstisch über Politik.
@@ -70,7 +70,7 @@ no-pg-0067; Flüchtling; en flyktning; ; B1; Gesellschaft/Soziales; Flyktningen 
 no-pg-0068; Einwanderung; en innvandring; ; B1; Gesellschaft/Soziales; Innvandring har preget dette landet i flere tiår.; Die Einwanderung prägt dieses Land seit Jahrzehnten.
 no-pg-0069; Ausländer; en utlending; ; B1; Gesellschaft/Soziales; Mange utlendinger jobber på sykehuset her.; Viele Ausländer arbeiten im örtlichen Krankenhaus.
 no-pg-0070; Staatsbürgerschaft; et statsborgerskap; ; B1; Gesellschaft/Politik/Staat & Wahlen; Hun søkte om statsborgerskap etter åtte år.; Sie beantragte nach acht Jahren die Staatsbürgerschaft.
-no-pg-0071; Ehrenamt; en frivillighet; ; B1; Gesellschaft/Ehrenamt; Frivilligheten holder mange idrettslag i live.; Das Ehrenamt hält viele Sportvereine am Leben.
+no-pg-0071; Ehrenamt; en frivillighet; frivillig arbeid; B1; Gesellschaft/Ehrenamt; Frivilligheten holder mange idrettslag i live.; Das Ehrenamt hält viele Sportvereine am Leben.
 no-pg-0072; Freiwilliger; en frivillig; ; B1; Gesellschaft/Ehrenamt; Hver frivillig jobber fire timer i uka.; Jeder Freiwillige arbeitet vier Stunden pro Woche.
 no-pg-0073; spenden; å donere; ; B1; Gesellschaft/Ehrenamt; Vi donerer hver måned penger til Frelsesarmeen.; Wir spenden Geld an die örtliche Tafel.
 no-pg-0074; Spende; en donasjon; ; B1; Gesellschaft/Ehrenamt; Foreningen fikk en stor donasjon forrige måned.; Der Verein erhielt letzten Monat eine große Spende.
@@ -81,20 +81,20 @@ no-pg-0078; Öffentlichkeit; en offentlighet; en allmennhet; B2; Gesellschaft/Po
 no-pg-0079; Behörde; en myndighet; ; B2; Gesellschaft/Politik/Staat & Wahlen; Myndigheten behandlet søknaden min innen to uker.; Die Behörde bearbeitete meinen Antrag innerhalb von zwei Wochen.
 no-pg-0080; Verwaltung; en administrasjon; en forvaltning; B2; Gesellschaft/Politik/Staat & Wahlen; Kommunens administrasjon vil digitalisere tjenestene sine.; Die Stadtverwaltung will ihre Dienstleistungen digitalisieren.
 no-pg-0081; Beamter; en tjenestemann; en embetsmann; B2; Gesellschaft/Politik/Staat & Wahlen; Tjenestemannen gikk nøye gjennom papirene mine.; Der Beamte prüfte meine Unterlagen sorgfältig.
-no-pg-0082; Gemeinde; en kommune; ; B2; Gesellschaft/Politik/Staat & Wahlen; Kommunen pusser opp det gamle rådhuset.; Die Gemeinde renoviert das alte Rathaus.
+no-pg-0082; Gemeinde; en kommune; et fellesskap, et samfunn; B2; Gesellschaft/Politik/Staat & Wahlen; Kommunen pusser opp det gamle rådhuset.; Die Gemeinde renoviert das alte Rathaus.
 no-pg-0083; Innenpolitik; en innenrikspolitikk; ; B2; Gesellschaft/Politik/Staat & Wahlen; Innenrikspolitikken preget hele debatten på TV i går.; Die Innenpolitik beherrschte die Debatte im Fernsehen.
 no-pg-0084; Außenpolitik; en utenrikspolitikk; ; B2; Gesellschaft/Politik/Staat & Wahlen; Ministeren forklarte målene for utenrikspolitikken sin.; Der Minister erklärte die Ziele seiner Außenpolitik.
 no-pg-0085; Botschafter; en ambassadør; ; B2; Gesellschaft/Politik/Staat & Wahlen; Ambassadøren møtte presidenten i Oslo i morges.; Der Botschafter traf den Präsidenten heute Morgen.
 no-pg-0086; Verhandlung; en forhandling; ; B2; Gesellschaft/Politik/Staat & Wahlen; Forhandlingen varte langt ut i natten.; Die Verhandlung dauerte bis tief in die Nacht.
 no-pg-0087; Abkommen; en avtale; ; B2; Gesellschaft/Politik/Staat & Wahlen; Begge landene undertegnet avtalen i Genève.; Beide Länder unterzeichneten das Abkommen in Genf.
-no-pg-0088; Vertrag; en traktat; ; B2; Gesellschaft/Politik/Staat & Wahlen; Traktaten avsluttet til slutt konflikten mellom de to naboene.; Der Vertrag beendete den Konflikt zwischen den Nachbarn.
+no-pg-0088; Vertrag; en traktat; en kontrakt, en avtale; B2; Gesellschaft/Politik/Staat & Wahlen; Traktaten avsluttet til slutt konflikten mellom de to naboene.; Der Vertrag beendete den Konflikt zwischen den Nachbarn.
 no-pg-0089; Bündnis; en allianse; ; B2; Gesellschaft/Politik/Staat & Wahlen; Alliansen ble stiftet like etter den store krigen.; Das Bündnis wurde nach dem Krieg gegründet.
 no-pg-0090; Macht; en makt; ; B2; Gesellschaft/Politik/Demokratie; For mye makt på få hender er farlig.; Zu viel Macht in wenigen Händen ist gefährlich.
 no-pg-0091; Einfluss; en innflytelse; en påvirkning; B2; Gesellschaft/Politik/Demokratie; Lobbygrupper har stor innflytelse på nye lover.; Lobbygruppen haben großen Einfluss auf neue Gesetze.
 no-pg-0092; Verantwortung; et ansvar; ; B2; Gesellschaft/Politik/Demokratie; Ministeren tok det fulle ansvaret for feilen.; Der Minister übernahm die Verantwortung für den Fehler.
 no-pg-0093; Debatte; en debatt; ; B2; Gesellschaft/Politik/Demokratie; Debatten om den nye flyplassen varte i timevis.; Die Debatte über den neuen Flughafen dauerte Stunden.
 no-pg-0094; Rede; en tale; ; B2; Gesellschaft/Politik/Demokratie; Talen hennes rørte mange i salen.; Ihre Rede bewegte viele Menschen im Saal.
-no-pg-0095; Umfrage; en meningsmåling; en måling; B2; Gesellschaft/Politik/Demokratie; Den nyeste meningsmålingen viser et jevnt kappløp.; Die neueste Umfrage zeigt ein knappes Rennen.
+no-pg-0095; Umfrage; en meningsmåling; en måling, en spørreundersøkelse; B2; Gesellschaft/Politik/Demokratie; Den nyeste meningsmålingen viser et jevnt kappløp.; Die neueste Umfrage zeigt ein knappes Rennen.
 no-pg-0096; Wähler; en velger; ; B2; Gesellschaft/Politik/Staat & Wahlen; Mange velgere bestemte seg først på valgdagen.; Viele Wähler entschieden sich erst am Wahltag.
 no-pg-0097; Wahlbeteiligung; en valgdeltakelse; ; B2; Gesellschaft/Politik/Staat & Wahlen; Valgdeltakelsen nådde en ny rekord i år.; Die Wahlbeteiligung erreichte dieses Jahr einen Rekord.
 no-pg-0098; Volksabstimmung; en folkeavstemning; ; B2; Gesellschaft/Politik/Demokratie; Folkeavstemningen om tunnelen holdes i mai.; Die Volksabstimmung über den Tunnel findet im Mai statt.
@@ -113,7 +113,7 @@ no-pg-0110; Berufung (in Berufung gehen); en anke; ; B2; Gesellschaft/Recht; Adv
 no-pg-0111; Beweis; et bevis; ; B2; Gesellschaft/Recht; Retten fant ikke noe bevis mot sjåføren.; Das Gericht fand keinen Beweis gegen den Fahrer.
 no-pg-0112; Staatsanwalt; en statsadvokat; en aktor; B2; Gesellschaft/Recht; Statsadvokaten krevde en veldig lang fengselsstraff for mannen.; Der Staatsanwalt forderte eine lange Haftstrafe.
 no-pg-0113; Angeklagter; en tiltalt; ; B2; Gesellschaft/Recht; Den tiltalte tiet under hele rettssaken.; Der Angeklagte schwieg während des Prozesses.
-no-pg-0114; Sozialleistungen; velferdsytelser; trygdeytelser; B2; Gesellschaft/Soziales; Velferdsytelser hjelper familier med lav inntekt.; Sozialleistungen helfen Familien mit geringem Einkommen.
+no-pg-0114; Sozialleistungen; velferdsytelser; trygdeytelser, sosiale ytelser, velferdsordninger; B2; Gesellschaft/Soziales; Velferdsytelser hjelper familier med lav inntekt.; Sozialleistungen helfen Familien mit geringem Einkommen.
 no-pg-0115; Integration; en integrering; ; B2; Gesellschaft/Soziales; Språkkurs er nøkkelen til vellykket integrering.; Sprachkurse sind der Schlüssel zu gelungener Integration.
 no-pg-0116; Rechtsstaatlichkeit; en rettsstat; ; C1; Gesellschaft/Recht; Rettsstaten beskytter borgerne mot statlig vilkårlighet.; Die Rechtsstaatlichkeit schützt Bürger vor staatlicher Willkür.
 no-pg-0117; Gewaltenteilung; en maktfordeling; ; C1; Gesellschaft/Politik/Demokratie; Maktfordelingen i et demokrati hindrer misbruk av makt.; Die Gewaltenteilung verhindert den Missbrauch von Macht.

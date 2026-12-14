@@ -3,11 +3,11 @@ id; Deutsch; Spanisch; Weitere Antworten; Niveau; Themen; Beispiel Spanisch; Bei
 es-wf-0001; Geld; el dinero; la plata; A1; Wirtschaft/Finanzen/Geld & Zahlung; ¿Cuánto dinero llevas encima?; Wie viel Geld hast du dabei?
 es-wf-0002; kaufen; comprar; adquirir; A1; Wirtschaft/Finanzen/Markt & Handel; Hoy queremos comprar pan fresco.; Wir wollen heute frisches Brot kaufen.
 es-wf-0003; verkaufen; vender; ; A1; Wirtschaft/Finanzen/Markt & Handel; Quiere vender su coche viejo.; Er will sein altes Auto verkaufen.
-es-wf-0004; bezahlen; pagar; ; A1; Wirtschaft/Finanzen/Geld & Zahlung; ¿Puedo pagar aquí con tarjeta?; Kann ich hier mit Karte bezahlen?
-es-wf-0005; Preis (ein günstiger Preis); el precio; ; A1; Wirtschaft/Finanzen/Markt & Handel; El precio del café ha vuelto a subir.; Der Preis für Kaffee ist wieder gestiegen.
+es-wf-0004; bezahlen; pagar; abonar; A1; Wirtschaft/Finanzen/Geld & Zahlung; ¿Puedo pagar aquí con tarjeta?; Kann ich hier mit Karte bezahlen?
+es-wf-0005; Preis (ein günstiger Preis); el precio; el coste; A1; Wirtschaft/Finanzen/Markt & Handel; El precio del café ha vuelto a subir.; Der Preis für Kaffee ist wieder gestiegen.
 es-wf-0006; teuer; caro; costoso; A1; Wirtschaft/Finanzen/Markt & Handel; Este hotel es demasiado caro para nosotros.; Dieses Hotel ist zu teuer für uns.
 es-wf-0007; billig; barato; económico; A1; Wirtschaft/Finanzen/Markt & Handel; Hoy la verdura está barata en el mercado.; Gemüse ist heute auf dem Markt billig.
-es-wf-0008; Geschäft (im Geschäft einkaufen); la tienda; el comercio, el negocio; A1; Wirtschaft/Finanzen/Markt & Handel; La tienda abre a las nueve de la mañana.; Das Geschäft öffnet um neun Uhr morgens.
+es-wf-0008; Geschäft (im Geschäft einkaufen); la tienda; el comercio, el negocio, el establecimiento; A1; Wirtschaft/Finanzen/Markt & Handel; La tienda abre a las nueve de la mañana.; Das Geschäft öffnet um neun Uhr morgens.
 es-wf-0009; arbeiten; trabajar; ; A1; Wirtschaft/Finanzen/Arbeit & Einkommen; Trabaja en un banco de Fráncfort.; Sie arbeitet in einer Bank in Frankfurt.
 es-wf-0010; Firma; la empresa; la firma, la compañía; A1; Wirtschaft/Finanzen/Unternehmen; Mi empresa tiene oficinas en tres ciudades.; Meine Firma hat Büros in drei Städten.
 es-wf-0011; Bank (Geld auf die Bank bringen); el banco; ; A2; Wirtschaft/Finanzen/Bank; El banco cierra a las cuatro de la tarde.; Die Bank schließt um vier Uhr nachmittags.
@@ -17,39 +17,39 @@ es-wf-0014; Kunde; el cliente; la clienta; A2; Wirtschaft/Finanzen/Markt & Hande
 es-wf-0015; Rechnung; la factura; ; A2; Wirtschaft/Finanzen/Unternehmen; Por favor, envíe la factura antes de final de mes.; Bitte schicken Sie die Rechnung bis Ende des Monats.
 es-wf-0016; Wirtschaft; la economía; ; A2; Wirtschaft/Finanzen/Konjunktur; Este año la economía crece despacio.; Die Wirtschaft wächst dieses Jahr langsam.
 es-wf-0017; Markt; el mercado; ; A2; Wirtschaft/Finanzen/Markt & Handel; El mercado de los coches eléctricos crece deprisa.; Der Markt für Elektroautos wächst schnell.
-es-wf-0018; Angebot; la oferta; ; A2; Wirtschaft/Finanzen/Markt & Handel; La oferta solo es válida hasta el viernes.; Das Angebot gilt nur bis Freitag.
+es-wf-0018; Angebot; la oferta; la propuesta, la proposición, el presupuesto, la cotización, la promoción; A2; Wirtschaft/Finanzen/Markt & Handel; La oferta solo es válida hasta el viernes.; Das Angebot gilt nur bis Freitag.
 es-wf-0019; verdienen; ganar; cobrar; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Como ingeniera gana un buen dinero.; Sie verdient als Ingenieurin gutes Geld.
 es-wf-0020; Gehalt; el sueldo; el salario; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; El sueldo se paga a final de mes.; Das Gehalt wird am Ende des Monats gezahlt.
-es-wf-0021; Lohn (der Lohn pro Stunde); el salario; el jornal, la paga; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; El salario se paga en efectivo cada semana.; Der Lohn wird jede Woche bar ausgezahlt.
+es-wf-0021; Lohn (der Lohn pro Stunde); el salario; el jornal, la paga, el sueldo; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; El salario se paga en efectivo cada semana.; Der Lohn wird jede Woche bar ausgezahlt.
 es-wf-0022; Chef; el jefe; la jefa; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Mi jefe está hoy de viaje de negocios.; Mein Chef ist heute auf Geschäftsreise.
-es-wf-0023; Mitarbeiter; el empleado; la empleada, el trabajador, la trabajadora; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; La empresa contrató a veinte empleados nuevos esta primavera.; Die Firma stellte in diesem Frühjahr zwanzig neue Mitarbeiter ein.
-es-wf-0024; Beruf; la profesión; el oficio; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; La enfermería es una profesión dura pero importante.; Pflege ist ein anstrengender, aber wichtiger Beruf.
-es-wf-0025; Arbeitgeber; el empleador; la empleadora, la empresa; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Mi empleador me paga el billete de tren.; Mein Arbeitgeber bezahlt das Zugticket.
+es-wf-0023; Mitarbeiter; el empleado; la empleada, el trabajador, la trabajadora, el colaborador, la colaboradora, el miembro del equipo; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; La empresa contrató a veinte empleados nuevos esta primavera.; Die Firma stellte in diesem Frühjahr zwanzig neue Mitarbeiter ein.
+es-wf-0024; Beruf; la profesión; el oficio, la ocupación; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; La enfermería es una profesión dura pero importante.; Pflege ist ein anstrengender, aber wichtiger Beruf.
+es-wf-0025; Arbeitgeber; el empleador; la empleadora, la empresa, el empresario, el patrón; A2; Wirtschaft/Finanzen/Arbeit & Einkommen; Mi empleador me paga el billete de tren.; Mein Arbeitgeber bezahlt das Zugticket.
 es-wf-0026; Steuer; el impuesto; ; A2; Wirtschaft/Finanzen/Steuern; El impuesto sobre el combustible volvió a subir en enero.; Die Steuer auf Kraftstoff stieg im Januar erneut.
 es-wf-0027; Kredit; el préstamo; el crédito; A2; Wirtschaft/Finanzen/Bank; Pidieron un préstamo para comprar la casa.; Sie nahmen einen Kredit auf, um das Haus zu kaufen.
-es-wf-0028; Zinsen; los intereses; ; A2; Wirtschaft/Finanzen/Bank; Ahora mismo el banco paga muy pocos intereses.; Die Bank zahlt im Moment sehr wenig Zinsen.
+es-wf-0028; Zinsen; los intereses; el interés; A2; Wirtschaft/Finanzen/Bank; Ahora mismo el banco paga muy pocos intereses.; Die Bank zahlt im Moment sehr wenig Zinsen.
 es-wf-0029; Versicherung; el seguro; la aseguradora; A2; Wirtschaft/Finanzen/Geld & Zahlung; El seguro pagó los daños por agua.; Die Versicherung bezahlte den Wasserschaden.
-es-wf-0030; Bargeld; el dinero en efectivo; el efectivo, el dinero en metálico; A2; Wirtschaft/Finanzen/Geld & Zahlung; Nunca llevo mucho dinero en efectivo.; Ich habe nie viel Bargeld dabei.
+es-wf-0030; Bargeld; el dinero en efectivo; el efectivo, el dinero en metálico, el metálico; A2; Wirtschaft/Finanzen/Geld & Zahlung; Nunca llevo mucho dinero en efectivo.; Ich habe nie viel Bargeld dabei.
 es-wf-0031; Kasse; la caja; ; A2; Wirtschaft/Finanzen/Markt & Handel; En la caja había una cola larga.; An der Kasse gab es eine lange Schlange.
-es-wf-0032; Quittung; el recibo; el tique, el ticket; A2; Wirtschaft/Finanzen/Geld & Zahlung; Por favor, guarde el recibo para la garantía.; Bitte bewahren Sie die Quittung für die Garantie auf.
-es-wf-0033; bestellen; pedir; encargar; A2; Wirtschaft/Finanzen/Markt & Handel; Hemos pedido sillas nuevas para la oficina.; Wir haben neue Stühle für das Büro bestellt.
-es-wf-0034; liefern; entregar; repartir, suministrar; A2; Wirtschaft/Finanzen/Markt & Handel; La tienda entrega los muebles en cinco días.; Das Geschäft liefert Möbel innerhalb von fünf Tagen.
+es-wf-0032; Quittung; el recibo; el tique, el ticket, el comprobante; A2; Wirtschaft/Finanzen/Geld & Zahlung; Por favor, guarde el recibo para la garantía.; Bitte bewahren Sie die Quittung für die Garantie auf.
+es-wf-0033; bestellen; pedir; encargar, hacer un pedido; A2; Wirtschaft/Finanzen/Markt & Handel; Hemos pedido sillas nuevas para la oficina.; Wir haben neue Stühle für das Büro bestellt.
+es-wf-0034; liefern; entregar; repartir, suministrar, enviar, traer, llevar; A2; Wirtschaft/Finanzen/Markt & Handel; La tienda entrega los muebles en cinco días.; Das Geschäft liefert Möbel innerhalb von fünf Tagen.
 es-wf-0035; Geldautomat; el cajero automático; el cajero; A2; Wirtschaft/Finanzen/Bank; Al lado del supermercado hay un cajero automático.; Neben dem Supermarkt gibt es einen Geldautomaten.
 es-wf-0036; Unternehmen; la compañía; la empresa, la sociedad; B1; Wirtschaft/Finanzen/Unternehmen; La compañía da empleo a más de quinientas personas.; Das Unternehmen beschäftigt über fünfhundert Menschen.
 es-wf-0037; Unternehmer; el empresario; la empresaria, el emprendedor, la emprendedora; B1; Wirtschaft/Finanzen/Unternehmen; El empresario abrió este año su tercer restaurante.; Der Unternehmer eröffnete dieses Jahr sein drittes Restaurant.
-es-wf-0038; gründen; fundar; crear; B1; Wirtschaft/Finanzen/Unternehmen; Fundaron la empresa hace veinte años.; Sie gründeten die Firma vor zwanzig Jahren.
-es-wf-0039; Gewinn; el beneficio; la ganancia, las ganancias; B1; Wirtschaft/Finanzen/Unternehmen; El beneficio se duplicó en solo dos años.; Der Gewinn verdoppelte sich innerhalb von nur zwei Jahren.
+es-wf-0038; gründen; fundar; crear, establecer; B1; Wirtschaft/Finanzen/Unternehmen; Fundaron la empresa hace veinte años.; Sie gründeten die Firma vor zwanzig Jahren.
+es-wf-0039; Gewinn; el beneficio; la ganancia, las ganancias, la utilidad; B1; Wirtschaft/Finanzen/Unternehmen; El beneficio se duplicó en solo dos años.; Der Gewinn verdoppelte sich innerhalb von nur zwei Jahren.
 es-wf-0040; Verlust; la pérdida; las pérdidas; B1; Wirtschaft/Finanzen/Unternehmen; La aerolínea registró una fuerte pérdida este trimestre.; Die Fluggesellschaft meldete in diesem Quartal einen hohen Verlust.
-es-wf-0041; Umsatz; la facturación; el volumen de ventas, las ventas; B1; Wirtschaft/Finanzen/Unternehmen; La facturación creció un diez por ciento el año pasado.; Der Umsatz wuchs letztes Jahr um zehn Prozent.
-es-wf-0042; Kosten; los costes; los costos, los gastos; B1; Wirtschaft/Finanzen/Unternehmen; Los costes de la energía volvieron a subir mucho.; Die Kosten für Energie stiegen erneut stark.
-es-wf-0043; Einkommen; los ingresos; la renta; B1; Wirtschaft/Finanzen/Arbeit & Einkommen; Sus ingresos dependen del número de encargos.; Ihr Einkommen hängt von der Zahl der Aufträge ab.
-es-wf-0044; Einnahmen; la recaudación; los ingresos; B1; Wirtschaft/Finanzen/Unternehmen; La recaudación del museo procede sobre todo de las entradas.; Die Einnahmen des Museums stammen hauptsächlich aus Eintrittskarten.
+es-wf-0041; Umsatz; la facturación; el volumen de ventas, las ventas, los ingresos; B1; Wirtschaft/Finanzen/Unternehmen; La facturación creció un diez por ciento el año pasado.; Der Umsatz wuchs letztes Jahr um zehn Prozent.
+es-wf-0042; Kosten; los costes; los costos, los gastos, el coste, el costo; B1; Wirtschaft/Finanzen/Unternehmen; Los costes de la energía volvieron a subir mucho.; Die Kosten für Energie stiegen erneut stark.
+es-wf-0043; Einkommen; los ingresos; la renta, el ingreso; B1; Wirtschaft/Finanzen/Arbeit & Einkommen; Sus ingresos dependen del número de encargos.; Ihr Einkommen hängt von der Zahl der Aufträge ab.
+es-wf-0044; Einnahmen; la recaudación; los ingresos, las entradas; B1; Wirtschaft/Finanzen/Unternehmen; La recaudación del museo procede sobre todo de las entradas.; Die Einnahmen des Museums stammen hauptsächlich aus Eintrittskarten.
 es-wf-0045; Handel; el comercio; ; B1; Wirtschaft/Finanzen/Markt & Handel; El comercio entre los dos países crece de forma constante.; Der Handel zwischen den beiden Ländern wächst stetig.
 es-wf-0046; handeln (mit Waren handeln); comerciar; negociar; B1; Wirtschaft/Finanzen/Markt & Handel; La empresa comercia con café y especias finas.; Die Firma handelt mit Kaffee und feinen Gewürzen.
 es-wf-0047; exportieren; exportar; ; B1; Wirtschaft/Finanzen/Markt & Handel; Alemania exporta máquinas a todo el mundo.; Deutschland exportiert Maschinen in die ganze Welt.
 es-wf-0048; importieren; importar; ; B1; Wirtschaft/Finanzen/Markt & Handel; Importamos la mayor parte de la fruta de España.; Wir importieren das meiste Obst aus Spanien.
-es-wf-0049; Lieferung; la entrega; el envío, el pedido; B1; Wirtschaft/Finanzen/Markt & Handel; La entrega llegó dos días antes de lo previsto.; Die Lieferung kam zwei Tage früher als geplant.
-es-wf-0050; Ware; la mercancía; el género, los productos; B1; Wirtschaft/Finanzen/Markt & Handel; La mercancía se revisa antes de salir de la fábrica.; Die Ware wird geprüft, bevor sie das Werk verlässt.
+es-wf-0049; Lieferung; la entrega; el envío, el pedido, el suministro, el reparto; B1; Wirtschaft/Finanzen/Markt & Handel; La entrega llegó dos días antes de lo previsto.; Die Lieferung kam zwei Tage früher als geplant.
+es-wf-0050; Ware; la mercancía; el género, los productos, el artículo, el objeto; B1; Wirtschaft/Finanzen/Markt & Handel; La mercancía se revisa antes de salir de la fábrica.; Die Ware wird geprüft, bevor sie das Werk verlässt.
 es-wf-0051; Lager (Waren im Lager); el almacén; el depósito; B1; Wirtschaft/Finanzen/Markt & Handel; El almacén está lleno antes de Navidad.; Das Lager ist vor der Weihnachtszeit voll.
 es-wf-0052; Nachfrage; la demanda; ; B1; Wirtschaft/Finanzen/Markt & Handel; La demanda de bombas de calor sube rápidamente.; Die Nachfrage nach Wärmepumpen steigt schnell.
 es-wf-0053; Wettbewerb (zwischen Firmen); la competencia; la competitividad; B1; Wirtschaft/Finanzen/Markt & Handel; La fuerte competencia mantiene los precios muy bajos.; Starker Wettbewerb hält die Preise sehr niedrig.
@@ -66,17 +66,17 @@ es-wf-0063; Börse; la bolsa; la bolsa de valores; B1; Wirtschaft/Finanzen/Inves
 es-wf-0064; investieren; invertir; ; B1; Wirtschaft/Finanzen/Investieren & Börse; Cada año invierten una parte de sus ahorros.; Sie investieren jedes Jahr einen Teil ihrer Ersparnisse.
 es-wf-0065; Investition; la inversión; ; B1; Wirtschaft/Finanzen/Investieren & Börse; La inversión en placas solares se amortizó rápidamente.; Die Investition in Solaranlagen zahlte sich schnell aus.
 es-wf-0066; Anleger; el inversor; la inversora, el inversionista; B1; Wirtschaft/Finanzen/Investieren & Börse; Hoy en día muchos inversores prefieren los bonos del Estado seguros.; Viele Anleger bevorzugen heutzutage sichere Staatsanleihen.
-es-wf-0067; Gebühr; la comisión; la tasa, la cuota; B1; Wirtschaft/Finanzen/Bank; El banco cobra una comisión mensual por la cuenta.; Die Bank verlangt eine monatliche Gebühr für das Konto.
+es-wf-0067; Gebühr; la comisión; la tasa, la cuota, el cargo; B1; Wirtschaft/Finanzen/Bank; El banco cobra una comisión mensual por la cuenta.; Die Bank verlangt eine monatliche Gebühr für das Konto.
 es-wf-0068; Budget; el presupuesto; ; B1; Wirtschaft/Finanzen/Geld & Zahlung; Nuestro presupuesto para el proyecto es muy ajustado.; Unser Budget für das Projekt ist sehr knapp.
-es-wf-0069; Filiale; la sucursal; la oficina; B1; Wirtschaft/Finanzen/Bank; El banco cerró su sucursal en nuestra ciudad.; Die Bank schloss ihre Filiale in unserer Stadt.
-es-wf-0070; Vertrag; el contrato; ; B1; Wirtschaft/Finanzen/Unternehmen; Lee el contrato con atención antes de firmarlo.; Lies den Vertrag sorgfältig, bevor du ihn unterschreibst.
-es-wf-0071; verhandeln; negociar; ; B1; Wirtschaft/Finanzen/Markt & Handel; Negociamos un precio mejor con el proveedor.; Wir verhandelten mit dem Lieferanten einen besseren Preis.
-es-wf-0072; Branche; el sector; el ramo; B1; Wirtschaft/Finanzen/Unternehmen; El sector de la construcción busca desesperadamente mano de obra cualificada.; Die Baubranche sucht händeringend Fachkräfte.
+es-wf-0069; Filiale; la sucursal; la oficina, la filial, la delegación, la tienda; B1; Wirtschaft/Finanzen/Bank; El banco cerró su sucursal en nuestra ciudad.; Die Bank schloss ihre Filiale in unserer Stadt.
+es-wf-0070; Vertrag; el contrato; el acuerdo, el tratado; B1; Wirtschaft/Finanzen/Unternehmen; Lee el contrato con atención antes de firmarlo.; Lies den Vertrag sorgfältig, bevor du ihn unterschreibst.
+es-wf-0071; verhandeln; negociar; regatear; B1; Wirtschaft/Finanzen/Markt & Handel; Negociamos un precio mejor con el proveedor.; Wir verhandelten mit dem Lieferanten einen besseren Preis.
+es-wf-0072; Branche; el sector; el ramo, la industria; B1; Wirtschaft/Finanzen/Unternehmen; El sector de la construcción busca desesperadamente mano de obra cualificada.; Die Baubranche sucht händeringend Fachkräfte.
 es-wf-0073; Produktion; la producción; la fabricación; B1; Wirtschaft/Finanzen/Unternehmen; La producción del nuevo modelo empieza en mayo.; Die Produktion des neuen Modells beginnt im Mai.
 es-wf-0074; produzieren; producir; fabricar; B1; Wirtschaft/Finanzen/Unternehmen; La fábrica produce dos mil bicicletas por semana.; Die Fabrik produziert zweitausend Fahrräder pro Woche.
 es-wf-0075; Hersteller; el fabricante; el productor; B1; Wirtschaft/Finanzen/Unternehmen; El fabricante ofrece cinco años de garantía.; Der Hersteller bietet fünf Jahre Garantie.
 es-wf-0076; Währung; la moneda; la divisa; B2; Wirtschaft/Finanzen/Geld & Zahlung; El euro es la moneda común de muchos países.; Der Euro ist die gemeinsame Währung vieler Länder.
-es-wf-0077; Wechselkurs; el tipo de cambio; ; B2; Wirtschaft/Finanzen/Geld & Zahlung; El tipo de cambio evolucionó a nuestro favor.; Der Wechselkurs änderte sich zu unseren Gunsten.
+es-wf-0077; Wechselkurs; el tipo de cambio; la tasa de cambio; B2; Wirtschaft/Finanzen/Geld & Zahlung; El tipo de cambio evolucionó a nuestro favor.; Der Wechselkurs änderte sich zu unseren Gunsten.
 es-wf-0078; Inflation; la inflación; ; B2; Wirtschaft/Finanzen/Konjunktur; Una inflación alta reduce el valor de los ahorros.; Hohe Inflation mindert den Wert der Ersparnisse.
 es-wf-0079; Zinssatz; el tipo de interés; la tasa de interés; B2; Wirtschaft/Finanzen/Bank; El tipo de interés de las hipotecas volvió a subir.; Der Zinssatz für Hypotheken stieg erneut.
 es-wf-0080; Konjunktur; la coyuntura económica; la coyuntura, la actividad económica; B2; Wirtschaft/Finanzen/Konjunktur; La coyuntura económica empieza a mejorar poco a poco.; Die Konjunktur zieht langsam wieder an.
@@ -100,16 +100,16 @@ es-wf-0097; Insolvenz; la insolvencia; la quiebra, el concurso de acreedores; B2
 es-wf-0098; pleite; en quiebra; arruinado, sin blanca; B2; Wirtschaft/Finanzen/Unternehmen; Tras el proyecto fallido la empresa estaba en quiebra.; Nach dem gescheiterten Projekt war die Firma pleite.
 es-wf-0099; Mehrwertsteuer; el IVA; el impuesto sobre el valor añadido; B2; Wirtschaft/Finanzen/Steuern; El IVA de los alimentos es reducido.; Die Mehrwertsteuer auf Lebensmittel ist ermäßigt.
 es-wf-0100; Einkommensteuer; el impuesto sobre la renta; el IRPF; B2; Wirtschaft/Finanzen/Steuern; El impuesto sobre la renta depende de lo que ganes.; Die Einkommensteuer hängt davon ab, wie viel man verdient.
-es-wf-0101; Steuererklärung; la declaración de la renta; la declaración de impuestos; B2; Wirtschaft/Finanzen/Steuern; Cada primavera presento la declaración de la renta por internet.; Ich reiche meine Steuererklärung jedes Frühjahr online ein.
+es-wf-0101; Steuererklärung; la declaración de la renta; la declaración de impuestos, la declaración fiscal; B2; Wirtschaft/Finanzen/Steuern; Cada primavera presento la declaración de la renta por internet.; Ich reiche meine Steuererklärung jedes Frühjahr online ein.
 es-wf-0102; Steuerberater; el asesor fiscal; la asesora fiscal, el gestor; B2; Wirtschaft/Finanzen/Steuern; Mi asesor fiscal me encontró varias deducciones.; Mein Steuerberater fand mehrere Abzugsmöglichkeiten für mich.
 es-wf-0103; Finanzamt; la Agencia Tributaria; Hacienda, la oficina de Hacienda; B2; Wirtschaft/Finanzen/Steuern; La Agencia Tributaria envió un requerimiento en octubre.; Das Finanzamt schickte im Oktober eine Mahnung.
 es-wf-0104; absetzen (von der Steuer absetzen); desgravar; deducir; B2; Wirtschaft/Finanzen/Steuern; Puedes desgravar los gastos de desplazamiento en tus impuestos.; Du kannst Fahrtkosten von der Steuer absetzen.
-es-wf-0105; Buchhaltung; la contabilidad; ; B2; Wirtschaft/Finanzen/Unternehmen; Una contabilidad ordenada ahorra problemas con Hacienda.; Eine saubere Buchhaltung erspart Ärger mit dem Finanzamt.
+es-wf-0105; Buchhaltung; la contabilidad; el departamento de contabilidad; B2; Wirtschaft/Finanzen/Unternehmen; Una contabilidad ordenada ahorra problemas con Hacienda.; Eine saubere Buchhaltung erspart Ärger mit dem Finanzamt.
 es-wf-0106; Bilanz; el balance; ; B2; Wirtschaft/Finanzen/Unternehmen; El balance muestra todos los activos y pasivos.; Die Bilanz zeigt alle Vermögenswerte und Verbindlichkeiten.
 es-wf-0107; Hypothek; la hipoteca; ; B2; Wirtschaft/Finanzen/Bank; Pidieron una hipoteca sobre la casa.; Sie nahmen eine Hypothek auf das Haus auf.
 es-wf-0108; Aufsichtsrat; el consejo de supervisión; el consejo de vigilancia; B2; Wirtschaft/Finanzen/Unternehmen; El consejo de supervisión aprobó la fusión prevista.; Der Aufsichtsrat stimmte der geplanten Fusion zu.
-es-wf-0109; Vorstand; el consejo de administración; la junta directiva, la dirección; B2; Wirtschaft/Finanzen/Unternehmen; El consejo de administración presentó su nueva estrategia de crecimiento.; Der Vorstand stellte seine neue Wachstumsstrategie vor.
-es-wf-0110; Geschäftsführer; el director general; la directora general, el gerente, la gerente; B2; Wirtschaft/Finanzen/Unternehmen; El director general explicó el plan a la plantilla.; Der Geschäftsführer erklärte der Belegschaft den Plan.
+es-wf-0109; Vorstand; el consejo de administración; la junta directiva, la dirección, la directiva; B2; Wirtschaft/Finanzen/Unternehmen; El consejo de administración presentó su nueva estrategia de crecimiento.; Der Vorstand stellte seine neue Wachstumsstrategie vor.
+es-wf-0110; Geschäftsführer; el director general; la directora general, el gerente, la gerente, el CEO; B2; Wirtschaft/Finanzen/Unternehmen; El director general explicó el plan a la plantilla.; Der Geschäftsführer erklärte der Belegschaft den Plan.
 es-wf-0111; Übernahme; la adquisición; la compra, la absorción; B2; Wirtschaft/Finanzen/Unternehmen; La adquisición del competidor sorprendió a los mercados.; Die Übernahme des Konkurrenten überraschte die Märkte.
 es-wf-0112; Fusion; la fusión; ; B2; Wirtschaft/Finanzen/Unternehmen; La fusión creó el mayor banco de Europa.; Die Fusion schuf die größte Bank Europas.
 es-wf-0113; Lieferkette; la cadena de suministro; ; B2; Wirtschaft/Finanzen/Markt & Handel; Una sola pieza que falte puede detener toda la cadena de suministro.; Ein einziges fehlendes Teil kann die ganze Lieferkette stoppen.
@@ -128,10 +128,10 @@ es-wf-0125; Liquidität; la liquidez; ; C1; Wirtschaft/Finanzen/Unternehmen; La 
 es-wf-0126; Eigenkapital; el capital propio; los fondos propios, el patrimonio neto; C1; Wirtschaft/Finanzen/Unternehmen; Los fundadores aportaron un millón de capital propio.; Die Gründer brachten eine Million Eigenkapital ein.
 es-wf-0127; Fremdkapital; el capital ajeno; los fondos ajenos, la financiación ajena; C1; Wirtschaft/Finanzen/Unternehmen; El proyecto se financió sobre todo con capital ajeno.; Das Projekt wurde überwiegend mit Fremdkapital finanziert.
 es-wf-0128; Abschreibung; la depreciación; la amortización; C1; Wirtschaft/Finanzen/Unternehmen; La depreciación de las máquinas reduce el beneficio imponible.; Die Abschreibung der Maschinen senkt den steuerpflichtigen Gewinn.
-es-wf-0129; Rücklage; la reserva; las reservas; C1; Wirtschaft/Finanzen/Unternehmen; La asociación creó una reserva para los malos tiempos.; Der Verein bildete eine Rücklage für schlechte Zeiten.
+es-wf-0129; Rücklage; la reserva; las reservas, el fondo de reserva, los ahorros, el colchón; C1; Wirtschaft/Finanzen/Unternehmen; La asociación creó una reserva para los malos tiempos.; Der Verein bildete eine Rücklage für schlechte Zeiten.
 es-wf-0130; Tilgung; la amortización; el reembolso, la devolución; C1; Wirtschaft/Finanzen/Bank; La cuota mensual incluye intereses y amortización.; Die monatliche Rate enthält Zinsen und Tilgung.
-es-wf-0131; Bonität; la solvencia; la calificación crediticia; C1; Wirtschaft/Finanzen/Bank; Tu solvencia determina las condiciones del préstamo.; Deine Bonität bestimmt die Konditionen des Kredits.
-es-wf-0132; Bürgschaft; el aval; la fianza, la garantía; C1; Wirtschaft/Finanzen/Bank; Sus padres le dieron un aval para el préstamo.; Seine Eltern übernahmen eine Bürgschaft für den Kredit.
+es-wf-0131; Bonität; la solvencia; la calificación crediticia, la capacidad crediticia; C1; Wirtschaft/Finanzen/Bank; Tu solvencia determina las condiciones del préstamo.; Deine Bonität bestimmt die Konditionen des Kredits.
+es-wf-0132; Bürgschaft; el aval; la fianza, la garantía, la garantía bancaria; C1; Wirtschaft/Finanzen/Bank; Sus padres le dieron un aval para el préstamo.; Seine Eltern übernahmen eine Bürgschaft für den Kredit.
 es-wf-0133; Volatilität; la volatilidad; ; C1; Wirtschaft/Finanzen/Investieren & Börse; Una alta volatilidad pone muy nerviosos a muchos pequeños inversores.; Hohe Volatilität macht viele Kleinanleger sehr nervös.
 es-wf-0134; Diversifikation; la diversificación; ; C1; Wirtschaft/Finanzen/Investieren & Börse; La diversificación protege una cartera frente a grandes pérdidas.; Diversifikation schützt ein Portfolio vor großen Verlusten.
 es-wf-0135; Hebelwirkung; el apalancamiento; el efecto palanca; C1; Wirtschaft/Finanzen/Investieren & Börse; El apalancamiento multiplica tanto las ganancias como las pérdidas.; Die Hebelwirkung vervielfacht sowohl Gewinne als auch Verluste.

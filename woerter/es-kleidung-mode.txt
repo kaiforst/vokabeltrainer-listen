@@ -20,8 +20,8 @@ es-km-0017; Knopf; el botón; ; A1; Alltag/Kleidung/Kleidungsstücke; Ayer se me
 es-km-0018; Stiefel; la bota; las botas; A1; Alltag/Kleidung/Schuhe & Accessoires; Estas botas me mantienen los pies calientes y secos.; Diese Stiefel halten meine Füße warm und trocken.
 es-km-0019; anziehen (eine Jacke anziehen); ponerse; ; A1; Alltag/Kleidung/Kleidungsstücke; Ponte los zapatos antes de salir, por favor.; Bitte zieh deine Schuhe an, bevor wir gehen.
 es-km-0020; ausziehen (die Schuhe ausziehen); quitarse; sacarse; A1; Alltag/Kleidung/Kleidungsstücke; Quítate la chaqueta mojada en la puerta.; Zieh deine nasse Jacke an der Tür aus.
-es-km-0021; tragen (eine Brille tragen); llevar; vestir, usar; A1; Alltag/Kleidung/Stil; En verano le gusta llevar colores claros.; Sie trägt im Sommer gern helle Farben.
-es-km-0022; kaufen; comprar; ; A1; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; Quiero comprar un abrigo de invierno nuevo.; Ich möchte einen neuen Wintermantel kaufen.
+es-km-0021; tragen (eine Brille tragen); llevar; vestir, usar, llevar puesto; A1; Alltag/Kleidung/Stil; En verano le gusta llevar colores claros.; Sie trägt im Sommer gern helle Farben.
+es-km-0022; kaufen; comprar; adquirir; A1; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; Quiero comprar un abrigo de invierno nuevo.; Ich möchte einen neuen Wintermantel kaufen.
 es-km-0023; neu; nuevo; ; A1; Alltag/Kleidung/Einkauf & Passform; Mis zapatos nuevos todavía están un poco duros.; Meine neuen Schuhe sind noch etwas steif.
 es-km-0024; alt; viejo; antiguo; A1; Alltag/Kleidung/Einkauf & Passform; Este jersey viejo sigue siendo mi prenda favorita.; Dieser alte Pullover ist immer noch mein Lieblingsstück.
 es-km-0025; Farbe (welche Farbe hat das?); el color; ; A1; Alltag/Kleidung/Stil; ¿Qué color te gusta más para las camisas?; Welche Farbe magst du bei Hemden am liebsten?
@@ -51,22 +51,22 @@ es-km-0048; Geldbeutel; la cartera; el monedero, la billetera; A2; Alltag/Kleidu
 es-km-0049; Rucksack; la mochila; ; A2; Alltag/Kleidung/Schuhe & Accessoires, Reisen/Urlaub/Gepäck; Su mochila pesa mucho por los libros.; Sein Rucksack ist wegen der Bücher schwer.
 es-km-0050; Größe; la talla; el tamaño; A2; Alltag/Kleidung/Einkauf & Passform; ¿Tiene esta camisa en la talla M?; Haben Sie dieses Hemd in Größe M?
 es-km-0051; anprobieren; probarse; ; A2; Alltag/Kleidung/Einkauf & Passform; ¿Puedo probarme estos zapatos en marrón?; Kann ich diese Schuhe in Braun anprobieren?
-es-km-0052; passen; quedar bien; sentar bien; A2; Alltag/Kleidung/Einkauf & Passform; Estos vaqueros me quedan bien de cintura, perfectos.; Diese Jeans passt an der Taille perfekt.
-es-km-0053; eng; estrecho; ajustado, apretado; A2; Alltag/Kleidung/Einkauf & Passform; El vestido es demasiado estrecho en los hombros.; Das Kleid ist an den Schultern zu eng.
+es-km-0052; passen; quedar bien; sentar bien, ir bien; A2; Alltag/Kleidung/Einkauf & Passform; Estos vaqueros me quedan bien de cintura, perfectos.; Diese Jeans passt an der Taille perfekt.
+es-km-0053; eng; estrecho; ajustado, apretado, angosto; A2; Alltag/Kleidung/Einkauf & Passform; El vestido es demasiado estrecho en los hombros.; Das Kleid ist an den Schultern zu eng.
 es-km-0054; weit (eine weite Hose); ancho; holgado, amplio; A2; Alltag/Kleidung/Einkauf & Passform; Con el calor del verano le gustan las camisas anchas.; Er mag weite Hemden in der Sommerhitze.
 es-km-0055; bequem; cómodo; ; A2; Alltag/Kleidung/Einkauf & Passform; Estas zapatillas son muy cómodas para paseos largos.; Diese Turnschuhe sind wirklich bequem für lange Spaziergänge.
-es-km-0056; billig; barato; ; A2; Alltag/Kleidung/Einkauf & Passform; La chaqueta era barata, pero sorprendentemente buena.; Die Jacke war billig, aber überraschend gut.
-es-km-0057; teuer; caro; ; A2; Alltag/Kleidung/Einkauf & Passform; Este abrigo es demasiado caro para mí.; Dieser Mantel ist mir zu teuer.
+es-km-0056; billig; barato; económico; A2; Alltag/Kleidung/Einkauf & Passform; La chaqueta era barata, pero sorprendentemente buena.; Die Jacke war billig, aber überraschend gut.
+es-km-0057; teuer; caro; costoso; A2; Alltag/Kleidung/Einkauf & Passform; Este abrigo es demasiado caro para mí.; Dieser Mantel ist mir zu teuer.
 es-km-0058; Umkleidekabine; el probador; el vestidor; A2; Alltag/Kleidung/Einkauf & Passform; El probador está al fondo de la tienda.; Die Umkleidekabine ist hinten im Laden.
 es-km-0059; Kasse; la caja; ; A2; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; Había una cola larga en la caja.; An der Kasse war eine lange Schlange.
-es-km-0060; Preis (ein günstiger Preis); el precio; ; A2; Alltag/Kleidung/Einkauf & Passform; En las rebajas el precio es más bajo.; Der Preis ist im Schlussverkauf niedriger.
+es-km-0060; Preis (ein günstiger Preis); el precio; el coste; A2; Alltag/Kleidung/Einkauf & Passform; En las rebajas el precio es más bajo.; Der Preis ist im Schlussverkauf niedriger.
 es-km-0061; Stoff (Stoff für ein Kleid); la tela; el tejido; B1; Alltag/Kleidung/Stoffe & Muster; Esta tela es muy suave sobre la piel.; Dieser Stoff fühlt sich auf der Haut sehr weich an.
 es-km-0062; Baumwolle; el algodón; ; B1; Alltag/Kleidung/Stoffe & Muster; La camisa es de algodón puro.; Das Hemd ist aus reiner Baumwolle.
 es-km-0063; Wolle; la lana; ; B1; Alltag/Kleidung/Stoffe & Muster; La lana abriga incluso cuando está mojada.; Wolle hält warm, selbst wenn sie nass ist.
 es-km-0064; Leder; el cuero; la piel; B1; Alltag/Kleidung/Stoffe & Muster; Los buenos zapatos de cuero duran muchos años.; Gute Lederschuhe halten viele Jahre.
 es-km-0065; Seide; la seda; ; B1; Alltag/Kleidung/Stoffe & Muster; Llevaba un pañuelo de seda fina.; Sie trug einen Schal aus feiner Seide.
 es-km-0066; Leinen; el lino; ; B1; Alltag/Kleidung/Stoffe & Muster; El lino es ligero, pero se arruga muy rápido.; Leinen ist leicht, knittert aber sehr schnell.
-es-km-0067; Muster (ein Muster auf dem Stoff); el estampado; el dibujo, el patrón; B1; Alltag/Kleidung/Stoffe & Muster; Me gusta el estampado de tu camisa nueva.; Mir gefällt das Muster auf deinem neuen Hemd.
+es-km-0067; Muster (ein Muster auf dem Stoff); el estampado; el dibujo, el patrón, el modelo; B1; Alltag/Kleidung/Stoffe & Muster; Me gusta el estampado de tu camisa nueva.; Mir gefällt das Muster auf deinem neuen Hemd.
 es-km-0068; gestreift; de rayas; a rayas, rayado; B1; Alltag/Kleidung/Stoffe & Muster; Eligió una camisa de rayas para la entrevista.; Er wählte ein gestreiftes Hemd für das Vorstellungsgespräch.
 es-km-0069; kariert; de cuadros; a cuadros; B1; Alltag/Kleidung/Stoffe & Muster; Le encantan las camisas de cuadros en colores otoñales.; Sie liebt karierte Hemden in Herbstfarben.
 es-km-0070; gepunktet; de lunares; a lunares, de puntos; B1; Alltag/Kleidung/Stoffe & Muster; El vestido de lunares parece alegre y fresco.; Das gepunktete Kleid wirkt verspielt und frisch.
@@ -111,7 +111,7 @@ es-km-0108; Designer; el diseñador; la diseñadora; B2; Alltag/Kleidung/Mode & 
 es-km-0109; Laufsteg; la pasarela; ; B2; Alltag/Kleidung/Mode & Design; Los modelos desfilaron despacio por la pasarela.; Die Models gingen langsam über den Laufsteg.
 es-km-0110; Modenschau; el desfile de moda; el desfile; B2; Alltag/Kleidung/Mode & Design; El desfile de moda de Milán duró dos horas.; Die Modenschau in Mailand dauerte zwei Stunden.
 es-km-0111; Anprobe; la prueba; ; B2; Alltag/Kleidung/Einkauf & Passform; La última prueba del traje es el lunes.; Die letzte Anprobe für den Anzug ist am Montag.
-es-km-0112; Maß; la medida; las medidas; B2; Alltag/Kleidung/Pflege & Schneiderei; El sastre me tomó las medidas para la chaqueta.; Der Schneider nahm für das Jackett meine Maße.
+es-km-0112; Maß; la medida; las medidas, el grado; B2; Alltag/Kleidung/Pflege & Schneiderei; El sastre me tomó las medidas para la chaqueta.; Der Schneider nahm für das Jackett meine Maße.
 es-km-0113; maßgeschneidert; a medida; hecho a medida; B2; Alltag/Kleidung/Pflege & Schneiderei; En la boda llevaba un traje hecho a medida.; Er trug bei der Hochzeit einen maßgeschneiderten Anzug.
 es-km-0114; Übergröße; la talla grande; las tallas grandes; B2; Alltag/Kleidung/Einkauf & Passform; La tienda tiene una gran sección de tallas grandes.; Das Geschäft hat eine große Abteilung für Übergrößen.
 es-km-0115; dezent; discreto; sobrio; B2; Alltag/Kleidung/Stil; Prefiere colores discretos como el beis y el gris.; Sie bevorzugt dezente Farben wie Beige und Grau.

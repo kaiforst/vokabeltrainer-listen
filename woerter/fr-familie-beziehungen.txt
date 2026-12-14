@@ -1,8 +1,8 @@
 # Französisch: Familie & Beziehungen
 id; Deutsch; Französisch; Weitere Antworten; Niveau; Themen; Beispiel Französisch; Beispiel Deutsch
 fr-fb-0001; Familie; la famille; ; A1; Alltag/Familie/Verwandtschaft; Ma famille habite dans une petite ville.; Meine Familie lebt in einer kleinen Stadt.
-fr-fb-0002; Mutter (Vater und Mutter); la mère; maman; A1; Alltag/Familie/Verwandtschaft; Ma mère m'appelle tous les dimanches soir.; Meine Mutter ruft mich jeden Sonntagabend an.
-fr-fb-0003; Vater; le père; papa; A1; Alltag/Familie/Verwandtschaft; Son père travaille à l'aéroport.; Sein Vater arbeitet am Flughafen.
+fr-fb-0002; Mutter (Vater und Mutter); la mère; maman, la maman; A1; Alltag/Familie/Verwandtschaft; Ma mère m'appelle tous les dimanches soir.; Meine Mutter ruft mich jeden Sonntagabend an.
+fr-fb-0003; Vater; le père; papa, le papa; A1; Alltag/Familie/Verwandtschaft; Son père travaille à l'aéroport.; Sein Vater arbeitet am Flughafen.
 fr-fb-0004; Eltern; les parents; ; A1; Alltag/Familie/Verwandtschaft; Mes parents sont mariés depuis trente ans.; Meine Eltern sind seit dreißig Jahren verheiratet.
 fr-fb-0005; Kind; l'enfant; le gamin, le gosse; A1; Alltag/Familie/Verwandtschaft; L'enfant joue avec le chien.; Das Kind spielt mit dem Hund.
 fr-fb-0006; Sohn; le fils; ; A1; Alltag/Familie/Verwandtschaft; Leur fils apprend à faire du vélo.; Ihr Sohn lernt gerade Fahrrad fahren.
@@ -10,7 +10,7 @@ fr-fb-0007; Tochter; la fille; ; A1; Alltag/Familie/Verwandtschaft; Notre fille 
 fr-fb-0008; Bruder; le frère; ; A1; Alltag/Familie/Verwandtschaft; Mon frère a un an de plus que moi.; Mein Bruder ist ein Jahr älter als ich.
 fr-fb-0009; Schwester; la sœur; ; A1; Alltag/Familie/Verwandtschaft; Sa petite sœur adore la glace au chocolat.; Seine kleine Schwester liebt Schokoladeneis.
 fr-fb-0010; Großmutter; la grand-mère; mamie, la mamie; A1; Alltag/Familie/Verwandtschaft; Ma grand-mère fait le meilleur gâteau aux pommes.; Meine Großmutter backt den besten Apfelkuchen.
-fr-fb-0011; Großvater; le grand-père; papi, le papi, pépé; A1; Alltag/Familie/Verwandtschaft; Son grand-père raconte de merveilleuses histoires d'autrefois.; Ihr Großvater erzählt wunderbare Geschichten von früher.
+fr-fb-0011; Großvater; le grand-père; papi, le papi, pépé, le papy; A1; Alltag/Familie/Verwandtschaft; Son grand-père raconte de merveilleuses histoires d'autrefois.; Ihr Großvater erzählt wunderbare Geschichten von früher.
 fr-fb-0012; Baby; le bébé; ; A1; Alltag/Familie/Verwandtschaft; Le bébé dort dans son petit lit.; Das Baby schläft in seinem Bettchen.
 fr-fb-0013; Onkel; l'oncle; ; A1; Alltag/Familie/Verwandtschaft; Mon oncle vit au Canada avec sa famille.; Mein Onkel lebt mit seiner Familie in Kanada.
 fr-fb-0014; Tante; la tante; ; A1; Alltag/Familie/Verwandtschaft; Ma tante nous rend visite à chaque Noël.; Meine Tante besucht uns jedes Weihnachten.
@@ -43,14 +43,14 @@ fr-fb-0040; Vormund; le tuteur; la tutrice, le tuteur légal; C1; Alltag/Familie
 fr-fb-0041; Freund (mein fester Freund); le petit ami; le copain, le petit copain; A1; Alltag/Familie/Partnerschaft; Son petit ami lui apporte des fleurs tous les vendredis.; Ihr Freund bringt ihr jeden Freitag Blumen.
 fr-fb-0042; Freundin (meine feste Freundin); la petite amie; la copine, la petite copine; A1; Alltag/Familie/Partnerschaft; Ce soir, il cuisine pour sa petite amie.; Er kocht heute Abend für seine Freundin.
 fr-fb-0043; Liebe; l'amour; ; A1; Alltag/Familie/Partnerschaft; L'amour est la chose la plus importante dans la vie.; Liebe ist das Wichtigste im Leben.
-fr-fb-0044; lieben; aimer; ; A2; Alltag/Familie/Partnerschaft; Je t'aime plus que tout.; Ich liebe dich über alles.
+fr-fb-0044; lieben; aimer; adorer; A2; Alltag/Familie/Partnerschaft; Je t'aime plus que tout.; Ich liebe dich über alles.
 fr-fb-0045; Paar; le couple; la paire; A2; Alltag/Familie/Partnerschaft; Le jeune couple s'installe ensemble.; Das junge Paar zieht zusammen.
 fr-fb-0046; Partner; le partenaire; la partenaire, le compagnon, la compagne; A2; Alltag/Familie/Partnerschaft; Elle discute chaque décision avec son partenaire.; Sie bespricht jede Entscheidung mit ihrem Partner.
 fr-fb-0047; küssen; embrasser; s'embrasser; A2; Alltag/Familie/Partnerschaft; Ils se sont embrassés sous le vieux chêne.; Sie küssten sich unter der alten Eiche.
 fr-fb-0048; Kuss; le baiser; le bisou, la bise; A2; Alltag/Familie/Partnerschaft; Elle lui a donné un petit baiser pour lui dire au revoir.; Sie gab ihm zum Abschied einen schnellen Kuss.
 fr-fb-0049; Single; célibataire; le célibataire, la célibataire; A2; Alltag/Familie/Partnerschaft; Il est célibataire depuis l'été dernier.; Er ist seit letztem Sommer Single.
 fr-fb-0050; sich verlieben; tomber amoureux; ; B1; Alltag/Familie/Partnerschaft; Ils sont tombés amoureux en vacances en Italie.; Sie verliebten sich im Urlaub in Italien.
-fr-fb-0051; Beziehung; la relation; ; B1; Alltag/Familie/Partnerschaft; Une bonne relation a besoin de confiance et de temps.; Eine gute Beziehung braucht Vertrauen und Zeit.
+fr-fb-0051; Beziehung; la relation; le rapport; B1; Alltag/Familie/Partnerschaft; Une bonne relation a besoin de confiance et de temps.; Eine gute Beziehung braucht Vertrauen und Zeit.
 fr-fb-0052; Ehe; le mariage; l'union, la vie conjugale; B1; Alltag/Familie/Partnerschaft; Leur union dure depuis plus de quarante ans.; Ihre Ehe hält schon über vierzig Jahre.
 fr-fb-0053; verheiratet; marié; ; B1; Alltag/Familie/Partnerschaft; Ils sont mariés depuis dix ans.; Sie sind seit zehn Jahren verheiratet.
 fr-fb-0054; ledig; non marié; célibataire; B1; Alltag/Familie/Partnerschaft; Il est resté non marié toute sa vie.; Er blieb sein ganzes Leben ledig.
@@ -62,7 +62,7 @@ fr-fb-0059; Verlobung; les fiançailles; ; B2; Alltag/Familie/Partnerschaft; Nou
 fr-fb-0060; treu; fidèle; loyal; B2; Alltag/Familie/Partnerschaft; Il lui a toujours été fidèle.; Er war ihr immer treu.
 fr-fb-0061; untreu; infidèle; ; B2; Alltag/Familie/Partnerschaft; Elle l'a quitté parce qu'il était infidèle.; Sie verließ ihn, weil er untreu war.
 fr-fb-0062; eifersüchtig; jaloux; ; B2; Alltag/Familie/Partnerschaft; Il devient jaloux quand elle parle à d'autres hommes.; Er wird eifersüchtig, wenn sie mit anderen Männern spricht.
-fr-fb-0063; Eifersucht; la jalousie; ; B2; Alltag/Familie/Partnerschaft; La jalousie peut lentement détruire une bonne relation.; Eifersucht kann eine gute Beziehung langsam zerstören.
+fr-fb-0063; Eifersucht; la jalousie; l'envie; B2; Alltag/Familie/Partnerschaft; La jalousie peut lentement détruire une bonne relation.; Eifersucht kann eine gute Beziehung langsam zerstören.
 fr-fb-0064; Scheidung; le divorce; ; B2; Alltag/Familie/Partnerschaft; Après le divorce, ils sont restés en bons termes.; Nach der Scheidung blieben sie freundschaftlich verbunden.
 fr-fb-0065; sich scheiden lassen; divorcer; ; B2; Alltag/Familie/Partnerschaft; Ils ont divorcé après vingt ans de mariage.; Sie ließen sich nach zwanzig Ehejahren scheiden.
 fr-fb-0066; Zuneigung; l'affection; la tendresse; C1; Alltag/Familie/Partnerschaft; Elle montre son affection par de petits gestes tendres.; Sie zeigt ihre Zuneigung durch kleine liebevolle Gesten.
@@ -97,7 +97,7 @@ fr-fb-0094; heiraten; se marier; épouser; A2; Alltag/Familie/Lebensereignisse; 
 fr-fb-0095; Geburt; la naissance; ; A2; Alltag/Familie/Lebensereignisse; La naissance de leur fille a tout changé.; Die Geburt ihrer Tochter veränderte alles.
 fr-fb-0096; geboren werden; naître; ; A2; Alltag/Familie/Lebensereignisse; Notre fils est né par une nuit de neige.; Unser Sohn wurde in einer verschneiten Nacht geboren.
 fr-fb-0097; feiern; fêter; célébrer, faire la fête; A2; Alltag/Familie/Lebensereignisse; Nous fêtons chaque anniversaire avec toute la famille.; Wir feiern jeden Geburtstag mit der ganzen Familie.
-fr-fb-0098; Gast; l'invité; l'invitée, l'hôte; A2; Alltag/Familie/Lebensereignisse; Chaque invité a reçu une petite coupe de mousseux.; Jeder Gast bekam ein kleines Glas Sekt.
+fr-fb-0098; Gast; l'invité; l'invitée, l'hôte, le client; A2; Alltag/Familie/Lebensereignisse; Chaque invité a reçu une petite coupe de mousseux.; Jeder Gast bekam ein kleines Glas Sekt.
 fr-fb-0099; Feier; la fête; la célébration; B1; Alltag/Familie/Lebensereignisse; La fête a duré jusqu'au petit matin.; Die Feier dauerte bis früh in den Morgen.
 fr-fb-0100; schwanger; enceinte; ; B1; Alltag/Familie/Lebensereignisse; Ma sœur est enceinte de son premier enfant.; Meine Schwester ist mit ihrem ersten Kind schwanger.
 fr-fb-0101; Schwangerschaft; la grossesse; ; B1; Alltag/Familie/Lebensereignisse; Sa grossesse s'est déroulée sans aucun problème.; Ihre Schwangerschaft verlief reibungslos und ohne Probleme.
@@ -130,10 +130,10 @@ fr-fb-0127; schenken; offrir; ; A2; Alltag/Familie/Miteinander; Nous avons offer
 fr-fb-0128; umarmen; serrer dans ses bras; prendre dans ses bras, étreindre; B1; Alltag/Familie/Miteinander; Elle a serré son père dans ses bras à la gare.; Sie umarmte ihren Vater am Bahnhof.
 fr-fb-0129; sich kümmern um; s'occuper de; prendre soin de; B1; Alltag/Familie/Miteinander; Elle s'occupe de sa mère malade.; Sie kümmert sich um ihre kranke Mutter.
 fr-fb-0130; versprechen; promettre; ; B1; Alltag/Familie/Miteinander; Il a promis à son fils une sortie au zoo.; Er versprach seinem Sohn einen Ausflug in den Zoo.
-fr-fb-0131; sich entschuldigen; s'excuser; demander pardon; B1; Alltag/Familie/Miteinander; Il s'est excusé pour ses paroles dures.; Er entschuldigte sich für seine harten Worte.
+fr-fb-0131; sich entschuldigen; s'excuser; demander pardon, présenter ses excuses; B1; Alltag/Familie/Miteinander; Il s'est excusé pour ses paroles dures.; Er entschuldigte sich für seine harten Worte.
 fr-fb-0132; trösten; consoler; réconforter; B1; Alltag/Familie/Miteinander; Elle a consolé l'enfant qui pleurait en lui racontant une histoire.; Sie tröstete das weinende Kind mit einer Geschichte.
 fr-fb-0133; erziehen; élever; éduquer; B1; Alltag/Familie/Miteinander; Ce n'est pas facile d'élever trois enfants.; Es ist nicht leicht, drei Kinder zu erziehen.
-fr-fb-0134; Streit; la dispute; la querelle; B1; Alltag/Familie/Miteinander; Après la dispute, ils ne se sont pas parlé pendant des jours.; Nach dem Streit sprachen sie tagelang nicht miteinander.
+fr-fb-0134; Streit; la dispute; la querelle, le litige, le différend, le conflit; B1; Alltag/Familie/Miteinander; Après la dispute, ils ne se sont pas parlé pendant des jours.; Nach dem Streit sprachen sie tagelang nicht miteinander.
 fr-fb-0135; verzeihen; pardonner; ; B2; Alltag/Familie/Miteinander; Tu peux me pardonner d'arriver si tard ?; Kannst du mir verzeihen, dass ich so spät komme?
 fr-fb-0136; sich vertragen; faire la paix; se rabibocher, se réconcilier; B2; Alltag/Familie/Miteinander; Les sœurs font toujours la paix au bout de cinq minutes.; Die Schwestern vertragen sich immer nach fünf Minuten.
 fr-fb-0137; beleidigen; insulter; vexer, offenser; B2; Alltag/Familie/Miteinander; Il ne voulait pas insulter ton cousin.; Er wollte deinen Cousin nicht beleidigen.

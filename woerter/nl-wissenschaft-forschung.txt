@@ -2,7 +2,7 @@
 id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Niederländisch; Beispiel Deutsch
 nl-wi-0001; Frage; de vraag; ; A1; Wissenschaft/Forschung & Methode; Elk goed experiment begint met een eenvoudige vraag.; Jedes gute Experiment beginnt mit einer einfachen Frage.
 nl-wi-0002; Antwort; het antwoord; ; A1; Wissenschaft/Forschung & Methode; De wetenschap geeft niet altijd een snel antwoord.; Die Wissenschaft gibt nicht immer eine schnelle Antwort.
-nl-wi-0003; Test; de test; de proef, de toets; A1; Wissenschaft/Forschung & Methode; Het nieuwe materiaal doorstond elke toets in het laboratorium.; Das neue Material bestand jeden Test im Labor.
+nl-wi-0003; Test; de test; de proef, de toets, het proefwerk; A1; Wissenschaft/Forschung & Methode; Het nieuwe materiaal doorstond elke toets in het laboratorium.; Das neue Material bestand jeden Test im Labor.
 nl-wi-0004; Wissenschaft; de wetenschap; ; A2; Wissenschaft/Forschung & Methode; De wetenschap helpt ons de wereld beter te begrijpen.; Die Wissenschaft hilft uns, die Welt besser zu verstehen.
 nl-wi-0005; Wissenschaftler; de wetenschapper; de onderzoeker; A2; Wissenschaft/Forschung & Methode; De wetenschapper legde zijn resultaten in eenvoudige woorden uit.; Der Wissenschaftler erklärte seine Ergebnisse in einfachen Worten.
 nl-wi-0006; Forschung; het onderzoek; ; A2; Wissenschaft/Forschung & Methode; Het onderzoek naar nieuwe batterijen maakt snelle vorderingen.; Die Forschung an neuen Batterien macht schnelle Fortschritte.
@@ -13,11 +13,11 @@ nl-wi-0010; entdecken; ontdekken; ; A2; Wissenschaft/Forschung & Methode; Onderz
 nl-wi-0011; Entdeckung; de ontdekking; ; B1; Wissenschaft/Forschung & Methode; De ontdekking van penicilline redde miljoenen levens.; Die Entdeckung des Penicillins rettete Millionen von Leben.
 nl-wi-0012; erfinden; uitvinden; ; A2; Wissenschaft/Forschung & Methode; Hij wil een machine uitvinden die rivieren schoonmaakt.; Er will eine Maschine erfinden, die Flüsse reinigt.
 nl-wi-0013; Erfindung; de uitvinding; ; B1; Wissenschaft/Forschung & Methode; De boekdrukkunst was een baanbrekende uitvinding.; Der Buchdruck war eine bahnbrechende Erfindung.
-nl-wi-0014; Ergebnis; het resultaat; de uitkomst; A2; Wissenschaft/Forschung & Methode; Het resultaat van de test verraste iedereen.; Das Ergebnis des Tests überraschte alle.
+nl-wi-0014; Ergebnis; het resultaat; de uitkomst, de uitslag; A2; Wissenschaft/Forschung & Methode; Het resultaat van de test verraste iedereen.; Das Ergebnis des Tests überraschte alle.
 nl-wi-0015; untersuchen; onderzoeken; ; B1; Wissenschaft/Forschung & Methode; Het team gaat de watermonsters morgen onderzoeken.; Das Team wird die Wasserproben morgen untersuchen.
 nl-wi-0016; Fachzeitschrift; het vaktijdschrift; het wetenschappelijk tijdschrift, het vakblad; C1; Wissenschaft/Forschung & Methode; De studie verscheen in een toonaangevend vaktijdschrift.; Die Studie erschien in einer führenden Fachzeitschrift.
 nl-wi-0017; Theorie; de theorie; ; B1; Wissenschaft/Forschung & Methode; Een goede theorie kun je met experimenten toetsen.; Eine gute Theorie lässt sich durch Experimente prüfen.
-nl-wi-0018; Methode; de methode; ; B1; Wissenschaft/Forschung & Methode; De nieuwe methode levert veel nauwkeurigere waarden.; Die neue Methode liefert viel genauere Werte.
+nl-wi-0018; Methode; de methode; het systeem; B1; Wissenschaft/Forschung & Methode; De nieuwe methode levert veel nauwkeurigere waarden.; Die neue Methode liefert viel genauere Werte.
 nl-wi-0019; Beweis; het bewijs; ; B1; Wissenschaft/Forschung & Methode; Voor deze bewering is er nog geen bewijs.; Für diese Behauptung gibt es noch keinen Beweis.
 nl-wi-0020; beweisen; bewijzen; aantonen; B1; Wissenschaft/Forschung & Methode; De gegevens bewijzen duidelijk dat de methode werkt.; Die Daten beweisen eindeutig, dass die Methode funktioniert.
 nl-wi-0021; Hypothese; de hypothese; ; B2; Wissenschaft/Forschung & Methode; De resultaten ondersteunen de oorspronkelijke hypothese niet.; Die Ergebnisse stützen die ursprüngliche Hypothese nicht.
@@ -27,7 +27,7 @@ nl-wi-0024; Messgenauigkeit; de meetnauwkeurigheid; ; C2; Wissenschaft/Forschung
 nl-wi-0025; vergleichen; vergelijken; ; A2; Wissenschaft/Forschung & Methode; De leerlingen vergelijken de resultaten van beide groepen.; Die Schüler vergleichen die Ergebnisse beider Gruppen.
 nl-wi-0026; Annahme (Vermutung); de aanname; de veronderstelling; B2; Wissenschaft/Forschung & Methode; Het model berust op een eenvoudige aanname.; Das Modell beruht auf einer einfachen Annahme.
 nl-wi-0027; Erkenntnis; het inzicht; de bevinding; C1; Wissenschaft/Forschung & Methode; De studie leidde tot een verrassend inzicht over slaap.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
-nl-wi-0028; Gutachten; het deskundigenrapport; het expertiserapport, het deskundigenbericht; C1; Wissenschaft/Forschung & Methode; De rechtbank vroeg een deskundigenrapport van de universiteit aan.; Das Gericht forderte ein Gutachten der Universität an.
+nl-wi-0028; Gutachten; het deskundigenrapport; het expertiserapport, het deskundigenbericht, het advies; C1; Wissenschaft/Forschung & Methode; De rechtbank vroeg een deskundigenrapport van de universiteit aan.; Das Gericht forderte ein Gutachten der Universität an.
 nl-wi-0029; Versuchsreihe; de reeks experimenten; de proevenreeks, de testreeks; C1; Wissenschaft/Forschung & Methode; De lange reeks experimenten bevestigde de eerste resultaten.; Die lange Versuchsreihe bestätigte die ersten Ergebnisse.
 nl-wi-0030; Grundlagenforschung; het fundamentele onderzoek; het fundamenteel onderzoek, het basisonderzoek; C2; Wissenschaft/Forschung & Methode; Fundamenteel onderzoek betaalt zich vaak pas na decennia uit.; Grundlagenforschung zahlt sich oft erst nach Jahrzehnten aus.
 nl-wi-0031; Licht; het licht; ; A1; Wissenschaft/Physik; Licht is sneller dan alles wat we kennen.; Licht ist schneller als alles andere, das wir kennen.
@@ -94,7 +94,7 @@ nl-wi-0091; Einzeller; de eencellige; het eencellige organisme; C2; Wissenschaft
 nl-wi-0092; Artenvielfalt; de biodiversiteit; de soortenrijkdom; C1; Wissenschaft/Biologie; De biodiversiteit van het regenwoud wordt ernstig bedreigd.; Die Artenvielfalt des Regenwaldes ist ernsthaft bedroht.
 nl-wi-0093; Erbgut; het erfelijk materiaal; het genoom, het DNA; C1; Wissenschaft/Biologie; Het virus smokkelt zijn erfelijk materiaal de cel binnen.; Das Virus schleust sein Erbgut in die Zelle ein.
 nl-wi-0094; Zellkern; de celkern; ; C1; Wissenschaft/Biologie; De celkern bevat bijna alle erfelijke informatie.; Der Zellkern enthält fast die gesamte Erbinformation.
-nl-wi-0095; Zahl; het getal; ; A1; Wissenschaft/Mathematik; Zeven is bij elk spel mijn lievelingsgetal.; Sieben ist in jedem Spiel meine Lieblingszahl.
+nl-wi-0095; Zahl; het getal; het nummer; A1; Wissenschaft/Mathematik; Zeven is bij elk spel mijn lievelingsgetal.; Sieben ist in jedem Spiel meine Lieblingszahl.
 nl-wi-0096; rechnen; rekenen; ; A2; Wissenschaft/Mathematik; De leerlingen rekenen vandaag zonder rekenmachine.; Die Schüler rechnen heute ohne Taschenrechner.
 nl-wi-0097; zählen; tellen; ; A2; Wissenschaft/Mathematik; De kleine jongen kan tot honderd tellen.; Der kleine Junge kann bis hundert zählen.
 nl-wi-0098; Prozent; het procent; procent, het percentage; A2; Wissenschaft/Mathematik; Ongeveer zeventig procent van de aarde is bedekt met water.; Etwa siebzig Prozent der Erde sind von Wasser bedeckt.

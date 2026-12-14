@@ -1,29 +1,29 @@
 id; Deutsch; Englisch; Weitere Antworten; Niveau; Themen; Beispiel Englisch; Beispiel Deutsch
-vt-0001; Vertrag; contract; agreement; A1; Business/Vertrag/Vertragsarten; We signed the contract yesterday afternoon.; Wir haben den Vertrag gestern Nachmittag unterschrieben.
+vt-0001; Vertrag; contract; agreement, treaty; A1; Business/Vertrag/Vertragsarten; We signed the contract yesterday afternoon.; Wir haben den Vertrag gestern Nachmittag unterschrieben.
 vt-0002; Firma; company; firm, business; A1; Business/Vertrag/Parteien; Our company works with many international partners.; Unsere Firma arbeitet mit vielen internationalen Partnern.
 vt-0003; unterschreiben; to sign; ; A1; Business/Vertrag/Abschluss & Unterschrift; Please sign the document on the last page.; Bitte unterschreiben Sie das Dokument auf der letzten Seite.
 vt-0004; Datum; date; ; A1; Business/Vertrag/Abschluss & Unterschrift; The date on the contract is wrong.; Das Datum auf dem Vertrag ist falsch.
-vt-0005; Preis (ein günstiger Preis); price; ; A1; Business/Vertrag/Klauseln; The price is fixed in the contract.; Der Preis ist im Vertrag festgelegt.
+vt-0005; Preis (ein günstiger Preis); price; cost; A1; Business/Vertrag/Klauseln; The price is fixed in the contract.; Der Preis ist im Vertrag festgelegt.
 vt-0006; Unterschrift; signature; ; A2; Business/Vertrag/Abschluss & Unterschrift; We still need your signature on page two.; Wir brauchen noch Ihre Unterschrift auf Seite zwei.
 vt-0007; Dokument; document; paper; A2; Business/Vertrag/Abschluss & Unterschrift; Please read the document carefully before you sign.; Bitte lesen Sie das Dokument sorgfältig, bevor Sie unterschreiben.
 vt-0008; Kopie; copy; duplicate; A2; Business/Vertrag/Abschluss & Unterschrift; Each party receives a copy of the contract.; Jede Partei erhält eine Kopie des Vertrags.
 vt-0009; gültig; valid; ; A2; Business/Vertrag/Laufzeit & Kündigung; The contract is valid for two years.; Der Vertrag ist zwei Jahre gültig.
-vt-0010; Angebot; offer; proposal, quotation; A2; Business/Vertrag/Abschluss & Unterschrift; We accepted the offer from the new supplier.; Wir haben das Angebot des neuen Lieferanten angenommen.
+vt-0010; Angebot; offer; proposal, quotation, bid, quote, deal, supply; A2; Business/Vertrag/Abschluss & Unterschrift; We accepted the offer from the new supplier.; Wir haben das Angebot des neuen Lieferanten angenommen.
 vt-0011; Kunde; customer; client; A2; Business/Vertrag/Parteien; The customer wants to change the contract.; Der Kunde möchte den Vertrag ändern.
-vt-0012; Lieferung; delivery; shipment; A2; Business/Vertrag/Klauseln; The delivery must arrive before the end of May.; Die Lieferung muss vor Ende Mai ankommen.
+vt-0012; Lieferung; delivery; shipment, consignment; A2; Business/Vertrag/Klauseln; The delivery must arrive before the end of May.; Die Lieferung muss vor Ende Mai ankommen.
 vt-0013; bezahlen; to pay; ; A2; Business/Vertrag/Klauseln; You must pay the invoice within thirty days.; Sie müssen die Rechnung innerhalb von dreißig Tagen bezahlen.
 vt-0014; Rechnung; invoice; bill; A2; Business/Vertrag/Klauseln; We received the invoice for the first delivery.; Wir haben die Rechnung für die erste Lieferung erhalten.
-vt-0015; Bedingung; condition; requirement; A2; Business/Vertrag/Klauseln; This condition is very important for our client.; Diese Bedingung ist für unseren Auftraggeber sehr wichtig.
+vt-0015; Bedingung; condition; requirement, term; A2; Business/Vertrag/Klauseln; This condition is very important for our client.; Diese Bedingung ist für unseren Auftraggeber sehr wichtig.
 vt-0016; Frist; deadline; time limit; A2; Business/Vertrag/Laufzeit & Kündigung; The deadline for the payment is next Friday.; Die Frist für die Zahlung ist nächsten Freitag.
-vt-0017; verlängern; to extend; to renew; A2; Business/Vertrag/Laufzeit & Kündigung; We want to extend the contract by one year.; Wir möchten den Vertrag um ein Jahr verlängern.
+vt-0017; verlängern; to extend; to renew, to prolong; A2; Business/Vertrag/Laufzeit & Kündigung; We want to extend the contract by one year.; Wir möchten den Vertrag um ein Jahr verlängern.
 vt-0018; prüfen; to check; to review, to examine; A2; Business/Vertrag/Abschluss & Unterschrift; Our lawyer will check the contract today.; Unser Anwalt prüft den Vertrag heute.
 vt-0019; Fehler; mistake; error; A2; Business/Vertrag/Streitfall; There is a mistake in the second clause.; In der zweiten Klausel ist ein Fehler.
 vt-0020; Anwalt; lawyer; attorney, solicitor; A2; Business/Vertrag/Streitfall, Gesellschaft/Recht; Our lawyer found a problem in the contract.; Unser Anwalt hat ein Problem im Vertrag gefunden.
-vt-0021; Gesetz; law; ; A2; Business/Vertrag/Rechtsbegriffe, Gesellschaft/Recht; The new law changes the rules for contracts.; Das neue Gesetz ändert die Regeln für Verträge.
+vt-0021; Gesetz; law; act, statute; A2; Business/Vertrag/Rechtsbegriffe, Gesellschaft/Recht; The new law changes the rules for contracts.; Das neue Gesetz ändert die Regeln für Verträge.
 vt-0022; Zeitraum; period; time frame; A2; Business/Vertrag/Laufzeit & Kündigung; The contract covers a period of three years.; Der Vertrag umfasst einen Zeitraum von drei Jahren.
-vt-0023; Betrag; amount; sum; A2; Business/Vertrag/Klauseln; The full amount is due after the delivery.; Der gesamte Betrag ist nach der Lieferung fällig.
+vt-0023; Betrag; amount; sum, sum of money; A2; Business/Vertrag/Klauseln; The full amount is due after the delivery.; Der gesamte Betrag ist nach der Lieferung fällig.
 vt-0024; akzeptieren; to accept; ; A2; Business/Vertrag/Abschluss & Unterschrift; We cannot accept these new conditions.; Wir können diese neuen Bedingungen nicht akzeptieren.
-vt-0025; ablehnen; to reject; to refuse, to decline; A2; Business/Vertrag/Abschluss & Unterschrift; The company decided to reject our offer.; Die Firma hat beschlossen, unser Angebot abzulehnen.
+vt-0025; ablehnen; to reject; to refuse, to decline, to turn down; A2; Business/Vertrag/Abschluss & Unterschrift; The company decided to reject our offer.; Die Firma hat beschlossen, unser Angebot abzulehnen.
 vt-0026; Vereinbarung; agreement; arrangement; B1; Business/Vertrag/Vertragsarten; Both sides signed the agreement after long talks.; Beide Seiten unterschrieben die Vereinbarung nach langen Gesprächen.
 vt-0027; Kaufvertrag; purchase agreement; sales contract; B1; Business/Vertrag/Vertragsarten; The purchase agreement covers all machines and spare parts.; Der Kaufvertrag umfasst alle Maschinen und Ersatzteile.
 vt-0028; Arbeitsvertrag; employment contract; work contract; B1; Business/Vertrag/Vertragsarten; She signed her employment contract on Monday morning.; Sie unterschrieb ihren Arbeitsvertrag am Montagmorgen.
@@ -41,30 +41,30 @@ vt-0039; Vertragspartner; contracting party; contract partner; B1; Business/Vert
 vt-0040; Partei (die Parteien eines Vertrags); party; side; B1; Business/Vertrag/Parteien; Each party must fulfil its duties on time.; Jede Partei muss ihre Pflichten pünktlich erfüllen.
 vt-0041; Lieferant; supplier; vendor; B1; Business/Vertrag/Parteien; Our supplier delivers the goods every two weeks.; Unser Lieferant liefert die Waren alle zwei Wochen.
 vt-0042; Auftragnehmer; contractor; ; B1; Business/Vertrag/Parteien; The contractor must finish the work by October.; Der Auftragnehmer muss die Arbeiten bis Oktober abschließen.
-vt-0043; Auftraggeber; client; principal; B1; Business/Vertrag/Parteien; The client pays after the final inspection.; Der Auftraggeber zahlt nach der letzten Prüfung.
+vt-0043; Auftraggeber; client; principal, customer; B1; Business/Vertrag/Parteien; The client pays after the final inspection.; Der Auftraggeber zahlt nach der letzten Prüfung.
 vt-0044; Zeuge; witness; ; B1; Business/Vertrag/Abschluss & Unterschrift; A witness was present when the contract was signed.; Ein Zeuge war bei der Unterzeichnung des Vertrags anwesend.
 vt-0045; Pflicht; duty; obligation; B1; Business/Vertrag/Rechtsbegriffe; It is our duty to inform the client quickly.; Es ist unsere Pflicht, den Auftraggeber schnell zu informieren.
 vt-0046; Recht; right; ; B1; Business/Vertrag/Rechtsbegriffe; You have the right to cancel within fourteen days.; Sie haben das Recht, innerhalb von vierzehn Tagen zu kündigen.
 vt-0047; Regelung; regulation; rule, arrangement; B1; Business/Vertrag/Rechtsbegriffe; The new regulation applies to all our contracts.; Die neue Regelung gilt für alle unsere Verträge.
 vt-0048; Zahlung; payment; ; B1; Business/Vertrag/Klauseln; The first payment is due after the signing.; Die erste Zahlung ist nach der Unterzeichnung fällig.
-vt-0049; Rabatt; discount; price reduction; B1; Business/Vertrag/Klauseln; We offer a discount for early payment.; Wir bieten einen Rabatt für frühzeitige Zahlung an.
+vt-0049; Rabatt; discount; price reduction, reduction; B1; Business/Vertrag/Klauseln; We offer a discount for early payment.; Wir bieten einen Rabatt für frühzeitige Zahlung an.
 vt-0050; Garantie; guarantee; warranty; B1; Business/Vertrag/Haftung & Gewährleistung; The machine comes with a three-year guarantee.; Die Maschine hat eine Garantie von drei Jahren.
 vt-0051; Schaden; damage; loss, harm; B1; Business/Vertrag/Haftung & Gewährleistung; The damage was caused during the transport.; Der Schaden entstand während des Transports.
 vt-0052; Versicherung; insurance; ; B1; Business/Vertrag/Haftung & Gewährleistung; The insurance covers damage during the delivery.; Die Versicherung deckt Schäden während der Lieferung ab.
 vt-0053; Risiko; risk; ; B1; Business/Vertrag/Haftung & Gewährleistung; The supplier carries the risk until the delivery.; Der Lieferant trägt das Risiko bis zur Lieferung.
-vt-0054; verhandeln; to negotiate; ; B1; Business/Vertrag/Abschluss & Unterschrift; We will negotiate the price next week.; Wir verhandeln den Preis nächste Woche.
-vt-0055; Verhandlung; negotiation; ; B1; Business/Vertrag/Abschluss & Unterschrift; The negotiation about the new contract took months.; Die Verhandlung über den neuen Vertrag dauerte Monate.
+vt-0054; verhandeln; to negotiate; to bargain; B1; Business/Vertrag/Abschluss & Unterschrift; We will negotiate the price next week.; Wir verhandeln den Preis nächste Woche.
+vt-0055; Verhandlung; negotiation; hearing; B1; Business/Vertrag/Abschluss & Unterschrift; The negotiation about the new contract took months.; Die Verhandlung über den neuen Vertrag dauerte Monate.
 vt-0056; Kompromiss; compromise; ; B1; Business/Vertrag/Abschluss & Unterschrift; After long talks both sides found a compromise.; Nach langen Gesprächen fanden beide Seiten einen Kompromiss.
-vt-0057; zustimmen; to agree; to consent; B1; Business/Vertrag/Abschluss & Unterschrift; Both partners agree to the new conditions.; Beide Partner stimmen den neuen Bedingungen zu.
-vt-0058; Streit; dispute; conflict, disagreement, argument; B1; Business/Vertrag/Streitfall; The dispute about the payment lasted several months.; Der Streit über die Zahlung dauerte mehrere Monate.
-vt-0059; Gericht (vor Gericht gehen); court; ; B1; Business/Vertrag/Streitfall, Gesellschaft/Recht; The case went to court after failed talks.; Der Fall ging nach gescheiterten Gesprächen vor Gericht.
+vt-0057; zustimmen; to agree; to consent, to agree to, to agree with; B1; Business/Vertrag/Abschluss & Unterschrift; Both partners agree to the new conditions.; Beide Partner stimmen den neuen Bedingungen zu.
+vt-0058; Streit; dispute; conflict, disagreement, argument, quarrel, fight; B1; Business/Vertrag/Streitfall; The dispute about the payment lasted several months.; Der Streit über die Zahlung dauerte mehrere Monate.
+vt-0059; Gericht (vor Gericht gehen); court; court of law; B1; Business/Vertrag/Streitfall, Gesellschaft/Recht; The case went to court after failed talks.; Der Fall ging nach gescheiterten Gesprächen vor Gericht.
 vt-0060; Beweis; evidence; proof; B1; Business/Vertrag/Streitfall; The email is clear evidence of the agreement.; Die E-Mail ist ein klarer Beweis für die Vereinbarung.
 vt-0061; ungültig; invalid; void; B1; Business/Vertrag/Rechtsbegriffe; Without a signature the contract is invalid.; Ohne Unterschrift ist der Vertrag ungültig.
 vt-0062; schriftlich; in writing; written; B1; Business/Vertrag/Abschluss & Unterschrift; All changes must be made in writing.; Alle Änderungen müssen schriftlich erfolgen.
-vt-0063; Bestellung; order; purchase order; B1; Business/Vertrag/Klauseln; We confirmed the order by email yesterday.; Wir haben die Bestellung gestern per E-Mail bestätigt.
+vt-0063; Bestellung; order; purchase order, order placement; B1; Business/Vertrag/Klauseln; We confirmed the order by email yesterday.; Wir haben die Bestellung gestern per E-Mail bestätigt.
 vt-0064; bestätigen; to confirm; ; B1; Business/Vertrag/Abschluss & Unterschrift; Please confirm the new delivery date in writing.; Bitte bestätigen Sie den neuen Liefertermin schriftlich.
 vt-0065; Bestätigung; confirmation; ; B1; Business/Vertrag/Abschluss & Unterschrift; We received the confirmation of our order today.; Wir haben heute die Bestätigung unserer Bestellung erhalten.
-vt-0066; Rahmenvertrag; framework agreement; master agreement; B2; Business/Vertrag/Vertragsarten; The framework agreement regulates all future orders.; Der Rahmenvertrag regelt alle zukünftigen Bestellungen.
+vt-0066; Rahmenvertrag; framework agreement; master agreement, framework contract; B2; Business/Vertrag/Vertragsarten; The framework agreement regulates all future orders.; Der Rahmenvertrag regelt alle zukünftigen Bestellungen.
 vt-0067; Dienstleistungsvertrag; service agreement; service contract; B2; Business/Vertrag/Vertragsarten; The service agreement includes maintenance and support.; Der Dienstleistungsvertrag umfasst Wartung und Support.
 vt-0068; Liefervertrag; supply contract; delivery contract; B2; Business/Vertrag/Vertragsarten; The supply contract guarantees fixed prices for parts.; Der Liefervertrag garantiert feste Preise für Teile.
 vt-0069; Geheimhaltungsvereinbarung; non-disclosure agreement; confidentiality agreement, NDA; B2; Business/Vertrag/Vertragsarten; Please sign the non-disclosure agreement before the meeting.; Bitte unterschreiben Sie die Geheimhaltungsvereinbarung vor dem Treffen.
@@ -72,8 +72,8 @@ vt-0070; Lizenzvertrag; licence agreement; license agreement; B2; Business/Vertr
 vt-0071; Mustervertrag; model contract; standard contract, template contract; B2; Business/Vertrag/Vertragsarten; Our legal team prepared a model contract for suppliers.; Unser Rechtsteam erstellte einen Mustervertrag für Lieferanten.
 vt-0072; Zusatzvereinbarung; supplementary agreement; addendum; B2; Business/Vertrag/Vertragsarten; The new prices are fixed in a supplementary agreement.; Die neuen Preise sind in einer Zusatzvereinbarung festgelegt.
 vt-0073; Vertraulichkeitsklausel; confidentiality clause; secrecy clause; B2; Business/Vertrag/Klauseln; The confidentiality clause protects all technical information.; Die Vertraulichkeitsklausel schützt alle technischen Informationen.
-vt-0074; Vertragsstrafe; contractual penalty; penalty; B2; Business/Vertrag/Klauseln; A contractual penalty applies if the delivery is late.; Bei verspäteter Lieferung gilt eine Vertragsstrafe.
-vt-0075; Gewährleistung; warranty; ; B2; Business/Vertrag/Haftung & Gewährleistung; The warranty covers all defects for two years.; Die Gewährleistung deckt alle Mängel für zwei Jahre ab.
+vt-0074; Vertragsstrafe; contractual penalty; penalty, penalty clause; B2; Business/Vertrag/Klauseln; A contractual penalty applies if the delivery is late.; Bei verspäteter Lieferung gilt eine Vertragsstrafe.
+vt-0075; Gewährleistung; warranty; statutory warranty, guarantee, legal guarantee; B2; Business/Vertrag/Haftung & Gewährleistung; The warranty covers all defects for two years.; Die Gewährleistung deckt alle Mängel für zwei Jahre ab.
 vt-0076; Haftung; liability; ; B2; Business/Vertrag/Haftung & Gewährleistung; Our liability is limited to the contract value.; Unsere Haftung ist auf den Vertragswert begrenzt.
 vt-0077; haften; to be liable; ; B2; Business/Vertrag/Haftung & Gewährleistung; The seller is liable for hidden defects.; Der Verkäufer haftet für versteckte Mängel.
 vt-0078; Mangel (ein Mangel am Auto); defect; fault, flaw; B2; Business/Vertrag/Haftung & Gewährleistung; We found a serious defect in the machine.; Wir haben einen schweren Mangel an der Maschine gefunden.
@@ -93,14 +93,14 @@ vt-0091; verbindlich; binding; obligatory; B2; Business/Vertrag/Rechtsbegriffe; 
 vt-0092; Annahme (eines Angebots); acceptance; ; B2; Business/Vertrag/Abschluss & Unterschrift; The contract begins with the acceptance of the offer.; Der Vertrag beginnt mit der Annahme des Angebots.
 vt-0093; Verlängerungsoption; renewal option; extension option; B2; Business/Vertrag/Laufzeit & Kündigung; The lease includes a renewal option for five years.; Der Mietvertrag enthält eine Verlängerungsoption für fünf Jahre.
 vt-0094; Probezeit; probationary period; trial period, probation period; B2; Business/Vertrag/Laufzeit & Kündigung; The probationary period lasts six months in total.; Die Probezeit dauert insgesamt sechs Monate.
-vt-0095; Zahlungsverzug; late payment; default in payment; B2; Business/Vertrag/Klauseln; In the case of late payment we charge interest.; Bei Zahlungsverzug berechnen wir Zinsen.
+vt-0095; Zahlungsverzug; late payment; default in payment, payment default, arrears; B2; Business/Vertrag/Klauseln; In the case of late payment we charge interest.; Bei Zahlungsverzug berechnen wir Zinsen.
 vt-0096; Mahnung; payment reminder; reminder, dunning letter; B2; Business/Vertrag/Klauseln; We sent a payment reminder after four weeks.; Wir haben nach vier Wochen eine Mahnung geschickt.
 vt-0097; in Kraft treten; to come into effect; to come into force, to take effect; B2; Business/Vertrag/Laufzeit & Kündigung; The new agreement comes into effect in January.; Die neue Vereinbarung tritt im Januar in Kraft.
 vt-0098; auslaufen; to expire; to run out; B2; Business/Vertrag/Laufzeit & Kündigung; The old supply contract expires at the end of March.; Der alte Liefervertrag läuft Ende März aus.
 vt-0099; Ablaufdatum; expiry date; expiration date; B2; Business/Vertrag/Laufzeit & Kündigung; Please note the expiry date of the licence.; Bitte beachten Sie das Ablaufdatum der Lizenz.
 vt-0100; Mediation; mediation; ; B2; Business/Vertrag/Streitfall; Both companies chose mediation instead of a court case.; Beide Firmen wählten Mediation statt eines Gerichtsverfahrens.
 vt-0101; Vergleich (vor Gericht); settlement; ; B2; Business/Vertrag/Streitfall; The parties reached a settlement before the trial.; Die Parteien erzielten einen Vergleich vor dem Prozess.
-vt-0102; Klage; lawsuit; legal action; B2; Business/Vertrag/Streitfall; The supplier filed a lawsuit against our company.; Der Lieferant reichte eine Klage gegen unsere Firma ein.
+vt-0102; Klage; lawsuit; legal action, suit, complaint; B2; Business/Vertrag/Streitfall; The supplier filed a lawsuit against our company.; Der Lieferant reichte eine Klage gegen unsere Firma ein.
 vt-0103; Urteil; judgment; verdict, ruling; B2; Business/Vertrag/Streitfall; The court announced its judgment after two weeks.; Das Gericht verkündete sein Urteil nach zwei Wochen.
 vt-0104; Anspruch; claim; entitlement; B2; Business/Vertrag/Rechtsbegriffe; We have a claim to free repairs under warranty.; Wir haben einen Anspruch auf kostenlose Reparaturen im Rahmen der Gewährleistung.
 vt-0105; Notar; notary; ; B2; Business/Vertrag/Abschluss & Unterschrift; The notary read the full contract aloud.; Der Notar las den gesamten Vertrag laut vor.
@@ -113,8 +113,8 @@ vt-0111; Werkvertrag; contract for work; contract for work and services; C1; Bus
 vt-0112; Vorvertrag; preliminary agreement; preliminary contract; C1; Business/Vertrag/Vertragsarten; The preliminary agreement secures the deal until the signing.; Der Vorvertrag sichert das Geschäft bis zur Unterzeichnung.
 vt-0113; Nebenabrede; side agreement; side letter; C1; Business/Vertrag/Vertragsarten; Verbal side agreements are not valid under this contract.; Mündliche Nebenabreden sind unter diesem Vertrag nicht gültig.
 vt-0114; Absichtserklärung; letter of intent; declaration of intent; C1; Business/Vertrag/Vertragsarten; Both firms signed a letter of intent in June.; Beide Firmen unterzeichneten im Juni eine Absichtserklärung.
-vt-0115; Bestimmung; provision; stipulation; C1; Business/Vertrag/Klauseln; This provision regulates the transfer of all rights.; Diese Bestimmung regelt die Übertragung aller Rechte.
-vt-0116; Wettbewerbsverbot; non-compete clause; covenant not to compete; C1; Business/Vertrag/Klauseln; The non-compete clause applies for two years after leaving.; Das Wettbewerbsverbot gilt für zwei Jahre nach dem Ausscheiden.
+vt-0115; Bestimmung; provision; stipulation, policy; C1; Business/Vertrag/Klauseln; This provision regulates the transfer of all rights.; Diese Bestimmung regelt die Übertragung aller Rechte.
+vt-0116; Wettbewerbsverbot; non-compete clause; covenant not to compete, non-competition agreement; C1; Business/Vertrag/Klauseln; The non-compete clause applies for two years after leaving.; Das Wettbewerbsverbot gilt für zwei Jahre nach dem Ausscheiden.
 vt-0117; höhere Gewalt; force majeure; act of God; C1; Business/Vertrag/Klauseln; Neither party is liable in cases of force majeure.; Keine Partei haftet in Fällen höherer Gewalt.
 vt-0118; Preisanpassungsklausel; price adjustment clause; escalation clause; C1; Business/Vertrag/Klauseln; The price adjustment clause reflects rising material costs.; Die Preisanpassungsklausel berücksichtigt steigende Materialkosten.
 vt-0119; Ausschlussklausel; exclusion clause; exemption clause; C1; Business/Vertrag/Klauseln; The exclusion clause does not cover intentional damage.; Die Ausschlussklausel deckt vorsätzliche Schäden nicht ab.
@@ -124,7 +124,7 @@ vt-0122; Rücktritt (vom Vertrag); withdrawal; rescission; C1; Business/Vertrag/
 vt-0123; widerrufen; to revoke; to rescind; C1; Business/Vertrag/Laufzeit & Kündigung; The customer can revoke the order within two weeks.; Der Kunde kann die Bestellung innerhalb von zwei Wochen widerrufen.
 vt-0124; Widerruf; revocation; cancellation; C1; Business/Vertrag/Laufzeit & Kündigung; The revocation must reach us before the delivery.; Der Widerruf muss uns vor der Lieferung erreichen.
 vt-0125; stillschweigende Verlängerung; automatic renewal; tacit renewal; C1; Business/Vertrag/Laufzeit & Kündigung; The contract contains an automatic renewal of twelve months.; Der Vertrag enthält eine stillschweigende Verlängerung von zwölf Monaten.
-vt-0126; fristlose Kündigung; termination without notice; summary termination, summary dismissal; C1; Business/Vertrag/Laufzeit & Kündigung; A serious breach justifies a termination without notice.; Ein schwerer Verstoß rechtfertigt eine fristlose Kündigung.
+vt-0126; fristlose Kündigung; termination without notice; summary termination, summary dismissal, dismissal without notice; C1; Business/Vertrag/Laufzeit & Kündigung; A serious breach justifies a termination without notice.; Ein schwerer Verstoß rechtfertigt eine fristlose Kündigung.
 vt-0127; Vertragsgegenstand; subject matter of the contract; subject of the contract; C1; Business/Vertrag/Klauseln; The subject matter of the contract is described in detail.; Der Vertragsgegenstand wird im Detail beschrieben.
 vt-0128; Leistungsumfang; scope of services; scope of work; C1; Business/Vertrag/Klauseln; The scope of services includes installation and training.; Der Leistungsumfang umfasst Installation und Schulung.
 vt-0129; Geltungsbereich; scope of application; area of application; C1; Business/Vertrag/Rechtsbegriffe; The scope of application covers all European subsidiaries.; Der Geltungsbereich umfasst alle europäischen Tochtergesellschaften.
@@ -143,7 +143,7 @@ vt-0141; Eigentumsvorbehalt; retention of title; reservation of ownership; C2; B
 vt-0142; Verjährung; statute of limitations; limitation period; C2; Business/Vertrag/Rechtsbegriffe; The statute of limitations for these claims is three years.; Die Verjährung für diese Ansprüche beträgt drei Jahre.
 vt-0143; anfechten; to contest; to challenge; C2; Business/Vertrag/Streitfall; The buyer wants to contest the contract because of fraud.; Der Käufer will den Vertrag wegen Betrugs anfechten.
 vt-0144; nichtig; null and void; void ab initio; C2; Business/Vertrag/Rechtsbegriffe; Without the required form the agreement is null and void.; Ohne die erforderliche Form ist die Vereinbarung nichtig.
-vt-0145; Gegenleistung; consideration; counter-performance; C2; Business/Vertrag/Rechtsbegriffe; Under English law every contract needs a consideration.; Nach englischem Recht braucht jeder Vertrag eine Gegenleistung.
+vt-0145; Gegenleistung; consideration; counter-performance, quid pro quo; C2; Business/Vertrag/Rechtsbegriffe; Under English law every contract needs a consideration.; Nach englischem Recht braucht jeder Vertrag eine Gegenleistung.
 vt-0146; Abtretung; assignment; cession; C2; Business/Vertrag/Rechtsbegriffe; The assignment of claims requires our written consent.; Die Abtretung von Ansprüchen erfordert unsere schriftliche Zustimmung.
 vt-0147; schadlos halten; to indemnify; to hold harmless; C2; Business/Vertrag/Haftung & Gewährleistung; The supplier must indemnify us against third-party claims.; Der Lieferant muss uns gegen Ansprüche Dritter schadlos halten.
 vt-0148; Bürgschaft; surety; guaranty, suretyship, guarantee; C2; Business/Vertrag/Haftung & Gewährleistung; The bank provided a surety for the large order.; Die Bank stellte eine Bürgschaft für den großen Auftrag.

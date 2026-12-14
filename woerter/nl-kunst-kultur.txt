@@ -1,9 +1,9 @@
 # Niederländisch: Kunst & Kultur
 id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Niederländisch; Beispiel Deutsch
 nl-kk-0001; Museum; het museum; ; A1; Kultur/Kunst & Museum; We hebben het museum op zondagmiddag bezocht.; Wir haben das Museum am Sonntagnachmittag besucht.
-nl-kk-0002; Bild; de afbeelding; het plaatje, het beeld, het schilderij; A1; Kultur/Kunst & Museum; Aan de muur hangt een mooie afbeelding van de zee.; An der Wand hängt ein schönes Bild vom Meer.
+nl-kk-0002; Bild; de afbeelding; het plaatje, het beeld, het schilderij, de foto; A1; Kultur/Kunst & Museum; Aan de muur hangt een mooie afbeelding van de zee.; An der Wand hängt ein schönes Bild vom Meer.
 nl-kk-0003; malen; schilderen; ; A1; Kultur/Kunst & Museum; Mijn dochter schildert graag kleurige bloemen.; Meine Tochter malt gern bunte Blumen.
-nl-kk-0004; Kunst; de kunst; ; A1; Kultur/Kunst & Museum; Moderne kunst is niet altijd makkelijk te begrijpen.; Moderne Kunst ist nicht immer leicht zu verstehen.
+nl-kk-0004; Kunst; de kunst; tekenen, kunst, beeldende vorming; A1; Kultur/Kunst & Museum; Moderne kunst is niet altijd makkelijk te begrijpen.; Moderne Kunst ist nicht immer leicht zu verstehen.
 nl-kk-0005; Farbe (welche Farbe hat das?); de kleur; ; A2; Kultur/Kunst & Museum; Blauw is mijn lievelingskleur op schilderijen.; Blau ist meine Lieblingsfarbe auf Gemälden.
 nl-kk-0006; Künstler; de kunstenaar; ; A2; Kultur/Kunst & Museum; De jonge kunstenaar verkoopt zijn werken online.; Der junge Künstler verkauft seine Werke online.
 nl-kk-0007; zeichnen; tekenen; ; A2; Kultur/Kunst & Museum; Hij heeft op school geleerd gezichten te tekenen.; Er hat in der Schule gelernt, Gesichter zu zeichnen.
@@ -37,7 +37,7 @@ nl-kk-0034; Schauspieler; de acteur; de toneelspeler; A2; Kultur/Theater & Film;
 nl-kk-0035; Bühne; het podium; het toneel; A2; Kultur/Theater & Film; De kinderen stonden nerveus op het grote podium.; Die Kinder standen nervös auf der großen Bühne.
 nl-kk-0036; Komödie; de komedie; het blijspel; A2; Kultur/Theater & Film; We hebben tijdens de komedie veel gelachen.; Wir haben während der Komödie viel gelacht.
 nl-kk-0037; Eintrittskarte; het toegangskaartje; het kaartje, het entreekaartje; A2; Kultur/Theater & Film; Ik heb twee toegangskaartjes voor de avondvoorstelling gekocht.; Ich habe zwei Eintrittskarten für die Abendvorstellung gekauft.
-nl-kk-0038; Publikum; het publiek; ; B1; Kultur/Theater & Film; Het publiek klapte bijna tien minuten lang.; Das Publikum klatschte fast zehn Minuten lang.
+nl-kk-0038; Publikum; het publiek; de toeschouwers; B1; Kultur/Theater & Film; Het publiek klapte bijna tien minuten lang.; Das Publikum klatschte fast zehn Minuten lang.
 nl-kk-0039; Vorstellung (die Vorstellung beginnt); de voorstelling; ; B1; Kultur/Theater & Film; De laatste voorstelling was helemaal uitverkocht.; Die letzte Vorstellung war komplett ausverkauft.
 nl-kk-0040; Regisseur; de regisseur; ; B1; Kultur/Theater & Film; De regisseur legde de scène uit aan de acteurs.; Der Regisseur erklärte den Schauspielern die Szene.
 nl-kk-0041; Dramaturgie; de dramaturgie; ; C2; Kultur/Theater & Film; De dramaturgie van het stuk bouwt de spanning heel langzaam op.; Die Dramaturgie des Stücks baut die Spannung sehr langsam auf.
@@ -54,7 +54,7 @@ nl-kk-0051; Besetzung (die Besetzung eines Films); de cast; de rolbezetting; B2;
 nl-kk-0052; Spielfilm; de speelfilm; ; B2; Kultur/Theater & Film; Haar eerste speelfilm won meerdere internationale prijzen.; Ihr erster Spielfilm gewann mehrere internationale Preise.
 nl-kk-0053; Synchronisation; de nasynchronisatie; ; C1; Kultur/Theater & Film; In Duitsland is nasynchronisatie van buitenlandse films heel gebruikelijk.; In Deutschland ist die Synchronisation ausländischer Filme sehr verbreitet.
 nl-kk-0054; Bühnenbild; het decor; het toneelbeeld; C1; Kultur/Theater & Film; Het minimalistische decor richtte de aandacht op de acteurs.; Das minimalistische Bühnenbild lenkte die Aufmerksamkeit auf die Schauspieler.
-nl-kk-0055; Inszenierung; de enscenering; de regie, de productie; C2; Kultur/Theater & Film; De moderne enscenering van de opera verdeelde het publiek.; Die moderne Inszenierung der Oper spaltete das Publikum.
+nl-kk-0055; Inszenierung; de enscenering; de regie, de productie, de opvoering; C2; Kultur/Theater & Film; De moderne enscenering van de opera verdeelde het publiek.; Die moderne Inszenierung der Oper spaltete das Publikum.
 nl-kk-0056; Buch; het boek; ; A1; Kultur/Literatur; Ik lees elke maand een goed boek.; Ich lese jeden Monat ein gutes Buch.
 nl-kk-0057; lesen; lezen; ; A1; Kultur/Literatur; Ze leest graag voor het slapengaan.; Sie liest gern vor dem Einschlafen.
 nl-kk-0058; Autor; de auteur; de schrijver; A2; Kultur/Literatur; De auteur signeerde na het evenement boeken.; Der Autor signierte nach der Veranstaltung Bücher.
@@ -66,13 +66,13 @@ nl-kk-0063; übersetzen; vertalen; ; A2; Kultur/Literatur; Kun je deze zin in he
 nl-kk-0064; Schriftsteller; de schrijver; de auteur; B1; Kultur/Literatur; De schrijver woonde vele jaren in Praag.; Der Schriftsteller lebte viele Jahre in Prag.
 nl-kk-0065; Dichter; de dichter; ; B1; Kultur/Literatur; Goethe is de beroemdste Duitse dichter.; Goethe ist der berühmteste deutsche Dichter.
 nl-kk-0066; Verlag; de uitgeverij; de uitgever; B1; Kultur/Literatur; Een kleine uitgeverij ontdekte het jonge talent.; Ein kleiner Verlag entdeckte das junge Talent.
-nl-kk-0067; veröffentlichen; publiceren; uitgeven; B1; Kultur/Literatur; Ze wil volgend jaar haar eerste roman publiceren.; Sie will nächstes Jahr ihren ersten Roman veröffentlichen.
+nl-kk-0067; veröffentlichen; publiceren; uitgeven, bekendmaken, uitbrengen; B1; Kultur/Literatur; Ze wil volgend jaar haar eerste roman publiceren.; Sie will nächstes Jahr ihren ersten Roman veröffentlichen.
 nl-kk-0068; Übersetzung; de vertaling; ; B1; Kultur/Literatur; De Engelse vertaling verscheen twee jaar later.; Die englische Übersetzung erschien zwei Jahre später.
-nl-kk-0069; Figur; het personage; de figuur; B1; Kultur/Literatur; Het hoofdpersonage verandert in de loop van het verhaal volledig.; Die Hauptfigur verändert sich im Laufe der Geschichte völlig.
+nl-kk-0069; Figur; het personage; de figuur, de gestalte; B1; Kultur/Literatur; Het hoofdpersonage verandert in de loop van het verhaal volledig.; Die Hauptfigur verändert sich im Laufe der Geschichte völlig.
 nl-kk-0070; Kapitel; het hoofdstuk; ; A2; Kultur/Literatur; Ik heb het eerste hoofdstuk in de trein gelezen.; Ich habe das erste Kapitel im Zug gelesen.
 nl-kk-0071; Gattung (eine literarische Gattung); het genre; ; C1; Kultur/Literatur; Het korte verhaal is een veeleisend literair genre.; Die Kurzgeschichte ist eine anspruchsvolle literarische Gattung.
 nl-kk-0072; Sinnbild; het zinnebeeld; het symbool; C2; Kultur/Literatur; De witte duif dient als zinnebeeld van de vrede.; Die weiße Taube dient als Sinnbild des Friedens.
-nl-kk-0073; Handlung (die Handlung eines Films); de plot; de verhaallijn, de handeling; B2; Kultur/Literatur; De plot neemt verschillende verrassende wendingen.; Die Handlung nimmt mehrere überraschende Wendungen.
+nl-kk-0073; Handlung (die Handlung eines Films); de plot; de verhaallijn, de handeling, het plot; B2; Kultur/Literatur; De plot neemt verschillende verrassende wendingen.; Die Handlung nimmt mehrere überraschende Wendungen.
 nl-kk-0074; Lyrik; de poëzie; de lyriek; B2; Kultur/Literatur; Moderne poëzie kan vaak helemaal zonder rijm.; Moderne Lyrik kommt oft ganz ohne Reim aus.
 nl-kk-0075; Erzählung; het verhaal; de vertelling; B2; Kultur/Literatur; Het verhaal speelt zich af in een klein vissersdorp.; Die Erzählung spielt in einem kleinen Fischerdorf.
 nl-kk-0076; Sprichwort; het spreekwoord; het gezegde; B2; Kultur/Literatur; Een oud spreekwoord zegt dat de tijd alle wonden heelt.; Ein altes Sprichwort sagt, dass Zeit alle Wunden heilt.
@@ -80,7 +80,7 @@ nl-kk-0077; Lesung; de lezing; de voordracht; B2; Kultur/Literatur; De auteur hi
 nl-kk-0078; Auflage (die zweite Auflage eines Buches); de oplage; de druk, de editie; C1; Kultur/Literatur; De eerste oplage was binnen een week uitverkocht.; Die erste Auflage war innerhalb einer Woche vergriffen.
 nl-kk-0079; Metapher; de metafoor; ; C1; Kultur/Literatur; De dichter gebruikt de zee als metafoor voor vrijheid.; Der Dichter benutzt das Meer als Metapher für Freiheit.
 nl-kk-0080; Nachlass (der Nachlass eines Dichters); de nalatenschap; het nagelaten werk; C2; Kultur/Literatur; Onderzoekers bestuderen de nalatenschap van de schrijver.; Forscher untersuchen den Nachlass des Schriftstellers.
-nl-kk-0081; Musik; de muziek; ; A1; Kultur/Musik; Ik luister naar muziek op weg naar mijn werk.; Ich höre Musik auf dem Weg zur Arbeit.
+nl-kk-0081; Musik; de muziek; muziek; A1; Kultur/Musik; Ik luister naar muziek op weg naar mijn werk.; Ich höre Musik auf dem Weg zur Arbeit.
 nl-kk-0082; Lied; het lied; het liedje; A1; Kultur/Musik; Dit lied was vorige zomer heel populair.; Dieses Lied war letzten Sommer sehr beliebt.
 nl-kk-0083; singen; zingen; ; A1; Kultur/Musik; De kinderen zingen elke ochtend een liedje.; Die Kinder singen jeden Morgen ein Lied.
 nl-kk-0084; tanzen; dansen; ; A1; Kultur/Musik; We hebben op het feest de hele nacht gedanst.; Wir haben auf der Party die ganze Nacht getanzt.
@@ -113,7 +113,7 @@ nl-kk-0110; Gebäude; het gebouw; ; A2; Kultur/Architektur; Dit gebouw is het ho
 nl-kk-0111; Schloss (ein Schloss besichtigen); het kasteel; het slot, het paleis; B1; Kultur/Architektur, Reisen/Urlaub/Sightseeing; Het kasteel op de heuvel trekt veel toeristen aan.; Das Schloss auf dem Hügel zieht viele Touristen an.
 nl-kk-0112; Architekt; de architect; ; B1; Kultur/Architektur; De architect ontwierp een modern schoolgebouw.; Der Architekt entwarf ein modernes Schulgebäude.
 nl-kk-0113; Architektur; de architectuur; ; B1; Kultur/Architektur; Ze studeert architectuur aan een universiteit in München.; Sie studiert Architektur an einer Universität in München.
-nl-kk-0114; Denkmal; het monument; het gedenkteken; B1; Kultur/Architektur; Het monument herinnert ons aan de slachtoffers van de oorlog.; Das Denkmal erinnert uns an die Opfer des Krieges.
+nl-kk-0114; Denkmal; het monument; het gedenkteken, het standbeeld; B1; Kultur/Architektur; Het monument herinnert ons aan de slachtoffers van de oorlog.; Das Denkmal erinnert uns an die Opfer des Krieges.
 nl-kk-0115; Dom; de dom; de kathedraal; B1; Kultur/Architektur; De Dom van Keulen is van verre te zien.; Der Kölner Dom ist von Weitem sichtbar.
 nl-kk-0116; Baudenkmal; het rijksmonument; het beschermde monument, het monument; C1; Kultur/Architektur; Het oude stadhuis is een rijksmonument.; Das alte Rathaus ist ein Baudenkmal.
 nl-kk-0117; Fachwerkhaus; het vakwerkhuis; ; C1; Kultur/Architektur; De familie restaureerde een oud vakwerkhuis.; Die Familie restaurierte ein altes Fachwerkhaus.
@@ -125,7 +125,7 @@ nl-kk-0122; Kuppel; de koepel; ; B2; Kultur/Architektur; De gouden koepel glanst
 nl-kk-0123; Grundriss; de plattegrond; ; C1; Kultur/Architektur; De plattegrond toont vier kamers en twee badkamers.; Der Grundriss zeigt vier Zimmer und zwei Bäder.
 nl-kk-0124; Stadtplanung; de stadsplanning; de stedenbouw; C1; Kultur/Architektur; Goede stadsplanning maakt ruimte voor mensen, niet voor auto's.; Gute Stadtplanung schafft Raum für Menschen, nicht für Autos.
 nl-kk-0125; Gewölbe; het gewelf; ; C2; Kultur/Architektur; De oude wijnkelder heeft een indrukwekkend stenen gewelf.; Der alte Weinkeller hat ein beeindruckendes Steingewölbe.
-nl-kk-0126; Geschichte (die deutsche Geschichte); de geschiedenis; ; A1; Kultur/Geschichte; Ik vind de Duitse geschiedenis heel interessant.; Ich finde die deutsche Geschichte sehr interessant.
+nl-kk-0126; Geschichte (die deutsche Geschichte); de geschiedenis; de historie, geschiedenis; A1; Kultur/Geschichte; Ik vind de Duitse geschiedenis heel interessant.; Ich finde die deutsche Geschichte sehr interessant.
 nl-kk-0127; König; de koning; ; A2; Kultur/Geschichte; De koning woonde in een enorm paleis.; Der König lebte in einem riesigen Palast.
 nl-kk-0128; Königin; de koningin; ; A2; Kultur/Geschichte; De koningin zwaaide vanaf het balkon naar de mensen.; Die Königin winkte den Menschen vom Balkon zu.
 nl-kk-0129; Krieg; de oorlog; ; A2; Kultur/Geschichte; De oorlog duurde bijna dertig jaar.; Der Krieg dauerte fast dreißig Jahre.
@@ -136,7 +136,7 @@ nl-kk-0133; Mittelalter; de middeleeuwen; ; B1; Kultur/Geschichte; Het leven in 
 nl-kk-0134; Ritter; de ridder; ; B1; Kultur/Geschichte; De ridder droeg in de strijd een zwaar harnas.; Der Ritter trug im Kampf eine schwere Rüstung.
 nl-kk-0135; Kaiser; de keizer; ; B1; Kultur/Geschichte; De keizer heerste over een enorm rijk.; Der Kaiser herrschte über ein riesiges Reich.
 nl-kk-0136; Revolution; de revolutie; ; B1; Kultur/Geschichte; De revolutie veranderde het hele land binnen een paar maanden.; Die Revolution veränderte das ganze Land innerhalb weniger Monate.
-nl-kk-0137; Ereignis; de gebeurtenis; ; B1; Kultur/Geschichte; De val van de Muur was een historische gebeurtenis.; Der Mauerfall war ein historisches Ereignis.
+nl-kk-0137; Ereignis; de gebeurtenis; het evenement, het voorval; B1; Kultur/Geschichte; De val van de Muur was een historische gebeurtenis.; Der Mauerfall war ein historisches Ereignis.
 nl-kk-0138; Chronik; de kroniek; ; C2; Kultur/Geschichte; Een middeleeuwse kroniek beschrijft de grote stadsbrand.; Eine mittelalterliche Chronik beschreibt den großen Stadtbrand.
 nl-kk-0139; Sieg; de overwinning; de zege; B1; Kultur/Geschichte; De generaal kondigde zijn soldaten de overwinning aan.; Der General verkündete seinen Soldaten den Sieg.
 nl-kk-0140; Archäologe; de archeoloog; ; B2; Kultur/Geschichte; De archeoloog vond Romeinse munten op het veld.; Der Archäologe fand römische Münzen auf dem Feld.

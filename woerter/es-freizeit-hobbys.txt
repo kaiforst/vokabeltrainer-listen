@@ -2,7 +2,7 @@
 id; Deutsch; Spanisch; Weitere Antworten; Niveau; Themen; Beispiel Spanisch; Beispiel Deutsch
 es-fh-0001; Hobby; la afición; el pasatiempo, el hobby; A1; Freizeit/Hobbys; Mi nueva afición es pintar cuadros pequeños.; Mein neues Hobby ist das Malen kleiner Bilder.
 es-fh-0002; spielen; jugar; ; A1; Freizeit/Spiele; Los niños juegan en el jardín todas las tardes.; Die Kinder spielen jeden Nachmittag im Garten.
-es-fh-0003; Spiel; el juego; la partida; A1; Freizeit/Spiele; Para este juego nos falta un jugador más.; Wir brauchen noch einen Spieler für dieses Spiel.
+es-fh-0003; Spiel; el juego; la partida, el videojuego; A1; Freizeit/Spiele; Para este juego nos falta un jugador más.; Wir brauchen noch einen Spieler für dieses Spiel.
 es-fh-0004; Musik; la música; ; A1; Freizeit/Musik; Escucha música de camino a casa.; Sie hört Musik auf dem Weg nach Hause.
 es-fh-0005; singen; cantar; ; A1; Freizeit/Musik; Cantamos juntos en la cocina todas las mañanas.; Wir singen jeden Morgen zusammen in der Küche.
 es-fh-0006; tanzen; bailar; ; A1; Freizeit/Ausgehen; Bailan toda la noche en el pequeño club.; Sie tanzen die ganze Nacht in dem kleinen Club.
@@ -10,7 +10,7 @@ es-fh-0007; lesen; leer; ; A1; Freizeit/Lesen; Leo unas páginas antes de dormir
 es-fh-0008; Buch; el libro; ; A1; Freizeit/Lesen; Este libro es emocionante desde la primera página.; Dieses Buch ist von der ersten Seite an spannend.
 es-fh-0009; Film; la película; la peli, el filme; A1; Freizeit/Ausgehen; Anoche vimos una película divertida.; Wir haben gestern Abend einen lustigen Film gesehen.
 es-fh-0010; Party; la fiesta; ; A1; Freizeit/Feste & Feiern; La fiesta empieza a las ocho en nuestra casa.; Die Party beginnt um acht bei uns zu Hause.
-es-fh-0011; Freund; el amigo; la amiga; A1; Freizeit/Ausgehen; Hoy he quedado con un amigo en el centro.; Ich treffe heute einen Freund in der Stadt.
+es-fh-0011; Freund; el amigo; la amiga, el novio; A1; Freizeit/Ausgehen; Hoy he quedado con un amigo en el centro.; Ich treffe heute einen Freund in der Stadt.
 es-fh-0012; Foto; la foto; la fotografía; A1; Freizeit/Hobbys; Hace una foto del puente viejo.; Er macht ein Foto von der alten Brücke.
 es-fh-0013; malen; pintar; ; A1; Freizeit/Basteln & Handwerk; Los niños pintan dibujos de colores para su abuela.; Die Kinder malen bunte Bilder für ihre Großmutter.
 es-fh-0014; schwimmen; nadar; ; A1; Freizeit/Hobbys, Freizeit/Sport/Sportarten; En verano nadamos en el lago.; Im Sommer schwimmen wir im See.
@@ -24,7 +24,7 @@ es-fh-0021; Spaß; la diversión; ; A1; Freizeit/Hobbys; La tarde en el lago fue
 es-fh-0022; hören; escuchar; oír; A1; Freizeit/Musik; Escucho canciones antiguas en la radio.; Ich höre alte Lieder im Radio.
 es-fh-0023; fernsehen; ver la tele; ver la televisión; A1; Freizeit/Hobbys; Por la noche solemos ver la tele juntos.; Abends sehen wir oft zusammen fern.
 es-fh-0024; kochen; cocinar; hacer la comida; A1; Freizeit/Hobbys, Alltag/Essen/Kochen; Los domingos cocino para toda la familia.; Sonntags koche ich für die ganze Familie.
-es-fh-0025; Garten; el jardín; el huerto; A1; Freizeit/Hobbys; Trabaja en su jardín todos los fines de semana.; Sie arbeitet jedes Wochenende in ihrem Garten.
+es-fh-0025; Garten; el jardín; el huerto, el patio; A1; Freizeit/Hobbys; Trabaja en su jardín todos los fines de semana.; Sie arbeitet jedes Wochenende in ihrem Garten.
 es-fh-0026; Brettspiel; el juego de mesa; ; A2; Freizeit/Spiele; Los días de lluvia jugamos a un juego de mesa.; An Regentagen spielen wir ein Brettspiel.
 es-fh-0027; Würfel (den Würfel werfen); el dado; los dados; A2; Freizeit/Spiele; Tira el dado y avanza tres casillas.; Wirf den Würfel und ziehe drei Felder vor.
 es-fh-0028; gewinnen; ganar; ; A2; Freizeit/Spiele; Esta vez quiere ganar la partida.; Sie will das Spiel diesmal gewinnen.
@@ -32,23 +32,23 @@ es-fh-0029; verlieren; perder; ; A2; Freizeit/Spiele; A nadie le gusta perder do
 es-fh-0030; Konzert; el concierto; ; A2; Freizeit/Musik; El concierto empieza a las ocho en el parque.; Das Konzert beginnt um acht im Park.
 es-fh-0031; Lied; la canción; ; A2; Freizeit/Musik; Esta canción me recuerda a nuestras vacaciones.; Dieses Lied erinnert mich an unseren Urlaub.
 es-fh-0032; Klavier; el piano; ; A2; Freizeit/Musik; Toca el piano desde los seis años.; Sie spielt Klavier, seit sie sechs Jahre alt ist.
-es-fh-0033; üben; practicar; ; A2; Freizeit/Musik; Practica la guitarra una hora al día.; Er übt täglich eine Stunde Gitarre.
-es-fh-0034; sammeln; coleccionar; ; A2; Freizeit/Hobbys; Mi tío colecciona monedas antiguas de muchos países.; Mein Onkel sammelt alte Münzen aus vielen Ländern.
+es-fh-0033; üben; practicar; ensayar; A2; Freizeit/Musik; Practica la guitarra una hora al día.; Er übt täglich eine Stunde Gitarre.
+es-fh-0034; sammeln; coleccionar; recoger, reunir; A2; Freizeit/Hobbys; Mi tío colecciona monedas antiguas de muchos países.; Mein Onkel sammelt alte Münzen aus vielen Ländern.
 es-fh-0035; Sammlung; la colección; ; A2; Freizeit/Hobbys; Su colección de sellos llena tres álbumes gruesos.; Seine Sammlung von Briefmarken füllt drei dicke Alben.
 es-fh-0036; zeichnen; dibujar; ; A2; Freizeit/Basteln & Handwerk; Dibuja animalitos en su cuaderno.; Sie zeichnet kleine Tiere in ihr Heft.
 es-fh-0037; basteln; hacer manualidades; ; A2; Freizeit/Basteln & Handwerk; Los niños hacen manualidades con papel y pegamento.; Die Kinder basteln mit Papier und Kleber.
-es-fh-0038; Ausflug; la excursión; la salida; A2; Freizeit/Hobbys; El domingo hacemos una excursión a las colinas.; Am Sonntag machen wir einen Ausflug in die Hügel.
+es-fh-0038; Ausflug; la excursión; la salida, el viaje; A2; Freizeit/Hobbys; El domingo hacemos una excursión a las colinas.; Am Sonntag machen wir einen Ausflug in die Hügel.
 es-fh-0039; Picknick; el pícnic; el picnic; A2; Freizeit/Hobbys; Hicimos un pícnic muy agradable junto al río.; Wir machten ein schönes Picknick am Fluss.
 es-fh-0040; Verein; el club; la asociación; A2; Freizeit/Hobbys; Lleva años en el club de ajedrez.; Er ist seit Jahren im Schachverein.
-es-fh-0041; Mitglied; el miembro; el socio, la socia; A2; Freizeit/Hobbys; Cada miembro paga una pequeña cuota al año.; Jedes Mitglied zahlt jedes Jahr einen kleinen Beitrag.
+es-fh-0041; Mitglied; el miembro; el socio, la socia, la miembro; A2; Freizeit/Hobbys; Cada miembro paga una pequeña cuota al año.; Jedes Mitglied zahlt jedes Jahr einen kleinen Beitrag.
 es-fh-0042; ausgehen; salir; ; A2; Freizeit/Ausgehen; Salimos con amigos todos los sábados por la noche.; Wir gehen jeden Samstagabend mit Freunden aus.
 es-fh-0043; Feier; la celebración; la fiesta; A2; Freizeit/Feste & Feiern; La celebración duró hasta muy tarde.; Die Feier dauerte bis spät in die Nacht.
 es-fh-0044; feiern; celebrar; festejar; A2; Freizeit/Feste & Feiern; Celebramos el final del curso escolar.; Wir feiern das Ende des Schuljahres.
 es-fh-0045; Hochzeit; la boda; el casamiento; A2; Freizeit/Feste & Feiern; La boda se celebra en un pueblo pequeño.; Die Hochzeit findet in einem kleinen Dorf statt.
 es-fh-0046; einladen; invitar; ; A2; Freizeit/Feste & Feiern; Invitan a treinta personas a la fiesta en el jardín.; Sie laden dreißig Gäste zur Gartenparty ein.
 es-fh-0047; Einladung; la invitación; ; A2; Freizeit/Feste & Feiern; La invitación llegó dos semanas antes de la fiesta.; Die Einladung kam zwei Wochen vor der Party.
-es-fh-0048; Gast; el invitado; la invitada; A2; Freizeit/Feste & Feiern; Cada invitado trajo un pequeño regalo.; Jeder Gast brachte ein kleines Geschenk mit.
-es-fh-0049; Spielplatz; el parque infantil; el parque, la zona de juegos; A2; Freizeit/Spiele; El parque infantil detrás del colegio siempre está lleno.; Der Spielplatz hinter der Schule ist immer voll.
+es-fh-0048; Gast; el invitado; la invitada, el huésped; A2; Freizeit/Feste & Feiern; Cada invitado trajo un pequeño regalo.; Jeder Gast brachte ein kleines Geschenk mit.
+es-fh-0049; Spielplatz; el parque infantil; el parque, la zona de juegos, el área de juegos; A2; Freizeit/Spiele; El parque infantil detrás del colegio siempre está lleno.; Der Spielplatz hinter der Schule ist immer voll.
 es-fh-0050; Puzzle; el puzle; el rompecabezas, el puzzle; A2; Freizeit/Spiele; Este puzle tiene mil piezas pequeñas.; Dieses Puzzle hat tausend kleine Teile.
 es-fh-0051; Comic; el cómic; el tebeo, la historieta; A2; Freizeit/Lesen; Lee un cómic en el tren de vuelta a casa.; Er liest im Zug nach Hause einen Comic.
 es-fh-0052; Zeitschrift; la revista; ; A2; Freizeit/Lesen; Cada mes compra una revista de jardinería.; Sie kauft jeden Monat eine Zeitschrift über Gärten.
@@ -67,7 +67,7 @@ es-fh-0064; Turnier; el torneo; ; B1; Freizeit/Spiele; El club organiza un torne
 es-fh-0065; Preis (einen Preis gewinnen); el premio; ; B1; Freizeit/Spiele; El premio para el ganador es un viaje de fin de semana.; Der Preis für den Sieger ist eine Wochenendreise.
 es-fh-0066; Bühne; el escenario; ; B1; Freizeit/Musik; El grupo salió al escenario a las nueve.; Die Band betrat um neun die Bühne.
 es-fh-0067; Auftritt; la actuación; ; B1; Freizeit/Musik; Su primera actuación llenó de orgullo a toda la familia.; Ihr erster Auftritt machte die ganze Familie stolz.
-es-fh-0068; Publikum; el público; ; B1; Freizeit/Musik; El público aplaudió casi diez minutos seguidos.; Das Publikum klatschte fast zehn ganze Minuten.
+es-fh-0068; Publikum; el público; los espectadores, la audiencia; B1; Freizeit/Musik; El público aplaudió casi diez minutos seguidos.; Das Publikum klatschte fast zehn ganze Minuten.
 es-fh-0069; Eintrittskarte; la entrada; el boleto, el billete; B1; Freizeit/Ausgehen; He comprado dos entradas para la última sesión.; Ich habe zwei Eintrittskarten für die Spätvorstellung gekauft.
 es-fh-0070; Veranstaltung; el evento; el acto; B1; Freizeit/Ausgehen; El evento se celebra en la antigua fábrica.; Die Veranstaltung findet in der alten Fabrik statt.
 es-fh-0071; stattfinden; tener lugar; celebrarse; B1; Freizeit/Feste & Feiern; El festival tendrá lugar a finales de agosto.; Das Fest findet Ende August statt.
@@ -88,7 +88,7 @@ es-fh-0085; Feuerwerk; los fuegos artificiales; ; B1; Freizeit/Feste & Feiern; L
 es-fh-0086; Umzug (der Umzug an Karneval); el desfile; la cabalgata, la procesión; B1; Freizeit/Feste & Feiern; El colorido desfile avanza despacio por el casco antiguo.; Der bunte Umzug zieht langsam durch die Altstadt.
 es-fh-0087; Kostüm; el disfraz; el traje; B1; Freizeit/Feste & Feiern; Su disfraz ganó un pequeño premio en la fiesta.; Ihr Kostüm gewann einen kleinen Preis auf der Party.
 es-fh-0088; Kneipe; el bar; la taberna; B1; Freizeit/Ausgehen; Quedamos en el bar de la esquina.; Wir treffen uns in der Kneipe um die Ecke.
-es-fh-0089; Zuschauer; el espectador; la espectadora; B1; Freizeit/Ausgehen; Cada espectador recibió una bebida gratis antes del espectáculo.; Jeder Zuschauer bekam vor der Show ein Freigetränk.
+es-fh-0089; Zuschauer; el espectador; la espectadora, los espectadores, el público, la audiencia, el telespectador; B1; Freizeit/Ausgehen; Cada espectador recibió una bebida gratis antes del espectáculo.; Jeder Zuschauer bekam vor der Show ein Freigetränk.
 es-fh-0090; unterhalten; entretener; divertir; B1; Freizeit/Ausgehen; El mago entretuvo a los niños durante una hora.; Der Zauberer unterhielt die Kinder eine Stunde lang.
 es-fh-0091; Unterhaltung (gute Unterhaltung im Kino); el entretenimiento; la diversión; B1; Freizeit/Ausgehen; El hotel ofrece entretenimiento para grandes y pequeños.; Das Hotel bietet Unterhaltung für Jung und Alt.
 es-fh-0092; Entspannung; la relajación; el descanso; B1; Freizeit/Hobbys; Para mi ocupada madre, la jardinería es pura relajación.; Gartenarbeit ist für meine beschäftigte Mutter pure Entspannung.
@@ -101,7 +101,7 @@ es-fh-0098; Herausforderung; el reto; el desafío; B2; Freizeit/Spiele; Este niv
 es-fh-0099; Strategie; la estrategia; ; B2; Freizeit/Spiele; Una buena estrategia es más importante que la suerte.; Eine gute Strategie ist wichtiger als Glück.
 es-fh-0100; Spielzug; la jugada; el movimiento; B2; Freizeit/Spiele; Su última jugada decidió toda la larga partida.; Ihr letzter Spielzug entschied das ganze lange Spiel.
 es-fh-0101; Niederlage; la derrota; ; B2; Freizeit/Spiele; Aceptó la derrota con una sonrisa tranquila.; Er nahm die Niederlage mit einem leisen Lächeln hin.
-es-fh-0102; Gegner; el rival; el adversario, el contrincante, la rival; B2; Freizeit/Spiele; Mi rival juega más rápido que nadie que yo conozca.; Mein Gegner spielt schneller als jeder, den ich kenne.
+es-fh-0102; Gegner; el rival; el adversario, el contrincante, la rival, la adversaria, el oponente; B2; Freizeit/Spiele; Mi rival juega más rápido que nadie que yo conozca.; Mein Gegner spielt schneller als jeder, den ich kenne.
 es-fh-0103; schummeln; hacer trampas; hacer trampa; B2; Freizeit/Spiele; Mi hermano pequeño siempre hace trampas a las cartas.; Mein kleiner Bruder schummelt immer beim Kartenspielen.
 es-fh-0104; Dirigent; el director de orquesta; la directora de orquesta, el director; B2; Freizeit/Musik; El director de orquesta levantó las manos y todos se callaron.; Der Dirigent hob die Hände, und alle wurden still.
 es-fh-0105; Orchester; la orquesta; ; B2; Freizeit/Musik; La orquesta juvenil ensaya en el ayuntamiento.; Das Jugendorchester probt im Rathaus.
@@ -112,18 +112,18 @@ es-fh-0109; Literatur; la literatura; ; B2; Freizeit/Lesen; Sabe mucho de litera
 es-fh-0110; Spannung (ein Krimi voller Spannung); el suspense; la tensión, el suspenso; B2; Freizeit/Lesen; El autor construye el suspense despacio, pero con seguridad.; Der Autor baut die Spannung langsam, aber sicher auf.
 es-fh-0111; Nachtleben; la vida nocturna; ; B2; Freizeit/Ausgehen; La vida nocturna de este barrio nunca se detiene del todo.; Das Nachtleben in diesem Viertel hört nie wirklich auf.
 es-fh-0112; Stimmung; el ambiente; el humor; B2; Freizeit/Feste & Feiern; El ambiente de la fiesta era cálido y relajado.; Die Stimmung auf dem Fest war warm und entspannt.
-es-fh-0113; ausgelassen; eufórico; desenfrenado, animado; B2; Freizeit/Feste & Feiern; La multitud eufórica bailó hasta la madrugada.; Die ausgelassene Menge tanzte bis in den frühen Morgen.
+es-fh-0113; ausgelassen; eufórico; desenfrenado, animado, alegre; B2; Freizeit/Feste & Feiern; La multitud eufórica bailó hasta la madrugada.; Die ausgelassene Menge tanzte bis in den frühen Morgen.
 es-fh-0114; Jubiläum; el aniversario; ; B2; Freizeit/Feste & Feiern; El club celebra el año que viene su quincuagésimo aniversario.; Der Verein feiert nächstes Jahr sein fünfzigstes Jubiläum.
 es-fh-0115; Brauch; la costumbre; el uso; B2; Freizeit/Feste & Feiern; Esta vieja costumbre sigue viva en nuestro pueblo.; Dieser alte Brauch lebt in unserem Dorf noch.
 es-fh-0116; Tradition; la tradición; ; B2; Freizeit/Feste & Feiern; Hacer dulces juntos en Navidad es una tradición familiar.; Gemeinsames Backen an Weihnachten ist eine Familientradition.
 es-fh-0117; Töpferei; la cerámica; la alfarería; B2; Freizeit/Basteln & Handwerk; Descubrió la cerámica durante un largo y frío invierno.; Sie entdeckte die Töpferei in einem langen kalten Winter.
-es-fh-0118; schnitzen; tallar; ; B2; Freizeit/Basteln & Handwerk; Mi abuelo talla pajaritos de madera.; Mein Großvater schnitzt kleine Vögel aus Holz.
+es-fh-0118; schnitzen; tallar; esculpir; B2; Freizeit/Basteln & Handwerk; Mi abuelo talla pajaritos de madera.; Mein Großvater schnitzt kleine Vögel aus Holz.
 es-fh-0119; Stickerei; el bordado; ; B2; Freizeit/Basteln & Handwerk; El bordado de este cojín llevó muchas tardes.; Die Stickerei auf diesem Kissen brauchte viele Abende.
 es-fh-0120; Heimwerker; el manitas; la manitas, el aficionado al bricolaje; B2; Freizeit/Basteln & Handwerk; Como buen manitas, montó él mismo las estanterías.; Als Heimwerker baute er die Regale selbst.
 es-fh-0121; Bastelbedarf; el material de manualidades; ; B2; Freizeit/Basteln & Handwerk; La tienda vende material de manualidades y herramientas baratas.; Der Laden verkauft Bastelbedarf und günstiges Werkzeug.
 es-fh-0122; Geschicklichkeit; la destreza; la habilidad; B2; Freizeit/Basteln & Handwerk; Esta maqueta exige paciencia y mucha destreza.; Dieses Modell erfordert Geduld und große Geschicklichkeit.
 es-fh-0123; Zeitvertreib; el pasatiempo; el entretenimiento; B2; Freizeit/Hobbys; Resolver acertijos es su pasatiempo favorito en el tren.; Rätsel lösen ist im Zug sein liebster Zeitvertreib.
-es-fh-0124; Feierabend; el final de la jornada; la salida del trabajo; B2; Freizeit/Ausgehen; Al final de la jornada queda con sus amigos.; Nach Feierabend trifft er sich mit Freunden.
+es-fh-0124; Feierabend; el final de la jornada; la salida del trabajo, el fin de la jornada; B2; Freizeit/Ausgehen; Al final de la jornada queda con sus amigos.; Nach Feierabend trifft er sich mit Freunden.
 es-fh-0125; sich verabreden; quedar; citarse; B2; Freizeit/Ausgehen; Quedamos delante del cine.; Wir verabredeten uns vor dem Kino.
 es-fh-0126; Muße; el ocio; el tiempo libre; C1; Freizeit/Hobbys; El verdadero ocio es tiempo sin ningún plan.; Echte Muße bedeutet Zeit ganz ohne Pläne.
 es-fh-0127; Zerstreuung; la distracción; la evasión; C1; Freizeit/Hobbys; El viejo cine ofrecía una distracción bienvenida en tiempos difíciles.; Das alte Kino bot willkommene Zerstreuung in harten Zeiten.

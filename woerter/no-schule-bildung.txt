@@ -2,7 +2,7 @@
 id; Deutsch; Norwegisch; Weitere Antworten; Niveau; Themen; Beispiel Norwegisch; Beispiel Deutsch
 no-sb-0001; Schule; en skole; ; A1; Bildung/Schule/Schulformen; Hver morgen går barna til fots til skolen.; Die Kinder gehen jeden Morgen zu Fuß zur Schule.
 no-sb-0002; Lehrer; en lærer; ; A1; Bildung/Schule/Unterricht; Læreren vår forklarer alt veldig bra.; Unser Lehrer erklärt alles sehr gut.
-no-sb-0003; Schüler; en elev; ; A1; Bildung/Schule/Unterricht; Hver elev i klassen har en bok.; Jeder Schüler in der Klasse hat ein Buch.
+no-sb-0003; Schüler; en elev; en student; A1; Bildung/Schule/Unterricht; Hver elev i klassen har en bok.; Jeder Schüler in der Klasse hat ein Buch.
 no-sb-0004; Klasse; en klasse; ; A1; Bildung/Schule/Unterricht; I klassen vår er det tjuefem barn.; In unserer Klasse sind fünfundzwanzig Kinder.
 no-sb-0005; Buch; ei bok; en bok; A1; Bildung/Schule/Schulsachen; Åpne boka deres på side ti.; Bitte öffnet euer Buch auf Seite zehn.
 no-sb-0006; Heft; en skrivebok; ; A1; Bildung/Schule/Schulsachen; Skriv de nye ordene i skriveboka di.; Schreib die neuen Wörter in dein Heft.
@@ -25,7 +25,7 @@ no-sb-0022; Englisch; engelsk; ; A1; Bildung/Schule/Fächer; I engelsk synger vi
 no-sb-0023; Deutsch; tysk; ; A1; Bildung/Schule/Fächer; I tysk leser vi en kort roman akkurat nå.; In Deutsch lesen wir gerade einen kurzen Roman.
 no-sb-0024; Sport (das Schulfach Sport); kroppsøving; ; A1; Bildung/Schule/Fächer; I kroppsøving spiller vi basketball i dag.; Im Sport spielen wir heute Basketball.
 no-sb-0025; Musik; en musikk; ; A1; Bildung/Schule/Fächer; I musikk lærer vi en ny sang.; In Musik lernen wir ein neues Lied.
-no-sb-0026; Kunst; kunst og håndverk; kunst; A2; Bildung/Schule/Fächer; I kunst og håndverk maler vi med akvarellfarger.; In Kunst malen wir mit Wasserfarben.
+no-sb-0026; Kunst; kunst og håndverk; kunst, en kunst; A2; Bildung/Schule/Fächer; I kunst og håndverk maler vi med akvarellfarger.; In Kunst malen wir mit Wasserfarben.
 no-sb-0027; Geschichte (die deutsche Geschichte); en historie; ; A2; Bildung/Schule/Fächer; I historie lærer vi nå om det gamle Roma.; In Geschichte lernen wir gerade etwas über das alte Rom.
 no-sb-0028; Erdkunde; geografi; ; A2; Bildung/Schule/Fächer; I geografi tegner vi kart over Europa.; In Erdkunde zeichnen wir Karten von Europa.
 no-sb-0029; Biologie; biologi; ; A2; Bildung/Schule/Fächer; I biologi undersøker vi planter og dyr.; In Biologie untersuchen wir Pflanzen und Tiere.

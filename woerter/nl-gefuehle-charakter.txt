@@ -1,6 +1,6 @@
 # Niederländisch: Gefühle & Charakter
 id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Niederländisch; Beispiel Deutsch
-nl-gc-0001; glücklich; gelukkig; ; A1; Mensch/Gefühle/Emotionen; Ik ben heel gelukkig met je bezoek.; Ich bin sehr glücklich über deinen Besuch.
+nl-gc-0001; glücklich; gelukkig; blij; A1; Mensch/Gefühle/Emotionen; Ik ben heel gelukkig met je bezoek.; Ich bin sehr glücklich über deinen Besuch.
 nl-gc-0002; traurig; verdrietig; droevig, treurig; A1; Mensch/Gefühle/Emotionen; Ze was verdrietig toen haar vriendin wegging.; Sie war traurig, als ihre Freundin ging.
 nl-gc-0003; müde; moe; vermoeid; A1; Mensch/Gefühle/Stimmungen; Na het werk ben ik altijd heel moe.; Nach der Arbeit bin ich immer sehr müde.
 nl-gc-0004; froh; blij; ; A1; Mensch/Gefühle/Emotionen; Ik ben blij dat je hier bent.; Ich bin froh, dass du hier bist.
@@ -10,21 +10,21 @@ nl-gc-0007; lieben; houden van; liefhebben; A1; Mensch/Gefühle/Emotionen; Ik ho
 nl-gc-0008; lachen; lachen; ; A1; Mensch/Gefühle/Emotionen; We lachen veel als we samen zijn.; Wir lachen viel, wenn wir zusammen sind.
 nl-gc-0009; weinen; huilen; ; A1; Mensch/Gefühle/Emotionen; De baby huilt als hij honger heeft.; Das Baby weint, wenn es Hunger hat.
 nl-gc-0010; lächeln; glimlachen; ; A1; Mensch/Gefühle/Emotionen; Ze glimlacht elke keer als ze hem ziet.; Sie lächelt jedes Mal, wenn sie ihn sieht.
-nl-gc-0011; nett; aardig; ; A1; Mensch/Gefühle/Charakter; Onze nieuwe buurman is echt aardig.; Unser neuer Nachbar ist wirklich nett.
-nl-gc-0012; freundlich; vriendelijk; ; A1; Mensch/Gefühle/Charakter; Het personeel in deze winkel is heel vriendelijk.; Das Personal in diesem Laden ist sehr freundlich.
+nl-gc-0011; nett; aardig; vriendelijk, lief, leuk; A1; Mensch/Gefühle/Charakter; Onze nieuwe buurman is echt aardig.; Unser neuer Nachbar ist wirklich nett.
+nl-gc-0012; freundlich; vriendelijk; aardig, lief; A1; Mensch/Gefühle/Charakter; Het personeel in deze winkel is heel vriendelijk.; Das Personal in diesem Laden ist sehr freundlich.
 nl-gc-0013; wütend; woedend; boos, kwaad; A1; Mensch/Gefühle/Emotionen; Hij wordt woedend als de bus te laat komt.; Er wird wütend, wenn der Bus zu spät kommt.
 nl-gc-0014; Spaß; het plezier; de pret, de lol; A1; Mensch/Gefühle/Stimmungen; De kinderen hadden vandaag veel plezier.; Die Kinder hatten heute viel Spaß.
-nl-gc-0015; mögen; leuk vinden; mogen, houden van; A1; Mensch/Gefühle/Emotionen; Ik vind mensen die goed kunnen luisteren leuk.; Ich mag Menschen, die gut zuhören können.
+nl-gc-0015; mögen; leuk vinden; mogen, houden van, lekker vinden; A1; Mensch/Gefühle/Emotionen; Ik vind mensen die goed kunnen luisteren leuk.; Ich mag Menschen, die gut zuhören können.
 nl-gc-0016; Glück (glücklich sein); het geluk; ; A1; Mensch/Gefühle/Emotionen; Geld alleen brengt geen geluk.; Geld allein bringt kein Glück.
 nl-gc-0017; allein; alleen; ; A1; Mensch/Gefühle/Stimmungen; Soms ben ik graag alleen thuis.; Manchmal bin ich gern allein zu Hause.
-nl-gc-0018; langweilig; saai; vervelend; A1; Mensch/Gefühle/Stimmungen; De film was lang en heel saai.; Der Film war lang und sehr langweilig.
-nl-gc-0019; lustig; grappig; ; A1; Mensch/Gefühle/Charakter; Mijn oom is grappig en vertelt geweldige moppen.; Mein Onkel ist lustig und erzählt tolle Witze.
-nl-gc-0020; ruhig; rustig; kalm; A1; Mensch/Gefühle/Stimmungen; Blijf alsjeblieft rustig, alles is in orde.; Bitte bleib ruhig, alles ist in Ordnung.
+nl-gc-0018; langweilig; saai; vervelend, dof; A1; Mensch/Gefühle/Stimmungen; De film was lang en heel saai.; Der Film war lang und sehr langweilig.
+nl-gc-0019; lustig; grappig; geestig, komisch; A1; Mensch/Gefühle/Charakter; Mijn oom is grappig en vertelt geweldige moppen.; Mein Onkel ist lustig und erzählt tolle Witze.
+nl-gc-0020; ruhig; rustig; kalm, stil; A1; Mensch/Gefühle/Stimmungen; Blijf alsjeblieft rustig, alles is in orde.; Bitte bleib ruhig, alles ist in Ordnung.
 nl-gc-0021; Gefühl; het gevoel; ; A1; Mensch/Gefühle/Emotionen; Ik heb een goed gevoel bij dit plan.; Ich habe ein gutes Gefühl bei diesem Plan.
-nl-gc-0022; fühlen; voelen; zich voelen; A1; Mensch/Gefühle/Emotionen; Hoe voel je je vandaag na het nieuws?; Wie fühlst du dich heute nach den Neuigkeiten?
+nl-gc-0022; fühlen; voelen; zich voelen, aanvoelen, bespeuren; A1; Mensch/Gefühle/Emotionen; Hoe voel je je vandaag na het nieuws?; Wie fühlst du dich heute nach den Neuigkeiten?
 nl-gc-0023; Herz; het hart; ; A1; Mensch/Gefühle/Emotionen, Gesundheit/Körper; Haar hart klopt sneller als ze nerveus is.; Ihr Herz schlägt schneller, wenn sie nervös ist.
-nl-gc-0024; stark; sterk; ; A1; Mensch/Gefühle/Charakter; In zware tijden moet je sterk zijn.; In schweren Zeiten muss man stark sein.
-nl-gc-0025; schwach; zwak; ; A1; Mensch/Gefühle/Charakter; Na de lange ziekte voelde hij zich zwak.; Nach der langen Krankheit fühlte er sich schwach.
+nl-gc-0024; stark; sterk; krachtig, stevig; A1; Mensch/Gefühle/Charakter; In zware tijden moet je sterk zijn.; In schweren Zeiten muss man stark sein.
+nl-gc-0025; schwach; zwak; krachteloos, slap; A1; Mensch/Gefühle/Charakter; Na de lange ziekte voelde hij zich zwak.; Nach der langen Krankheit fühlte er sich schwach.
 nl-gc-0026; Freude; de vreugde; de blijdschap; A2; Mensch/Gefühle/Emotionen; Het cadeau bezorgde haar grote vreugde.; Das Geschenk bereitete ihr große Freude.
 nl-gc-0027; hoffen; hopen; ; A2; Mensch/Gefühle/Emotionen; We hopen op goed weer in het weekend.; Wir hoffen auf gutes Wetter am Wochenende.
 nl-gc-0028; Hoffnung; de hoop; ; A2; Mensch/Gefühle/Emotionen; Er is nog hoop op een goed einde.; Es gibt noch Hoffnung auf ein gutes Ende.
@@ -32,7 +32,7 @@ nl-gc-0029; Sorge; de zorg; de bezorgdheid; A2; Mensch/Gefühle/Emotionen; Haar 
 nl-gc-0030; sich freuen; zich verheugen; blij zijn; A2; Mensch/Gefühle/Emotionen; Ik verheug me over elk klein succes.; Ich freue mich über jeden kleinen Erfolg.
 nl-gc-0031; nervös; nerveus; zenuwachtig; A2; Mensch/Gefühle/Stimmungen; Voor een examen is hij altijd nerveus.; Vor einer Prüfung ist er immer nervös.
 nl-gc-0032; sauer (auf jemanden sauer sein); boos; kwaad; A2; Mensch/Gefühle/Emotionen; Ze is boos omdat hij haar verjaardag is vergeten.; Sie ist sauer, weil er ihren Geburtstag vergessen hat.
-nl-gc-0033; zufrieden; tevreden; ; A2; Mensch/Gefühle/Stimmungen; Ik ben tevreden met het resultaat van de test.; Ich bin mit dem Ergebnis des Tests zufrieden.
+nl-gc-0033; zufrieden; tevreden; voldaan, content; A2; Mensch/Gefühle/Stimmungen; Ik ben tevreden met het resultaat van de test.; Ich bin mit dem Ergebnis des Tests zufrieden.
 nl-gc-0034; überrascht; verrast; verbaasd; A2; Mensch/Gefühle/Emotionen; We waren verrast door de plotselinge uitnodiging.; Wir waren von der plötzlichen Einladung überrascht.
 nl-gc-0035; Überraschung; de verrassing; ; A2; Mensch/Gefühle/Emotionen; Het feest was een complete verrassing voor haar.; Die Party war eine völlige Überraschung für sie.
 nl-gc-0036; Stress; de stress; ; A2; Mensch/Gefühle/Stimmungen; Te veel stress is slecht voor de gezondheid.; Zu viel Stress ist schlecht für die Gesundheit.
@@ -47,9 +47,9 @@ nl-gc-0044; Mut; de moed; ; A2; Mensch/Gefühle/Charakter; Er is moed nodig om i
 nl-gc-0045; schüchtern; verlegen; schuchter; A2; Mensch/Gefühle/Charakter; De verlegen jongen spreekt zelden in de les.; Der schüchterne Junge spricht selten im Unterricht.
 nl-gc-0046; höflich; beleefd; ; A2; Mensch/Gefühle/Verhalten; Het is beleefd om te bedanken.; Es ist höflich, sich zu bedanken.
 nl-gc-0047; unhöflich; onbeleefd; ; A2; Mensch/Gefühle/Verhalten; Het is onbeleefd om andere mensen te onderbreken.; Es ist unhöflich, andere Menschen zu unterbrechen.
-nl-gc-0048; ehrlich; eerlijk; ; A2; Mensch/Gefühle/Charakter; Wees eerlijk tegen me, ook als het pijn doet.; Sei ehrlich zu mir, auch wenn es wehtut.
+nl-gc-0048; ehrlich; eerlijk; openhartig, oprecht, open; A2; Mensch/Gefühle/Charakter; Wees eerlijk tegen me, ook als het pijn doet.; Sei ehrlich zu mir, auch wenn es wehtut.
 nl-gc-0049; lügen; liegen; ; A2; Mensch/Gefühle/Verhalten; Je moet nooit tegen je vrienden liegen.; Du solltest deine Freunde niemals anlügen.
-nl-gc-0050; klug; slim; verstandig, intelligent; A2; Mensch/Gefühle/Charakter; Ze is slim en leert snel talen.; Sie ist klug und lernt Sprachen schnell.
+nl-gc-0050; klug; slim; verstandig, intelligent, knap; A2; Mensch/Gefühle/Charakter; Ze is slim en leert snel talen.; Sie ist klug und lernt Sprachen schnell.
 nl-gc-0051; dumm; dom; stom; A2; Mensch/Gefühle/Charakter; Het was dom om zonder jas weg te gaan.; Es war dumm, ohne Jacke loszugehen.
 nl-gc-0052; faul (zu faul zum Lernen); lui; ; A2; Mensch/Gefühle/Charakter; Op zondag zijn we allemaal een beetje lui.; Sonntags sind wir alle ein bisschen faul.
 nl-gc-0053; fleißig; ijverig; vlijtig, hardwerkend; A2; Mensch/Gefühle/Charakter; De ijverige student maakte het project vroeg af.; Der fleißige Student beendete das Projekt früh.
@@ -63,7 +63,7 @@ nl-gc-0060; lieb; lief; ; A2; Mensch/Gefühle/Charakter; Het was heel lief van h
 nl-gc-0061; enttäuscht; teleurgesteld; ; B1; Mensch/Gefühle/Emotionen; Hij was teleurgesteld over de testresultaten.; Er war von den Testergebnissen enttäuscht.
 nl-gc-0062; Enttäuschung; de teleurstelling; ; B1; Mensch/Gefühle/Emotionen; Het afgelaste concert was een grote teleurstelling.; Das abgesagte Konzert war eine große Enttäuschung.
 nl-gc-0063; eifersüchtig; jaloers; ; B1; Mensch/Gefühle/Beziehungen; Hij wordt jaloers als ze met anderen praat.; Er wird eifersüchtig, wenn sie mit anderen redet.
-nl-gc-0064; Eifersucht; de jaloezie; ; B1; Mensch/Gefühle/Beziehungen; Jaloezie kan zelfs sterke relaties kapotmaken.; Eifersucht kann selbst starke Beziehungen zerstören.
+nl-gc-0064; Eifersucht; de jaloezie; de afgunst, de jaloersheid; B1; Mensch/Gefühle/Beziehungen; Jaloezie kan zelfs sterke relaties kapotmaken.; Eifersucht kann selbst starke Beziehungen zerstören.
 nl-gc-0065; neidisch; jaloers; afgunstig; B1; Mensch/Gefühle/Emotionen; Ze is jaloers op het succes van haar collega.; Sie ist neidisch auf den Erfolg ihrer Kollegin.
 nl-gc-0066; Neid; de afgunst; de nijd, de jaloezie; B1; Mensch/Gefühle/Emotionen; Zijn nieuwe auto zorgde voor afgunst onder de buren.; Sein neues Auto sorgte für Neid unter den Nachbarn.
 nl-gc-0067; stolz; trots; ; B1; Mensch/Gefühle/Emotionen; De ouders zijn trots op hun dochter.; Die Eltern sind stolz auf ihre Tochter.
@@ -75,7 +75,7 @@ nl-gc-0072; schuldig; schuldig; ; B1; Mensch/Gefühle/Emotionen; Ze voelde zich 
 nl-gc-0073; erleichtert; opgelucht; ; B1; Mensch/Gefühle/Emotionen; We waren opgelucht toen de storm voorbij was.; Wir waren erleichtert, als der Sturm vorüber war.
 nl-gc-0074; Erleichterung; de opluchting; ; B1; Mensch/Gefühle/Emotionen; Na het examen zuchtte ze van opluchting.; Nach der Prüfung seufzte sie vor Erleichterung.
 nl-gc-0075; besorgt; bezorgd; ongerust; B1; Mensch/Gefühle/Emotionen; Zijn ouders zijn bezorgd over zijn cijfers.; Seine Eltern sind besorgt wegen seiner Noten.
-nl-gc-0076; aufgeregt; opgewonden; ; B1; Mensch/Gefühle/Stimmungen; De kinderen zijn opgewonden over het schoolreisje.; Die Kinder sind wegen des Schulausflugs aufgeregt.
+nl-gc-0076; aufgeregt; opgewonden; zenuwachtig; B1; Mensch/Gefühle/Stimmungen; De kinderen zijn opgewonden over het schoolreisje.; Die Kinder sind wegen des Schulausflugs aufgeregt.
 nl-gc-0077; Aufregung; de opwinding; de drukte; B1; Mensch/Gefühle/Stimmungen; In alle opwinding vergat ze haar sleutels.; In der ganzen Aufregung vergaß sie ihre Schlüssel.
 nl-gc-0078; verliebt; verliefd; ; B1; Mensch/Gefühle/Beziehungen; De twee zijn al jaren verliefd op elkaar.; Die beiden sind seit Jahren ineinander verliebt.
 nl-gc-0079; vertrauen; vertrouwen; ; B1; Mensch/Gefühle/Beziehungen; Je kunt haar volledig vertrouwen.; Du kannst ihr voll und ganz vertrauen.
@@ -85,7 +85,7 @@ nl-gc-0082; Mitgefühl; het medeleven; de compassie, het mededogen; B1; Mensch/G
 nl-gc-0083; zuverlässig; betrouwbaar; ; B1; Mensch/Gefühle/Charakter; Een betrouwbare vriend houdt zijn beloften.; Ein zuverlässiger Freund hält seine Versprechen.
 nl-gc-0084; selbstbewusst; zelfverzekerd; zelfbewust; B1; Mensch/Gefühle/Charakter; Ze gaf in het sollicitatiegesprek een zelfverzekerd antwoord.; Sie gab im Vorstellungsgespräch eine selbstbewusste Antwort.
 nl-gc-0085; bescheiden; bescheiden; ; B1; Mensch/Gefühle/Charakter; Ondanks zijn succes bleef hij bescheiden en vriendelijk.; Trotz seines Erfolgs blieb er bescheiden und freundlich.
-nl-gc-0086; großzügig; gul; vrijgevig, royaal; B1; Mensch/Gefühle/Charakter; Onze gulle tante brengt altijd cadeaus voor ons mee.; Unsere großzügige Tante bringt uns immer Geschenke mit.
+nl-gc-0086; großzügig; gul; vrijgevig, royaal, genereus; B1; Mensch/Gefühle/Charakter; Onze gulle tante brengt altijd cadeaus voor ons mee.; Unsere großzügige Tante bringt uns immer Geschenke mit.
 nl-gc-0087; geizig; gierig; krenterig; B1; Mensch/Gefühle/Charakter; Hij is te gierig om een rondje te geven.; Er ist zu geizig, um eine Runde auszugeben.
 nl-gc-0088; egoistisch; egoïstisch; zelfzuchtig; B1; Mensch/Gefühle/Charakter; Het is egoïstisch om alleen aan jezelf te denken.; Es ist egoistisch, nur an sich selbst zu denken.
 nl-gc-0089; hilfsbereit; behulpzaam; hulpvaardig; B1; Mensch/Gefühle/Verhalten; De behulpzame buurman droeg mijn zware tassen naar boven.; Der hilfsbereite Nachbar trug meine schweren Taschen nach oben.
@@ -93,7 +93,7 @@ nl-gc-0090; neugierig; nieuwsgierig; ; B1; Mensch/Gefühle/Charakter; Kinderen z
 nl-gc-0091; Neugier; de nieuwsgierigheid; ; B1; Mensch/Gefühle/Charakter; Haar nieuwsgierigheid bracht haar tot een studie in het buitenland.; Ihre Neugier führte sie zum Studium ins Ausland.
 nl-gc-0092; sensibel; gevoelig; sensitief; B1; Mensch/Gefühle/Charakter; Hij is gevoelig en neemt kritiek heel persoonlijk.; Er ist sensibel und nimmt Kritik sehr persönlich.
 nl-gc-0093; vernünftig; verstandig; redelijk; B1; Mensch/Gefühle/Charakter; Wees verstandig en neem nu een pauze.; Sei vernünftig und mach jetzt eine Pause.
-nl-gc-0094; stur; koppig; eigenwijs, stug; B1; Mensch/Gefühle/Charakter; Hij is te koppig om zijn fout toe te geven.; Er ist zu stur, um seinen Fehler zuzugeben.
+nl-gc-0094; stur; koppig; eigenwijs, stug, halsstarrig; B1; Mensch/Gefühle/Charakter; Hij is te koppig om zijn fout toe te geven.; Er ist zu stur, um seinen Fehler zuzugeben.
 nl-gc-0095; zärtlich; teder; liefdevol; B1; Mensch/Gefühle/Beziehungen; Ze gaf de baby een tedere kus.; Sie gab dem Baby einen zärtlichen Kuss.
 nl-gc-0096; Sehnsucht; het verlangen; de hunkering; B2; Mensch/Gefühle/Emotionen; Hij voelde een diep verlangen naar zijn geboortestreek.; Er spürte eine tiefe Sehnsucht nach seiner Heimat.
 nl-gc-0097; sich sehnen; verlangen; hunkeren; B2; Mensch/Gefühle/Emotionen; Na de lange winter verlangde ze naar zon.; Nach dem langen Winter sehnte sie sich nach Sonne.
@@ -110,7 +110,7 @@ nl-gc-0107; Begeisterung; het enthousiasme; de geestdrift; B2; Mensch/Gefühle/E
 nl-gc-0108; begeistert; enthousiast; ; B2; Mensch/Gefühle/Emotionen; Het publiek was enthousiast over het nieuwe stuk.; Das Publikum war von dem neuen Stück begeistert.
 nl-gc-0109; Zorn; de woede; de toorn, de gramschap; B2; Mensch/Gefühle/Emotionen; Zijn woede verdween even snel als ze gekomen was.; Sein Zorn verflog so schnell, wie er gekommen war.
 nl-gc-0110; Furcht; de vrees; de angst; B2; Mensch/Gefühle/Emotionen; Een stille vrees om te falen hield hem wakker.; Eine stille Furcht vor dem Scheitern hielt ihn wach.
-nl-gc-0111; einfühlsam; empathisch; invoelend, fijngevoelig; B2; Mensch/Gefühle/Charakter; De empathische verpleegster kalmeerde de angstige patiënt.; Die einfühlsame Pflegerin beruhigte den verängstigten Patienten.
+nl-gc-0111; einfühlsam; empathisch; invoelend, fijngevoelig, meelevend; B2; Mensch/Gefühle/Charakter; De empathische verpleegster kalmeerde de angstige patiënt.; Die einfühlsame Pflegerin beruhigte den verängstigten Patienten.
 nl-gc-0112; Einfühlungsvermögen; het inlevingsvermogen; de empathie, het empathisch vermogen; B2; Mensch/Gefühle/Charakter; Goede leiders hebben inlevingsvermogen nodig voor hun teams.; Gute Führungskräfte brauchen Einfühlungsvermögen für ihre Teams.
 nl-gc-0113; reizbar; prikkelbaar; lichtgeraakt; B2; Mensch/Gefühle/Stimmungen; Zonder genoeg slaap wordt hij erg prikkelbaar.; Ohne genug Schlaf wird er sehr reizbar.
 nl-gc-0114; launisch; humeurig; grillig, wispelturig; B2; Mensch/Gefühle/Stimmungen; Het aprilweer is net zo grillig als een humeurige tiener.; Das Aprilwetter ist so launisch wie ein Teenager.

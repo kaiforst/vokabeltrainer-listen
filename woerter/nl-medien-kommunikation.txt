@@ -9,41 +9,41 @@ nl-mk-0006; Brief; de brief; ; A1; Medien/Kommunikation/Telefon & Post; Ik heb m
 nl-mk-0007; Frage; de vraag; ; A1; Medien/Kommunikation/Gespräch & Meinung; Mag ik je een korte vraag stellen?; Darf ich dir eine kurze Frage stellen?
 nl-mk-0008; Antwort; het antwoord; ; A1; Medien/Kommunikation/Gespräch & Meinung; Ik wacht nog op je antwoord.; Ich warte noch auf deine Antwort.
 nl-mk-0009; fragen; vragen; ; A1; Medien/Kommunikation/Gespräch & Meinung; Je kunt me altijd om hulp vragen.; Du kannst mich immer um Hilfe fragen.
-nl-mk-0010; antworten; antwoorden; ; A1; Medien/Kommunikation/Gespräch & Meinung; Hij heeft niet op mijn laatste e-mail geantwoord.; Er hat auf meine letzte E-Mail nicht geantwortet.
+nl-mk-0010; antworten; antwoorden; reageren, beantwoorden; A1; Medien/Kommunikation/Gespräch & Meinung; Hij heeft niet op mijn laatste e-mail geantwoord.; Er hat auf meine letzte E-Mail nicht geantwortet.
 nl-mk-0011; sprechen; spreken; praten; A1; Medien/Kommunikation/Gespräch & Meinung; Zij spreekt drie talen heel goed.; Sie spricht drei Sprachen sehr gut.
-nl-mk-0012; hören; horen; ; A1; Medien/Kommunikation/Fernsehen & Radio; Ik hoor muziek uit het huis van de buurman.; Ich höre Musik aus dem Haus des Nachbarn.
+nl-mk-0012; hören; horen; luisteren; A1; Medien/Kommunikation/Fernsehen & Radio; Ik hoor muziek uit het huis van de buurman.; Ich höre Musik aus dem Haus des Nachbarn.
 nl-mk-0013; lesen; lezen; ; A1; Medien/Kommunikation/Bücher & Lesen; De kinderen lezen voor het slapen een verhaal.; Die Kinder lesen vor dem Schlafen eine Geschichte.
 nl-mk-0014; schreiben; schrijven; ; A1; Medien/Kommunikation/Telefon & Post; Ik schrijf je een ansichtkaart uit Italië.; Ich schreibe dir eine Postkarte aus Italien.
 nl-mk-0015; sagen; zeggen; ; A1; Medien/Kommunikation/Gespräch & Meinung; Wat heeft hij over het nieuwe plan gezegd?; Was hat er über den neuen Plan gesagt?
 nl-mk-0016; anrufen; bellen; opbellen; A1; Medien/Kommunikation/Telefon & Post; Ik bel je morgen na het werk.; Ich rufe dich morgen nach der Arbeit an.
 nl-mk-0017; Wort; het woord; ; A1; Medien/Kommunikation/Gespräch & Meinung; Ik leer elke dag tien nieuwe woorden.; Ich lerne jeden Tag zehn neue Wörter.
 nl-mk-0018; Sprache; de taal; ; A1; Medien/Kommunikation/Gespräch & Meinung; Engels is een belangrijke taal voor het werk.; Englisch ist eine wichtige Sprache für die Arbeit.
-nl-mk-0019; Musik; de muziek; ; A1; Medien/Kommunikation/Fernsehen & Radio; De radio speelt de hele dag muziek.; Das Radio spielt den ganzen Tag Musik.
-nl-mk-0020; Bild; de foto; de afbeelding, het plaatje; A1; Medien/Kommunikation/Nachrichten & Presse; In de krant staat een grote foto.; In der Zeitung ist ein großes Bild.
+nl-mk-0019; Musik; de muziek; muziek; A1; Medien/Kommunikation/Fernsehen & Radio; De radio speelt de hele dag muziek.; Das Radio spielt den ganzen Tag Musik.
+nl-mk-0020; Bild; de foto; de afbeelding, het plaatje, het beeld, het schilderij; A1; Medien/Kommunikation/Nachrichten & Presse; In de krant staat een grote foto.; In der Zeitung ist ein großes Bild.
 nl-mk-0021; Nachrichten; het nieuws; het journaal; A2; Medien/Kommunikation/Nachrichten & Presse; We kijken elke avond om acht uur naar het nieuws.; Wir schauen jeden Abend um acht die Nachrichten.
 nl-mk-0022; Zeitschrift; het tijdschrift; het blad, het magazine; A2; Medien/Kommunikation/Nachrichten & Presse; Dit tijdschrift verschijnt één keer per maand.; Diese Zeitschrift erscheint einmal im Monat.
-nl-mk-0023; Artikel; het artikel; ; A2; Medien/Kommunikation/Nachrichten & Presse; Ik heb een interessant artikel over gezond eten gelezen.; Ich habe einen interessanten Artikel über gesundes Essen gelesen.
+nl-mk-0023; Artikel; het artikel; het voorwerp; A2; Medien/Kommunikation/Nachrichten & Presse; Ik heb een interessant artikel over gezond eten gelezen.; Ich habe einen interessanten Artikel über gesundes Essen gelesen.
 nl-mk-0024; Werbung; de reclame; ; A2; Medien/Kommunikation/Werbung; Op televisie is er te veel reclame.; Im Fernsehen gibt es zu viel Werbung.
 nl-mk-0025; Plakat; de poster; het affiche; A2; Medien/Kommunikation/Werbung; De poster voor het concert hangt overal.; Das Plakat für das Konzert hängt überall.
 nl-mk-0026; Sender; de zender; het station; A2; Medien/Kommunikation/Fernsehen & Radio; Deze zender speelt 's nachts oude liedjes.; Dieser Sender spielt nachts alte Lieder.
 nl-mk-0027; Sendung; het programma; de uitzending; A2; Medien/Kommunikation/Fernsehen & Radio; Het programma over dieren begint om zeven uur.; Die Sendung über Tiere beginnt um sieben.
-nl-mk-0028; Serie; de serie; ; A2; Medien/Kommunikation/Fernsehen & Radio; We hebben de hele serie in één weekend gekeken.; Wir haben die ganze Serie an einem Wochenende geschaut.
-nl-mk-0029; Schauspieler; de acteur; ; A2; Medien/Kommunikation/Fernsehen & Radio; De acteur is over de hele wereld beroemd.; Der Schauspieler ist auf der ganzen Welt berühmt.
+nl-mk-0028; Serie; de serie; de aflevering, de reeks; A2; Medien/Kommunikation/Fernsehen & Radio; We hebben de hele serie in één weekend gekeken.; Wir haben die ganze Serie an einem Wochenende geschaut.
+nl-mk-0029; Schauspieler; de acteur; de toneelspeler; A2; Medien/Kommunikation/Fernsehen & Radio; De acteur is over de hele wereld beroemd.; Der Schauspieler ist auf der ganzen Welt berühmt.
 nl-mk-0030; Interview; het interview; ; A2; Medien/Kommunikation/Nachrichten & Presse; De zangeres gaf na het concert een interview.; Die Sängerin gab nach dem Konzert ein Interview.
 nl-mk-0031; Reporter; de reporter; de verslaggever; A2; Medien/Kommunikation/Nachrichten & Presse; De reporter stelde de minister moeilijke vragen.; Der Reporter stellte dem Minister schwierige Fragen.
 nl-mk-0032; Journalist; de journalist; ; A2; Medien/Kommunikation/Nachrichten & Presse; De journalist schrijft voor een grote krant.; Der Journalist schreibt für eine große Zeitung.
 nl-mk-0033; Kino; de bioscoop; ; A2; Medien/Kommunikation/Fernsehen & Radio, Freizeit/Ausgehen; We gaan vrijdag naar de bioscoop.; Wir gehen am Freitag ins Kino.
 nl-mk-0034; erzählen; vertellen; ; A2; Medien/Kommunikation/Gespräch & Meinung; Opa vertelt ons verhalen uit zijn kindertijd.; Opa erzählt uns Geschichten aus seiner Kindheit.
 nl-mk-0035; erklären; uitleggen; verklaren; A2; Medien/Kommunikation/Gespräch & Meinung; Kun je me dit woord uitleggen?; Kannst du mir dieses Wort erklären?
-nl-mk-0036; verstehen; begrijpen; verstaan; A2; Medien/Kommunikation/Gespräch & Meinung; Ik heb de laatste zin niet begrepen.; Ich habe den letzten Satz nicht verstanden.
+nl-mk-0036; verstehen; begrijpen; verstaan, snappen; A2; Medien/Kommunikation/Gespräch & Meinung; Ik heb de laatste zin niet begrepen.; Ich habe den letzten Satz nicht verstanden.
 nl-mk-0037; wiederholen; herhalen; ; A2; Medien/Kommunikation/Gespräch & Meinung; Kun je de vraag alsjeblieft langzamer herhalen?; Könntest du die Frage bitte langsamer wiederholen?
-nl-mk-0038; diskutieren; discussiëren; ; A2; Medien/Kommunikation/Gespräch & Meinung; We hebben lang over de film gediscussieerd.; Wir haben lange über den Film diskutiert.
+nl-mk-0038; diskutieren; discussiëren; bespreken, overleggen, debatteren; A2; Medien/Kommunikation/Gespräch & Meinung; We hebben lang over de film gediscussieerd.; Wir haben lange über den Film diskutiert.
 nl-mk-0039; Meinung; de mening; ; A2; Medien/Kommunikation/Gespräch & Meinung; Iedereen heeft een andere mening over dit onderwerp.; Jeder hat eine andere Meinung zu diesem Thema.
 nl-mk-0040; Gespräch; het gesprek; ; A2; Medien/Kommunikation/Gespräch & Meinung; We hadden een lang gesprek over de reis.; Wir hatten ein langes Gespräch über die Reise.
-nl-mk-0041; Anruf; het telefoontje; de oproep; A2; Medien/Kommunikation/Telefon & Post; Ik kreeg een telefoontje van mijn oude vriend.; Ich bekam einen Anruf von meinem alten Freund.
-nl-mk-0042; Postkarte; de ansichtkaart; de kaart; A2; Medien/Kommunikation/Telefon & Post, Reisen/Urlaub; Zij heeft ons een ansichtkaart van de zee gestuurd.; Sie hat uns eine Postkarte vom Meer geschickt.
+nl-mk-0041; Anruf; het telefoontje; de oproep, het telefoongesprek; A2; Medien/Kommunikation/Telefon & Post; Ik kreeg een telefoontje van mijn oude vriend.; Ich bekam einen Anruf von meinem alten Freund.
+nl-mk-0042; Postkarte; de ansichtkaart; de kaart, de briefkaart; A2; Medien/Kommunikation/Telefon & Post, Reisen/Urlaub; Zij heeft ons een ansichtkaart van de zee gestuurd.; Sie hat uns eine Postkarte vom Meer geschickt.
 nl-mk-0043; Briefmarke; de postzegel; ; A2; Medien/Kommunikation/Telefon & Post; Je hebt een postzegel nodig voor deze brief.; Du brauchst eine Briefmarke für diesen Brief.
-nl-mk-0044; schicken; sturen; versturen, zenden; A2; Medien/Kommunikation/Telefon & Post; Ik stuur je de foto's morgen.; Ich schicke dir die Fotos morgen.
+nl-mk-0044; schicken; sturen; versturen, zenden, opsturen; A2; Medien/Kommunikation/Telefon & Post; Ik stuur je de foto's morgen.; Ich schicke dir die Fotos morgen.
 nl-mk-0045; Thema; het onderwerp; het thema; A2; Medien/Kommunikation/Gespräch & Meinung; Laten we nu over een ander onderwerp praten.; Lass uns jetzt über ein anderes Thema sprechen.
 nl-mk-0046; Information; de informatie; ; A2; Medien/Kommunikation/Nachrichten & Presse; Meer informatie vindt u op onze website.; Mehr Informationen finden Sie auf unserer Webseite.
 nl-mk-0047; informieren; informeren; ; A2; Medien/Kommunikation/Nachrichten & Presse; De school informeerde de ouders per e-mail.; Die Schule informierte die Eltern per E-Mail.
@@ -54,12 +54,12 @@ nl-mk-0051; Schlagzeile; de krantenkop; de kop; B1; Medien/Kommunikation/Nachric
 nl-mk-0052; Presse; de pers; ; B1; Medien/Kommunikation/Nachrichten & Presse; De pers berichtte uitgebreid over de brand.; Die Presse berichtete ausführlich über den Brand.
 nl-mk-0053; Pressekonferenz; de persconferentie; ; B1; Medien/Kommunikation/Nachrichten & Presse; De trainer beantwoordde vragen op de persconferentie.; Der Trainer beantwortete Fragen auf der Pressekonferenz.
 nl-mk-0054; Bericht; het verslag; het rapport, het bericht; B1; Medien/Kommunikation/Nachrichten & Presse; Het verslag beschrijft de situatie op de scholen.; Der Bericht beschreibt die Lage an den Schulen.
-nl-mk-0055; berichten; berichten; verslag doen, melden; B1; Medien/Kommunikation/Nachrichten & Presse; Meerdere kranten berichtten over de nieuwe wet.; Mehrere Zeitungen berichteten über das neue Gesetz.
+nl-mk-0055; berichten; berichten; verslag doen, melden, rapporteren; B1; Medien/Kommunikation/Nachrichten & Presse; Meerdere kranten berichtten over de nieuwe wet.; Mehrere Zeitungen berichteten über das neue Gesetz.
 nl-mk-0056; Nachrichtensprecher; de nieuwslezer; de presentator; B1; Medien/Kommunikation/Fernsehen & Radio; De nieuwslezer las de koppen heel rustig voor.; Der Nachrichtensprecher las die Schlagzeilen ganz ruhig vor.
-nl-mk-0057; Zuschauer; de kijker; de toeschouwer; B1; Medien/Kommunikation/Fernsehen & Radio; Miljoenen kijkers zagen de finale op televisie.; Millionen Zuschauer sahen das Finale im Fernsehen.
+nl-mk-0057; Zuschauer; de kijker; de toeschouwer, het publiek, de toeschouwers; B1; Medien/Kommunikation/Fernsehen & Radio; Miljoenen kijkers zagen de finale op televisie.; Millionen Zuschauer sahen das Finale im Fernsehen.
 nl-mk-0058; Zuhörer; de luisteraar; ; B1; Medien/Kommunikation/Fernsehen & Radio; De luisteraars kunnen rechtstreeks naar de radiozender bellen.; Die Zuhörer können direkt beim Radiosender anrufen.
 nl-mk-0059; Leser; de lezer; ; B1; Medien/Kommunikation/Nachrichten & Presse; Veel lezers schreven brieven naar de krant.; Viele Leser schrieben Briefe an die Zeitung.
-nl-mk-0060; veröffentlichen; publiceren; uitbrengen; B1; Medien/Kommunikation/Nachrichten & Presse; De krant publiceerde het verhaal op maandag.; Die Zeitung veröffentlichte die Geschichte am Montag.
+nl-mk-0060; veröffentlichen; publiceren; uitbrengen, bekendmaken, uitgeven; B1; Medien/Kommunikation/Nachrichten & Presse; De krant publiceerde het verhaal op maandag.; Die Zeitung veröffentlichte die Geschichte am Montag.
 nl-mk-0061; Verlag; de uitgeverij; de uitgever; B1; Medien/Kommunikation/Bücher & Lesen; De uitgeverij drukt vooral kinderboeken.; Der Verlag druckt hauptsächlich Kinderbücher.
 nl-mk-0062; Redaktion; de redactie; ; B1; Medien/Kommunikation/Nachrichten & Presse; De redactie beslist welke onderwerpen morgen verschijnen.; Die Redaktion entscheidet, welche Themen morgen erscheinen.
 nl-mk-0063; Redakteur; de redacteur; ; B1; Medien/Kommunikation/Nachrichten & Presse; De redacteur kortte het artikel met de helft in.; Der Redakteur kürzte den Artikel um die Hälfte.
@@ -86,11 +86,11 @@ nl-mk-0083; folgen; volgen; ; B1; Medien/Kommunikation/Social Media; Ik volg mee
 nl-mk-0084; Influencer; de influencer; ; B1; Medien/Kommunikation/Social Media; De influencer laat zijn fans nieuwe producten zien.; Der Influencer zeigt seinen Fans neue Produkte.
 nl-mk-0085; Podcast; de podcast; ; B1; Medien/Kommunikation/Fernsehen & Radio; Ik luister op weg naar mijn werk naar een podcast.; Ich höre auf dem Weg zur Arbeit einen Podcast.
 nl-mk-0086; Blog; het blog; de blog; B1; Medien/Kommunikation/Social Media; Zij schrijft een blog over het leven in Japan.; Sie schreibt einen Blog über das Leben in Japan.
-nl-mk-0087; Umfrage; de enquête; de peiling; B1; Medien/Kommunikation/Gespräch & Meinung; De enquête laat zien wat jongeren echt denken.; Die Umfrage zeigt, was junge Leute wirklich denken.
+nl-mk-0087; Umfrage; de enquête; de peiling, de opiniepeiling; B1; Medien/Kommunikation/Gespräch & Meinung; De enquête laat zien wat jongeren echt denken.; Die Umfrage zeigt, was junge Leute wirklich denken.
 nl-mk-0088; Diskussion; de discussie; ; B1; Medien/Kommunikation/Gespräch & Meinung; Na de film was er een levendige discussie.; Nach dem Film gab es eine lebhafte Diskussion.
-nl-mk-0089; überzeugen; overtuigen; ; B1; Medien/Kommunikation/Gespräch & Meinung; Haar argumenten hebben mij uiteindelijk overtuigd.; Ihre Argumente haben mich am Ende überzeugt.
-nl-mk-0090; zustimmen; instemmen; het eens zijn; B1; Medien/Kommunikation/Gespräch & Meinung; Op dit punt stem ik met je in.; In diesem Punkt stimme ich dir zu.
-nl-mk-0091; widersprechen; tegenspreken; ; B2; Medien/Kommunikation/Gespräch & Meinung; Ik moet je in deze kwestie tegenspreken.; Ich muss dir in dieser Frage widersprechen.
+nl-mk-0089; überzeugen; overtuigen; overhalen; B1; Medien/Kommunikation/Gespräch & Meinung; Haar argumenten hebben mij uiteindelijk overtuigd.; Ihre Argumente haben mich am Ende überzeugt.
+nl-mk-0090; zustimmen; instemmen; het eens zijn, akkoord gaan, toestemmen; B1; Medien/Kommunikation/Gespräch & Meinung; Op dit punt stem ik met je in.; In diesem Punkt stimme ich dir zu.
+nl-mk-0091; widersprechen; tegenspreken; weerspreken; B2; Medien/Kommunikation/Gespräch & Meinung; Ik moet je in deze kwestie tegenspreken.; Ich muss dir in dieser Frage widersprechen.
 nl-mk-0092; Debatte; het debat; ; B2; Medien/Kommunikation/Gespräch & Meinung; Het debat over de nieuwe luchthaven duurde uren.; Die Debatte über den neuen Flughafen dauerte Stunden.
 nl-mk-0093; Pressefreiheit; de persvrijheid; ; B2; Medien/Kommunikation/Nachrichten & Presse; De persvrijheid wordt door de grondwet beschermd.; Die Pressefreiheit ist durch die Verfassung geschützt.
 nl-mk-0094; Meinungsfreiheit; de vrijheid van meningsuiting; ; B2; Medien/Kommunikation/Gespräch & Meinung; De vrijheid van meningsuiting beschermt ook ongemakkelijke meningen.; Die Meinungsfreiheit schützt auch unbequeme Meinungen.
@@ -102,7 +102,7 @@ nl-mk-0099; Desinformation; de desinformatie; ; B2; Medien/Kommunikation/Social 
 nl-mk-0100; Quelle (eine Quelle angeben); de bron; ; B2; Medien/Kommunikation/Nachrichten & Presse; Een goede journalist controleert zijn bronnen altijd zorgvuldig.; Ein guter Journalist prüft seine Quellen immer sorgfältig.
 nl-mk-0101; Glaubwürdigkeit; de geloofwaardigheid; ; B2; Medien/Kommunikation/Nachrichten & Presse; Het schandaal beschadigde de geloofwaardigheid van de krant.; Der Skandal beschädigte die Glaubwürdigkeit der Zeitung.
 nl-mk-0102; glaubwürdig; geloofwaardig; ; B2; Medien/Kommunikation/Nachrichten & Presse; De getuige maakte een heel geloofwaardige indruk.; Der Zeuge machte einen sehr glaubwürdigen Eindruck.
-nl-mk-0103; voreingenommen; bevooroordeeld; partijdig; B2; Medien/Kommunikation/Gespräch & Meinung; Critici zeggen dat het verslag duidelijk bevooroordeeld is.; Kritiker sagen, der Bericht ist eindeutig voreingenommen.
+nl-mk-0103; voreingenommen; bevooroordeeld; partijdig, vooringenomen; B2; Medien/Kommunikation/Gespräch & Meinung; Critici zeggen dat het verslag duidelijk bevooroordeeld is.; Kritiker sagen, der Bericht ist eindeutig voreingenommen.
 nl-mk-0104; Berichterstattung; de berichtgeving; de verslaggeving; B2; Medien/Kommunikation/Nachrichten & Presse; De berichtgeving over de verkiezingen was heel evenwichtig.; Die Berichterstattung über die Wahl war sehr ausgewogen.
 nl-mk-0105; Auflage (die Auflage einer Zeitung); de oplage; ; B2; Medien/Kommunikation/Nachrichten & Presse; De oplage van gedrukte kranten daalt verder.; Die Auflage gedruckter Zeitungen sinkt weiter.
 nl-mk-0106; Einschaltquote; de kijkcijfers; het kijkcijfer; B2; Medien/Kommunikation/Fernsehen & Radio; Het programma werd wegens slechte kijkcijfers stopgezet.; Die Sendung wurde wegen schlechter Einschaltquoten abgesetzt.
@@ -115,7 +115,7 @@ nl-mk-0112; Leitartikel; het hoofdartikel; het hoofdredactioneel commentaar; B2;
 nl-mk-0113; Kritik; de kritiek; ; B2; Medien/Kommunikation/Gespräch & Meinung; De minister reageerde kalm op de scherpe kritiek.; Der Minister reagierte gelassen auf die scharfe Kritik.
 nl-mk-0114; Rezension; de recensie; de bespreking; B2; Medien/Kommunikation/Bücher & Lesen; De roman kreeg vandaag een enthousiaste recensie.; Der Roman erhielt heute eine begeisterte Rezension.
 nl-mk-0115; Werbekampagne; de reclamecampagne; ; B2; Medien/Kommunikation/Werbung; De reclamecampagne kostte meerdere miljoenen euro's.; Die Werbekampagne kostete mehrere Millionen Euro.
-nl-mk-0116; Verbraucher; de consument; ; B2; Medien/Kommunikation/Werbung; Reclame beïnvloedt consumenten meer dan ze denken.; Werbung beeinflusst Verbraucher mehr, als sie denken.
+nl-mk-0116; Verbraucher; de consument; de verbruiker; B2; Medien/Kommunikation/Werbung; Reclame beïnvloedt consumenten meer dan ze denken.; Werbung beeinflusst Verbraucher mehr, als sie denken.
 nl-mk-0117; beeinflussen; beïnvloeden; ; B2; Medien/Kommunikation/Werbung; Sociale media beïnvloeden hoe jongeren zichzelf zien.; Soziale Medien beeinflussen, wie junge Menschen sich selbst sehen.
 nl-mk-0118; Manipulation; de manipulatie; ; B2; Medien/Kommunikation/Werbung; Experts waarschuwen voor manipulatie door gerichte reclame.; Experten warnen vor Manipulation durch gezielte Werbung.
 nl-mk-0119; manipulieren; manipuleren; ; B2; Medien/Kommunikation/Social Media; Sommige accounts proberen de publieke opinie te manipuleren.; Manche Konten versuchen, die öffentliche Meinung zu manipulieren.
@@ -125,7 +125,7 @@ nl-mk-0122; viral gehen; viral gaan; ; B2; Medien/Kommunikation/Social Media; De
 nl-mk-0123; argumentieren; argumenteren; ; B2; Medien/Kommunikation/Gespräch & Meinung; Zij argumenteert helder en blijft in debatten rustig.; Sie argumentiert klar und bleibt in Debatten ruhig.
 nl-mk-0124; Argument; het argument; ; B2; Medien/Kommunikation/Gespräch & Meinung; Zijn sterkste argument overtuigde zelfs zijn critici.; Sein stärkstes Argument überzeugte sogar seine Kritiker.
 nl-mk-0125; Missverständnis; het misverstand; ; B2; Medien/Kommunikation/Gespräch & Meinung; Een klein misverstand veroorzaakte veel ergernis.; Ein kleines Missverständnis verursachte viel Ärger.
-nl-mk-0126; andeuten; suggereren; insinueren, laten doorschemeren; C1; Medien/Kommunikation/Gespräch & Meinung; De minister suggereerde dat de belastingen binnenkort kunnen stijgen.; Der Minister deutete an, dass die Steuern bald steigen könnten.
+nl-mk-0126; andeuten; suggereren; insinueren, laten doorschemeren, aangeven, aanduiden, wijzen op; C1; Medien/Kommunikation/Gespräch & Meinung; De minister suggereerde dat de belastingen binnenkort kunnen stijgen.; Der Minister deutete an, dass die Steuern bald steigen könnten.
 nl-mk-0127; Stellung nehmen; stelling nemen; een standpunt innemen, zich uitspreken; C1; Medien/Kommunikation/Gespräch & Meinung; Het bedrijf weigerde stelling te nemen over het schandaal.; Das Unternehmen weigerte sich, zu dem Skandal Stellung zu nehmen.
 nl-mk-0128; Medienkompetenz; de mediawijsheid; de mediageletterdheid; C1; Medien/Kommunikation/Social Media; Scholen zouden mediawijsheid van jongs af aan moeten bijbrengen.; Schulen sollten Medienkompetenz von klein auf vermitteln.
 nl-mk-0129; Meinungsbildung; de meningsvorming; de opinievorming; C1; Medien/Kommunikation/Gespräch & Meinung; Onafhankelijke media zijn onmisbaar voor vrije meningsvorming.; Unabhängige Medien sind für die freie Meinungsbildung unverzichtbar.

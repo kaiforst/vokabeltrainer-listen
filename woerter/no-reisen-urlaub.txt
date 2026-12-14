@@ -1,6 +1,6 @@
 # Norwegisch: Reisen & Urlaub
 id; Deutsch; Norwegisch; Weitere Antworten; Niveau; Themen; Beispiel Norwegisch; Beispiel Deutsch
-no-ru-0001; Reise; ei reise; en reise; A1; Reisen/Urlaub/Planung & Buchung; Reisen vår til kysten begynner på mandag.; Unsere Reise an die Küste beginnt am Montag.
+no-ru-0001; Reise; ei reise; en reise, en tur; A1; Reisen/Urlaub/Planung & Buchung; Reisen vår til kysten begynner på mandag.; Unsere Reise an die Küste beginnt am Montag.
 no-ru-0002; reisen; å reise; ; A1; Reisen/Urlaub/Planung & Buchung; Vi reiser til Italia hver sommer.; Wir reisen jeden Sommer nach Italien.
 no-ru-0003; Urlaub; en ferie; ; A1; Reisen/Urlaub/Planung & Buchung; Ferien min begynner neste fredag etter jobb.; Mein Urlaub beginnt nächsten Freitag nach der Arbeit.
 no-ru-0004; Hotel; et hotell; ; A1; Reisen/Urlaub/Unterkunft; Hotellet ligger rett nede ved stranda.; Das Hotel liegt direkt am Strand.
@@ -15,7 +15,7 @@ no-ru-0012; Bahnhof; en togstasjon; en jernbanestasjon, en stasjon; A1; Reisen/U
 no-ru-0013; Auto; en bil; ; A1; Reisen/Urlaub/Unterwegs; Vi kjører med bilen opp i fjellet.; Wir fahren mit dem Auto in die Berge.
 no-ru-0014; Bus; en buss; ; A1; Reisen/Urlaub/Unterwegs; Bussen til sentrum kommer hvert tiende minutt.; Der Bus in die Altstadt kommt alle zehn Minuten.
 no-ru-0015; Fahrkarte; en billett; ; A1; Reisen/Urlaub/Unterwegs; En billett til innsjøen koster førti kroner.; Eine Fahrkarte zum See kostet vier Euro.
-no-ru-0016; Stadt; en by; ; A1; Reisen/Urlaub/Sightseeing; Den gamle byen er nydelig i kveldslyset.; Die alte Stadt ist im Abendlicht wunderschön.
+no-ru-0016; Stadt; en by; en storby; A1; Reisen/Urlaub/Sightseeing; Den gamle byen er nydelig i kveldslyset.; Die alte Stadt ist im Abendlicht wunderschön.
 no-ru-0017; Land (ein fremdes Land); et land; ; A1; Reisen/Urlaub/Planung & Buchung; Portugal er et fantastisk land å feriere i.; Portugal ist ein wunderbares Land für einen Urlaub.
 no-ru-0018; Meer; et hav; en sjø; A1; Reisen/Urlaub/Strand & Natur; Havet er varmt og stille i september.; Das Meer ist im September warm und ruhig.
 no-ru-0019; Strand; en strand; ei strand; A1; Reisen/Urlaub/Strand & Natur; Barna leker på stranda hele dagen.; Die Kinder spielen den ganzen Tag am Strand.
@@ -23,7 +23,7 @@ no-ru-0020; Sonne; ei sol; en sol; A1; Reisen/Urlaub/Strand & Natur; Sola skinne
 no-ru-0021; Karte (auf der Karte nachsehen); et kart; ; A1; Reisen/Urlaub/Unterwegs; Uten kart ville vi gått oss bort her.; Ohne Karte wären wir hier verloren.
 no-ru-0022; Kamera; et kamera; ; A1; Reisen/Urlaub/Sightseeing; Ta med kameraet, lyset er perfekt i dag.; Nimm die Kamera mit, das Licht ist heute perfekt.
 no-ru-0023; Taxi; en drosje; en taxi; A1; Reisen/Urlaub/Unterwegs; Vi tar en drosje fra flyplassen til hotellet.; Wir nehmen ein Taxi vom Flughafen zum Hotel.
-no-ru-0024; Straße; en gate; ; A1; Reisen/Urlaub/Unterwegs; Denne gata går rett ned til den gamle havna.; Diese Straße führt direkt zum alten Hafen.
+no-ru-0024; Straße; en gate; en vei; A1; Reisen/Urlaub/Unterwegs; Denne gata går rett ned til den gamle havna.; Diese Straße führt direkt zum alten Hafen.
 no-ru-0025; ankommen; å komme fram; å komme frem, å ankomme; A1; Reisen/Urlaub/Unterwegs; Vi kommer fram i Roma sent i kveld.; Wir kommen spät am Abend in Rom an.
 no-ru-0026; buchen; å bestille; å booke; A2; Reisen/Urlaub/Planung & Buchung; Vi har bestilt et rom med havutsikt.; Wir haben ein Zimmer mit Meerblick gebucht.
 no-ru-0027; Reisebüro; et reisebyrå; ; A2; Reisen/Urlaub/Planung & Buchung; Reisebyrået fant en billig flyreise til oss.; Das Reisebüro fand einen günstigen Flug für uns.
@@ -58,7 +58,7 @@ no-ru-0055; mieten; å leie; ; A2; Reisen/Urlaub/Unterwegs; Vi leier sykler og k
 no-ru-0056; Fahrrad; en sykkel; ; A2; Reisen/Urlaub/Unterwegs; Hotellet låner ut gratis sykkel til alle gjester.; Das Hotel leiht jedem Gast kostenlos ein Fahrrad.
 no-ru-0057; Verspätung; en forsinkelse; ; A2; Reisen/Urlaub/Unterwegs; Toget fra Bergen har tjue minutter forsinkelse.; Der Zug aus Bergen hat zwanzig Minuten Verspätung.
 no-ru-0058; umsteigen; å bytte tog; ; A2; Reisen/Urlaub/Unterwegs; Vi må bytte tog på Lillestrøm i dag.; Wir müssen heute in Lillestrøm umsteigen.
-no-ru-0059; Haltestelle; en holdeplass; ; A2; Reisen/Urlaub/Unterwegs; Holdeplassen ligger rett utenfor det store museet.; Die Haltestelle ist direkt vor dem Museum.
+no-ru-0059; Haltestelle; en holdeplass; et stoppested, et busstopp; A2; Reisen/Urlaub/Unterwegs; Holdeplassen ligger rett utenfor det store museet.; Die Haltestelle ist direkt vor dem Museum.
 no-ru-0060; Stadtplan; et bykart; ; A2; Reisen/Urlaub/Sightseeing; Hotellet gir alle gjester et gratis bykart.; Das Hotel gibt jedem Gast einen kostenlosen Stadtplan.
 no-ru-0061; Unterkunft; et overnattingssted; en innkvartering; B1; Reisen/Urlaub/Unterkunft; Vi fant et rimelig overnattingssted nær gamlebyen.; Wir fanden eine günstige Unterkunft nahe der Altstadt.
 no-ru-0062; Ferienwohnung; ei ferieleilighet; en ferieleilighet; B1; Reisen/Urlaub/Unterkunft; Ferieleiligheten har balkong og et lite kjøkken.; Die Ferienwohnung hat einen Balkon und eine kleine Küche.
@@ -120,7 +120,7 @@ no-ru-0117; Panne; en motorstopp; ; B2; Reisen/Urlaub/Unterwegs; Vi fikk motorst
 no-ru-0118; Umleitung; en omkjøring; ; B2; Reisen/Urlaub/Unterwegs; Omkjøringen kostet oss nesten en hel time.; Die Umleitung kostete uns fast eine ganze Stunde.
 no-ru-0119; Stau; en bilkø; en kø; B2; Reisen/Urlaub/Unterwegs; Vi sto i bilkø i flere timer.; Wir standen stundenlang im Stau.
 no-ru-0120; Raststätte; en rasteplass; ; B2; Reisen/Urlaub/Unterwegs; Vi stoppet på en rasteplass for en kaffe.; Wir hielten an einer Raststätte für einen Kaffee.
-no-ru-0121; Wanderweg; en tursti; ; B2; Reisen/Urlaub/Strand & Natur; Turstien begynner bak det lille kapellet.; Der Wanderweg beginnt hinter der kleinen Kapelle.
+no-ru-0121; Wanderweg; en tursti; en sti; B2; Reisen/Urlaub/Strand & Natur; Turstien begynner bak det lille kapellet.; Der Wanderweg beginnt hinter der kleinen Kapelle.
 no-ru-0122; Gipfel; en topp; en fjelltopp; B2; Reisen/Urlaub/Strand & Natur; Vi nådde toppen rett før solnedgang.; Wir erreichten den Gipfel kurz vor dem Sonnenuntergang.
 no-ru-0123; schnorcheln; å snorkle; ; B2; Reisen/Urlaub/Strand & Natur; Her kan man snorkle blant fargerike fisker.; Hier kann man zwischen bunten Fischen schnorcheln.
 no-ru-0124; Gezeiten; et tidevann; ; B2; Reisen/Urlaub/Strand & Natur; Tidevannet endrer stranden to ganger om dagen.; Die Gezeiten verändern den Strand zweimal am Tag.

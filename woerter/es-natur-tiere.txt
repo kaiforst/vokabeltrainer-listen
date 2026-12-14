@@ -24,7 +24,7 @@ es-nt-0021; Berg; la montaña; el monte; A1; Natur/Landschaft; En invierno la mo
 es-nt-0022; See; el lago; ; A1; Natur/Landschaft; Cada verano nadamos en el lago.; Wir schwimmen jeden Sommer im See.
 es-nt-0023; Fluss; el río; ; A1; Natur/Landschaft; El río fluye despacio por el valle.; Der Fluss fließt langsam durch das Tal.
 es-nt-0024; Meer; el mar; el océano; A1; Natur/Landschaft; Los niños juegan todo el día junto al mar.; Die Kinder spielen den ganzen Tag am Meer.
-es-nt-0025; Garten; el jardín; el huerto; A1; Natur/Pflanzen; Cultivamos tomates en nuestro pequeño jardín.; Wir ziehen Tomaten in unserem kleinen Garten.
+es-nt-0025; Garten; el jardín; el huerto, el patio; A1; Natur/Pflanzen; Cultivamos tomates en nuestro pequeño jardín.; Wir ziehen Tomaten in unserem kleinen Garten.
 es-nt-0026; Ziege; la cabra; ; A2; Natur/Tiere/Haustiere; La cabra trepa sin esfuerzo por las rocas.; Die Ziege klettert mühelos auf die Felsen.
 es-nt-0027; Esel; el burro; el asno; A2; Natur/Tiere/Haustiere; El burro lleva las bolsas colina arriba.; Der Esel trägt die Taschen den Hügel hinauf.
 es-nt-0028; Fuchs; el zorro; ; A2; Natur/Tiere/Wildtiere; Un zorro cruzó la carretera delante de nosotros.; Ein Fuchs überquerte vor uns die Straße.
@@ -76,7 +76,7 @@ es-nt-0073; Herde; el rebaño; la manada; B1; Natur/Tiere/Wildtiere; Un rebaño 
 es-nt-0074; Schwarm; el enjambre; la bandada, el banco; B1; Natur/Tiere/Insekten; Un enjambre de abejas se instaló en el viejo árbol.; Ein Bienenschwarm ließ sich im alten Baum nieder.
 es-nt-0075; Art (eine bedrohte Tierart); la especie; ; B1; Natur/Tiere/Wildtiere; Esta especie de mariposa es muy rara aquí.; Diese Schmetterlingsart ist hier sehr selten.
 es-nt-0076; Lebensraum; el hábitat; ; B1; Natur/Tiere/Wildtiere; Los humedales son un hábitat importante para muchas aves.; Feuchtgebiete sind ein wichtiger Lebensraum für viele Vögel.
-es-nt-0077; Umwelt; el medio ambiente; el entorno; B1; Natur/Landschaft; Todos deberíamos proteger mejor el medio ambiente.; Wir sollten alle unsere Umwelt besser schützen.
+es-nt-0077; Umwelt; el medio ambiente; el entorno, el ambiente; B1; Natur/Landschaft; Todos deberíamos proteger mejor el medio ambiente.; Wir sollten alle unsere Umwelt besser schützen.
 es-nt-0078; Naturschutz; la conservación de la naturaleza; la protección de la naturaleza; B1; Natur/Landschaft; La conservación de la naturaleza empieza en tu propio jardín.; Naturschutz beginnt im eigenen Garten.
 es-nt-0079; Gebirge; la cordillera; la sierra, las montañas; B1; Natur/Landschaft; La cordillera separa los dos países.; Das Gebirge trennt die beiden Länder.
 es-nt-0080; Tal; el valle; ; B1; Natur/Landschaft; En lo más hondo del valle hay un pueblecito.; Tief im Tal liegt ein kleines Dorf.
@@ -85,7 +85,7 @@ es-nt-0082; Küste; la costa; el litoral; B1; Natur/Landschaft; La costa escarpa
 es-nt-0083; Bach; el arroyo; el riachuelo; B1; Natur/Landschaft; Detrás de la casa corre un arroyo cristalino.; Hinter dem Haus fließt ein klarer Bach.
 es-nt-0084; Teich; el estanque; la charca; B1; Natur/Landschaft; En nuestro estanque viven ranas y libélulas.; An unserem Teich leben Frösche und Libellen.
 es-nt-0085; Wüste; el desierto; ; B1; Natur/Landschaft; En el desierto seco no crece casi nada.; In der trockenen Wüste wächst kaum etwas.
-es-nt-0086; Höhle; la cueva; la caverna, la guarida; B1; Natur/Landschaft; Los murciélagos pasan el invierno en esta cueva.; Fledermäuse überwintern in dieser Höhle.
+es-nt-0086; Höhle; la cueva; la caverna, la guarida, la gruta; B1; Natur/Landschaft; Los murciélagos pasan el invierno en esta cueva.; Fledermäuse überwintern in dieser Höhle.
 es-nt-0087; Gipfel; la cumbre; la cima; B1; Natur/Landschaft; Llegamos a la cumbre después de cinco horas.; Nach fünf Stunden erreichten wir den Gipfel.
 es-nt-0088; Boden (fruchtbarer Boden); el suelo; la tierra; B1; Natur/Pflanzen; Un suelo sano está lleno de diminutos seres vivos.; Gesunder Boden ist voller winziger Lebewesen.
 es-nt-0089; Samen; la semilla; las semillas; B1; Natur/Pflanzen; Sembramos las semillas a principios de primavera.; Wir haben die Samen im Frühjahr ausgesät.
@@ -107,7 +107,7 @@ es-nt-0104; Greifvogel; el ave rapaz; la rapaz, el ave de presa; B2; Natur/Tiere
 es-nt-0105; Zugvogel; el ave migratoria; el ave de paso; B2; Natur/Tiere/Vögel; Muchas aves migratorias descansan aquí en otoño.; Viele Zugvögel rasten hier im Herbst.
 es-nt-0106; Winterschlaf; la hibernación; ; B2; Natur/Tiere/Wildtiere; Los erizos entran en hibernación en noviembre.; Igel gehen im November in den Winterschlaf.
 es-nt-0107; brüten; incubar; empollar; B2; Natur/Tiere/Vögel; Los cisnes incuban en la pequeña isla.; Die Schwäne brüten auf der kleinen Insel.
-es-nt-0108; jagen; cazar; ; B2; Natur/Tiere/Wildtiere; Los zorros cazan sobre todo al atardecer y de noche.; Füchse jagen meist in der Dämmerung und nachts.
+es-nt-0108; jagen; cazar; perseguir; B2; Natur/Tiere/Wildtiere; Los zorros cazan sobre todo al atardecer y de noche.; Füchse jagen meist in der Dämmerung und nachts.
 es-nt-0109; Köder; el cebo; el señuelo; B2; Natur/Tiere/Wildtiere; El pescador puso cebo fresco en el anzuelo.; Der Angler steckte frischen Köder an den Haken.
 es-nt-0110; Falle; la trampa; ; B2; Natur/Tiere/Wildtiere; Los investigadores colocaron una trampa inofensiva con cámara.; Die Forscher stellten eine harmlose Falle mit Kamera auf.
 es-nt-0111; Aussterben; la extinción; ; B2; Natur/Tiere/Wildtiere; Muchas especies de insectos están en peligro de extinción.; Viele Insektenarten sind vom Aussterben bedroht.

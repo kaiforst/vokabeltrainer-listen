@@ -81,7 +81,7 @@ es-xd-0078; Räuber; el atracador; la atracadora; B1; Gesellschaft/Recht; Los at
 es-xd-0079; Mord; el asesinato; ; B1; Gesellschaft/Recht; El detective intenta resolver el asesinato del millonario.; Der Kommissar versucht, den Mord an dem Millionär aufzuklären.
 es-xd-0080; Mörder; el asesino; la asesina; B1; Gesellschaft/Recht; Al final del libro sabemos quién es el asesino.; Am Ende des Buches erfahren wir, wer der Mörder ist.
 es-xd-0081; ermorden; asesinar; ; B2; Gesellschaft/Recht; El rey fue asesinado por su propio hermano.; Der König wurde von seinem eigenen Bruder ermordet.
-es-xd-0082; töten; matar; ; B1; Gesellschaft/Recht; El cazador no quería matar al corzo.; Der Jäger wollte das Reh nicht töten.
+es-xd-0082; töten; matar; asesinar; B1; Gesellschaft/Recht; El cazador no quería matar al corzo.; Der Jäger wollte das Reh nicht töten.
 es-xd-0083; Betrug; el fraude; la estafa; B2; Gesellschaft/Recht; Él entró en prisión por fraude.; Er kam wegen Betrugs ins Gefängnis.
 es-xd-0084; Betrüger; el estafador; la estafadora; B2; Gesellschaft/Recht; Un estafador la llamó y le pidió sus datos bancarios.; Ein Betrüger rief an und fragte nach ihren Bankdaten.
 es-xd-0085; Verdächtiger; el sospechoso; la sospechosa; B2; Gesellschaft/Recht; La policía sigue buscando al sospechoso.; Die Polizei sucht noch nach dem Verdächtigen.
@@ -176,7 +176,7 @@ es-xd-0173; Halloween; Halloween; ; A2; Freizeit/Feste & Feiern; En Halloween lo
 es-xd-0174; Fest (ein Fest feiern); la fiesta; la celebración; A2; Freizeit/Feste & Feiern; Todo el pueblo vino a la fiesta en la plaza.; Das ganze Dorf kam zum Fest auf dem Marktplatz.
 es-xd-0175; Gastgeber; el anfitrión; la anfitriona; B1; Freizeit/Feste & Feiern; Nuestros anfitriones habían preparado una cena maravillosa.; Unsere Gastgeber hatten ein wunderbares Abendessen gekocht.
 es-xd-0176; Luftballon; el globo; ; A1; Freizeit/Feste & Feiern; Necesitamos cincuenta globos para la fiesta.; Wir brauchen fünfzig Luftballons für die Party.
-es-xd-0177; gratulieren; felicitar; ; A2; Freizeit/Feste & Feiern; Todos la felicitamos por su cumpleaños.; Wir haben ihr alle zum Geburtstag gratuliert.
+es-xd-0177; gratulieren; felicitar; dar la enhorabuena; A2; Freizeit/Feste & Feiern; Todos la felicitamos por su cumpleaños.; Wir haben ihr alle zum Geburtstag gratuliert.
 es-xd-0178; Glückwunsch; la felicitación; la enhorabuena, las felicidades; A2; Freizeit/Feste & Feiern; Recibió muchas felicitaciones por aprobar el examen de conducir.; Sie bekam viele Glückwünsche zur bestandenen Führerscheinprüfung.
 es-xd-0179; Geldschein; el billete; ; A2; Wirtschaft/Finanzen/Geld & Zahlung; La máquina no acepta billetes grandes.; Der Automat nimmt keine großen Geldscheine.
 es-xd-0180; Kleingeld; el dinero suelto; el suelto, el cambio; A2; Wirtschaft/Finanzen/Geld & Zahlung; ¿Tienes dinero suelto para el parquímetro?; Hast du Kleingeld für die Parkuhr?
@@ -191,7 +191,7 @@ es-xd-0188; kostbar; valioso; precioso; B2; Wirtschaft/Finanzen/Geld & Zahlung; 
 es-xd-0189; Falschgeld; el dinero falso; ; B2; Wirtschaft/Finanzen/Geld & Zahlung; La dependienta se dio cuenta del dinero falso.; Die Verkäuferin bemerkte das Falschgeld.
 es-xd-0190; Geldsorgen; los problemas de dinero; los problemas económicos; B2; Wirtschaft/Finanzen/Geld & Zahlung; Desde que perdió el trabajo tiene problemas de dinero.; Seit er seine Arbeit verloren hat, hat er Geldsorgen.
 es-xd-0191; verschwenderisch; derrochador; despilfarrador; B2; Wirtschaft/Finanzen/Geld & Zahlung; Mi hermano es muy derrochador con el dinero.; Mein Bruder ist sehr verschwenderisch mit Geld.
-es-xd-0192; Kaution; la fianza; ; B2; Wirtschaft/Finanzen/Geld & Zahlung; Pagamos una fianza de dos meses de alquiler.; Wir haben eine Kaution von zwei Monatsmieten bezahlt.
+es-xd-0192; Kaution; la fianza; el depósito; B2; Wirtschaft/Finanzen/Geld & Zahlung; Pagamos una fianza de dos meses de alquiler.; Wir haben eine Kaution von zwei Monatsmieten bezahlt.
 es-xd-0193; Rate; el plazo; la cuota; B2; Wirtschaft/Finanzen/Geld & Zahlung; Pagamos el coche en plazos mensuales de trescientos euros.; Wir bezahlen das Auto in monatlichen Raten von dreihundert Euro.
 es-xd-0194; Bankkonto; la cuenta bancaria; la cuenta corriente; A2; Wirtschaft/Finanzen/Bank; Necesitas una cuenta bancaria para cobrar el sueldo.; Für dein Gehalt brauchst du ein Bankkonto.
 es-xd-0195; Kontonummer; el número de cuenta; ; A2; Wirtschaft/Finanzen/Bank; Escribe tu número de cuenta en el formulario, por favor.; Bitte schreib deine Kontonummer auf das Formular.
@@ -241,7 +241,7 @@ es-xd-0238; Schlacht; la batalla; ; B1; Kultur/Geschichte; Miles de soldados mur
 es-xd-0239; Eroberung; la conquista; ; C1; Kultur/Geschichte; La conquista de la ciudad duró tres meses.; Die Eroberung der Stadt dauerte drei Monate.
 es-xd-0240; Wikinger; el vikingo; ; B1; Kultur/Geschichte; Los vikingos navegaron hasta las costas de América.; Die Wikinger segelten bis an die Küsten Amerikas.
 es-xd-0241; Pest; la peste; ; B2; Kultur/Geschichte; La peste mató a mucha gente en la Edad Media.; Die Pest tötete im Mittelalter viele Menschen.
-es-xd-0242; Ruine; la ruina; ; B1; Kultur/Geschichte; Hicimos un pícnic junto a las viejas ruinas.; Wir machten ein Picknick neben den alten Ruinen.
+es-xd-0242; Ruine; la ruina; las ruinas; B1; Kultur/Geschichte; Hicimos un pícnic junto a las viejas ruinas.; Wir machten ein Picknick neben den alten Ruinen.
 es-xd-0243; Schatz; el tesoro; ; A2; Kultur/Geschichte; Los piratas enterraron su tesoro en una isla.; Die Piraten vergruben ihren Schatz auf einer Insel.
 es-xd-0244; Entdecker; el explorador; la exploradora; B1; Kultur/Geschichte; El explorador viajó río abajo por el Amazonas.; Der Entdecker reiste den Amazonas hinunter.
 es-xd-0245; Renaissance; el Renacimiento; ; B2; Kultur/Geschichte; Florencia es famosa por su arte del Renacimiento.; Florenz ist berühmt für seine Kunst der Renaissance.
@@ -269,7 +269,7 @@ es-xd-0266; Statue; la estatua; ; A2; Kultur/Kunst & Museum; En medio de la plaz
 es-xd-0267; Skizze; el boceto; el esbozo; B1; Kultur/Kunst & Museum; El artista hizo un boceto rápido del puente.; Der Künstler machte eine schnelle Skizze der Brücke.
 es-xd-0268; Atelier; el estudio; el taller; B2; Kultur/Kunst & Museum; El pintor trabaja en un estudio luminoso bajo el tejado.; Der Maler arbeitet in einem hellen Atelier unter dem Dach.
 es-xd-0269; Talent; el talento; ; B1; Kultur/Kunst & Museum; Ella tiene un verdadero talento para el dibujo.; Sie hat ein echtes Talent zum Zeichnen.
-es-xd-0270; begabt; talentoso; dotado; B1; Kultur/Kunst & Museum; Es un joven músico muy talentoso.; Er ist ein sehr begabter junger Musiker.
+es-xd-0270; begabt; talentoso; dotado, con talento; B1; Kultur/Kunst & Museum; Es un joven músico muy talentoso.; Er ist ein sehr begabter junger Musiker.
 es-xd-0271; kreativ; creativo; ; B1; Kultur/Kunst & Museum; En la clase de plástica podemos ser creativos.; Im Kunstunterricht dürfen wir kreativ sein.
 es-xd-0272; Kreativität; la creatividad; ; B2; Kultur/Kunst & Museum; Este trabajo exige mucha creatividad y paciencia.; Diese Arbeit erfordert viel Kreativität und Geduld.
 es-xd-0273; Inspiration; la inspiración; ; B2; Kultur/Kunst & Museum; El mar fue su mayor inspiración.; Das Meer war seine größte Inspiration.
@@ -295,7 +295,7 @@ es-xd-0292; Science-Fiction; la ciencia ficción; ; B1; Kultur/Literatur; Mi her
 es-xd-0293; Theaterstück; la obra de teatro; ; A2; Kultur/Theater & Film; Nuestra clase representa una obra de teatro en junio.; Unsere Klasse führt im Juni ein Theaterstück auf.
 es-xd-0294; Drama; el drama; ; B1; Kultur/Theater & Film; El drama trata de una familia en crisis.; Das Drama handelt von einer Familie in der Krise.
 es-xd-0295; Akt (der erste Akt eines Stücks); el acto; ; B2; Kultur/Theater & Film; El héroe muere en el último acto.; Der Held stirbt im letzten Akt.
-es-xd-0296; Szene; la escena; ; B1; Kultur/Theater & Film; La mejor escena de la película es en la playa.; Die beste Szene des Films spielt am Strand.
+es-xd-0296; Szene; la escena; el escenario; B1; Kultur/Theater & Film; La mejor escena de la película es en la playa.; Die beste Szene des Films spielt am Strand.
 es-xd-0297; Musical; el musical; ; A2; Kultur/Theater & Film; Vimos un musical en la Gran Vía de Madrid.; Wir haben auf der Gran Vía in Madrid ein Musical gesehen.
 es-xd-0298; Ballett; el ballet; ; A2; Kultur/Theater & Film; Mi hermana pequeña va a ballet dos veces por semana.; Meine kleine Schwester geht zweimal pro Woche zum Ballett.
 es-xd-0299; Tänzer; el bailarín; la bailarina; A2; Kultur/Theater & Film; Los bailarines ensayaban durante horas todos los días.; Die Tänzer übten jeden Tag stundenlang.

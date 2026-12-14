@@ -47,7 +47,7 @@ nl-et-0044; kochen; koken; ; A2; Alltag/Essen/Kochen; Ik vind het heerlijk om vo
 nl-et-0045; backen; bakken; ; A2; Alltag/Essen/Kochen; We willen in het weekend brood bakken.; Wir wollen am Wochenende Brot backen.
 nl-et-0046; braten; bakken; braden; A2; Alltag/Essen/Kochen; Bak de uien alsjeblieft goudbruin.; Brate die Zwiebeln bitte goldbraun an.
 nl-et-0047; schneiden; snijden; ; A2; Alltag/Essen/Kochen; Kun je het brood voor me snijden?; Kannst du das Brot für mich schneiden?
-nl-et-0048; Pfanne; de koekenpan; de pan, de bakpan; A2; Alltag/Essen/Kochen; De eieren liggen nog in de koekenpan.; Die Eier sind noch in der Pfanne.
+nl-et-0048; Pfanne; de koekenpan; de pan, de bakpan, de braadpan; A2; Alltag/Essen/Kochen; De eieren liggen nog in de koekenpan.; Die Eier sind noch in der Pfanne.
 nl-et-0049; Topf; de pan; de kookpan; A2; Alltag/Essen/Kochen; Doe de aardappels in een grote pan.; Gib die Kartoffeln in einen großen Topf.
 nl-et-0050; Messer; het mes; ; A2; Alltag/Essen/Kochen; Dit mes is heel scherp, dus wees voorzichtig.; Dieses Messer ist sehr scharf also sei vorsichtig.
 nl-et-0051; Gabel; de vork; ; A2; Alltag/Essen/Mahlzeiten; Pasta eet je met een vork.; Nudeln isst man mit einer Gabel.
@@ -69,7 +69,7 @@ nl-et-0066; empfehlen; aanbevelen; aanraden; B1; Alltag/Essen/Restaurant; Kun je
 nl-et-0067; Rezept (ein Rezept für Kuchen); het recept; ; B1; Alltag/Essen/Kochen; Dit recept komt van mijn Italiaanse oma.; Dieses Rezept stammt von meiner italienischen Großmutter.
 nl-et-0068; Zutat; het ingrediënt; ; B1; Alltag/Essen/Kochen; Het belangrijkste ingrediënt is verse knoflook.; Die wichtigste Zutat ist frischer Knoblauch.
 nl-et-0069; würzen; kruiden; op smaak brengen; B1; Alltag/Essen/Kochen; Kruid het vlees goed voordat je het bakt.; Würze das Fleisch gut bevor du es brätst.
-nl-et-0070; probieren; proeven; ; B1; Alltag/Essen/Geschmack; Je moet deze fantastische kaas proeven.; Du musst diesen fantastischen Käse probieren.
+nl-et-0070; probieren; proeven; proberen, uitproberen, trachten, pogen; B1; Alltag/Essen/Geschmack; Je moet deze fantastische kaas proeven.; Du musst diesen fantastischen Käse probieren.
 nl-et-0071; schmecken; smaken; ; B1; Alltag/Essen/Geschmack; De saus moet licht zoet smaken.; Die Soße sollte leicht süß schmecken.
 nl-et-0072; süß; zoet; ; B1; Alltag/Essen/Geschmack; Dit toetje is mij te zoet.; Dieser Nachtisch ist mir zu süß.
 nl-et-0073; sauer (saure Zitronen); zuur; ; B1; Alltag/Essen/Geschmack; De citroensaus is aangenaam zuur.; Die Zitronensoße ist angenehm sauer.
@@ -77,7 +77,7 @@ nl-et-0074; salzig; zout; zoutig; B1; Alltag/Essen/Geschmack; De frietjes waren 
 nl-et-0075; bitter; bitter; ; B1; Alltag/Essen/Geschmack; Goede pure chocolade smaakt licht bitter.; Gute dunkle Schokolade schmeckt leicht bitter.
 nl-et-0076; scharf (scharfes Essen); pittig; scherp, heet; B1; Alltag/Essen/Geschmack; Ik hou van pittig eten uit Thailand.; Ich liebe scharfes Essen aus Thailand.
 nl-et-0077; lecker; lekker; heerlijk; B1; Alltag/Essen/Geschmack; De zelfgemaakte pizza was absoluut lekker.; Die selbstgemachte Pizza war absolut lecker.
-nl-et-0078; frisch; vers; ; B1; Alltag/Essen/Lebensmittel; De vis op deze markt is altijd vers.; Der Fisch auf diesem Markt ist immer frisch.
+nl-et-0078; frisch; vers; fris; B1; Alltag/Essen/Lebensmittel; De vis op deze markt is altijd vers.; Der Fisch auf diesem Markt ist immer frisch.
 nl-et-0079; roh; rauw; ; B1; Alltag/Essen/Kochen; Je kunt wortels rauw of gekookt eten.; Man kann Karotten roh oder gekocht essen.
 nl-et-0080; reif; rijp; ; B1; Alltag/Essen/Lebensmittel; De avocado is nog niet rijp.; Die Avocado ist noch nicht reif.
 nl-et-0081; Sahne; de room; de slagroom; B1; Alltag/Essen/Lebensmittel; Doe wat room in de saus voor de smaak.; Gib etwas Sahne für den Geschmack in die Soße.
@@ -85,7 +85,7 @@ nl-et-0082; Teig; het deeg; het beslag; B1; Alltag/Essen/Kochen; Laat het deeg e
 nl-et-0083; Gewürz; de specerij; het kruid; B1; Alltag/Essen/Kochen; Dit kruid geeft de Indiase curry zijn typische smaak.; Dieses Gewürz gibt dem indischen Curry seinen typischen Geschmack.
 nl-et-0084; Kräuter; de kruiden; ; B1; Alltag/Essen/Kochen; Verse kruiden maken elk gerecht beter.; Frische Kräuter machen jedes Gericht besser.
 nl-et-0085; Knoblauch; de knoflook; ; B1; Alltag/Essen/Lebensmittel; Bak de knoflook maar één minuut.; Brate den Knoblauch nur eine Minute an.
-nl-et-0086; Pilz; de paddenstoel; de champignon; B1; Alltag/Essen/Lebensmittel; Deze paddenstoel groeit in het bos hier dichtbij.; Dieser Pilz wächst im Wald in der Nähe.
+nl-et-0086; Pilz; de paddenstoel; de champignon, de zwam; B1; Alltag/Essen/Lebensmittel; Deze paddenstoel groeit in het bos hier dichtbij.; Dieser Pilz wächst im Wald in der Nähe.
 nl-et-0087; Gurke; de komkommer; ; B1; Alltag/Essen/Lebensmittel; Snijd de komkommer in dunne plakjes voor de salade.; Schneide die Gurke für den Salat in dünne Scheiben.
 nl-et-0088; Paprika; de paprika; ; B1; Alltag/Essen/Lebensmittel; De rode paprika is zoeter dan de groene.; Die rote Paprika ist süßer als die grüne.
 nl-et-0089; Birne; de peer; ; B1; Alltag/Essen/Lebensmittel; Deze peer is zacht en heel zoet.; Diese Birne ist weich und sehr süß.
@@ -105,7 +105,7 @@ nl-et-0102; auftauen; ontdooien; ; B2; Alltag/Essen/Kochen; Laat het vlees een n
 nl-et-0103; anbraten; aanbraden; aanbakken, dichtschroeien; B2; Alltag/Essen/Kochen; Braad de biefstuk aan beide kanten kort aan.; Brate das Steak auf beiden Seiten kurz an.
 nl-et-0104; dämpfen; stomen; ; B2; Alltag/Essen/Kochen; Je zou de groente zachtjes moeten stomen.; Du solltest das Gemüse schonend dämpfen.
 nl-et-0105; schmoren; stoven; smoren; B2; Alltag/Essen/Kochen; Stoof het rundvlees langzaam drie uur lang.; Schmore das Rindfleisch langsam drei Stunden lang.
-nl-et-0106; rühren; roeren; ; B2; Alltag/Essen/Kochen; Roer in de saus zodat die niet aanbrandt.; Rühre die Soße damit sie nicht anbrennt.
+nl-et-0106; rühren; roeren; omroeren; B2; Alltag/Essen/Kochen; Roer in de saus zodat die niet aanbrandt.; Rühre die Soße damit sie nicht anbrennt.
 nl-et-0107; gießen (eine Flüssigkeit gießen); gieten; schenken; B2; Alltag/Essen/Kochen; Giet het beslag langzaam in de pan.; Gieße den Teig langsam in die Pfanne.
 nl-et-0108; abschmecken; op smaak brengen; afproeven; B2; Alltag/Essen/Kochen; Breng de soep voor het serveren op smaak.; Schmecke die Suppe vor dem Servieren ab.
 nl-et-0109; Herd; het fornuis; de kookplaat; B2; Alltag/Essen/Kochen; Heb je het fornuis uitgezet?; Hast du den Herd ausgemacht?
@@ -118,7 +118,7 @@ nl-et-0115; Mahlzeit; de maaltijd; ; B2; Alltag/Essen/Mahlzeiten; Een warme maal
 nl-et-0116; Imbiss (eine Wurst am Imbiss); de snackbar; de cafetaria; B2; Alltag/Essen/Restaurant; Vlak bij het station is een goede snackbar.; In der Nähe des Bahnhofs gibt es einen guten Imbiss.
 nl-et-0117; Feinschmecker; de fijnproever; de lekkerbek, de gourmet; B2; Alltag/Essen/Geschmack; Mijn oom is een echte fijnproever.; Mein Onkel ist ein echter Feinschmecker.
 nl-et-0118; herzhaft; hartig; ; B2; Alltag/Essen/Geschmack; Ik heb liever een hartig ontbijt dan een zoet.; Ich mag herzhaftes Frühstück lieber als süßes.
-nl-et-0119; zart; mals; zacht; B2; Alltag/Essen/Geschmack; Het vlees was zo mals dat het op de tong smolt.; Das Fleisch war so zart dass es zerging.
+nl-et-0119; zart; mals; zacht, teder; B2; Alltag/Essen/Geschmack; Het vlees was zo mals dat het op de tong smolt.; Das Fleisch war so zart dass es zerging.
 nl-et-0120; knusprig; knapperig; krokant; B2; Alltag/Essen/Geschmack; De huid van de eend was perfect knapperig.; Die Haut der Ente war perfekt knusprig.
 nl-et-0121; saftig; sappig; ; B2; Alltag/Essen/Geschmack; De sinaasappel was heerlijk sappig en zoet.; Die Orange war wunderbar saftig und süß.
 nl-et-0122; fade; flauw; smaakloos; B2; Alltag/Essen/Geschmack; Zonder kruiden smaakt de saus vrij flauw.; Ohne Kräuter schmeckt die Soße ziemlich fade.

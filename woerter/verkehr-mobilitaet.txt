@@ -11,18 +11,18 @@ vm-0009; Fahrkarte; ticket; travel ticket; A1; Reisen/Verkehr/Bus & Bahn; I boug
 vm-0010; fahren; to drive; to ride, to go; A1; Reisen/Verkehr/Auto; She drives to the office every morning.; Sie fährt jeden Morgen ins Büro.
 vm-0011; zu Fuß gehen; to walk; to go on foot; A1; Reisen/Verkehr/Wegbeschreibung; We walk to the bakery on Sundays.; Wir gehen sonntags zu Fuß zum Bäcker.
 vm-0012; links; left; ; A1; Reisen/Verkehr/Wegbeschreibung; Turn left at the next corner, please.; Biegen Sie an der nächsten Ecke bitte links ab.
-vm-0013; rechts; right; ; A1; Reisen/Verkehr/Wegbeschreibung; The post office is on the right side.; Die Post ist auf der rechten Seite.
+vm-0013; rechts; right; on the right; A1; Reisen/Verkehr/Wegbeschreibung; The post office is on the right side.; Die Post ist auf der rechten Seite.
 vm-0014; geradeaus; straight ahead; straight on; A1; Reisen/Verkehr/Wegbeschreibung; Go straight ahead until you reach the church.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
 vm-0015; Taxi; taxi; cab; A1; Reisen/Verkehr/Auto; We took a taxi from the airport last night.; Wir haben gestern Abend vom Flughafen ein Taxi genommen.
 vm-0016; U-Bahn; underground; subway, metro, tube; A1; Reisen/Verkehr/Bus & Bahn; The underground runs every five minutes here.; Die U-Bahn fährt hier alle fünf Minuten.
 vm-0017; Weg; way; path, route; A1; Reisen/Verkehr/Wegbeschreibung; Can you show me the way to the harbour?; Können Sie mir den Weg zum Hafen zeigen?
 vm-0018; Brücke; bridge; ; A1; Reisen/Verkehr/Straße & Regeln; The old bridge crosses the wide river.; Die alte Brücke führt über den breiten Fluss.
 vm-0019; Karte (auf der Karte nachsehen); map; ; A1; Reisen/Verkehr/Wegbeschreibung; We looked at the map before the trip.; Wir haben uns vor der Fahrt die Karte angesehen.
-vm-0020; schnell; fast; quick; A1; Reisen/Verkehr/Straße & Regeln; This new train is very fast and comfortable.; Dieser neue Zug ist sehr schnell und bequem.
+vm-0020; schnell; fast; quick, quickly; A1; Reisen/Verkehr/Straße & Regeln; This new train is very fast and comfortable.; Dieser neue Zug ist sehr schnell und bequem.
 vm-0021; langsam; slow; slowly; A1; Reisen/Verkehr/Straße & Regeln; Traffic is very slow in the city centre today.; Der Verkehr in der Innenstadt ist heute sehr langsam.
 vm-0022; halten (der Bus hält hier); to stop; ; A1; Reisen/Verkehr/Bus & Bahn; The bus stops directly at the museum.; Der Bus hält direkt am Museum.
 vm-0023; Stadtplan; city map; street map; A1; Reisen/Verkehr/Wegbeschreibung; The city map shows all the bus lines.; Der Stadtplan zeigt alle Buslinien.
-vm-0024; Fahrer; driver; ; A1; Reisen/Verkehr/Auto; The driver waited for us at the hotel.; Der Fahrer hat am Hotel auf uns gewartet.
+vm-0024; Fahrer; driver; chauffeur; A1; Reisen/Verkehr/Auto; The driver waited for us at the hotel.; Der Fahrer hat am Hotel auf uns gewartet.
 vm-0025; Parkplatz; parking lot; car park, parking space; A1; Reisen/Verkehr/Auto; The parking lot behind the store is free.; Der Parkplatz hinter dem Geschäft ist kostenlos.
 vm-0026; abbiegen; to turn; to turn off; A2; Reisen/Verkehr/Wegbeschreibung; You have to turn right after the bridge.; Nach der Brücke müssen Sie rechts abbiegen.
 vm-0027; Kreuzung; crossroads; intersection, junction; A2; Reisen/Verkehr/Straße & Regeln; There was a small accident at the crossroads.; An der Kreuzung gab es einen kleinen Unfall.
@@ -37,7 +37,7 @@ vm-0035; Verspätung; delay; ; A2; Reisen/Verkehr/Bus & Bahn; The train has a de
 vm-0036; Gleis; track; platform; A2; Reisen/Verkehr/Bus & Bahn; Your train leaves from track seven today.; Ihr Zug fährt heute von Gleis sieben ab.
 vm-0037; Bahnsteig; platform; ; A2; Reisen/Verkehr/Bus & Bahn; Many people were waiting on the platform.; Viele Menschen warteten auf dem Bahnsteig.
 vm-0038; Fahrplan; timetable; schedule; A2; Reisen/Verkehr/Bus & Bahn; The new timetable starts in December.; Der neue Fahrplan gilt ab Dezember.
-vm-0039; umsteigen; to change trains; to transfer; A2; Reisen/Verkehr/Bus & Bahn; You have to change trains in Frankfurt.; Sie müssen in Frankfurt umsteigen.
+vm-0039; umsteigen; to change trains; to transfer, to change; A2; Reisen/Verkehr/Bus & Bahn; You have to change trains in Frankfurt.; Sie müssen in Frankfurt umsteigen.
 vm-0040; einsteigen; to get on; to board; A2; Reisen/Verkehr/Bus & Bahn; Please get on quickly, the doors are closing.; Bitte steigen Sie schnell ein, die Türen schließen.
 vm-0041; aussteigen; to get off; ; A2; Reisen/Verkehr/Bus & Bahn; We get off at the next station.; Wir steigen an der nächsten Station aus.
 vm-0042; Helm; helmet; ; A2; Reisen/Verkehr/Fahrrad; Always wear a helmet when you cycle.; Trag immer einen Helm, wenn du Rad fährst.
@@ -60,7 +60,7 @@ vm-0058; Lastwagen; truck; lorry; A2; Reisen/Verkehr/Auto; A big truck blocked t
 vm-0059; Rückfahrkarte; return ticket; round-trip ticket; A2; Reisen/Verkehr/Bus & Bahn; A return ticket is cheaper than two singles.; Eine Rückfahrkarte ist billiger als zwei Einzelfahrkarten.
 vm-0060; Ecke; corner; ; A2; Reisen/Verkehr/Wegbeschreibung; The pharmacy is at the corner of the square.; Die Apotheke ist an der Ecke des Platzes.
 vm-0061; Kreisverkehr; roundabout; traffic circle; B1; Reisen/Verkehr/Straße & Regeln; Take the second exit at the roundabout.; Nehmen Sie im Kreisverkehr die zweite Ausfahrt.
-vm-0062; Geschwindigkeit; speed; ; B1; Reisen/Verkehr/Straße & Regeln; Reduce your speed in residential areas, please.; Verringern Sie bitte Ihre Geschwindigkeit in Wohngebieten.
+vm-0062; Geschwindigkeit; speed; velocity; B1; Reisen/Verkehr/Straße & Regeln; Reduce your speed in residential areas, please.; Verringern Sie bitte Ihre Geschwindigkeit in Wohngebieten.
 vm-0063; Geschwindigkeitsbegrenzung; speed limit; ; B1; Reisen/Verkehr/Straße & Regeln; The speed limit here is thirty kilometres per hour.; Die Geschwindigkeitsbegrenzung beträgt hier dreißig Stundenkilometer.
 vm-0064; überholen; to overtake; to pass; B1; Reisen/Verkehr/Straße & Regeln; It is dangerous to overtake on this curve.; Es ist gefährlich, in dieser Kurve zu überholen.
 vm-0065; Vorfahrt; right of way; priority; B1; Reisen/Verkehr/Straße & Regeln; The car from the right has right of way.; Das Auto von rechts hat Vorfahrt.
@@ -81,7 +81,7 @@ vm-0079; Ladestation; charging station; charging point; B1; Reisen/Verkehr/Tanke
 vm-0080; Elektroauto; electric car; EV, electric vehicle; B1; Reisen/Verkehr/Tanken & Laden; Our electric car is very quiet in the city.; Unser Elektroauto ist in der Stadt sehr leise.
 vm-0081; aufladen; to charge; to recharge; B1; Reisen/Verkehr/Tanken & Laden; We charge the car overnight in the garage.; Wir laden das Auto über Nacht in der Garage auf.
 vm-0082; Diesel; diesel; ; B1; Reisen/Verkehr/Tanken & Laden; This engine runs on diesel, not petrol.; Dieser Motor läuft mit Diesel, nicht mit Benzin.
-vm-0083; Verbrauch; consumption; fuel consumption; B1; Reisen/Verkehr/Tanken & Laden; The consumption of this small car is low.; Der Verbrauch dieses kleinen Autos ist niedrig.
+vm-0083; Verbrauch; consumption; fuel consumption, usage; B1; Reisen/Verkehr/Tanken & Laden; The consumption of this small car is low.; Der Verbrauch dieses kleinen Autos ist niedrig.
 vm-0084; Radweg; cycle path; bike lane; B1; Reisen/Verkehr/Fahrrad; The new cycle path leads along the river.; Der neue Radweg führt am Fluss entlang.
 vm-0085; Gehweg; pavement; sidewalk; B1; Reisen/Verkehr/Straße & Regeln; Cycling on the pavement is not allowed here.; Auf dem Gehweg Rad zu fahren ist hier verboten.
 vm-0086; Einbahnstraße; one-way street; ; B1; Reisen/Verkehr/Straße & Regeln; Careful, this is a one-way street.; Vorsicht, das ist eine Einbahnstraße.
@@ -135,7 +135,7 @@ vm-0133; Fahrassistenzsystem; driver assistance system; ; C1; Reisen/Verkehr/Aut
 vm-0134; autonomes Fahren; autonomous driving; self-driving; C1; Reisen/Verkehr/Auto; Autonomous driving is being tested on selected routes.; Autonomes Fahren wird auf ausgewählten Strecken getestet.
 vm-0135; Verkehrsinfrastruktur; transport infrastructure; ; C1; Reisen/Verkehr/Straße & Regeln; Investment in transport infrastructure has been neglected.; Die Investitionen in die Verkehrsinfrastruktur wurden vernachlässigt.
 vm-0136; Schienenersatzverkehr; rail replacement service; ; C1; Reisen/Verkehr/Bus & Bahn; A rail replacement service runs during the construction work.; Während der Bauarbeiten fährt ein Schienenersatzverkehr.
-vm-0137; Engpass; bottleneck; ; C1; Reisen/Verkehr/Straße & Regeln; This junction is a notorious bottleneck at rush hour.; Dieser Knotenpunkt ist ein berüchtigter Engpass zur Stoßzeit.
+vm-0137; Engpass; bottleneck; constraint; C1; Reisen/Verkehr/Straße & Regeln; This junction is a notorious bottleneck at rush hour.; Dieser Knotenpunkt ist ein berüchtigter Engpass zur Stoßzeit.
 vm-0138; Ausweichroute; alternative route; ; C1; Reisen/Verkehr/Wegbeschreibung; The app suggested an alternative route around the jam.; Die App schlug eine Ausweichroute um den Stau vor.
 vm-0139; Fahrtüchtigkeit; fitness to drive; ; C1; Reisen/Verkehr/Straße & Regeln; The doctor assessed his fitness to drive after the illness.; Der Arzt beurteilte nach der Krankheit seine Fahrtüchtigkeit.
 vm-0140; Fahrerflucht; hit-and-run; ; C1; Reisen/Verkehr/Straße & Regeln; The police are investigating a hit-and-run case.; Die Polizei ermittelt wegen Fahrerflucht.

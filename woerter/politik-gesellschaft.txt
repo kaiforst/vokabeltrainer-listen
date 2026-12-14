@@ -33,7 +33,7 @@ pg-0031; Mitglied; member; ; A2; Gesellschaft/Ehrenamt; She has been a member fo
 pg-0032; Nachrichten; news; ; A2; Gesellschaft/Politik/Demokratie; I watch the news every evening at eight.; Ich schaue jeden Abend um acht die Nachrichten.
 pg-0033; diskutieren; to discuss; to debate; A2; Gesellschaft/Politik/Demokratie; We discuss politics at the dinner table.; Wir diskutieren am Esstisch über Politik.
 pg-0034; Hilfe; help; aid, assistance; A2; Gesellschaft/Ehrenamt; Many families need help after the flood.; Viele Familien brauchen nach der Flut Hilfe.
-pg-0035; Grenze; border; boundary; A2; Gesellschaft/Politik/Staat & Wahlen; We crossed the border early in the morning.; Wir überquerten die Grenze früh am Morgen.
+pg-0035; Grenze; border; boundary, frontier; A2; Gesellschaft/Politik/Staat & Wahlen; We crossed the border early in the morning.; Wir überquerten die Grenze früh am Morgen.
 pg-0036; Demokratie; democracy; ; B1; Gesellschaft/Politik/Demokratie; In a democracy the people choose their leaders.; In einer Demokratie wählt das Volk seine Führung.
 pg-0037; Parlament; parliament; ; B1; Gesellschaft/Politik/Staat & Wahlen; The parliament passed the new climate law.; Das Parlament verabschiedete das neue Klimagesetz.
 pg-0038; Kanzler; chancellor; ; B1; Gesellschaft/Politik/Staat & Wahlen; The chancellor gave a speech about Europe.; Der Kanzler hielt eine Rede über Europa.
@@ -63,13 +63,13 @@ pg-0061; Gerechtigkeit; justice; fairness; B1; Gesellschaft/Recht; The protester
 pg-0062; Gleichberechtigung; equal rights; equality; B1; Gesellschaft/Soziales; Equal rights for women took many decades.; Die Gleichberechtigung der Frauen dauerte viele Jahrzehnte.
 pg-0063; Armut; poverty; ; B1; Gesellschaft/Soziales; Poverty remains a serious problem in many cities.; Armut bleibt in vielen Städten ein ernstes Problem.
 pg-0064; Reichtum; wealth; riches; B1; Gesellschaft/Soziales; The wealth of the country is unevenly distributed.; Der Reichtum des Landes ist ungleich verteilt.
-pg-0065; Arbeitslosigkeit; unemployment; ; B1; Gesellschaft/Soziales; Unemployment fell to its lowest level in years.; Die Arbeitslosigkeit sank auf den niedrigsten Stand seit Jahren.
+pg-0065; Arbeitslosigkeit; unemployment; joblessness; B1; Gesellschaft/Soziales; Unemployment fell to its lowest level in years.; Die Arbeitslosigkeit sank auf den niedrigsten Stand seit Jahren.
 pg-0066; Rente; pension; retirement pay; B1; Gesellschaft/Soziales; My grandmother receives a small pension every month.; Meine Großmutter bekommt jeden Monat eine kleine Rente.
 pg-0067; Flüchtling; refugee; ; B1; Gesellschaft/Soziales; The refugee learned German within two years.; Der Flüchtling lernte innerhalb von zwei Jahren Deutsch.
 pg-0068; Einwanderung; immigration; ; B1; Gesellschaft/Soziales; Immigration has shaped this country for decades.; Die Einwanderung prägt dieses Land seit Jahrzehnten.
 pg-0069; Ausländer; foreigner; ; B1; Gesellschaft/Soziales; Many foreigners work in the local hospital.; Viele Ausländer arbeiten im örtlichen Krankenhaus.
 pg-0070; Staatsbürgerschaft; citizenship; nationality; B1; Gesellschaft/Politik/Staat & Wahlen; She applied for citizenship after eight years.; Sie beantragte nach acht Jahren die Staatsbürgerschaft.
-pg-0071; Ehrenamt; volunteer work; voluntary work, honorary post; B1; Gesellschaft/Ehrenamt; Volunteer work keeps many sports clubs alive.; Das Ehrenamt hält viele Sportvereine am Leben.
+pg-0071; Ehrenamt; volunteer work; voluntary work, honorary post, volunteering; B1; Gesellschaft/Ehrenamt; Volunteer work keeps many sports clubs alive.; Das Ehrenamt hält viele Sportvereine am Leben.
 pg-0072; Freiwilliger; volunteer; ; B1; Gesellschaft/Ehrenamt; Each volunteer works four hours every week.; Jeder Freiwillige arbeitet vier Stunden pro Woche.
 pg-0073; spenden; to donate; to give; B1; Gesellschaft/Ehrenamt; We donate money to the local food bank.; Wir spenden Geld an die örtliche Tafel.
 pg-0074; Spende; donation; contribution; B1; Gesellschaft/Ehrenamt; The club received a large donation last month.; Der Verein erhielt letzten Monat eine große Spende.
@@ -86,14 +86,14 @@ pg-0084; Außenpolitik; foreign policy; ; B2; Gesellschaft/Politik/Staat & Wahle
 pg-0085; Botschafter; ambassador; ; B2; Gesellschaft/Politik/Staat & Wahlen; The ambassador met the president this morning.; Der Botschafter traf den Präsidenten heute Morgen.
 pg-0086; Verhandlung; negotiation; hearing; B2; Gesellschaft/Politik/Staat & Wahlen; The negotiation lasted deep into the night.; Die Verhandlung dauerte bis tief in die Nacht.
 pg-0087; Abkommen; agreement; accord, pact; B2; Gesellschaft/Politik/Staat & Wahlen; Both countries signed the agreement in Geneva.; Beide Länder unterzeichneten das Abkommen in Genf.
-pg-0088; Vertrag; treaty; contract; B2; Gesellschaft/Politik/Staat & Wahlen; The treaty ended the conflict between the neighbors.; Der Vertrag beendete den Konflikt zwischen den Nachbarn.
+pg-0088; Vertrag; treaty; contract, agreement; B2; Gesellschaft/Politik/Staat & Wahlen; The treaty ended the conflict between the neighbors.; Der Vertrag beendete den Konflikt zwischen den Nachbarn.
 pg-0089; Bündnis; alliance; ; B2; Gesellschaft/Politik/Staat & Wahlen; The alliance was founded after the war.; Das Bündnis wurde nach dem Krieg gegründet.
 pg-0090; Macht; power; ; B2; Gesellschaft/Politik/Demokratie; Too much power in few hands is dangerous.; Zu viel Macht in wenigen Händen ist gefährlich.
 pg-0091; Einfluss; influence; ; B2; Gesellschaft/Politik/Demokratie; Lobby groups have great influence on new laws.; Lobbygruppen haben großen Einfluss auf neue Gesetze.
 pg-0092; Verantwortung; responsibility; ; B2; Gesellschaft/Politik/Demokratie; The minister took responsibility for the mistake.; Der Minister übernahm die Verantwortung für den Fehler.
 pg-0093; Debatte; debate; ; B2; Gesellschaft/Politik/Demokratie; The debate about the new airport lasted hours.; Die Debatte über den neuen Flughafen dauerte Stunden.
 pg-0094; Rede; speech; address; B2; Gesellschaft/Politik/Demokratie; Her speech moved many people in the hall.; Ihre Rede bewegte viele Menschen im Saal.
-pg-0095; Umfrage; opinion poll; survey; B2; Gesellschaft/Politik/Demokratie; The latest opinion poll shows a close race.; Die neueste Umfrage zeigt ein knappes Rennen.
+pg-0095; Umfrage; opinion poll; survey, poll; B2; Gesellschaft/Politik/Demokratie; The latest opinion poll shows a close race.; Die neueste Umfrage zeigt ein knappes Rennen.
 pg-0096; Wähler; voter; ; B2; Gesellschaft/Politik/Staat & Wahlen; Many voters decided only on election day.; Viele Wähler entschieden sich erst am Wahltag.
 pg-0097; Wahlbeteiligung; voter turnout; turnout; B2; Gesellschaft/Politik/Staat & Wahlen; Voter turnout reached a record high this year.; Die Wahlbeteiligung erreichte dieses Jahr einen Rekord.
 pg-0098; Volksabstimmung; referendum; plebiscite; B2; Gesellschaft/Politik/Demokratie; The referendum on the tunnel takes place in May.; Die Volksabstimmung über den Tunnel findet im Mai statt.
@@ -106,7 +106,7 @@ pg-0104; Korruption; corruption; ; B2; Gesellschaft/Politik/Demokratie; The new 
 pg-0105; Skandal; scandal; affair; B2; Gesellschaft/Politik/Demokratie; The scandal forced the senator to resign.; Der Skandal zwang den Senator zum Rücktritt.
 pg-0106; Rücktritt (vom Amt); resignation; ; B2; Gesellschaft/Politik/Demokratie; The minister announced his resignation on Monday.; Der Minister erklärte am Montag seinen Rücktritt.
 pg-0107; zurücktreten; to resign; to step down; B2; Gesellschaft/Politik/Demokratie; The mayor resigned after the lost referendum.; Der Bürgermeister trat nach der verlorenen Volksabstimmung zurück.
-pg-0108; Klage; lawsuit; complaint, legal action; B2; Gesellschaft/Recht; The company filed a lawsuit against the city.; Die Firma reichte eine Klage gegen die Stadt ein.
+pg-0108; Klage; lawsuit; complaint, legal action, suit; B2; Gesellschaft/Recht; The company filed a lawsuit against the city.; Die Firma reichte eine Klage gegen die Stadt ein.
 pg-0109; verklagen; to sue; ; B2; Gesellschaft/Recht; She sued the company for unpaid wages.; Sie verklagte die Firma wegen ausstehender Löhne.
 pg-0110; Berufung (in Berufung gehen); appeal; ; B2; Gesellschaft/Recht; His lawyer announced an appeal against the verdict.; Sein Anwalt kündigte Berufung gegen das Urteil an.
 pg-0111; Beweis; evidence; proof; B2; Gesellschaft/Recht; The court found no evidence against the driver.; Das Gericht fand keinen Beweis gegen den Fahrer.
@@ -137,7 +137,7 @@ pg-0135; Gemeinwohl; common good; public good; C1; Gesellschaft/Soziales; Politi
 pg-0136; Solidarität; solidarity; ; C1; Gesellschaft/Soziales; The strike showed the solidarity of the workers.; Der Streik zeigte die Solidarität der Arbeiter.
 pg-0137; Chancengleichheit; equal opportunities; equality of opportunity; C1; Gesellschaft/Soziales; Equal opportunities begin with good schools for everyone.; Chancengleichheit beginnt mit guten Schulen für alle.
 pg-0138; Diskriminierung; discrimination; ; C1; Gesellschaft/Soziales; The law forbids discrimination in the workplace.; Das Gesetz verbietet Diskriminierung am Arbeitsplatz.
-pg-0139; Vorurteil; prejudice; ; C1; Gesellschaft/Soziales; Personal contact is the best remedy against prejudice.; Persönlicher Kontakt ist das beste Mittel gegen Vorurteile.
+pg-0139; Vorurteil; prejudice; bias; C1; Gesellschaft/Soziales; Personal contact is the best remedy against prejudice.; Persönlicher Kontakt ist das beste Mittel gegen Vorurteile.
 pg-0140; Rechtsmittel; legal remedy; ; C1; Gesellschaft/Recht; The defendant has exhausted every available legal remedy.; Der Angeklagte hat alle verfügbaren Rechtsmittel ausgeschöpft.
 pg-0141; Gewaltmonopol; monopoly on the use of force; ; C2; Gesellschaft/Politik/Staat & Wahlen; The state holds the monopoly on the use of force.; Der Staat besitzt das Gewaltmonopol.
 pg-0142; Subsidiarität; subsidiarity; ; C2; Gesellschaft/Politik/Demokratie; Subsidiarity means decisions are taken close to citizens.; Subsidiarität bedeutet, dass Entscheidungen bürgernah getroffen werden.

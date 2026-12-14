@@ -14,11 +14,11 @@ it-gw-0011; Guten Abend; buonasera; buona sera; A1; Grundwortschatz/Kommunikatio
 it-gw-0012; Wie geht's?; come stai?; come va?; A1; Grundwortschatz/Kommunikation; Ciao Tom, come stai oggi?; Hallo Tom, wie geht's dir heute?
 it-gw-0013; Willkommen; benvenuto; benvenuti; A1; Grundwortschatz/Kommunikation; Benvenuti nella nostra nuova casa a Berlino.; Willkommen in unserem neuen Haus in Berlin.
 it-gw-0014; Name; il nome; ; A1; Grundwortschatz/Kommunikation; Il mio nome è Lisa, piacere di conoscerti.; Mein Name ist Lisa, schön dich kennenzulernen.
-it-gw-0015; Frage; la domanda; ; A1; Grundwortschatz/Kommunikation; Ho una domanda sui compiti.; Ich habe eine Frage zu den Hausaufgaben.
+it-gw-0015; Frage; la domanda; il quesito; A1; Grundwortschatz/Kommunikation; Ho una domanda sui compiti.; Ich habe eine Frage zu den Hausaufgaben.
 it-gw-0016; Antwort; la risposta; ; A1; Grundwortschatz/Kommunikation; Conosci la risposta a questa domanda?; Kennst du die Antwort auf diese Frage?
 it-gw-0017; Wort; la parola; ; A1; Grundwortschatz/Kommunikation; Che cosa significa questa parola inglese?; Was bedeutet dieses englische Wort?
 it-gw-0018; Satz; la frase; ; A1; Grundwortschatz/Kommunikation; Per favore, leggi ad alta voce la prima frase.; Bitte lies den ersten Satz laut vor.
-it-gw-0019; Sprache; la lingua; ; A1; Grundwortschatz/Kommunikation; L'inglese è una lingua facile per me.; Englisch ist eine leichte Sprache für mich.
+it-gw-0019; Sprache; la lingua; il linguaggio; A1; Grundwortschatz/Kommunikation; L'inglese è una lingua facile per me.; Englisch ist eine leichte Sprache für mich.
 it-gw-0020; buchstabieren; compitare; fare lo spelling; A1; Grundwortschatz/Kommunikation; Puoi compitare il tuo nome per me?; Kannst du deinen Namen für mich buchstabieren?
 it-gw-0021; sein; essere; ; A1; Grundwortschatz/Verben; Adesso voglio essere a casa.; Ich will jetzt zu Hause sein.
 it-gw-0022; haben; avere; ; A1; Grundwortschatz/Verben; Abbiamo due gatti e un cane.; Wir haben zwei Katzen und einen Hund.
@@ -43,16 +43,16 @@ it-gw-0040; kaufen; comprare; acquistare; A1; Grundwortschatz/Verben; Compriamo 
 it-gw-0041; bezahlen; pagare; ; A1; Grundwortschatz/Verben; Qui posso pagare con la carta?; Kann ich hier mit Karte bezahlen?
 it-gw-0042; spielen; giocare; ; A1; Grundwortschatz/Verben; I bambini giocano a calcio nel parco.; Die Kinder spielen Fußball im Park.
 it-gw-0043; fahren; andare; guidare, viaggiare; A1; Grundwortschatz/Verben; Mia madre va al lavoro in macchina ogni giorno.; Meine Mutter fährt jeden Tag zur Arbeit.
-it-gw-0044; fliegen; volare; ; A1; Grundwortschatz/Verben; Venerdì mattina voliamo a Londra.; Wir fliegen am Freitagmorgen nach London.
+it-gw-0044; fliegen; volare; prendere l'aereo; A1; Grundwortschatz/Verben; Venerdì mattina voliamo a Londra.; Wir fliegen am Freitagmorgen nach London.
 it-gw-0045; laufen; correre; ; A1; Grundwortschatz/Verben; Ogni domenica corre nel parco.; Er läuft jeden Sonntag im Park.
 it-gw-0046; schwimmen; nuotare; ; A1; Grundwortschatz/Verben; D'estate i bambini nuotano nel lago.; Die Kinder schwimmen im Sommer im See.
 it-gw-0047; kochen; cucinare; ; A1; Grundwortschatz/Verben; Stasera mio fratello cucina per noi.; Mein Bruder kocht heute Abend für uns.
 it-gw-0048; helfen; aiutare; ; A1; Grundwortschatz/Verben; Puoi aiutarmi con i compiti?; Kannst du mir bei den Hausaufgaben helfen?
 it-gw-0049; verstehen; capire; comprendere; A1; Grundwortschatz/Verben; Non capisco questa frase lunga.; Ich verstehe diesen langen Satz nicht.
 it-gw-0050; wissen; sapere; ; A1; Grundwortschatz/Verben; Sai dove sono le mie chiavi?; Weißt du, wo meine Schlüssel sind?
-it-gw-0051; denken; pensare; ; A1; Grundwortschatz/Verben; Penso che il film cominci alle otto.; Ich denke, der Film beginnt um acht.
-it-gw-0052; lieben; amare; ; A1; Grundwortschatz/Verben; Amo molto la mia famiglia.; Ich liebe meine Familie sehr.
-it-gw-0053; mögen; piacere; ; A1; Grundwortschatz/Verben; Ti piace di più il caffè o il tè?; Magst du Kaffee oder Tee lieber?
+it-gw-0051; denken; pensare; credere; A1; Grundwortschatz/Verben; Penso che il film cominci alle otto.; Ich denke, der Film beginnt um acht.
+it-gw-0052; lieben; amare; voler bene; A1; Grundwortschatz/Verben; Amo molto la mia famiglia.; Ich liebe meine Familie sehr.
+it-gw-0053; mögen; piacere; voler bene; A1; Grundwortschatz/Verben; Ti piace di più il caffè o il tè?; Magst du Kaffee oder Tee lieber?
 it-gw-0054; brauchen; avere bisogno di; servire; A1; Grundwortschatz/Verben; Ho bisogno di una penna nuova per la scuola.; Ich brauche einen neuen Stift für die Schule.
 it-gw-0055; wollen; volere; ; A1; Grundwortschatz/Verben; Adesso i bambini vogliono giocare fuori.; Die Kinder wollen jetzt draußen spielen.
 it-gw-0056; geben; dare; ; A1; Grundwortschatz/Verben; Per favore, dammi il libro che è sul tavolo.; Bitte gib mir das Buch auf dem Tisch.
@@ -64,31 +64,31 @@ it-gw-0061; öffnen; aprire; ; A1; Grundwortschatz/Verben; Per favore, apri la f
 it-gw-0062; schließen; chiudere; ; A1; Grundwortschatz/Verben; I negozi chiudono alle otto di sera.; Die Geschäfte schließen abends um acht.
 it-gw-0063; beginnen; cominciare; iniziare; A1; Grundwortschatz/Verben; La lezione comincia alle nove di mattina.; Der Unterricht beginnt morgens um neun.
 it-gw-0064; warten; aspettare; attendere; A1; Grundwortschatz/Verben; Aspettiamo l'autobus alla fermata.; Wir warten an der Haltestelle auf den Bus.
-it-gw-0065; treffen; incontrare; vedere; A1; Grundwortschatz/Verben; Oggi incontro i miei amici al bar.; Ich treffe heute meine Freunde im Café.
+it-gw-0065; treffen; incontrare; vedere, incontrarsi, vedersi; A1; Grundwortschatz/Verben; Oggi incontro i miei amici al bar.; Ich treffe heute meine Freunde im Café.
 it-gw-0066; besuchen; andare a trovare; visitare; A1; Grundwortschatz/Verben; Ogni domenica pomeriggio andiamo a trovare i nostri nonni.; Wir besuchen jeden Sonntagnachmittag unsere Großeltern.
 it-gw-0067; reisen; viaggiare; ; A1; Grundwortschatz/Verben; Ogni estate viaggiano in Spagna.; Sie reisen jeden Sommer nach Spanien.
 it-gw-0068; ankommen; arrivare; ; A1; Grundwortschatz/Verben; Il treno arriva alle dieci di mattina.; Der Zug kommt morgens um zehn an.
 it-gw-0069; zeigen; mostrare; far vedere, indicare; A1; Grundwortschatz/Verben; Mi puoi mostrare la strada per l'albergo?; Kannst du mir den Weg zum Hotel zeigen?
-it-gw-0070; glauben; credere; ; A1; Grundwortschatz/Verben; Ti credo, la storia è vera.; Ich glaube dir, die Geschichte ist wahr.
+it-gw-0070; glauben; credere; pensare; A1; Grundwortschatz/Verben; Ti credo, la storia è vera.; Ich glaube dir, die Geschichte ist wahr.
 it-gw-0071; hoffen; sperare; ; A1; Grundwortschatz/Verben; Spero che domani faccia bel tempo.; Ich hoffe, das Wetter ist morgen schön.
 it-gw-0072; tragen (eine Brille tragen); portare; indossare; A1; Grundwortschatz/Verben; Alla festa porta un vestito rosso.; Sie trägt ein rotes Kleid auf der Party.
 it-gw-0073; kosten; costare; ; A1; Grundwortschatz/Verben; Quanto costa questo biglietto, per favore?; Wie viel kostet diese Fahrkarte, bitte?
 it-gw-0074; bekommen; ricevere; ottenere; A1; Grundwortschatz/Verben; Oggi ricevo una lettera da mia zia.; Ich bekomme heute einen Brief von meiner Tante.
-it-gw-0075; vergessen; dimenticare; scordare; A1; Grundwortschatz/Verben; Non dimenticare le chiavi a casa!; Vergiss deine Schlüssel nicht zu Hause!
+it-gw-0075; vergessen; dimenticare; scordare, dimenticarsi; A1; Grundwortschatz/Verben; Non dimenticare le chiavi a casa!; Vergiss deine Schlüssel nicht zu Hause!
 it-gw-0076; lachen; ridere; ; A1; Grundwortschatz/Verben; I bambini ridono per il film divertente.; Die Kinder lachen über den lustigen Film.
 it-gw-0077; weinen; piangere; ; A1; Grundwortschatz/Verben; Il bambino piange perché ha fame.; Das Baby weint, weil es Hunger hat.
 it-gw-0078; singen; cantare; ; A1; Grundwortschatz/Verben; Cantiamo una canzone durante la lezione d'inglese.; Wir singen ein Lied im Englischunterricht.
 it-gw-0079; tanzen; ballare; danzare; A1; Grundwortschatz/Verben; Stasera ballano insieme alla festa.; Sie tanzen heute Abend zusammen auf der Party.
 it-gw-0080; stehen; stare in piedi; stare; A1; Grundwortschatz/Verben; Molte persone stanno in piedi davanti al cinema.; Viele Leute stehen vor dem Kino.
 it-gw-0081; sitzen; essere seduto; stare seduto, sedere; A1; Grundwortschatz/Verben; Siamo seduti in giardino e beviamo il tè.; Wir sitzen im Garten und trinken Tee.
-it-gw-0082; putzen; pulire; ; A1; Grundwortschatz/Verben; Ogni sabato mattina pulisco la mia camera.; Ich putze jeden Samstagmorgen mein Zimmer.
+it-gw-0082; putzen; pulire; fare le pulizie; A1; Grundwortschatz/Verben; Ogni sabato mattina pulisco la mia camera.; Ich putze jeden Samstagmorgen mein Zimmer.
 it-gw-0083; waschen; lavare; ; A1; Grundwortschatz/Verben; Per favore, lavati le mani prima di cena.; Bitte wasch dir vor dem Abendessen die Hände.
 it-gw-0084; schauen; guardare; ; A1; Grundwortschatz/Verben; Guarda, c'è un gatto in giardino!; Schau, da ist eine Katze im Garten!
 it-gw-0085; anrufen; telefonare; chiamare; A1; Grundwortschatz/Verben; Telefono a mia madre ogni domenica sera.; Ich rufe meine Mutter jeden Sonntagabend an.
 it-gw-0086; schicken; mandare; inviare, spedire; A1; Grundwortschatz/Verben; Ti mando una foto del mio cane.; Ich schicke dir ein Foto von meinem Hund.
-it-gw-0087; erzählen; raccontare; ; A1; Grundwortschatz/Verben; Il nonno ci racconta una storia ogni sera.; Opa erzählt uns jeden Abend eine Geschichte.
+it-gw-0087; erzählen; raccontare; narrare; A1; Grundwortschatz/Verben; Il nonno ci racconta una storia ogni sera.; Opa erzählt uns jeden Abend eine Geschichte.
 it-gw-0088; bleiben; restare; rimanere; A1; Grundwortschatz/Verben; Restiamo a casa perché piove.; Wir bleiben zu Hause, weil es regnet.
-it-gw-0089; schmecken; essere buono; avere un buon sapore, piacere; A1; Grundwortschatz/Verben; Oggi la zuppa è molto buona.; Die Suppe schmeckt heute sehr gut.
+it-gw-0089; schmecken; essere buono; avere un buon sapore, piacere, sapere di, avere un sapore, avere sapore; A1; Grundwortschatz/Verben; Oggi la zuppa è molto buona.; Die Suppe schmeckt heute sehr gut.
 it-gw-0090; bestellen; ordinare; ; A1; Grundwortschatz/Verben; Ordiniamo due pizze e un'insalata.; Wir bestellen zwei Pizzas und einen Salat.
 it-gw-0091; Mann; l'uomo; il marito; A1; Grundwortschatz/Menschen & Familie; L'uomo anziano è seduto sulla panchina.; Der alte Mann sitzt auf der Bank.
 it-gw-0092; Frau; la donna; la moglie; A1; Grundwortschatz/Menschen & Familie; La donna compra dei fiori al mercato.; Die Frau kauft Blumen auf dem Markt.
@@ -100,18 +100,18 @@ it-gw-0097; Vater; il padre; il papà, il babbo; A1; Grundwortschatz/Menschen & 
 it-gw-0098; Eltern; i genitori; ; A1; Grundwortschatz/Menschen & Familie; I miei genitori abitano in un piccolo paese.; Meine Eltern wohnen in einem kleinen Dorf.
 it-gw-0099; Bruder; il fratello; ; A1; Grundwortschatz/Menschen & Familie; Mio fratello ha un anno più di me.; Mein Bruder ist ein Jahr älter als ich.
 it-gw-0100; Schwester; la sorella; ; A1; Grundwortschatz/Menschen & Familie; Mia sorella canta nel coro della scuola.; Meine Schwester singt im Schulchor.
-it-gw-0101; Baby; il neonato; il bebè, il bambino; A1; Grundwortschatz/Menschen & Familie; Il neonato dorme nel lettino.; Das Baby schläft im kleinen Bett.
+it-gw-0101; Baby; il neonato; il bebè, il bambino, la neonata; A1; Grundwortschatz/Menschen & Familie; Il neonato dorme nel lettino.; Das Baby schläft im kleinen Bett.
 it-gw-0102; Familie; la famiglia; ; A1; Grundwortschatz/Menschen & Familie; La nostra famiglia mangia insieme ogni sera.; Unsere Familie isst jeden Abend zusammen.
-it-gw-0103; Freund; l'amico; ; A1; Grundwortschatz/Menschen & Familie; Il mio migliore amico abita accanto a me.; Mein bester Freund wohnt neben mir.
+it-gw-0103; Freund; l'amico; l'amica; A1; Grundwortschatz/Menschen & Familie; Il mio migliore amico abita accanto a me.; Mein bester Freund wohnt neben mir.
 it-gw-0104; Großmutter; la nonna; ; A1; Grundwortschatz/Menschen & Familie; Mia nonna racconta storie molto divertenti.; Meine Großmutter erzählt sehr lustige Geschichten.
 it-gw-0105; Großvater; il nonno; ; A1; Grundwortschatz/Menschen & Familie; Mio nonno ha un grande giardino vecchio.; Mein Großvater hat einen großen alten Garten.
 it-gw-0106; Sohn; il figlio; ; A1; Grundwortschatz/Menschen & Familie; Il loro figlio gioca a tennis ogni mercoledì pomeriggio.; Ihr Sohn spielt jeden Mittwochnachmittag Tennis.
 it-gw-0107; Tochter; la figlia; ; A1; Grundwortschatz/Menschen & Familie; La loro figlia studia in un'altra città.; Ihre Tochter studiert in einer anderen Stadt.
 it-gw-0108; Leute; la gente; le persone; A1; Grundwortschatz/Menschen & Familie; Molta gente aspetta davanti al negozio.; Viele Leute warten vor dem Geschäft.
 it-gw-0109; Person; la persona; ; A1; Grundwortschatz/Menschen & Familie; Nella stanza è seduta solo una persona.; Nur eine Person sitzt im Zimmer.
-it-gw-0110; Nachbar; il vicino; il vicino di casa; A1; Grundwortschatz/Menschen & Familie; Il nostro vicino ha due cani e un gatto.; Unser Nachbar hat zwei Hunde und eine Katze.
-it-gw-0111; Lehrer; l'insegnante; il maestro, il professore, il docente; A1; Grundwortschatz/Schule & Arbeit; Il nostro insegnante spiega lentamente le parole nuove.; Unser Lehrer erklärt die neuen Wörter langsam.
-it-gw-0112; Schüler; l'alunno; lo scolaro, lo studente, l'allievo; A1; Grundwortschatz/Schule & Arbeit; Oggi gli alunni fanno un breve test.; Die Schüler schreiben heute einen kurzen Test.
+it-gw-0110; Nachbar; il vicino; il vicino di casa, la vicina; A1; Grundwortschatz/Menschen & Familie; Il nostro vicino ha due cani e un gatto.; Unser Nachbar hat zwei Hunde und eine Katze.
+it-gw-0111; Lehrer; l'insegnante; il maestro, il professore, il docente, la maestra, la professoressa; A1; Grundwortschatz/Schule & Arbeit; Il nostro insegnante spiega lentamente le parole nuove.; Unser Lehrer erklärt die neuen Wörter langsam.
+it-gw-0112; Schüler; l'alunno; lo scolaro, lo studente, l'allievo, la studentessa, l'alunna; A1; Grundwortschatz/Schule & Arbeit; Oggi gli alunni fanno un breve test.; Die Schüler schreiben heute einen kurzen Test.
 it-gw-0113; Schule; la scuola; ; A1; Grundwortschatz/Schule & Arbeit; La nostra scuola è vicino al grande parco.; Unsere Schule ist in der Nähe des großen Parks.
 it-gw-0114; Arbeit; il lavoro; ; A1; Grundwortschatz/Schule & Arbeit; Mia madre va al lavoro in treno.; Meine Mutter fährt mit dem Zug zur Arbeit.
 it-gw-0115; Buch; il libro; ; A1; Grundwortschatz/Schule & Arbeit; Questo libro sugli animali è molto interessante.; Dieses Buch über Tiere ist sehr interessant.
@@ -132,7 +132,7 @@ it-gw-0129; Minute; il minuto; ; A1; Grundwortschatz/Zeit; Per favore, aspetta u
 it-gw-0130; Uhr; l'orologio; ; A1; Grundwortschatz/Zeit; L'orologio sulla parete segna le dieci.; Die Uhr an der Wand zeigt zehn.
 it-gw-0131; Zeit; il tempo; ; A1; Grundwortschatz/Zeit; Oggi hai tempo per un caffè?; Hast du heute Zeit für einen Kaffee?
 it-gw-0132; heute; oggi; ; A1; Grundwortschatz/Zeit; Oggi cuciniamo la pasta al pomodoro.; Heute kochen wir Nudeln mit Tomatensoße.
-it-gw-0133; Kalender; il calendario; ; A1; Grundwortschatz/Zeit; Il calendario è appeso alla parete della cucina.; Der Kalender hängt an der Küchenwand.
+it-gw-0133; Kalender; il calendario; l'agenda; A1; Grundwortschatz/Zeit; Il calendario è appeso alla parete della cucina.; Der Kalender hängt an der Küchenwand.
 it-gw-0134; gestern; ieri; ; A1; Grundwortschatz/Zeit; Ieri siamo stati al cinema.; Gestern waren wir im Kino.
 it-gw-0135; jetzt; adesso; ora; A1; Grundwortschatz/Zeit; Adesso dobbiamo andare a casa.; Wir müssen jetzt nach Hause gehen.
 it-gw-0136; später; più tardi; dopo; A1; Grundwortschatz/Zeit; Ti chiamo più tardi stasera, va bene?; Ich rufe dich später am Abend an, okay?
@@ -194,23 +194,23 @@ it-gw-0191; hundert; cento; ; A1; Grundwortschatz/Zahlen & Mengen; Questa vecchi
 it-gw-0192; tausend; mille; ; A1; Grundwortschatz/Zahlen & Mengen; La macchina costa più di mille euro.; Das Auto kostet mehr als tausend Euro.
 it-gw-0193; Nummer; il numero; ; A1; Grundwortschatz/Zahlen & Mengen; Qual è il tuo numero di telefono, per favore?; Wie ist deine Telefonnummer, bitte?
 it-gw-0194; viel; molto; tanto; A1; Grundwortschatz/Zahlen & Mengen; Oggi non abbiamo molto tempo.; Wir haben heute nicht viel Zeit.
-it-gw-0195; wenig; poco; ; A1; Grundwortschatz/Zahlen & Mengen; Questo mese ho pochissimi soldi.; Ich habe diesen Monat sehr wenig Geld.
-it-gw-0196; alle; tutti; tutte; A1; Grundwortschatz/Zahlen & Mengen; Tutti i miei amici vengono alla festa.; Alle meine Freunde kommen zur Party.
-it-gw-0197; etwas; qualcosa; un po'; A1; Grundwortschatz/Zahlen & Mengen; Vuoi qualcosa da bere?; Möchtest du etwas trinken?
+it-gw-0195; wenig; poco; piccolo; A1; Grundwortschatz/Zahlen & Mengen; Questo mese ho pochissimi soldi.; Ich habe diesen Monat sehr wenig Geld.
+it-gw-0196; alle; tutti; tutte, tutto, completamente, interamente; A1; Grundwortschatz/Zahlen & Mengen; Tutti i miei amici vengono alla festa.; Alle meine Freunde kommen zur Party.
+it-gw-0197; etwas; qualcosa; un po', alcuni, qualche, un po' di; A1; Grundwortschatz/Zahlen & Mengen; Vuoi qualcosa da bere?; Möchtest du etwas trinken?
 it-gw-0198; nichts; niente; nulla; A1; Grundwortschatz/Zahlen & Mengen; Non c'è niente in frigorifero.; Es ist nichts im Kühlschrank.
-it-gw-0199; halb; mezzo; ; A1; Grundwortschatz/Zahlen & Mengen; Mangio solo mezza torta.; Ich esse nur den halben Kuchen.
+it-gw-0199; halb; mezzo; metà; A1; Grundwortschatz/Zahlen & Mengen; Mangio solo mezza torta.; Ich esse nur den halben Kuchen.
 it-gw-0200; zählen; contare; ; A1; Grundwortschatz/Zahlen & Mengen; Il bambino sa contare fino a dieci.; Der kleine Junge kann bis zehn zählen.
-it-gw-0201; gut; buono; bene; A1; Grundwortschatz/Adjektive; Oggi il tempo è molto buono.; Das Wetter ist heute sehr gut.
+it-gw-0201; gut; buono; bene, bravo; A1; Grundwortschatz/Adjektive; Oggi il tempo è molto buono.; Das Wetter ist heute sehr gut.
 it-gw-0202; schlecht; cattivo; brutto, male; A1; Grundwortschatz/Adjektive; Il film era davvero brutto, mi dispiace.; Der Film war wirklich schlecht, tut mir leid.
 it-gw-0203; groß; grande; alto; A1; Grundwortschatz/Adjektive; Abitano in una grande casa con giardino.; Sie wohnen in einem großen Haus mit Garten.
-it-gw-0204; klein; piccolo; ; A1; Grundwortschatz/Adjektive; Il nostro appartamento è piccolo, ma molto bello.; Unsere Wohnung ist klein, aber sehr schön.
+it-gw-0204; klein; piccolo; poco; A1; Grundwortschatz/Adjektive; Il nostro appartamento è piccolo, ma molto bello.; Unsere Wohnung ist klein, aber sehr schön.
 it-gw-0205; neu; nuovo; ; A1; Grundwortschatz/Adjektive; Mi servono scarpe nuove per l'inverno.; Ich brauche neue Schuhe für den Winter.
 it-gw-0206; alt; vecchio; anziano, antico; A1; Grundwortschatz/Adjektive; La chiesa della nostra città è molto vecchia.; Die Kirche in unserer Stadt ist sehr alt.
 it-gw-0207; jung; giovane; ; A1; Grundwortschatz/Adjektive; Il giovane uomo aiuta la donna anziana.; Der junge Mann hilft der alten Frau.
 it-gw-0208; schön; bello; ; A1; Grundwortschatz/Adjektive; Che bella giornata per andare in spiaggia!; Was für ein schöner Tag für den Strand!
-it-gw-0209; schnell; veloce; rapido; A1; Grundwortschatz/Adjektive; Questo treno è molto veloce e moderno.; Dieser Zug ist sehr schnell und modern.
-it-gw-0210; langsam; lento; ; A1; Grundwortschatz/Adjektive; Oggi il vecchio autobus è molto lento.; Der alte Bus ist heute sehr langsam.
-it-gw-0211; heiß; caldo; bollente; A1; Grundwortschatz/Adjektive; Attenzione, la zuppa è molto calda!; Vorsicht, die Suppe ist sehr heiß!
+it-gw-0209; schnell; veloce; rapido, velocemente, rapidamente, in fretta; A1; Grundwortschatz/Adjektive; Questo treno è molto veloce e moderno.; Dieser Zug ist sehr schnell und modern.
+it-gw-0210; langsam; lento; lentamente, piano; A1; Grundwortschatz/Adjektive; Oggi il vecchio autobus è molto lento.; Der alte Bus ist heute sehr langsam.
+it-gw-0211; heiß; caldo; bollente, caldissimo, molto caldo, torrido; A1; Grundwortschatz/Adjektive; Attenzione, la zuppa è molto calda!; Vorsicht, die Suppe ist sehr heiß!
 it-gw-0212; kalt; freddo; ; A1; Grundwortschatz/Adjektive; L'acqua del lago è fredda.; Das Wasser im See ist kalt.
 it-gw-0213; warm; caldo; tiepido; A1; Grundwortschatz/Adjektive; Prendi una giacca calda, c'è vento.; Nimm eine warme Jacke, es ist windig.
 it-gw-0214; teuer; caro; costoso; A1; Grundwortschatz/Adjektive; Questo albergo è troppo caro per noi.; Dieses Hotel ist zu teuer für uns.
@@ -224,18 +224,18 @@ it-gw-0221; hungrig; affamato; ; A1; Grundwortschatz/Adjektive; Dopo lo sport so
 it-gw-0222; durstig; assetato; ; A1; Grundwortschatz/Adjektive; Sono assetato, posso avere dell'acqua?; Ich bin durstig, kann ich Wasser haben?
 it-gw-0223; krank; malato; ammalato; A1; Grundwortschatz/Adjektive; Mio fratello è malato e resta a letto.; Mein Bruder ist krank und bleibt im Bett.
 it-gw-0224; gesund; sano; salutare; A1; Grundwortschatz/Adjektive; La verdura e la frutta sono molto sane.; Gemüse und Obst sind sehr gesund.
-it-gw-0225; nett; gentile; simpatico, carino; A1; Grundwortschatz/Adjektive; Il nostro nuovo vicino è davvero gentile.; Unser neuer Nachbar ist wirklich nett.
+it-gw-0225; nett; gentile; simpatico, carino, bello; A1; Grundwortschatz/Adjektive; Il nostro nuovo vicino è davvero gentile.; Unser neuer Nachbar ist wirklich nett.
 it-gw-0226; wichtig; importante; ; A1; Grundwortschatz/Adjektive; È importante bere abbastanza acqua.; Es ist wichtig, genug Wasser zu trinken.
 it-gw-0227; richtig; giusto; corretto, esatto; A1; Grundwortschatz/Adjektive; La tua risposta è giusta, bravo!; Deine Antwort ist richtig, gut gemacht!
 it-gw-0228; falsch; sbagliato; errato, falso; A1; Grundwortschatz/Adjektive; Questa risposta è sbagliata, per favore riprova.; Diese Antwort ist falsch, bitte versuch es nochmal.
 it-gw-0229; lang; lungo; ; A1; Grundwortschatz/Adjektive; La strada per la scuola è molto lunga.; Der Weg zur Schule ist sehr lang.
 it-gw-0230; kurz; corto; breve; A1; Grundwortschatz/Adjektive; Il film è corto, dura solo un'ora.; Der Film ist kurz, nur eine Stunde.
 it-gw-0231; Haus; la casa; ; A1; Grundwortschatz/Orte; La nostra casa ha un piccolo giardino sul retro.; Unser Haus hat hinten einen kleinen Garten.
-it-gw-0232; Wohnung; l'appartamento; ; A1; Grundwortschatz/Orte; L'appartamento è al terzo piano.; Die Wohnung ist im dritten Stock.
+it-gw-0232; Wohnung; l'appartamento; la casa; A1; Grundwortschatz/Orte; L'appartamento è al terzo piano.; Die Wohnung ist im dritten Stock.
 it-gw-0233; Zimmer; la camera; la stanza; A1; Grundwortschatz/Orte; La mia camera ha una grande finestra.; Mein Zimmer hat ein großes Fenster.
 it-gw-0234; Küche; la cucina; ; A1; Grundwortschatz/Orte; Prepariamo la cena insieme in cucina.; Wir kochen das Abendessen zusammen in der Küche.
 it-gw-0235; Bad; il bagno; ; A1; Grundwortschatz/Orte; Il bagno è accanto alla cucina.; Das Bad ist neben der Küche.
-it-gw-0236; Stadt; la città; ; A1; Grundwortschatz/Orte; Francoforte è una grande città con un aeroporto.; Frankfurt ist eine große Stadt mit einem Flughafen.
+it-gw-0236; Stadt; la città; la grande città, il paese; A1; Grundwortschatz/Orte; Francoforte è una grande città con un aeroporto.; Frankfurt ist eine große Stadt mit einem Flughafen.
 it-gw-0237; Dorf; il paese; il villaggio, il paesino; A1; Grundwortschatz/Orte; I miei nonni abitano in un paese tranquillo.; Meine Großeltern wohnen in einem ruhigen Dorf.
 it-gw-0238; Straße; la strada; la via; A1; Grundwortschatz/Orte; Di notte la nostra strada è tranquilla.; Unsere Straße ist nachts ruhig.
 it-gw-0239; Geschäft (im Geschäft einkaufen); il negozio; ; A1; Grundwortschatz/Orte; Il negozio apre alle nove di mattina.; Das Geschäft öffnet morgens um neun.
@@ -251,7 +251,7 @@ it-gw-0248; Fahrrad; la bicicletta; la bici; A1; Grundwortschatz/Alltag; Ogni gi
 it-gw-0249; Geld; i soldi; il denaro; A1; Grundwortschatz/Alltag; Risparmio i soldi per una bicicletta nuova.; Ich spare Geld für ein neues Fahrrad.
 it-gw-0250; Schlüssel; la chiave; ; A1; Grundwortschatz/Alltag; Dov'è la chiave della porta di casa?; Wo ist der Schlüssel für die Haustür?
 it-gw-0251; akzeptieren; accettare; ; A2; Grundwortschatz/Verben; Ha accettato l'invito alla festa.; Sie akzeptierte die Einladung zur Party.
-it-gw-0252; zustimmen; essere d'accordo; approvare, acconsentire; A2; Grundwortschatz/Verben; Sono d'accordo con te sul nuovo piano.; Ich stimme dir bei dem neuen Plan zu.
+it-gw-0252; zustimmen; essere d'accordo; approvare, acconsentire, concordare, accettare; A2; Grundwortschatz/Verben; Sono d'accordo con te sul nuovo piano.; Ich stimme dir bei dem neuen Plan zu.
 it-gw-0253; erlauben; permettere; consentire; A2; Grundwortschatz/Verben; I miei genitori mi permettono di stare sveglio fino a tardi.; Meine Eltern erlauben mir, lange aufzubleiben.
 it-gw-0254; erscheinen; apparire; comparire; A2; Grundwortschatz/Verben; Dopo la pioggia è apparso un arcobaleno nel cielo.; Nach dem Regen erschien ein Regenbogen am Himmel.
 it-gw-0255; klopfen; bussare; ; A2; Grundwortschatz/Verben; Per favore, bussi alla porta prima di entrare.; Bitte klopfen Sie an die Tür, bevor Sie eintreten.
@@ -262,11 +262,11 @@ it-gw-0259; fangen; prendere; afferrare, acchiappare; A2; Grundwortschatz/Verben
 it-gw-0260; wechseln; cambiare; ; A2; Grundwortschatz/Verben; Voglio cambiare presto il mio vecchio cellulare.; Ich möchte bald mein altes Handy wechseln.
 it-gw-0261; überprüfen; controllare; verificare; A2; Grundwortschatz/Verben; Per favore, controlla le tue risposte prima della fine.; Bitte überprüfe deine Antworten vor dem Ende.
 it-gw-0262; auswählen; scegliere; selezionare; A2; Grundwortschatz/Verben; Puoi scegliere tra tè e caffè.; Du kannst zwischen Tee und Kaffee auswählen.
-it-gw-0263; klettern; arrampicarsi; salire; A2; Grundwortschatz/Verben; I bambini si arrampicano sul grande albero in giardino.; Die Kinder klettern auf den großen Baum im Garten.
+it-gw-0263; klettern; arrampicarsi; salire, scalare, fare arrampicata; A2; Grundwortschatz/Verben; I bambini si arrampicano sul grande albero in giardino.; Die Kinder klettern auf den großen Baum im Garten.
 it-gw-0264; sammeln; collezionare; raccogliere; A2; Grundwortschatz/Verben; Mio zio colleziona monete antiche di molti paesi.; Mein Onkel sammelt alte Münzen aus vielen Ländern.
 it-gw-0265; vergleichen; confrontare; paragonare; A2; Grundwortschatz/Verben; Abbiamo confrontato i prezzi in due negozi.; Wir verglichen die Preise in zwei Geschäften.
 it-gw-0266; fortsetzen; continuare; proseguire; A2; Grundwortschatz/Verben; Dopo una breve pausa abbiamo continuato la nostra passeggiata.; Nach einer kurzen Pause setzten wir unseren Spaziergang fort.
-it-gw-0267; kopieren; copiare; ; A2; Grundwortschatz/Verben; Per favore, copia le parole sul tuo quaderno.; Bitte kopiere die Wörter in dein Heft.
+it-gw-0267; kopieren; copiare; fotocopiare; A2; Grundwortschatz/Verben; Per favore, copia le parole sul tuo quaderno.; Bitte kopiere die Wörter in dein Heft.
 it-gw-0268; Briefmarke; il francobollo; ; A2; Grundwortschatz/Alltag; Mi serve un francobollo per questa cartolina.; Ich brauche eine Briefmarke für diese Postkarte.
 it-gw-0269; entscheiden; decidere; ; A2; Grundwortschatz/Verben; Abbiamo deciso di prendere il treno presto.; Wir entschieden uns, den frühen Zug zu nehmen.
 it-gw-0270; beschreiben; descrivere; ; A2; Grundwortschatz/Verben; Puoi descrivere l'uomo che hai visto?; Kannst du den Mann beschreiben, den du gesehen hast?
@@ -291,65 +291,65 @@ it-gw-0288; verletzen; ferire; fare male; A2; Grundwortschatz/Verben; Si è feri
 it-gw-0289; verbessern; migliorare; ; A2; Grundwortschatz/Verben; Quest'anno voglio migliorare il mio inglese.; Ich möchte dieses Jahr mein Englisch verbessern.
 it-gw-0290; einladen; invitare; ; A2; Grundwortschatz/Verben; Ci hanno invitato nella loro nuova casa.; Sie luden uns in ihr neues Haus ein.
 it-gw-0291; beitreten; iscriversi; entrare in, aderire; A2; Grundwortschatz/Verben; Mia sorella vuole iscriversi al circolo di tennis.; Meine Schwester möchte dem Tennisverein beitreten.
-it-gw-0292; behalten; tenere; ; A2; Grundwortschatz/Verben; Puoi tenere il libro, ne ho due.; Du kannst das Buch behalten, ich habe zwei.
+it-gw-0292; behalten; tenere; conservare; A2; Grundwortschatz/Verben; Puoi tenere il libro, ne ho due.; Du kannst das Buch behalten, ich habe zwei.
 it-gw-0293; lügen; mentire; dire bugie; A2; Grundwortschatz/Verben; Per favore, non mentirmi sui soldi.; Bitte lüg mich wegen des Geldes nicht an.
 it-gw-0294; verlieren; perdere; ; A2; Grundwortschatz/Verben; Per favore, non perdere di nuovo le chiavi.; Verlier bitte nicht wieder deine Schlüssel.
 it-gw-0295; heiraten; sposarsi; sposare; A2; Grundwortschatz/Verben; Si sposeranno la prossima estate.; Sie werden nächsten Sommer heiraten.
-it-gw-0296; bedeuten; significare; voler dire; A2; Grundwortschatz/Verben; Che cosa significa questa parola strana?; Was bedeutet dieses seltsame Wort?
+it-gw-0296; bedeuten; significare; voler dire, intendere; A2; Grundwortschatz/Verben; Che cosa significa questa parola strana?; Was bedeutet dieses seltsame Wort?
 it-gw-0297; verpassen; perdere; mancare; A2; Grundwortschatz/Verben; Sbrigati, altrimenti perdiamo l'autobus.; Beeil dich, sonst verpassen wir den Bus.
 it-gw-0298; bemerken; notare; accorgersi; A2; Grundwortschatz/Verben; Ho notato un piccolo errore nel testo.; Ich bemerkte einen kleinen Fehler im Text.
 it-gw-0299; anbieten; offrire; ; A2; Grundwortschatz/Verben; Mi ha offerto una tazza di tè caldo.; Sie bot mir eine Tasse heißen Tee an.
 it-gw-0300; besitzen; possedere; avere; A2; Grundwortschatz/Verben; La famiglia possiede un piccolo albergo al mare.; Die Familie besitzt ein kleines Hotel am Meer.
 it-gw-0301; malen; dipingere; pitturare; A2; Grundwortschatz/Verben; A scuola i bambini hanno dipinto quadri colorati.; Die Kinder malten bunte Bilder in der Schule.
-it-gw-0302; üben; esercitarsi; fare pratica, allenarsi; A2; Grundwortschatz/Verben; Dovresti esercitarti al pianoforte ogni giorno.; Du solltest jeden Tag Klavier üben.
+it-gw-0302; üben; esercitarsi; fare pratica, allenarsi, fare esercizio, praticare; A2; Grundwortschatz/Verben; Dovresti esercitarti al pianoforte ogni giorno.; Du solltest jeden Tag Klavier üben.
 it-gw-0303; bevorzugen; preferire; ; A2; Grundwortschatz/Verben; La mattina preferisco il tè, non il caffè.; Ich bevorzuge morgens Tee, keinen Kaffee.
-it-gw-0304; vorbereiten; preparare; ; A2; Grundwortschatz/Verben; Abbiamo preparato tutto per la festa di compleanno.; Wir bereiteten alles für die Geburtstagsfeier vor.
+it-gw-0304; vorbereiten; preparare; prepararsi; A2; Grundwortschatz/Verben; Abbiamo preparato tutto per la festa di compleanno.; Wir bereiteten alles für die Geburtstagsfeier vor.
 it-gw-0305; versprechen; promettere; ; A2; Grundwortschatz/Verben; Ha promesso di chiamarmi in serata.; Er versprach, mich am Abend anzurufen.
 it-gw-0306; empfehlen; consigliare; raccomandare; A2; Grundwortschatz/Verben; Mi puoi consigliare un buon ristorante qui vicino?; Kannst du ein gutes Restaurant in der Nähe empfehlen?
 it-gw-0307; sich erinnern; ricordare; ricordarsi; A2; Grundwortschatz/Verben; Non riesco a ricordare il suo numero di telefono.; Ich kann mich nicht an seine Telefonnummer erinnern.
 it-gw-0308; teilen; condividere; dividere; A2; Grundwortschatz/Verben; A casa le due sorelle condividono una camera.; Die zwei Schwestern teilen sich zu Hause ein Zimmer.
 it-gw-0309; stehlen; rubare; ; A2; Grundwortschatz/Verben; Qualcuno mi ha rubato la bicicletta davanti alla stazione.; Jemand hat mein Fahrrad vor dem Bahnhof gestohlen.
 it-gw-0310; werfen; lanciare; gettare, tirare, buttare; A2; Grundwortschatz/Verben; Lanciami la palla, per favore!; Wirf mir bitte den Ball zu!
-it-gw-0311; Erwachsener; l'adulto; ; A2; Grundwortschatz/Menschen & Familie; Al museo i bambini pagano meno degli adulti.; Kinder zahlen im Museum weniger als Erwachsene.
+it-gw-0311; Erwachsener; l'adulto; l'adulta; A2; Grundwortschatz/Menschen & Familie; Al museo i bambini pagano meno degli adulti.; Kinder zahlen im Museum weniger als Erwachsene.
 it-gw-0312; Jugendlicher; l'adolescente; il ragazzo, il giovane; A2; Grundwortschatz/Menschen & Familie; Molti adolescenti passano ore al cellulare.; Viele Jugendliche verbringen Stunden an ihren Handys.
 it-gw-0313; Leiter (auf eine Leiter steigen); la scala; la scala a pioli; A2; Grundwortschatz/Alltag; È salito sulla scala per arrivare al tetto.; Er stieg die Leiter hinauf, um das Dach zu erreichen.
-it-gw-0314; Kollege; il collega; ; A2; Grundwortschatz/Menschen & Familie; Ogni giorno pranzo con i miei colleghi.; Ich esse jeden Tag mit meinen Kollegen zu Mittag.
-it-gw-0315; Gast; l'ospite; l'invitato; A2; Grundwortschatz/Menschen & Familie; Gli ospiti sono arrivati alle sette di sera.; Die Gäste kamen um sieben Uhr abends an.
-it-gw-0316; Besucher; il visitatore; ; A2; Grundwortschatz/Menschen & Familie; D'estate il castello riceve molti visitatori.; Das Schloss bekommt im Sommer viele Besucher.
+it-gw-0314; Kollege; il collega; la collega; A2; Grundwortschatz/Menschen & Familie; Ogni giorno pranzo con i miei colleghi.; Ich esse jeden Tag mit meinen Kollegen zu Mittag.
+it-gw-0315; Gast; l'ospite; l'invitato, l'invitata; A2; Grundwortschatz/Menschen & Familie; Gli ospiti sono arrivati alle sette di sera.; Die Gäste kamen um sieben Uhr abends an.
+it-gw-0316; Besucher; il visitatore; la visitatrice, l'ospite; A2; Grundwortschatz/Menschen & Familie; D'estate il castello riceve molti visitatori.; Das Schloss bekommt im Sommer viele Besucher.
 it-gw-0317; Fremder; lo sconosciuto; l'estraneo, lo straniero; A2; Grundwortschatz/Menschen & Familie; Non aprire la porta a uno sconosciuto.; Öffne die Tür nicht für einen Fremden.
-it-gw-0318; Kunde; il cliente; ; A2; Grundwortschatz/Menschen & Familie; Sabato il negozio era pieno di clienti.; Der Laden war am Samstag voller Kunden.
-it-gw-0319; Chef; il capo; il direttore; A2; Grundwortschatz/Menschen & Familie, Grundwortschatz/Arbeit & Schule; Il mio capo è gentile, ma molto impegnato.; Mein Chef ist freundlich, aber sehr beschäftigt.
-it-gw-0320; Mitglied; il membro; il socio; A2; Grundwortschatz/Menschen & Familie; È membro del circolo da anni.; Sie ist seit Jahren Mitglied im Verein.
+it-gw-0318; Kunde; il cliente; la cliente; A2; Grundwortschatz/Menschen & Familie; Sabato il negozio era pieno di clienti.; Der Laden war am Samstag voller Kunden.
+it-gw-0319; Chef; il capo; il direttore, il principale, il responsabile, la capa; A2; Grundwortschatz/Menschen & Familie, Grundwortschatz/Arbeit & Schule; Il mio capo è gentile, ma molto impegnato.; Mein Chef ist freundlich, aber sehr beschäftigt.
+it-gw-0320; Mitglied; il membro; il socio, la socia; A2; Grundwortschatz/Menschen & Familie; È membro del circolo da anni.; Sie ist seit Jahren Mitglied im Verein.
 it-gw-0321; Zwilling; il gemello; la gemella; A2; Grundwortschatz/Menschen & Familie; Io e il mio gemello siamo identici.; Mein Zwilling und ich sehen genau gleich aus.
-it-gw-0322; Enkel; il nipote; ; A2; Grundwortschatz/Menschen & Familie; Il loro nipote va a trovarli ogni fine settimana.; Ihr Enkel besucht sie jedes Wochenende.
-it-gw-0323; Nichte; la nipote; ; A2; Grundwortschatz/Menschen & Familie; Mia nipote sta imparando ad andare in bicicletta.; Meine Nichte lernt gerade Fahrrad fahren.
-it-gw-0324; Neffe; il nipote; ; A2; Grundwortschatz/Menschen & Familie; Suo nipote gioca a calcio in una piccola squadra.; Ihr Neffe spielt Fußball in einem kleinen Verein.
+it-gw-0322; Enkel; il nipote; il nipotino; A2; Grundwortschatz/Menschen & Familie; Il loro nipote va a trovarli ogni fine settimana.; Ihr Enkel besucht sie jedes Wochenende.
+it-gw-0323; Nichte; la nipote; la nipotina; A2; Grundwortschatz/Menschen & Familie; Mia nipote sta imparando ad andare in bicicletta.; Meine Nichte lernt gerade Fahrrad fahren.
+it-gw-0324; Neffe; il nipote; il nipotino; A2; Grundwortschatz/Menschen & Familie; Suo nipote gioca a calcio in una piccola squadra.; Ihr Neffe spielt Fußball in einem kleinen Verein.
 it-gw-0325; Paar; la coppia; il paio; A2; Grundwortschatz/Menschen & Familie; Una giovane coppia si è trasferita nella casa accanto.; Ein junges Paar ist in das Nachbarhaus eingezogen.
 it-gw-0326; Verwandter; il parente; ; A2; Grundwortschatz/Menschen & Familie; Ogni anno andiamo a trovare i nostri parenti ad Amburgo.; Wir besuchen jedes Jahr unsere Verwandten in Hamburg.
 it-gw-0327; Schwiegermutter; la suocera; ; A2; Grundwortschatz/Menschen & Familie; Mia suocera ci cucina piatti meravigliosi.; Meine Schwiegermutter kocht wunderbare Gerichte für uns.
 it-gw-0328; Freundschaft; l'amicizia; ; A2; Grundwortschatz/Menschen & Familie; La loro amicizia è iniziata alla scuola elementare.; Ihre Freundschaft begann in der Grundschule.
 it-gw-0329; Hochzeit; il matrimonio; le nozze; A2; Grundwortschatz/Menschen & Familie; Il matrimonio si terrà in una piccola chiesa.; Die Hochzeit findet in einer kleinen Kirche statt.
-it-gw-0330; Ehe; il matrimonio; ; A2; Grundwortschatz/Menschen & Familie; Il loro matrimonio dura già da trent'anni.; Ihre Ehe hält schon seit dreißig Jahren.
+it-gw-0330; Ehe; il matrimonio; l'unione; A2; Grundwortschatz/Menschen & Familie; Il loro matrimonio dura già da trent'anni.; Ihre Ehe hält schon seit dreißig Jahren.
 it-gw-0331; Jahrhundert; il secolo; ; A2; Grundwortschatz/Zeit; Questa chiesa è stata costruita nel sedicesimo secolo.; Diese Kirche wurde im sechzehnten Jahrhundert gebaut.
-it-gw-0332; Termin; l'appuntamento; ; A2; Grundwortschatz/Zeit; Martedì mattina ho un appuntamento dal dentista.; Ich habe am Dienstagmorgen einen Zahnarzttermin.
+it-gw-0332; Termin; l'appuntamento; la data; A2; Grundwortschatz/Zeit; Martedì mattina ho un appuntamento dal dentista.; Ich habe am Dienstagmorgen einen Zahnarzttermin.
 it-gw-0333; Zukunft; il futuro; l'avvenire; A2; Grundwortschatz/Zeit; Nessuno sa che cosa porterà il futuro.; Niemand weiß, was die Zukunft bringen wird.
 it-gw-0334; Vergangenheit; il passato; ; A2; Grundwortschatz/Zeit; In passato la gente scriveva molte lettere.; In der Vergangenheit schrieben die Menschen viele Briefe.
 it-gw-0335; Gegenwart; il presente; ; A2; Grundwortschatz/Zeit; Dimentica le tue preoccupazioni e goditi il presente.; Vergiss deine Sorgen und genieße die Gegenwart.
 it-gw-0336; Mitternacht; la mezzanotte; ; A2; Grundwortschatz/Zeit; La festa è finita poco dopo mezzanotte.; Die Party endete kurz nach Mitternacht.
 it-gw-0337; Jahreszeit; la stagione; ; A2; Grundwortschatz/Zeit; La primavera è la mia stagione preferita.; Der Frühling ist meine liebste Jahreszeit.
 it-gw-0338; Augenblick; il momento; l'attimo, l'istante; A2; Grundwortschatz/Zeit; Aspetta un momento, torno subito.; Warte einen Augenblick, ich bin gleich zurück.
-it-gw-0339; Zeitplan; l'orario; il programma, la tabella di marcia; A2; Grundwortschatz/Zeit; Il nuovo orario entra in vigore lunedì prossimo.; Der neue Zeitplan beginnt nächsten Montag.
+it-gw-0339; Zeitplan; l'orario; il programma, la tabella di marcia, il cronoprogramma, la tempistica; A2; Grundwortschatz/Zeit; Il nuovo orario entra in vigore lunedì prossimo.; Der neue Zeitplan beginnt nächsten Montag.
 it-gw-0340; Datum; la data; ; A2; Grundwortschatz/Zeit; Qual è la data del tuo compleanno?; Welches Datum hat dein Geburtstag?
-it-gw-0341; Feiertag; il giorno festivo; la festa, la festività; A2; Grundwortschatz/Zeit; Venerdì prossimo in Germania è un giorno festivo.; Nächsten Freitag ist ein Feiertag in Deutschland.
+it-gw-0341; Feiertag; il giorno festivo; la festa, la festività, il festivo; A2; Grundwortschatz/Zeit; Venerdì prossimo in Germania è un giorno festivo.; Nächsten Freitag ist ein Feiertag in Deutschland.
 it-gw-0342; zweimal; due volte; ; A2; Grundwortschatz/Zeit; Vado a nuotare due volte alla settimana.; Ich gehe zweimal pro Woche schwimmen.
 it-gw-0343; sofort; subito; immediatamente; A2; Grundwortschatz/Zeit; Per favore, richiamami subito dopo pranzo.; Bitte ruf mich sofort nach dem Mittagessen zurück.
-it-gw-0344; kürzlich; recentemente; di recente, poco tempo fa; A2; Grundwortschatz/Zeit; Recentemente ci siamo trasferiti in un appartamento più grande.; Wir sind kürzlich in eine größere Wohnung gezogen.
+it-gw-0344; kürzlich; recentemente; di recente, poco tempo fa, ultimamente; A2; Grundwortschatz/Zeit; Recentemente ci siamo trasferiti in un appartamento più grande.; Wir sind kürzlich in eine größere Wohnung gezogen.
 it-gw-0345; plötzlich; improvvisamente; all'improvviso, di colpo; A2; Grundwortschatz/Zeit; Improvvisamente ha cominciato a piovere molto forte.; Plötzlich begann es sehr stark zu regnen.
 it-gw-0346; schließlich; finalmente; alla fine, infine; A2; Grundwortschatz/Zeit; Dopo una lunga attesa, l'autobus è finalmente arrivato.; Nach langem Warten kam der Bus schließlich.
-it-gw-0347; während; durante; ; A2; Grundwortschatz/Zeit; Per favore, non parlare durante il film.; Bitte sprich während des Films nicht.
+it-gw-0347; während; durante; mentre; A2; Grundwortschatz/Zeit; Per favore, non parlare durante il film.; Bitte sprich während des Films nicht.
 it-gw-0348; übermorgen; dopodomani; ; A2; Grundwortschatz/Zeit; Dopodomani voliamo in Spagna.; Wir fliegen übermorgen nach Spanien.
 it-gw-0349; vorgestern; l'altro ieri; ieri l'altro; A2; Grundwortschatz/Zeit; L'ho vista l'altro ieri in città.; Ich habe sie vorgestern in der Stadt gesehen.
-it-gw-0350; pünktlich; puntuale; in orario, puntualmente; A2; Grundwortschatz/Zeit; Oggi il treno è arrivato perfettamente puntuale.; Der Zug kam heute genau pünktlich an.
+it-gw-0350; pünktlich; puntuale; in orario, puntualmente, in tempo; A2; Grundwortschatz/Zeit; Oggi il treno è arrivato perfettamente puntuale.; Der Zug kam heute genau pünktlich an.
 it-gw-0351; Mahlzeit; il pasto; ; A2; Grundwortschatz/Essen & Trinken; Per me la colazione è il pasto più importante.; Das Frühstück ist für mich die wichtigste Mahlzeit.
 it-gw-0352; Nachtisch; il dessert; il dolce; A2; Grundwortschatz/Essen & Trinken; Come dessert abbiamo preso il gelato.; Wir hatten Eis zum Nachtisch.
 it-gw-0353; Vorspeise; l'antipasto; ; A2; Grundwortschatz/Essen & Trinken; Come antipasto ho ordinato una piccola insalata.; Als Vorspeise bestellte ich einen kleinen Salat.
@@ -359,7 +359,7 @@ it-gw-0356; Zutat; l'ingrediente; ; A2; Grundwortschatz/Essen & Trinken; Per que
 it-gw-0357; Geschmack; il sapore; il gusto; A2; Grundwortschatz/Essen & Trinken; Non mi piace il sapore di questa zuppa.; Ich mag den Geschmack dieser Suppe nicht.
 it-gw-0358; lecker; buono; gustoso, delizioso, squisito; A2; Grundwortschatz/Essen & Trinken; La pizza di questo ristorante è davvero buona.; Die Pizza in diesem Restaurant ist wirklich lecker.
 it-gw-0359; Imbiss (etwas zwischendurch essen); lo spuntino; la merenda, lo snack; A2; Grundwortschatz/Essen & Trinken; Alla stazione abbiamo comprato uno spuntino veloce.; Wir kauften einen schnellen Imbiss am Bahnhof.
-it-gw-0360; Kellner; il cameriere; ; A2; Grundwortschatz/Essen & Trinken; Il cameriere ci ha portato subito il menù.; Der Kellner brachte uns schnell die Speisekarte.
+it-gw-0360; Kellner; il cameriere; la cameriera; A2; Grundwortschatz/Essen & Trinken; Il cameriere ci ha portato subito il menù.; Der Kellner brachte uns schnell die Speisekarte.
 it-gw-0361; Rechnung (die Rechnung im Restaurant); il conto; ; A2; Grundwortschatz/Essen & Trinken; Potremmo avere il conto, per favore?; Könnten wir bitte die Rechnung haben?
 it-gw-0362; Trinkgeld; la mancia; ; A2; Grundwortschatz/Essen & Trinken; Abbiamo lasciato una piccola mancia al cameriere gentile.; Wir ließen dem freundlichen Kellner ein kleines Trinkgeld da.
 it-gw-0363; Pfanne; la padella; ; A2; Grundwortschatz/Essen & Trinken; Scalda un po' d'olio in una padella grande.; Erhitze etwas Öl in einer großen Pfanne.
@@ -370,7 +370,7 @@ it-gw-0367; Gewürz; la spezia; ; A2; Grundwortschatz/Essen & Trinken; Questa zu
 it-gw-0368; Mehl; la farina; ; A2; Grundwortschatz/Essen & Trinken; Mescola la farina con lo zucchero e due uova.; Mische das Mehl mit Zucker und zwei Eiern.
 it-gw-0369; Sahne; la panna; ; A2; Grundwortschatz/Essen & Trinken; Vuoi un po' di panna con la torta?; Möchtest du etwas Sahne zu deinem Kuchen?
 it-gw-0370; Honig; il miele; ; A2; Grundwortschatz/Essen & Trinken; Quando sono malato mi piace il miele nel tè.; Ich mag Honig im Tee, wenn ich krank bin.
-it-gw-0371; ängstlich; pauroso; spaventato, timoroso, ansioso; A2; Grundwortschatz/Adjektive; Molte persone hanno paura dei ragni grandi.; Viele Menschen haben Angst vor großen Spinnen.
+it-gw-0371; ängstlich; pauroso; spaventato, timoroso, ansioso, preoccupato; A2; Grundwortschatz/Adjektive; Molte persone hanno paura dei ragni grandi.; Viele Menschen haben Angst vor großen Spinnen.
 it-gw-0372; allein; solo; da solo; A2; Grundwortschatz/Adjektive; Vive da sola in un piccolo appartamento.; Sie wohnt allein in einer kleinen Wohnung.
 it-gw-0373; erstaunlich; sorprendente; stupefacente, incredibile; A2; Grundwortschatz/Adjektive; La vista dalla torre era sorprendente.; Die Aussicht vom Turm war erstaunlich.
 it-gw-0374; schrecklich; terribile; orribile, tremendo; A2; Grundwortschatz/Adjektive; Durante le nostre vacanze il tempo è stato terribile.; Das Wetter war schrecklich während unseres Urlaubs.
@@ -378,13 +378,13 @@ it-gw-0375; mutig; coraggioso; ; A2; Grundwortschatz/Adjektive; La ragazza corag
 it-gw-0376; kaputt; rotto; guasto; A2; Grundwortschatz/Adjektive; Il mio cellulare è rotto, me ne serve uno nuovo.; Mein Handy ist kaputt, ich brauche ein neues.
 it-gw-0377; beschäftigt; impegnato; occupato, indaffarato; A2; Grundwortschatz/Adjektive; Questa settimana sono molto impegnato al lavoro.; Ich bin diese Woche bei der Arbeit sehr beschäftigt.
 it-gw-0378; vorsichtig; attento; prudente, cauto; A2; Grundwortschatz/Adjektive; Stai attento quando attraversi la strada.; Sei vorsichtig, wenn du die Straße überquerst.
-it-gw-0379; klug; intelligente; furbo, saggio; A2; Grundwortschatz/Adjektive; Il nostro cane è molto intelligente e impara in fretta.; Unser Hund ist sehr klug und lernt schnell.
+it-gw-0379; klug; intelligente; furbo, saggio, sveglio; A2; Grundwortschatz/Adjektive; Il nostro cane è molto intelligente e impara in fretta.; Unser Hund ist sehr klug und lernt schnell.
 it-gw-0380; bequem; comodo; ; A2; Grundwortschatz/Adjektive; Questa vecchia sedia è davvero comoda.; Dieser alte Stuhl ist wirklich bequem.
 it-gw-0381; überfüllt; affollato; sovraffollato, pieno; A2; Grundwortschatz/Adjektive; In quella domenica calda la spiaggia era affollata.; Der Strand war an dem heißen Sonntag überfüllt.
 it-gw-0382; gefährlich; pericoloso; ; A2; Grundwortschatz/Adjektive; Nuotare in questo fiume è molto pericoloso.; In diesem Fluss zu schwimmen ist sehr gefährlich.
 it-gw-0383; tief; profondo; ; A2; Grundwortschatz/Adjektive; Il lago è molto profondo nel mezzo.; Der See ist in der Mitte sehr tief.
 it-gw-0384; schmutzig; sporco; ; A2; Grundwortschatz/Adjektive; Dopo la lunga passeggiata le mie scarpe sono sporche.; Meine Schuhe sind nach dem langen Spaziergang schmutzig.
-it-gw-0385; trocken; secco; asciutto; A2; Grundwortschatz/Adjektive; L'estate è stata molto calda e secca.; Der Sommer war sehr heiß und trocken.
+it-gw-0385; trocken; secco; asciutto, arido; A2; Grundwortschatz/Adjektive; L'estate è stata molto calda e secca.; Der Sommer war sehr heiß und trocken.
 it-gw-0386; leer; vuoto; ; A2; Grundwortschatz/Adjektive; Di mattina presto le strade erano vuote.; Die Straßen waren früh am Morgen leer.
 it-gw-0387; aufgeregt; emozionato; agitato, eccitato; A2; Grundwortschatz/Adjektive; I bambini sono emozionati per la gita scolastica.; Die Kinder sind wegen des Schulausflugs aufgeregt.
 it-gw-0388; berühmt; famoso; celebre, noto; A2; Grundwortschatz/Adjektive; Questa città è famosa per i suoi vecchi ponti.; Diese Stadt ist berühmt für ihre alten Brücken.
@@ -395,7 +395,7 @@ it-gw-0392; Seil; la corda; la fune; A2; Grundwortschatz/Alltag; I bambini sono 
 it-gw-0393; laut; forte; rumoroso; A2; Grundwortschatz/Adjektive; Alla festa la musica era troppo forte.; Die Musik auf der Party war zu laut.
 it-gw-0394; leise; silenzioso; piano, sottovoce, tranquillo; A2; Grundwortschatz/Adjektive; Per favore, sii silenzioso, il bambino dorme.; Bitte sei leise, das Baby schläft.
 it-gw-0395; faul (zu faul zum Lernen); pigro; ; A2; Grundwortschatz/Adjektive; La domenica sono spesso un po' pigro.; Sonntags bin ich oft ein bisschen faul.
-it-gw-0396; einsam; solo; solitario; A2; Grundwortschatz/Adjektive; Si sentiva solo nella grande città nuova.; Er fühlte sich einsam in der großen neuen Stadt.
+it-gw-0396; einsam; solo; solitario, isolato; A2; Grundwortschatz/Adjektive; Si sentiva solo nella grande città nuova.; Er fühlte sich einsam in der großen neuen Stadt.
 it-gw-0397; modern; moderno; ; A2; Grundwortschatz/Adjektive; Abitano in un appartamento moderno vicino al parco.; Sie wohnen in einer modernen Wohnung am Park.
 it-gw-0398; schmal; stretto; ; A2; Grundwortschatz/Adjektive; Il centro storico ha molte vie strette.; Die Altstadt hat viele schmale Gassen.
 it-gw-0399; nervös; nervoso; agitato; A2; Grundwortschatz/Adjektive; Prima di un esame divento sempre nervoso.; Vor einer Prüfung werde ich immer nervös.
@@ -409,7 +409,7 @@ it-gw-0406; reich; ricco; benestante; A2; Grundwortschatz/Adjektive; L'uomo ricc
 it-gw-0407; sicher; sicuro; ; A2; Grundwortschatz/Adjektive; Conserva il passaporto in un posto sicuro.; Bewahre deinen Reisepass an einem sicheren Ort auf.
 it-gw-0408; schüchtern; timido; ; A2; Grundwortschatz/Adjektive; Il ragazzo timido non ha detto una parola.; Der schüchterne Junge sagte kein Wort.
 it-gw-0409; ähnlich; simile; ; A2; Grundwortschatz/Adjektive; I due fratelli sono molto simili.; Die beiden Brüder sehen sich sehr ähnlich.
-it-gw-0410; weich; morbido; soffice, molle; A2; Grundwortschatz/Adjektive; Il cuscino nuovo è meravigliosamente morbido.; Das neue Kissen ist wunderbar weich.
+it-gw-0410; weich; morbido; soffice, molle, dolce, tenero, delicato; A2; Grundwortschatz/Adjektive; Il cuscino nuovo è meravigliosamente morbido.; Das neue Kissen ist wunderbar weich.
 it-gw-0411; seltsam; strano; bizzarro, curioso; A2; Grundwortschatz/Adjektive; Durante la notte ho sentito un rumore strano.; Ich hörte in der Nacht ein seltsames Geräusch.
 it-gw-0412; dumm; stupido; sciocco, scemo; A2; Grundwortschatz/Adjektive; È stato stupido dimenticare l'ombrello.; Es war dumm, meinen Regenschirm zu vergessen.
 it-gw-0413; überrascht; sorpreso; stupito; A2; Grundwortschatz/Adjektive; Siamo rimasti sorpresi dalla visita improvvisa.; Wir waren überrascht von dem plötzlichen Besuch.
@@ -432,23 +432,23 @@ it-gw-0429; Gegend; la zona; la regione, l'area; A2; Grundwortschatz/Orte; Quest
 it-gw-0430; Pfad; il sentiero; ; A2; Grundwortschatz/Orte; Uno stretto sentiero scende fino alla spiaggia.; Ein schmaler Pfad führt hinunter zum Strand.
 it-gw-0431; Feld; il campo; ; A2; Grundwortschatz/Orte; Il contadino lavora nel campo tutto il giorno.; Der Bauer arbeitet den ganzen Tag auf dem Feld.
 it-gw-0432; Hügel; la collina; il colle; A2; Grundwortschatz/Orte; La nostra casa si trova su una piccola collina verde.; Unser Haus steht auf einem kleinen grünen Hügel.
-it-gw-0433; Höhle; la grotta; la caverna; A2; Grundwortschatz/Orte; I bambini hanno trovato una grotta buia vicino al mare.; Die Kinder fanden eine dunkle Höhle am Meer.
+it-gw-0433; Höhle; la grotta; la caverna, la tana; A2; Grundwortschatz/Orte; I bambini hanno trovato una grotta buia vicino al mare.; Die Kinder fanden eine dunkle Höhle am Meer.
 it-gw-0434; Rathaus; il municipio; il comune; A2; Grundwortschatz/Orte; Il municipio si trova in centro città.; Das Rathaus liegt im Stadtzentrum.
 it-gw-0435; Apotheke; la farmacia; ; A2; Grundwortschatz/Orte; C'è una farmacia vicino all'albergo?; Gibt es eine Apotheke in der Nähe des Hotels?
 it-gw-0436; Bäckerei; il panificio; la panetteria, il forno; A2; Grundwortschatz/Orte; Il panificio apre alle sei di mattina.; Die Bäckerei öffnet um sechs Uhr morgens.
 it-gw-0437; Buchhandlung; la libreria; ; A2; Grundwortschatz/Orte; Ho comprato questo romanzo in una piccola libreria.; Ich habe diesen Roman in einer kleinen Buchhandlung gekauft.
 it-gw-0438; Spielplatz; il parco giochi; ; A2; Grundwortschatz/Orte; I bambini giocano al parco giochi.; Die Kinder spielen auf dem Spielplatz.
-it-gw-0439; Parkplatz; il parcheggio; ; A2; Grundwortschatz/Orte; Il parcheggio dietro il supermercato è gratuito.; Der Parkplatz hinter dem Supermarkt ist kostenlos.
-it-gw-0440; Tankstelle; il distributore di benzina; la stazione di servizio, il benzinaio; A2; Grundwortschatz/Orte; Ci siamo fermati a un distributore di benzina in autostrada.; Wir hielten an einer Tankstelle auf der Autobahn.
-it-gw-0441; Nachricht (eine Nachricht schicken); il messaggio; ; A2; Grundwortschatz/Kommunikation; Stamattina ti ho mandato un messaggio.; Ich habe dir heute Morgen eine Nachricht geschickt.
+it-gw-0439; Parkplatz; il parcheggio; il posto auto; A2; Grundwortschatz/Orte; Il parcheggio dietro il supermercato è gratuito.; Der Parkplatz hinter dem Supermarkt ist kostenlos.
+it-gw-0440; Tankstelle; il distributore di benzina; la stazione di servizio, il benzinaio, il distributore; A2; Grundwortschatz/Orte; Ci siamo fermati a un distributore di benzina in autostrada.; Wir hielten an einer Tankstelle auf der Autobahn.
+it-gw-0441; Nachricht (eine Nachricht schicken); il messaggio; la comunicazione; A2; Grundwortschatz/Kommunikation; Stamattina ti ho mandato un messaggio.; Ich habe dir heute Morgen eine Nachricht geschickt.
 it-gw-0442; Neuigkeiten; le novità; le notizie; A2; Grundwortschatz/Kommunikation; Hai sentito le novità su Tom?; Hast du die Neuigkeiten über Tom gehört?
 it-gw-0443; Gespräch; la conversazione; il colloquio, la chiacchierata; A2; Grundwortschatz/Kommunikation; Abbiamo avuto una lunga conversazione sui nostri progetti.; Wir hatten ein langes Gespräch über unsere Pläne.
 it-gw-0444; Meinung; l'opinione; il parere; A2; Grundwortschatz/Kommunikation; Secondo la mia opinione il film era troppo lungo.; Meiner Meinung nach war der Film zu lang.
-it-gw-0445; Grund; il motivo; la ragione; A2; Grundwortschatz/Kommunikation; Qual è stato il motivo del tuo arrivo in ritardo?; Was war der Grund für deine späte Ankunft?
-it-gw-0446; Erklärung; la spiegazione; ; A2; Grundwortschatz/Kommunikation; L'insegnante ci ha dato una spiegazione chiara.; Der Lehrer gab uns eine klare Erklärung.
+it-gw-0445; Grund; il motivo; la ragione, la causa; A2; Grundwortschatz/Kommunikation; Qual è stato il motivo del tuo arrivo in ritardo?; Was war der Grund für deine späte Ankunft?
+it-gw-0446; Erklärung; la spiegazione; la dichiarazione, l'affermazione; A2; Grundwortschatz/Kommunikation; L'insegnante ci ha dato una spiegazione chiara.; Der Lehrer gab uns eine klare Erklärung.
 it-gw-0447; Geheimnis; il segreto; ; A2; Grundwortschatz/Kommunikation; Per favore, sai mantenere un segreto?; Kannst du bitte ein Geheimnis für dich behalten?
 it-gw-0448; Witz; la barzelletta; la battuta; A2; Grundwortschatz/Kommunikation; A cena ha raccontato una barzelletta divertente.; Er erzählte beim Abendessen einen lustigen Witz.
-it-gw-0449; Streit; il litigio; la lite, la discussione; A2; Grundwortschatz/Kommunikation; Hanno avuto un litigio per i soldi.; Sie hatten einen Streit um das Geld.
+it-gw-0449; Streit; il litigio; la lite, la discussione, la controversia, la disputa; A2; Grundwortschatz/Kommunikation; Hanno avuto un litigio per i soldi.; Sie hatten einen Streit um das Geld.
 it-gw-0450; Rat (einen Rat geben); il consiglio; ; A2; Grundwortschatz/Kommunikation; Mio padre mi ha dato un buon consiglio.; Mein Vater gab mir einen guten Rat.
 it-gw-0451; Einladung; l'invito; ; A2; Grundwortschatz/Kommunikation; Grazie per l'invito alla tua festa.; Danke für die Einladung zu deiner Party.
 it-gw-0452; Anruf; la telefonata; la chiamata; A2; Grundwortschatz/Kommunikation; Ho ricevuto una telefonata da un mio vecchio amico.; Ich bekam einen Anruf von meinem alten Freund.
@@ -467,7 +467,7 @@ it-gw-0464; Lärm; il rumore; il chiasso; A2; Grundwortschatz/Alltag; Il rumore 
 it-gw-0465; Müll; la spazzatura; i rifiuti, l'immondizia; A2; Grundwortschatz/Alltag; Per favore, stasera porta fuori la spazzatura.; Bitte bring heute Abend den Müll raus.
 it-gw-0466; Geldbörse; il portafoglio; il borsellino, il portamonete; A2; Grundwortschatz/Alltag; Ieri ho perso il portafoglio sull'autobus.; Ich habe gestern im Bus meine Geldbörse verloren.
 it-gw-0467; Regenschirm; l'ombrello; ; A2; Grundwortschatz/Alltag; Prendi un ombrello, più tardi pioverà.; Nimm einen Regenschirm mit, es regnet später.
-it-gw-0468; Handtuch; l'asciugamano; ; A2; Grundwortschatz/Alltag; In bagno ci sono asciugamani puliti.; Im Badezimmer sind saubere Handtücher.
+it-gw-0468; Handtuch; l'asciugamano; il telo da mare; A2; Grundwortschatz/Alltag; In bagno ci sono asciugamani puliti.; Im Badezimmer sind saubere Handtücher.
 it-gw-0469; Seife; il sapone; ; A2; Grundwortschatz/Alltag; Lavati le mani con acqua calda e sapone.; Wasch dir die Hände mit warmem Wasser und Seife.
 it-gw-0470; Zahnbürste; lo spazzolino; lo spazzolino da denti; A2; Grundwortschatz/Alltag; Ho dimenticato lo spazzolino a casa.; Ich habe meine Zahnbürste zu Hause vergessen.
 it-gw-0471; Spiegel; lo specchio; ; A2; Grundwortschatz/Alltag; Si è guardata allo specchio.; Sie betrachtete sich im Spiegel.
@@ -476,7 +476,7 @@ it-gw-0473; Teppich; il tappeto; la moquette; A2; Grundwortschatz/Alltag; Il gat
 it-gw-0474; Vorhang; la tenda; ; A2; Grundwortschatz/Alltag; Per favore, apri le tende, è già tardi.; Bitte öffne die Vorhänge, es ist schon spät.
 it-gw-0475; Treppe; le scale; la scala, la scalinata; A2; Grundwortschatz/Alltag; Prendi le scale, l'ascensore è guasto.; Nimm die Treppe, der Aufzug ist kaputt.
 it-gw-0476; Aufzug; l'ascensore; ; A2; Grundwortschatz/Alltag; L'ascensore ti porta al quinto piano.; Der Aufzug bringt dich in den fünften Stock.
-it-gw-0477; Werkzeug; l'attrezzo; gli attrezzi, lo strumento, l'utensile; A2; Grundwortschatz/Alltag; Per riparare una bicicletta servono gli attrezzi giusti.; Man braucht das richtige Werkzeug, um ein Fahrrad zu reparieren.
+it-gw-0477; Werkzeug; l'attrezzo; gli attrezzi, lo strumento, l'utensile, il tool; A2; Grundwortschatz/Alltag; Per riparare una bicicletta servono gli attrezzi giusti.; Man braucht das richtige Werkzeug, um ein Fahrrad zu reparieren.
 it-gw-0478; Taschenlampe; la torcia; la pila, la torcia elettrica; A2; Grundwortschatz/Alltag; Prendi una torcia, in cantina è buio.; Nimm eine Taschenlampe, im Keller ist es dunkel.
 it-gw-0479; Batterie; la batteria; la pila; A2; Grundwortschatz/Alltag; La batteria del mio cellulare è quasi scarica.; Die Batterie meines Handys ist fast leer.
 it-gw-0480; Schublade; il cassetto; ; A2; Grundwortschatz/Alltag; Le forbici sono nel primo cassetto in alto.; Die Schere ist in der obersten Schublade.
@@ -486,9 +486,9 @@ it-gw-0483; Wecker; la sveglia; ; A2; Grundwortschatz/Alltag; La mia sveglia suo
 it-gw-0484; Glück (Glück haben); la fortuna; ; A2; Grundwortschatz/Alltag; Con un po' di fortuna troviamo ancora i biglietti.; Mit etwas Glück bekommen wir noch Karten.
 it-gw-0485; Pflanze; la pianta; ; A2; Grundwortschatz/Alltag; La pianta vicino alla finestra ha bisogno di più acqua.; Die Pflanze am Fenster braucht mehr Wasser.
 it-gw-0486; Beruf; la professione; il mestiere, il lavoro; A2; Grundwortschatz/Arbeit & Schule; Ama la sua professione di infermiera.; Sie liebt ihren Beruf als Krankenschwester.
-it-gw-0487; Gehalt; lo stipendio; il salario; A2; Grundwortschatz/Arbeit & Schule; Il nuovo lavoro offre uno stipendio migliore.; Der neue Job bringt ein besseres Gehalt.
-it-gw-0488; Besprechung; la riunione; ; A2; Grundwortschatz/Arbeit & Schule; Ogni lunedì mattina abbiamo una riunione del team.; Wir haben jeden Montagmorgen eine Teambesprechung.
-it-gw-0489; Bewerbung; la candidatura; la domanda di lavoro; A2; Grundwortschatz/Arbeit & Schule; Ha mandato la sua candidatura a tre aziende.; Sie schickte ihre Bewerbung an drei Firmen.
+it-gw-0487; Gehalt; lo stipendio; il salario, la retribuzione; A2; Grundwortschatz/Arbeit & Schule; Il nuovo lavoro offre uno stipendio migliore.; Der neue Job bringt ein besseres Gehalt.
+it-gw-0488; Besprechung; la riunione; l'incontro; A2; Grundwortschatz/Arbeit & Schule; Ogni lunedì mattina abbiamo una riunione del team.; Wir haben jeden Montagmorgen eine Teambesprechung.
+it-gw-0489; Bewerbung; la candidatura; la domanda di lavoro, la domanda; A2; Grundwortschatz/Arbeit & Schule; Ha mandato la sua candidatura a tre aziende.; Sie schickte ihre Bewerbung an drei Firmen.
 it-gw-0490; Vorstellungsgespräch; il colloquio di lavoro; il colloquio; A2; Grundwortschatz/Arbeit & Schule; Era nervoso prima del suo primo colloquio di lavoro.; Er war nervös vor seinem ersten Vorstellungsgespräch.
 it-gw-0491; Erfahrung; l'esperienza; ; A2; Grundwortschatz/Arbeit & Schule; Ha molta esperienza con i bambini.; Sie hat viel Erfahrung mit Kindern.
 it-gw-0492; Erfolg; il successo; ; A2; Grundwortschatz/Arbeit & Schule; La festa della scuola è stata un grande successo.; Das Schulfest war ein großer Erfolg.
@@ -497,12 +497,12 @@ it-gw-0494; Note (eine gute Note); il voto; ; A2; Grundwortschatz/Arbeit & Schul
 it-gw-0495; Fach; la materia; ; A2; Grundwortschatz/Arbeit & Schule; La mia materia preferita a scuola è la storia.; Mein Lieblingsfach in der Schule ist Geschichte.
 it-gw-0496; Pause; la pausa; ; A2; Grundwortschatz/Arbeit & Schule; Dopo questa lezione facciamo una breve pausa.; Machen wir nach dieser Stunde eine kurze Pause.
 it-gw-0497; Projekt; il progetto; ; A2; Grundwortschatz/Arbeit & Schule; La nostra classe lavora a un progetto di scienze.; Unsere Klasse arbeitet an einem Wissenschaftsprojekt.
-it-gw-0498; Bericht; la relazione; il rapporto, il resoconto; A2; Grundwortschatz/Arbeit & Schule; Per favore, scrivi una breve relazione sulla gita.; Bitte schreib einen kurzen Bericht über den Ausflug.
+it-gw-0498; Bericht; la relazione; il rapporto, il resoconto, il report, la registrazione, il verbale; A2; Grundwortschatz/Arbeit & Schule; Per favore, scrivi una breve relazione sulla gita.; Bitte schreib einen kurzen Bericht über den Ausflug.
 it-gw-0499; Regel; la regola; ; A2; Grundwortschatz/Arbeit & Schule; Ogni gioco ha delle regole da rispettare.; Jedes Spiel hat Regeln, die man befolgen muss.
-it-gw-0500; Fähigkeit; l'abilità; la capacità, la competenza; A2; Grundwortschatz/Arbeit & Schule; Cucinare è un'abilità utile per tutti.; Kochen ist eine nützliche Fähigkeit für jeden.
+it-gw-0500; Fähigkeit; l'abilità; la capacità, la competenza, l'attitudine; A2; Grundwortschatz/Arbeit & Schule; Cucinare è un'abilità utile per tutti.; Kochen ist eine nützliche Fähigkeit für jeden.
 it-gw-0501; erreichen; raggiungere; conseguire, ottenere; B1; Grundwortschatz/Verben; Ha lavorato sodo per raggiungere i suoi obiettivi quest'anno.; Sie hat hart gearbeitet, um dieses Jahr ihre Ziele zu erreichen.
 it-gw-0502; zugeben; ammettere; confessare; B1; Grundwortschatz/Verben; Alla fine ha ammesso di aver fatto un errore.; Er gab schließlich zu, dass er einen Fehler gemacht hatte.
-it-gw-0503; beeinflussen; influenzare; condizionare; B1; Grundwortschatz/Verben; I social media possono influenzare fortemente le opinioni dei giovani.; Soziale Medien können die Meinungen junger Menschen stark beeinflussen.
+it-gw-0503; beeinflussen; influenzare; condizionare, influire su; B1; Grundwortschatz/Verben; I social media possono influenzare fortemente le opinioni dei giovani.; Soziale Medien können die Meinungen junger Menschen stark beeinflussen.
 it-gw-0504; ankündigen; annunciare; ; B1; Grundwortschatz/Verben; La settimana scorsa l'azienda ha annunciato un nuovo prodotto.; Die Firma kündigte letzte Woche ein neues Produkt an.
 it-gw-0505; sich entschuldigen; scusarsi; chiedere scusa; B1; Grundwortschatz/Verben; Dovresti scusarti per essere arrivato così tardi.; Du solltest dich entschuldigen, weil du so spät kommst.
 it-gw-0506; sich bewerben; candidarsi; fare domanda; B1; Grundwortschatz/Verben, Grundwortschatz/Arbeit & Schule; Vuole candidarsi per un posto di lavoro all'estero.; Sie möchte sich um eine Stelle im Ausland bewerben.
@@ -512,22 +512,22 @@ it-gw-0509; streiten; litigare; discutere; B1; Grundwortschatz/Verben; Litigano 
 it-gw-0510; vereinbaren; fissare; concordare, stabilire; B1; Grundwortschatz/Verben; Abbiamo fissato un incontro per il prossimo martedì mattina.; Wir vereinbarten ein Treffen für nächsten Dienstagmorgen.
 it-gw-0511; annehmen (ich nehme an, er kommt); supporre; presumere; B1; Grundwortschatz/Verben; Suppongo che il treno sarà puntuale.; Ich nehme an, dass der Zug pünktlich sein wird.
 it-gw-0512; vermeiden; evitare; ; B1; Grundwortschatz/Verben; Cerca di evitare gli errori controllando il tuo lavoro due volte.; Versuche Fehler zu vermeiden, indem du deine Arbeit zweimal prüfst.
-it-gw-0513; sich verhalten; comportarsi; ; B1; Grundwortschatz/Verben; Durante il lungo viaggio i bambini si sono comportati molto bene.; Die Kinder verhielten sich während der langen Reise sehr gut.
+it-gw-0513; sich verhalten; comportarsi; agire; B1; Grundwortschatz/Verben; Durante il lungo viaggio i bambini si sono comportati molto bene.; Die Kinder verhielten sich während der langen Reise sehr gut.
 it-gw-0514; verschütten; rovesciare; versare; B1; Grundwortschatz/Verben; Stai attento a non rovesciare il caffè sulla tastiera.; Pass auf, dass du keinen Kaffee über die Tastatur verschüttest.
 it-gw-0515; beschuldigen; incolpare; accusare, dare la colpa; B1; Grundwortschatz/Verben; Per favore, non incolparmi per l'incidente.; Bitte beschuldige mich nicht wegen des Unfalls.
 it-gw-0516; absagen; annullare; disdire, cancellare; B1; Grundwortschatz/Verben; Abbiamo dovuto annullare il concerto a causa della tempesta.; Wir mussten das Konzert wegen des Sturms absagen.
 it-gw-0517; verursachen; causare; provocare; B1; Grundwortschatz/Verben; La forte pioggia ha causato gravi problemi sulle strade.; Der starke Regen verursachte ernste Probleme auf den Straßen.
 it-gw-0518; behaupten; affermare; sostenere; B1; Grundwortschatz/Verben; Afferma di non aver mai visto questo documento.; Er behauptet, dass er dieses Dokument nie gesehen hat.
 it-gw-0519; falten; piegare; ; B1; Grundwortschatz/Verben; Dopo averli lavati, piega gli asciugamani puliti.; Sie faltet die sauberen Handtücher nach dem Waschen.
-it-gw-0520; sich beschweren; lamentarsi; reclamare; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; Al ristorante si è lamentata del cibo freddo.; Sie beschwerte sich über das kalte Essen im Restaurant.
+it-gw-0520; sich beschweren; lamentarsi; reclamare, fare reclamo; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; Al ristorante si è lamentata del cibo freddo.; Sie beschwerte sich über das kalte Essen im Restaurant.
 it-gw-0521; bestätigen; confermare; ; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; Per favore, confermi la sua prenotazione via e-mail entro venerdì.; Bitte bestätigen Sie Ihre Buchung vor Freitag per E-Mail.
 it-gw-0522; erwägen; considerare; prendere in considerazione, valutare; B1; Grundwortschatz/Verben; Stiamo considerando di trasferirci in una città più grande.; Wir erwägen, in eine größere Stadt zu ziehen.
-it-gw-0523; enthalten; contenere; ; B1; Grundwortschatz/Verben; Questa bevanda contiene moltissimo zucchero.; Dieses Getränk enthält sehr viel Zucker.
+it-gw-0523; enthalten; contenere; includere, comprendere; B1; Grundwortschatz/Verben; Questa bevanda contiene moltissimo zucchero.; Dieses Getränk enthält sehr viel Zucker.
 it-gw-0524; überzeugen; convincere; persuadere; B1; Grundwortschatz/Verben; Ha convinto il suo capo a cambiare il piano.; Sie überzeugte ihren Chef, den Plan zu ändern.
 it-gw-0525; bewältigen; affrontare; gestire, superare, far fronte a; B1; Grundwortschatz/Verben; È difficile affrontare così tanto stress.; Es ist schwer, so viel Stress zu bewältigen.
 it-gw-0526; kritisieren; criticare; ; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; Il giornale ha criticato duramente la nuova legge.; Die Zeitung kritisierte das neue Gesetz scharf.
 it-gw-0527; verringern; ridurre; diminuire; B1; Grundwortschatz/Verben; Dobbiamo ridurre la quantità di plastica che consumiamo.; Wir müssen die Menge an Plastik verringern, die wir verbrauchen.
-it-gw-0528; verschieben; rimandare; rinviare, posticipare; B1; Grundwortschatz/Verben; La partita è stata rimandata a causa del maltempo.; Das Spiel wurde wegen schlechten Wetters verschoben.
+it-gw-0528; verschieben; rimandare; rinviare, posticipare, spostare; B1; Grundwortschatz/Verben; La partita è stata rimandata a causa del maltempo.; Das Spiel wurde wegen schlechten Wetters verschoben.
 it-gw-0529; liefern; consegnare; fornire; B1; Grundwortschatz/Verben, Grundwortschatz/Alltag; Il negozio consegna i mobili direttamente a casa tua.; Das Geschäft liefert Möbel direkt zu dir nach Hause.
 it-gw-0530; verlangen; esigere; pretendere, chiedere; B1; Grundwortschatz/Verben; I lavoratori esigevano salari più alti e condizioni migliori.; Die Arbeiter verlangten höhere Löhne und bessere Bedingungen.
 it-gw-0531; leugnen; negare; ; B1; Grundwortschatz/Verben; Ha negato di aver rubato i soldi dall'ufficio.; Er leugnete, das Geld aus dem Büro gestohlen zu haben.
@@ -547,8 +547,8 @@ it-gw-0544; zwingen; costringere; obbligare, forzare; B1; Grundwortschatz/Verben
 it-gw-0545; erlangen; acquisire; ottenere, conseguire; B1; Grundwortschatz/Verben; Ha acquisito molta esperienza nel suo primo lavoro.; Sie erlangte viel Erfahrung in ihrem ersten Job.
 it-gw-0546; zögern; esitare; ; B1; Grundwortschatz/Verben; Non esitare a chiamarmi se hai bisogno di aiuto.; Zögere nicht, mich anzurufen, wenn du Hilfe brauchst.
 it-gw-0547; jagen; inseguire; cacciare, rincorrere; B1; Grundwortschatz/Verben; Al cane piace tantissimo inseguire la palla nel parco.; Der Hund liebt es, im Park dem Ball nachzujagen.
-it-gw-0548; erhöhen; aumentare; alzare; B1; Grundwortschatz/Verben; Il comune ha aumentato il prezzo dei biglietti dell'autobus.; Die Stadt erhöhte den Preis für Busfahrkarten.
-it-gw-0549; bestehen auf; insistere; ; B1; Grundwortschatz/Verben; Ha insistito per pagare lei stessa il pranzo.; Sie bestand darauf, das Essen selbst zu bezahlen.
+it-gw-0548; erhöhen; aumentare; alzare, accrescere; B1; Grundwortschatz/Verben; Il comune ha aumentato il prezzo dei biglietti dell'autobus.; Die Stadt erhöhte den Preis für Busfahrkarten.
+it-gw-0549; bestehen auf; insistere; insistere su; B1; Grundwortschatz/Verben; Ha insistito per pagare lei stessa il pranzo.; Sie bestand darauf, das Essen selbst zu bezahlen.
 it-gw-0550; beabsichtigen; avere intenzione di; intendere, proporsi di; B1; Grundwortschatz/Verben; Abbiamo intenzione di visitare il Portogallo la prossima estate.; Wir beabsichtigen, nächsten Sommer Portugal zu besuchen.
 it-gw-0551; vorstellen (jemanden); presentare; ; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; Lascia che ti presenti la mia collega Anna.; Lass mich dir meine Kollegin Anna vorstellen.
 it-gw-0552; erfinden; inventare; ; B1; Grundwortschatz/Verben; Chi ha inventato in realtà il primo cellulare?; Wer hat eigentlich das erste Handy erfunden?
@@ -566,9 +566,9 @@ it-gw-0563; beweisen; dimostrare; provare; B1; Grundwortschatz/Verben; Lo scienz
 it-gw-0564; bereitstellen; fornire; mettere a disposizione; B1; Grundwortschatz/Verben; La scuola fornisce libri gratuiti a tutti gli alunni.; Die Schule stellt allen Schülern kostenlose Bücher bereit.
 it-gw-0565; veröffentlichen; pubblicare; ; B1; Grundwortschatz/Verben; L'autrice ha pubblicato il suo primo romanzo l'anno scorso.; Die Autorin veröffentlichte letztes Jahr ihren ersten Roman.
 it-gw-0566; begreifen; rendersi conto; capire, comprendere; B1; Grundwortschatz/Verben; All'improvviso mi sono reso conto di aver dimenticato le chiavi.; Ich begriff plötzlich, dass ich meine Schlüssel vergessen hatte.
-it-gw-0567; erkennen; riconoscere; ; B1; Grundwortschatz/Verben; Con il suo nuovo taglio di capelli l'ho riconosciuto a fatica.; Ich erkannte ihn mit seiner neuen Frisur kaum.
+it-gw-0567; erkennen; riconoscere; rendersi conto, accorgersi; B1; Grundwortschatz/Verben; Con il suo nuovo taglio di capelli l'ho riconosciuto a fatica.; Ich erkannte ihn mit seiner neuen Frisur kaum.
 it-gw-0568; niesen; starnutire; ; B1; Grundwortschatz/Verben; Ha starnutito tre volte per colpa della polvere.; Er nieste dreimal wegen des Staubs.
-it-gw-0569; ablehnen; rifiutare; respingere; B1; Grundwortschatz/Verben; Si è rifiutata di rispondere a domande personali.; Sie lehnte es ab, persönliche Fragen zu beantworten.
+it-gw-0569; ablehnen; rifiutare; respingere, scartare; B1; Grundwortschatz/Verben; Si è rifiutata di rispondere a domande personali.; Sie lehnte es ab, persönliche Fragen zu beantworten.
 it-gw-0570; bereuen; pentirsi; rimpiangere; B1; Grundwortschatz/Verben, Grundwortschatz/Gefühle & Meinung; Credimi, più tardi ti pentirai di questa decisione.; Du wirst diese Entscheidung später bereuen, glaub mir.
 it-gw-0571; sich verlassen auf; contare su; fidarsi di, affidarsi a; B1; Grundwortschatz/Verben; Puoi sempre contare sui tuoi migliori amici.; Du kannst dich immer auf deine besten Freunde verlassen.
 it-gw-0572; erinnern (jemanden an etwas erinnern); ricordare; rammentare; B1; Grundwortschatz/Verben, Grundwortschatz/Alltag; Per favore, ricordami di comprare il latte stasera.; Bitte erinnere mich daran, heute Abend Milch zu kaufen.
@@ -580,12 +580,12 @@ it-gw-0577; besorgt; preoccupato; ansioso, in ansia; B1; Grundwortschatz/Adjekti
 it-gw-0578; verfügbar; disponibile; ; B1; Grundwortschatz/Adjektive; I biglietti sono ancora disponibili sul sito web.; Die Karten sind auf der Website noch verfügbar.
 it-gw-0579; bewusst; consapevole; cosciente; B1; Grundwortschatz/Adjektive; La maggior parte delle persone è consapevole dei rischi del fumo.; Die meisten Menschen sind sich der Risiken des Rauchens bewusst.
 it-gw-0580; nachlässig; negligente; distratto, sbadato, trascurato; B1; Grundwortschatz/Adjektive; Ieri un conducente negligente ha causato l'incidente.; Ein nachlässiger Fahrer verursachte gestern den Unfall.
-it-gw-0581; gewiss; certo; sicuro; B1; Grundwortschatz/Adjektive; È certo che i prezzi aumenteranno di nuovo.; Es ist gewiss, dass die Preise wieder steigen werden.
+it-gw-0581; gewiss; certo; sicuro, certamente, sicuramente, di certo; B1; Grundwortschatz/Adjektive; È certo che i prezzi aumenteranno di nuovo.; Es ist gewiss, dass die Preise wieder steigen werden.
 it-gw-0582; verbreitet; diffuso; comune; B1; Grundwortschatz/Adjektive; Questo cognome è molto diffuso in Germania.; Dieser Nachname ist in Deutschland sehr verbreitet.
 it-gw-0583; selbstbewusst; sicuro di sé; fiducioso; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Prima dell'esame importante si sentiva sicura di sé.; Sie fühlte sich vor der wichtigen Prüfung selbstbewusst.
 it-gw-0584; praktisch; pratico; comodo; B1; Grundwortschatz/Adjektive; L'home banking è molto pratico per la maggior parte dei clienti.; Online-Banking ist für die meisten Kunden sehr praktisch.
 it-gw-0585; neugierig; curioso; ; B1; Grundwortschatz/Adjektive; Il bambino curioso faceva domande su tutto.; Das neugierige Kind stellte Fragen zu allem.
-it-gw-0586; aktuell; attuale; ; B1; Grundwortschatz/Adjektive; La situazione attuale sulle strade è difficile.; Die aktuelle Lage auf den Straßen ist schwierig.
+it-gw-0586; aktuell; attuale; corrente, presente; B1; Grundwortschatz/Adjektive; La situazione attuale sulle strade è difficile.; Die aktuelle Lage auf den Straßen ist schwierig.
 it-gw-0587; enttäuscht; deluso; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Siamo rimasti delusi dall'albergo e dal servizio.; Wir waren von dem Hotel und dem Service enttäuscht.
 it-gw-0588; verlegen (verlegen lächeln); imbarazzato; in imbarazzo; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Era imbarazzato quando ha dimenticato il suo nome.; Er war verlegen, als er ihren Namen vergaß.
 it-gw-0589; riesig; enorme; gigantesco, immenso; B1; Grundwortschatz/Adjektive; Abitano in una casa enorme sul lago.; Sie wohnen in einem riesigen Haus am See.
@@ -596,15 +596,15 @@ it-gw-0593; flexibel; flessibile; ; B1; Grundwortschatz/Adjektive, Grundwortscha
 it-gw-0594; häufig; frequente; ; B1; Grundwortschatz/Adjektive; Su questa linea ferroviaria i ritardi sono frequenti.; Verspätungen sind auf dieser Zugstrecke häufig.
 it-gw-0595; großzügig; generoso; ; B1; Grundwortschatz/Adjektive; È stato molto generoso da parte tua pagare per tutti.; Es war sehr großzügig von dir, für alle zu bezahlen.
 it-gw-0596; dankbar; grato; riconoscente; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Ti sono davvero grato per tutto il tuo sostegno.; Ich bin wirklich dankbar für deine ganze Unterstützung.
-it-gw-0597; schuldig; colpevole; ; B1; Grundwortschatz/Adjektive; Il tribunale ha dichiarato l'uomo colpevole di furto.; Das Gericht befand den Mann des Diebstahls für schuldig.
+it-gw-0597; schuldig; colpevole; in colpa; B1; Grundwortschatz/Adjektive; Il tribunale ha dichiarato l'uomo colpevole di furto.; Das Gericht befand den Mann des Diebstahls für schuldig.
 it-gw-0598; schädlich; dannoso; nocivo; B1; Grundwortschatz/Adjektive; Troppo sole può essere dannoso per la pelle.; Zu viel Sonne kann für deine Haut schädlich sein.
-it-gw-0599; ehrlich; onesto; sincero; B1; Grundwortschatz/Adjektive; Per essere onesto, il film non mi è piaciuto.; Um ehrlich zu sein, der Film hat mir nicht gefallen.
+it-gw-0599; ehrlich; onesto; sincero, franco, schietto; B1; Grundwortschatz/Adjektive; Per essere onesto, il film non mi è piaciuto.; Um ehrlich zu sein, der Film hat mir nicht gefallen.
 it-gw-0600; sofortig; immediato; istantaneo; B1; Grundwortschatz/Adjektive; Il farmaco ha avuto un effetto immediato sul dolore.; Das Medikament hatte eine sofortige Wirkung auf die Schmerzen.
 it-gw-0601; unabhängig; indipendente; ; B1; Grundwortschatz/Adjektive; Vuole essere indipendente dai suoi genitori.; Sie möchte von ihren Eltern unabhängig sein.
 it-gw-0602; eifersüchtig; geloso; ; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Diventa geloso quando lei parla con altri uomini.; Er wird eifersüchtig, wenn sie mit anderen Männern spricht.
-it-gw-0603; wahrscheinlich; probabile; verosimile; B1; Grundwortschatz/Adjektive; È probabile che il volo sarà in ritardo.; Es ist wahrscheinlich, dass der Flug Verspätung haben wird.
+it-gw-0603; wahrscheinlich; probabile; verosimile, probabilmente; B1; Grundwortschatz/Adjektive; È probabile che il volo sarà in ritardo.; Es ist wahrscheinlich, dass der Flug Verspätung haben wird.
 it-gw-0604; notwendig; necessario; indispensabile; B1; Grundwortschatz/Adjektive; È necessario prenotare i biglietti presto.; Es ist notwendig, die Karten früh zu buchen.
-it-gw-0605; offensichtlich; ovvio; evidente; B1; Grundwortschatz/Adjektive; Era ovvio che non stava dicendo la verità.; Es war offensichtlich, dass sie nicht die Wahrheit sagte.
+it-gw-0605; offensichtlich; ovvio; evidente, a quanto pare, ovviamente, evidentemente; B1; Grundwortschatz/Adjektive; Era ovvio che non stava dicendo la verità.; Es war offensichtlich, dass sie nicht die Wahrheit sagte.
 it-gw-0606; geduldig; paziente; ; B1; Grundwortschatz/Adjektive; Con i bambini piccoli bisogna essere pazienti.; Mit kleinen Kindern muss man geduldig sein.
 it-gw-0607; gewöhnlich; ordinario; comune, normale; B1; Grundwortschatz/Adjektive; Era solo una giornata ordinaria in ufficio.; Es war nur ein gewöhnlicher Tag im Büro.
 it-gw-0608; vorherig; precedente; ; B1; Grundwortschatz/Adjektive; Nel suo lavoro precedente guadagnava molto di più.; In ihrer vorherigen Stelle verdiente sie viel mehr.
@@ -613,10 +613,10 @@ it-gw-0610; streng; severo; ; B1; Grundwortschatz/Adjektive; Il nostro nuovo ins
 it-gw-0611; zuverlässig; affidabile; ; B1; Grundwortschatz/Adjektive; Abbiamo bisogno di un collega affidabile per questo compito importante.; Wir brauchen einen zuverlässigen Kollegen für diese wichtige Aufgabe.
 it-gw-0612; verantwortlich; responsabile; ; B1; Grundwortschatz/Adjektive; I genitori sono responsabili dei loro figli piccoli.; Eltern sind für ihre kleinen Kinder verantwortlich.
 it-gw-0613; zufrieden; soddisfatto; contento; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; La maggior parte dei clienti era soddisfatta del nuovo servizio.; Die meisten Kunden waren mit dem neuen Service zufrieden.
-it-gw-0614; vernünftig; ragionevole; sensato; B1; Grundwortschatz/Adjektive; Prendere il treno è stata una decisione ragionevole.; Den Zug zu nehmen war eine vernünftige Entscheidung.
+it-gw-0614; vernünftig; ragionevole; sensato, giudizioso; B1; Grundwortschatz/Adjektive; Prendere il treno è stata una decisione ragionevole.; Den Zug zu nehmen war eine vernünftige Entscheidung.
 it-gw-0615; sensibel; sensibile; ; B1; Grundwortschatz/Adjektive; È molto sensibile alle critiche dei colleghi.; Er reagiert sehr sensibel auf Kritik von Kollegen.
 it-gw-0616; bedeutend; significativo; notevole, importante; B1; Grundwortschatz/Adjektive; C'è stato un aumento significativo dei prezzi.; Es hat einen bedeutenden Anstieg der Preise gegeben.
-it-gw-0617; still; silenzioso; zitto; B1; Grundwortschatz/Adjektive; L'aula era completamente silenziosa durante il compito.; Das Klassenzimmer war während des Tests völlig still.
+it-gw-0617; still; silenzioso; zitto, calmo, tranquillo, quieto, fermo, immobile; B1; Grundwortschatz/Adjektive; L'aula era completamente silenziosa durante il compito.; Das Klassenzimmer war während des Tests völlig still.
 it-gw-0618; anspruchsvoll; impegnativo; esigente; B1; Grundwortschatz/Adjektive, Grundwortschatz/Arbeit & Schule; Il suo nuovo lavoro è interessante ma molto impegnativo.; Ihre neue Stelle ist interessant, aber sehr anspruchsvoll.
 it-gw-0619; geeignet; adatto; idoneo; B1; Grundwortschatz/Adjektive; Questo film non è adatto ai bambini piccoli.; Dieser Film ist für kleine Kinder nicht geeignet.
 it-gw-0620; überraschend; sorprendente; ; B1; Grundwortschatz/Adjektive; È stato sorprendente che nessuno si sia lamentato del rumore.; Es war überraschend, dass sich niemand über den Lärm beschwerte.
@@ -625,13 +625,13 @@ it-gw-0622; ungewöhnlich; insolito; strano; B1; Grundwortschatz/Adjektive; È i
 it-gw-0623; aufgebracht; sconvolto; agitato, turbato; B1; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; Era sconvolta perché nessuno si era ricordato del suo compleanno.; Sie war aufgebracht, weil niemand an ihren Geburtstag dachte.
 it-gw-0624; wertvoll; prezioso; ; B1; Grundwortschatz/Adjektive; Il museo conserva molti dipinti preziosi in questa sala.; Das Museum bewahrt viele wertvolle Gemälde in diesem Raum auf.
 it-gw-0625; gewillt; disposto; pronto; B1; Grundwortschatz/Adjektive; È sempre disposto ad aiutare i suoi vicini.; Er ist immer gewillt, seinen Nachbarn zu helfen.
-it-gw-0626; tatsächlich; in effetti; effettivamente, in realtà; B1; Grundwortschatz/Adverbien; In effetti non sono mai stato a Londra.; Tatsächlich war ich noch nie in London.
+it-gw-0626; tatsächlich; in effetti; effettivamente, in realtà, veramente; B1; Grundwortschatz/Adverbien; In effetti non sono mai stato a Londra.; Tatsächlich war ich noch nie in London.
 it-gw-0627; anscheinend; a quanto pare; apparentemente; B1; Grundwortschatz/Adverbien; A quanto pare la riunione è stata spostata a lunedì.; Anscheinend wurde die Besprechung auf Montag verlegt.
-it-gw-0628; ungefähr; circa; più o meno, approssimativamente; B1; Grundwortschatz/Adverbien; Il viaggio dura circa due ore e mezza.; Die Fahrt dauert ungefähr zweieinhalb Stunden.
-it-gw-0629; sicherlich; sicuramente; certamente; B1; Grundwortschatz/Adverbien; Questa non è sicuramente la soluzione più economica.; Das ist sicherlich nicht die günstigste Lösung.
-it-gw-0630; völlig; completamente; del tutto, totalmente; B1; Grundwortschatz/Adverbien; Ieri ho completamente dimenticato il nostro appuntamento.; Ich habe unseren Termin gestern völlig vergessen.
+it-gw-0628; ungefähr; circa; più o meno, approssimativamente, all'incirca; B1; Grundwortschatz/Adverbien; Il viaggio dura circa due ore e mezza.; Die Fahrt dauert ungefähr zweieinhalb Stunden.
+it-gw-0629; sicherlich; sicuramente; certamente, di certo; B1; Grundwortschatz/Adverbien; Questa non è sicuramente la soluzione più economica.; Das ist sicherlich nicht die günstigste Lösung.
+it-gw-0630; völlig; completamente; del tutto, totalmente, totale, completo; B1; Grundwortschatz/Adverbien; Ieri ho completamente dimenticato il nostro appuntamento.; Ich habe unseren Termin gestern völlig vergessen.
 it-gw-0631; definitiv; sicuramente; di sicuro, assolutamente, definitivamente; B1; Grundwortschatz/Adverbien; Sabato verrò sicuramente alla tua festa.; Ich komme am Samstag definitiv zu deiner Party.
-it-gw-0632; besonders; soprattutto; specialmente, in particolare; B1; Grundwortschatz/Adverbien; Mi piace il cibo italiano, soprattutto la pasta fresca.; Ich mag italienisches Essen, besonders frische Pasta.
+it-gw-0632; besonders; soprattutto; specialmente, in particolare, particolarmente; B1; Grundwortschatz/Adverbien; Mi piace il cibo italiano, soprattutto la pasta fresca.; Ich mag italienisches Essen, besonders frische Pasta.
 it-gw-0633; gähnen; sbadigliare; ; B1; Grundwortschatz/Verben; Ha sbadigliato rumorosamente durante la lunga riunione.; Er gähnte laut während der langen Besprechung.
 it-gw-0634; äußerst; estremamente; ; B1; Grundwortschatz/Adverbien; L'esame è stato estremamente difficile per la maggior parte degli studenti.; Die Prüfung war für die meisten Studenten äußerst schwierig.
 it-gw-0635; glücklicherweise; fortunatamente; per fortuna; B1; Grundwortschatz/Adverbien; Fortunatamente nessuno è rimasto ferito nell'incidente.; Glücklicherweise wurde bei dem Unfall niemand verletzt.
@@ -650,24 +650,24 @@ it-gw-0647; geringfügig; leggermente; lievemente; B1; Grundwortschatz/Adverbien
 it-gw-0648; stattdessen; invece; al posto di ciò; B1; Grundwortschatz/Adverbien; Non ha chiamato, invece ha mandato un messaggio.; Er rief nicht an, stattdessen schickte er eine Nachricht.
 it-gw-0649; andernfalls; altrimenti; ; B1; Grundwortschatz/Adverbien; Sbrigati, altrimenti perdiamo il treno.; Beeil dich, andernfalls verpassen wir den Zug.
 it-gw-0650; währenddessen; nel frattempo; intanto; B1; Grundwortschatz/Adverbien; Nel frattempo la situazione in città era cambiata completamente.; Währenddessen hatte sich die Lage in der Stadt völlig verändert.
-it-gw-0651; Vorteil; il vantaggio; ; B1; Grundwortschatz/Abstrakte Begriffe; Abitare vicino alla stazione è un grande vantaggio.; In Bahnhofsnähe zu wohnen ist ein großer Vorteil.
+it-gw-0651; Vorteil; il vantaggio; il beneficio; B1; Grundwortschatz/Abstrakte Begriffe; Abitare vicino alla stazione è un grande vantaggio.; In Bahnhofsnähe zu wohnen ist ein großer Vorteil.
 it-gw-0652; Nachteil; lo svantaggio; l'inconveniente; B1; Grundwortschatz/Abstrakte Begriffe; L'unico svantaggio dell'appartamento è il rumore.; Der einzige Nachteil der Wohnung ist der Lärm.
 it-gw-0653; Daumen; il pollice; ; B1; Grundwortschatz/Alltag; Si è fatto male al pollice riparando la bicicletta.; Er hat sich beim Reparieren des Fahrrads den Daumen verletzt.
-it-gw-0654; Leistung; il risultato; la prestazione, il successo; B1; Grundwortschatz/Abstrakte Begriffe; Vincere il premio è stato un grande risultato per lei.; Der Gewinn des Preises war eine große Leistung für sie.
-it-gw-0655; Vereinbarung; l'accordo; l'intesa; B1; Grundwortschatz/Kommunikation; Le due aziende hanno finalmente firmato un accordo.; Die beiden Firmen unterzeichneten endlich eine Vereinbarung.
-it-gw-0656; Ziel; l'obiettivo; lo scopo, la meta, il fine; B1; Grundwortschatz/Abstrakte Begriffe; L'obiettivo del corso è migliorare la tua capacità di parlare.; Das Ziel des Kurses ist es, dein Sprechen zu verbessern.
-it-gw-0657; Menge; la quantità; ; B1; Grundwortschatz/Abstrakte Begriffe; Una grande quantità di denaro è stata spesa per il progetto.; Eine große Menge Geld wurde für das Projekt ausgegeben.
+it-gw-0654; Leistung; il risultato; la prestazione, il successo, il rendimento, la performance; B1; Grundwortschatz/Abstrakte Begriffe; Vincere il premio è stato un grande risultato per lei.; Der Gewinn des Preises war eine große Leistung für sie.
+it-gw-0655; Vereinbarung; l'accordo; l'intesa, il consenso; B1; Grundwortschatz/Kommunikation; Le due aziende hanno finalmente firmato un accordo.; Die beiden Firmen unterzeichneten endlich eine Vereinbarung.
+it-gw-0656; Ziel; l'obiettivo; lo scopo, la meta, il fine, il traguardo, l'intenzione; B1; Grundwortschatz/Abstrakte Begriffe; L'obiettivo del corso è migliorare la tua capacità di parlare.; Das Ziel des Kurses ist es, dein Sprechen zu verbessern.
+it-gw-0657; Menge; la quantità; l'importo, la somma, l'entità; B1; Grundwortschatz/Abstrakte Begriffe; Una grande quantità di denaro è stata spesa per il progetto.; Eine große Menge Geld wurde für das Projekt ausgegeben.
 it-gw-0658; Einstellung (eine positive Einstellung); l'atteggiamento; ; B1; Grundwortschatz/Gefühle & Meinung; Il suo atteggiamento positivo l'ha aiutata nei momenti difficili.; Ihre positive Einstellung half ihr in schwierigen Zeiten.
-it-gw-0659; Publikum; il pubblico; ; B1; Grundwortschatz/Gesellschaft; Il pubblico ha applaudito forte alla fine dello spettacolo.; Das Publikum klatschte am Ende der Vorstellung laut.
-it-gw-0660; Behörde; l'autorità; l'ente; B1; Grundwortschatz/Gesellschaft; Devi denunciare l'incidente all'autorità locale.; Du musst den Unfall der örtlichen Behörde melden.
+it-gw-0659; Publikum; il pubblico; gli spettatori; B1; Grundwortschatz/Gesellschaft; Il pubblico ha applaudito forte alla fine dello spettacolo.; Das Publikum klatschte am Ende der Vorstellung laut.
+it-gw-0660; Behörde; l'autorità; l'ente, l'ufficio pubblico; B1; Grundwortschatz/Gesellschaft; Devi denunciare l'incidente all'autorità locale.; Du musst den Unfall der örtlichen Behörde melden.
 it-gw-0661; Durchschnitt; la media; ; B1; Grundwortschatz/Abstrakte Begriffe; I suoi voti sono sopra la media della classe.; Seine Noten liegen über dem Durchschnitt der Klasse.
 it-gw-0662; Verhalten; il comportamento; la condotta; B1; Grundwortschatz/Alltag; L'insegnante non era contenta del suo comportamento.; Die Lehrerin war mit seinem Verhalten nicht zufrieden.
 it-gw-0663; Herausforderung; la sfida; ; B1; Grundwortschatz/Abstrakte Begriffe; Imparare il cinese è una vera sfida per me.; Chinesisch zu lernen ist eine echte Herausforderung für mich.
-it-gw-0664; Bürger; il cittadino; ; B1; Grundwortschatz/Gesellschaft; Ogni cittadino ha il diritto di votare alle elezioni.; Jeder Bürger hat das Recht, bei Wahlen zu wählen.
+it-gw-0664; Bürger; il cittadino; la cittadina; B1; Grundwortschatz/Gesellschaft; Ogni cittadino ha il diritto di votare alle elezioni.; Jeder Bürger hat das Recht, bei Wahlen zu wählen.
 it-gw-0665; Vergleich; il confronto; il paragone; B1; Grundwortschatz/Abstrakte Begriffe; In confronto all'anno scorso i prezzi sono aumentati.; Im Vergleich zum letzten Jahr sind die Preise gestiegen.
 it-gw-0666; Wettbewerb; il concorso; la gara, la competizione; B1; Grundwortschatz/Gesellschaft; La nostra scuola ha vinto il primo premio al concorso.; Unsere Schule gewann den ersten Preis im Wettbewerb.
 it-gw-0667; Beschwerde; il reclamo; la lamentela; B1; Grundwortschatz/Kommunikation; L'albergo ha ricevuto diversi reclami per la musica ad alto volume.; Das Hotel erhielt mehrere Beschwerden über die laute Musik.
-it-gw-0668; Bedingung; la condizione; ; B1; Grundwortschatz/Abstrakte Begriffe; Una buona luce è una condizione importante per fare foto.; Gutes Licht ist eine wichtige Bedingung für das Fotografieren.
+it-gw-0668; Bedingung; la condizione; il requisito; B1; Grundwortschatz/Abstrakte Begriffe; Una buona luce è una condizione importante per fare foto.; Gutes Licht ist eine wichtige Bedingung für das Fotografieren.
 it-gw-0669; Verbindung (eine Verbindung erkennen); il collegamento; il legame, la connessione; B1; Grundwortschatz/Abstrakte Begriffe; C'è un chiaro collegamento tra il fumo e il cancro.; Es gibt eine klare Verbindung zwischen Rauchen und Krebs.
 it-gw-0670; Folge (die Folgen tragen); la conseguenza; ; B1; Grundwortschatz/Abstrakte Begriffe; La nuova legge ha avuto gravi conseguenze per i piccoli negozi.; Das neue Gesetz hatte ernste Folgen für kleine Geschäfte.
 it-gw-0671; Entwicklung; lo sviluppo; ; B1; Grundwortschatz/Abstrakte Begriffe; Lo sviluppo del centro città ha richiesto diversi anni.; Die Entwicklung des Stadtzentrums dauerte mehrere Jahre.
@@ -676,11 +676,11 @@ it-gw-0673; Wirtschaft; l'economia; ; B1; Grundwortschatz/Gesellschaft; L'econom
 it-gw-0674; Wirkung; l'effetto; ; B1; Grundwortschatz/Abstrakte Begriffe; Il nuovo farmaco ha avuto un effetto positivo sui pazienti.; Das neue Medikament hatte eine positive Wirkung auf Patienten.
 it-gw-0675; Anstrengung; lo sforzo; l'impegno; B1; Grundwortschatz/Abstrakte Begriffe; Con un po' più di sforzo puoi superare l'esame.; Mit etwas mehr Anstrengung kannst du die Prüfung bestehen.
 it-gw-0676; Wahl; l'elezione; le elezioni; B1; Grundwortschatz/Gesellschaft; La prossima elezione si terrà a settembre.; Die nächste Wahl findet im September statt.
-it-gw-0677; Angestellter; l'impiegato; il dipendente; B1; Grundwortschatz/Arbeit & Schule; Ogni impiegato ha trenta giorni di ferie all'anno.; Jeder Angestellte bekommt dreißig Tage Urlaub im Jahr.
-it-gw-0678; Arbeitgeber; il datore di lavoro; ; B1; Grundwortschatz/Arbeit & Schule; Il mio datore di lavoro mi permette di lavorare da casa.; Mein Arbeitgeber erlaubt mir, von zu Hause zu arbeiten.
-it-gw-0679; Umwelt; l'ambiente; ; B1; Grundwortschatz/Gesellschaft; Dovremmo tutti fare di più per proteggere l'ambiente.; Wir sollten alle mehr tun, um die Umwelt zu schützen.
+it-gw-0677; Angestellter; l'impiegato; il dipendente, la dipendente, l'impiegata; B1; Grundwortschatz/Arbeit & Schule; Ogni impiegato ha trenta giorni di ferie all'anno.; Jeder Angestellte bekommt dreißig Tage Urlaub im Jahr.
+it-gw-0678; Arbeitgeber; il datore di lavoro; la datrice di lavoro; B1; Grundwortschatz/Arbeit & Schule; Il mio datore di lavoro mi permette di lavorare da casa.; Mein Arbeitgeber erlaubt mir, von zu Hause zu arbeiten.
+it-gw-0679; Umwelt; l'ambiente; i dintorni; B1; Grundwortschatz/Gesellschaft; Dovremmo tutti fare di più per proteggere l'ambiente.; Wir sollten alle mehr tun, um die Umwelt zu schützen.
 it-gw-0680; Ausrüstung; l'attrezzatura; l'equipaggiamento; B1; Grundwortschatz/Arbeit & Schule; I vigili del fuoco hanno controllato la loro attrezzatura prima dell'esercitazione.; Die Feuerwehrleute überprüften ihre Ausrüstung vor der Übung.
-it-gw-0681; Beweis; la prova; ; B1; Grundwortschatz/Abstrakte Begriffe; La polizia non ha trovato nessuna prova contro il giovane.; Die Polizei fand keinen Beweis gegen den jungen Mann.
+it-gw-0681; Beweis; la prova; le prove, la dimostrazione; B1; Grundwortschatz/Abstrakte Begriffe; La polizia non ha trovato nessuna prova contro il giovane.; Die Polizei fand keinen Beweis gegen den jungen Mann.
 it-gw-0682; Ausnahme; l'eccezione; ; B1; Grundwortschatz/Abstrakte Begriffe; C'è un'eccezione a quasi ogni regola.; Es gibt zu fast jeder Regel eine Ausnahme.
 it-gw-0683; Gerücht; la voce; la diceria; B1; Grundwortschatz/Kommunikation; Gira voce che il negozio chiuderà.; Es gibt ein Gerücht, dass der Laden schließt.
 it-gw-0684; Ausrede; la scusa; ; B1; Grundwortschatz/Kommunikation; Trova sempre una scusa per il suo ritardo.; Er findet immer eine Ausrede fürs Zuspätkommen.
@@ -700,8 +700,8 @@ it-gw-0697; Niveau; il livello; ; B1; Grundwortschatz/Abstrakte Begriffe; Il suo
 it-gw-0698; Mehrheit; la maggioranza; ; B1; Grundwortschatz/Gesellschaft; La maggioranza delle persone ha votato per il nuovo piano.; Die Mehrheit der Menschen stimmte für den neuen Plan.
 it-gw-0699; Maßnahme; la misura; il provvedimento; B1; Grundwortschatz/Abstrakte Begriffe; La città ha preso diverse misure per ridurre il traffico.; Die Stadt ergriff mehrere Maßnahmen, um den Verkehr zu verringern.
 it-gw-0700; Erinnerung; il ricordo; la memoria; B1; Grundwortschatz/Gefühle & Meinung; Ho molti ricordi felici della mia infanzia.; Ich habe viele glückliche Erinnerungen an meine Kindheit.
-it-gw-0701; Gelegenheit; l'occasione; l'opportunità; B1; Grundwortschatz/Abstrakte Begriffe; Questo posto è un'ottima occasione per i giovani.; Diese Stelle ist eine großartige Gelegenheit für junge Leute.
-it-gw-0702; Möglichkeit; la possibilità; l'opzione, l'eventualità; B1; Grundwortschatz/Abstrakte Begriffe; C'è la possibilità che il volo venga cancellato.; Es besteht die Möglichkeit, dass der Flug gestrichen wird.
+it-gw-0701; Gelegenheit; l'occasione; l'opportunità, la possibilità; B1; Grundwortschatz/Abstrakte Begriffe; Questo posto è un'ottima occasione per i giovani.; Diese Stelle ist eine großartige Gelegenheit für junge Leute.
+it-gw-0702; Möglichkeit; la possibilità; l'opzione, l'eventualità, l'opportunità, l'occasione; B1; Grundwortschatz/Abstrakte Begriffe; C'è la possibilità che il volo venga cancellato.; Es besteht die Möglichkeit, dass der Flug gestrichen wird.
 it-gw-0703; Zeitraum; il periodo; l'arco di tempo; B1; Grundwortschatz/Abstrakte Begriffe; Il museo è chiuso per un periodo piuttosto lungo.; Das Museum ist für einen längeren Zeitraum geschlossen.
 it-gw-0704; Politiker; il politico; ; B1; Grundwortschatz/Gesellschaft; Il politico ha promesso di costruire più alloggi a prezzi accessibili.; Der Politiker versprach, mehr bezahlbare Wohnungen zu bauen.
 it-gw-0705; Umweltverschmutzung; l'inquinamento; l'inquinamento ambientale; B1; Grundwortschatz/Gesellschaft; L'inquinamento atmosferico è un problema serio nelle grandi città.; Luftverschmutzung ist ein ernstes Problem in großen Städten.
@@ -709,8 +709,8 @@ it-gw-0706; Bevölkerung; la popolazione; ; B1; Grundwortschatz/Gesellschaft; La
 it-gw-0707; Armut; la povertà; ; B1; Grundwortschatz/Gesellschaft; Molti bambini nel mondo vivono ancora in povertà.; Viele Kinder auf der Welt leben immer noch in Armut.
 it-gw-0708; Vorgang; il processo; il procedimento; B1; Grundwortschatz/Abstrakte Begriffe; Imparare una lingua è un processo lento ma gratificante.; Eine Sprache zu lernen ist ein langsamer, aber lohnender Vorgang.
 it-gw-0709; Gewinn; il guadagno; il profitto, l'utile; B1; Grundwortschatz/Arbeit & Schule; Il piccolo negozio ha fatto un buon guadagno l'anno scorso.; Das kleine Geschäft machte letztes Jahr einen guten Gewinn.
-it-gw-0710; Fortschritt; il progresso; i progressi; B1; Grundwortschatz/Abstrakte Begriffe; In questo semestre ha fatto grandi progressi in inglese.; Sie hat in diesem Halbjahr große Fortschritte in Englisch gemacht.
-it-gw-0711; Zweck; lo scopo; il fine; B1; Grundwortschatz/Abstrakte Begriffe; Lo scopo dell'incontro è pianificare il viaggio.; Der Zweck des Treffens ist es, die Reise zu planen.
+it-gw-0710; Fortschritt; il progresso; i progressi, l'avanzamento; B1; Grundwortschatz/Abstrakte Begriffe; In questo semestre ha fatto grandi progressi in inglese.; Sie hat in diesem Halbjahr große Fortschritte in Englisch gemacht.
+it-gw-0711; Zweck; lo scopo; il fine, l'obiettivo, l'intenzione; B1; Grundwortschatz/Abstrakte Begriffe; Lo scopo dell'incontro è pianificare il viaggio.; Der Zweck des Treffens ist es, die Reise zu planen.
 it-gw-0712; Beziehung; il rapporto; la relazione; B1; Grundwortschatz/Gefühle & Meinung; Hanno un rapporto stretto da molti anni.; Sie haben seit vielen Jahren eine enge Beziehung.
 it-gw-0713; Forschung; la ricerca; ; B1; Grundwortschatz/Arbeit & Schule; La ricerca moderna ha cambiato la cura di molte malattie.; Die moderne Forschung hat die Behandlung vieler Krankheiten verändert.
 it-gw-0714; Verantwortung; la responsabilità; ; B1; Grundwortschatz/Abstrakte Begriffe; Come caposquadra ha molta responsabilità.; Als Teamleiterin trägt sie viel Verantwortung.
@@ -747,7 +747,7 @@ it-gw-0744; übrigens; a proposito; tra l'altro; B1; Grundwortschatz/Wendungen, 
 it-gw-0745; bisher; finora; fino ad ora, fino adesso; B1; Grundwortschatz/Wendungen; Finora nessuno si è lamentato delle nuove regole.; Bisher hat sich niemand über die neuen Regeln beschwert.
 it-gw-0746; von nun an; d'ora in poi; da adesso in poi, d'ora in avanti; B1; Grundwortschatz/Wendungen; D'ora in poi risparmierò più soldi ogni mese.; Von nun an werde ich jeden Monat mehr Geld sparen.
 it-gw-0747; sowie; nonché; così come, come pure; B1; Grundwortschatz/Wendungen; Parla francese nonché spagnolo e italiano.; Sie spricht Französisch sowie Spanisch und Italienisch.
-it-gw-0748; gemäß; secondo; in base a, conformemente a; B1; Grundwortschatz/Wendungen; Secondo le previsioni del tempo domani nevicherà.; Gemäß dem Wetterbericht wird es morgen schneien.
+it-gw-0748; gemäß; secondo; in base a, conformemente a, stando a; B1; Grundwortschatz/Wendungen; Secondo le previsioni del tempo domani nevicherà.; Gemäß dem Wetterbericht wird es morgen schneien.
 it-gw-0749; aufgrund; a causa di; per via di, dovuto a; B1; Grundwortschatz/Wendungen; Il volo è stato cancellato a causa della fitta nebbia.; Der Flug wurde aufgrund von dichtem Nebel gestrichen.
 it-gw-0750; spätestens; al più tardi; entro e non oltre; B1; Grundwortschatz/Wendungen; Si prega di inviare la candidatura al più tardi entro lunedì.; Bitte schicken Sie Ihre Bewerbung spätestens bis Montag.
 it-gw-0751; verstreuen; spargere; sparpagliare, disperdere; B2; Grundwortschatz/Verben; Il vento ha sparso le foglie per il cortile.; Der Wind verstreute die Blätter über den Hof.
@@ -756,14 +756,14 @@ it-gw-0753; anerkennen; riconoscere; ; B2; Grundwortschatz/Verben; Dobbiamo rico
 it-gw-0754; verhandeln; negoziare; trattare; B2; Grundwortschatz/Verben; Le due aziende stanno negoziando un nuovo contratto.; Die beiden Firmen verhandeln über einen neuen Vertrag.
 it-gw-0755; verblassen; sbiadire; svanire, affievolirsi; B2; Grundwortschatz/Verben; I vecchi ricordi sbiadiscono lentamente con gli anni.; Alte Erinnerungen verblassen langsam über die Jahre.
 it-gw-0756; überreden; convincere; persuadere; B2; Grundwortschatz/Verben; Mi ha convinto a partecipare all'escursione.; Er überredete mich, bei der Wanderung mitzumachen.
-it-gw-0757; umsetzen; attuare; mettere in pratica, implementare; B2; Grundwortschatz/Verben; Le nuove regole saranno attuate il mese prossimo.; Die neuen Regeln werden nächsten Monat umgesetzt.
+it-gw-0757; umsetzen; attuare; mettere in pratica, implementare, realizzare; B2; Grundwortschatz/Verben; Le nuove regole saranno attuate il mese prossimo.; Die neuen Regeln werden nächsten Monat umgesetzt.
 it-gw-0758; begegnen; incontrare; imbattersi in; B2; Grundwortschatz/Verben; Ha incontrato un vecchio amico alla stazione.; Sie begegnete einem alten Freund am Bahnhof.
 it-gw-0759; wahrnehmen; percepire; notare; B2; Grundwortschatz/Verben; Le persone percepiscono i rischi in modo molto diverso.; Menschen nehmen Risiken sehr unterschiedlich wahr.
 it-gw-0760; rechtfertigen; giustificare; ; B2; Grundwortschatz/Verben; Come puoi giustificare una decisione del genere?; Wie kannst du eine solche Entscheidung rechtfertigen?
 it-gw-0761; vorhersehen; prevedere; ; B2; Grundwortschatz/Verben; Nessuno avrebbe potuto prevedere questo cambiamento improvviso.; Niemand hätte diese plötzliche Veränderung vorhersehen können.
 it-gw-0762; entfalten; svilupparsi; dispiegarsi, svolgersi; B2; Grundwortschatz/Verben; Il piano si è sviluppato esattamente come lei aveva sperato.; Der Plan entfaltete sich genau so, wie sie gehofft hatte.
 it-gw-0763; zähmen; domare; addomesticare; B2; Grundwortschatz/Verben; Ci sono voluti anni per domare il cavallo selvaggio.; Es dauerte Jahre, das wilde Pferd zu zähmen.
-it-gw-0764; zuweisen; assegnare; stanziare, attribuire; B2; Grundwortschatz/Verben; Il comune assegnerà più soldi alle scuole.; Die Stadt wird den Schulen mehr Geld zuweisen.
+it-gw-0764; zuweisen; assegnare; stanziare, attribuire, allocare; B2; Grundwortschatz/Verben; Il comune assegnerà più soldi alle scuole.; Die Stadt wird den Schulen mehr Geld zuweisen.
 it-gw-0765; verzerren; distorcere; ; B2; Grundwortschatz/Verben; Gli altoparlanti economici distorcono il suono ad alto volume.; Billige Lautsprecher verzerren den Klang bei hoher Lautstärke.
 it-gw-0766; entschädigen; risarcire; indennizzare; B2; Grundwortschatz/Verben; La compagnia aerea ci ha risarcito per il volo cancellato.; Die Fluggesellschaft entschädigte uns für den annullierten Flug.
 it-gw-0767; verspotten; deridere; prendere in giro, schernire; B2; Grundwortschatz/Verben; A nessuno piace essere deriso davanti agli altri.; Niemand mag es, vor anderen verspottet zu werden.
@@ -786,8 +786,8 @@ it-gw-0783; pflegen; mantenere; curare, coltivare; B2; Grundwortschatz/Verben; M
 it-gw-0784; entziffern; decifrare; ; B2; Grundwortschatz/Verben; Riuscivo a malapena a decifrare la calligrafia del medico.; Ich konnte die Handschrift des Arztes kaum entziffern.
 it-gw-0785; nachahmen; imitare; copiare; B2; Grundwortschatz/Verben; I bambini spesso imitano il comportamento dei genitori.; Kinder ahmen oft das Verhalten ihrer Eltern nach.
 it-gw-0786; verfolgen; perseguire; seguire, inseguire; B2; Grundwortschatz/Verben; Persegue un'ambiziosa carriera nella scienza.; Sie verfolgt eine ehrgeizige Karriere in der Wissenschaft.
-it-gw-0787; verfeinern; perfezionare; affinare, rifinire; B2; Grundwortschatz/Verben; Abbiamo perfezionato il piano dopo il primo feedback.; Wir haben den Plan nach dem ersten Feedback verfeinert.
-it-gw-0788; andeuten; insinuare; lasciare intendere, alludere a; B2; Grundwortschatz/Verben; Vuoi insinuare che ho fatto un errore?; Willst du andeuten, dass ich einen Fehler gemacht habe?
+it-gw-0787; verfeinern; perfezionare; affinare, rifinire, insaporire, arricchire; B2; Grundwortschatz/Verben; Abbiamo perfezionato il piano dopo il primo feedback.; Wir haben den Plan nach dem ersten Feedback verfeinert.
+it-gw-0788; andeuten; insinuare; lasciare intendere, alludere a, indicare, accennare; B2; Grundwortschatz/Verben; Vuoi insinuare che ho fatto un errore?; Willst du andeuten, dass ich einen Fehler gemacht habe?
 it-gw-0789; überwachen; monitorare; sorvegliare, controllare; B2; Grundwortschatz/Verben; I medici hanno monitorato il paziente per tutta la notte.; Die Ärzte überwachten den Patienten die ganze Nacht.
 it-gw-0790; vernachlässigen; trascurare; ; B2; Grundwortschatz/Verben; Ha trascurato la sua salute nei mesi stressanti.; Er vernachlässigte seine Gesundheit in den stressigen Monaten.
 it-gw-0791; einprägsam; orecchiabile; facile da ricordare, memorabile; B2; Grundwortschatz/Adjektive; La canzone ha una melodia molto orecchiabile.; Das Lied hat eine sehr einprägsame Melodie.
@@ -810,8 +810,8 @@ it-gw-0807; anfällig; predisposto; vulnerabile, soggetto, incline; B2; Grundwor
 it-gw-0808; ehrgeizig; ambizioso; ; B2; Grundwortschatz/Adjektive; Quest'anno si è posto obiettivi molto ambiziosi.; Er hat sich dieses Jahr sehr ehrgeizige Ziele gesetzt.
 it-gw-0809; mahlen; macinare; ; B2; Grundwortschatz/Verben; Ogni mattina macina chicchi di caffè freschi.; Er mahlt jeden Morgen frische Kaffeebohnen.
 it-gw-0810; misstrauisch; diffidente; sospettoso; B2; Grundwortschatz/Adjektive; Il vecchio cane è diffidente verso gli estranei.; Der alte Hund ist Fremden gegenüber misstrauisch.
-it-gw-0811; gleichgültig; indifferente; ; B2; Grundwortschatz/Adjektive; Sembrava del tutto indifferente alle nostre preoccupazioni.; Er schien unseren Sorgen gegenüber völlig gleichgültig.
-it-gw-0812; voreingenommen; prevenuto; di parte, parziale; B2; Grundwortschatz/Adjektive; Un giudice non deve mai essere prevenuto.; Ein Richter darf niemals voreingenommen sein.
+it-gw-0811; gleichgültig; indifferente; disinteressato; B2; Grundwortschatz/Adjektive; Sembrava del tutto indifferente alle nostre preoccupazioni.; Er schien unseren Sorgen gegenüber völlig gleichgültig.
+it-gw-0812; voreingenommen; prevenuto; di parte, parziale, fazioso; B2; Grundwortschatz/Adjektive; Un giudice non deve mai essere prevenuto.; Ein Richter darf niemals voreingenommen sein.
 it-gw-0813; ausgewogen; equilibrato; bilanciato; B2; Grundwortschatz/Adjektive; Un'alimentazione equilibrata ti mantiene sano e in forma.; Eine ausgewogene Ernährung hält dich gesund und fit.
 it-gw-0814; aufschlussreich; rivelatore; illuminante, istruttivo; B2; Grundwortschatz/Adjektive; La lunga intervista è stata rivelatrice sotto molti aspetti.; Das lange Interview war in vielerlei Hinsicht aufschlussreich.
 it-gw-0815; launisch; lunatico; capriccioso, volubile; B2; Grundwortschatz/Adjektive; Gli adolescenti possono essere piuttosto lunatici la mattina.; Teenager können morgens ziemlich launisch sein.
@@ -821,7 +821,7 @@ it-gw-0818; künstlich; artificiale; sintetico; B2; Grundwortschatz/Adjektive; L
 it-gw-0819; greifbar; tangibile; concreto; B2; Grundwortschatz/Adjektive; Il progetto ha finalmente prodotto risultati tangibili.; Das Projekt lieferte endlich greifbare Ergebnisse.
 it-gw-0820; eigenartig; strano; bizzarro, singolare, peculiare; B2; Grundwortschatz/Adjektive; In cucina c'era uno strano odore.; In der Küche lag ein eigenartiger Geruch.
 it-gw-0821; überzeugend; convincente; persuasivo; B2; Grundwortschatz/Adjektive; Ha fornito una spiegazione convincente per il ritardo.; Sie lieferte eine überzeugende Erklärung für die Verspätung.
-it-gw-0822; einfühlsam; empatico; sensibile; B2; Grundwortschatz/Adjektive; Un buon infermiere è paziente ed empatico.; Eine gute Pflegekraft ist geduldig und einfühlsam.
+it-gw-0822; einfühlsam; empatico; sensibile, comprensivo; B2; Grundwortschatz/Adjektive; Un buon infermiere è paziente ed empatico.; Eine gute Pflegekraft ist geduldig und einfühlsam.
 it-gw-0823; abgelegen; isolato; sperduto, remoto; B2; Grundwortschatz/Adjektive; Abitano in un paese isolato in montagna.; Sie wohnen in einem abgelegenen Dorf in den Bergen.
 it-gw-0824; begeistert; entusiasta; entusiasmato; B2; Grundwortschatz/Adjektive, Grundwortschatz/Gefühle & Meinung; I bambini erano entusiasti della gita scolastica.; Die Kinder waren vom Schulausflug begeistert.
 it-gw-0825; wachsam; vigile; attento, all'erta; B2; Grundwortschatz/Adjektive; Sii vigile quando usi le reti Wi-Fi pubbliche.; Sei wachsam, wenn du öffentliche WLAN-Netze nutzt.
@@ -836,8 +836,8 @@ it-gw-0833; angeblich; presumibilmente; a quanto si dice, presuntamente; B2; Gru
 it-gw-0834; letztendlich; in definitiva; alla fine, in fin dei conti, in ultima analisi; B2; Grundwortschatz/Adverbien; In definitiva è una tua libera scelta.; Letztendlich ist es deine eigene freie Entscheidung.
 it-gw-0835; überwiegend; prevalentemente; principalmente, per lo più; B2; Grundwortschatz/Adverbien; Il pubblico era composto prevalentemente da giovani.; Das Publikum bestand überwiegend aus jungen Leuten.
 it-gw-0836; absichtlich; di proposito; deliberatamente, apposta, intenzionalmente; B2; Grundwortschatz/Adverbien; Ha ignorato di proposito le sue ripetute chiamate.; Sie ignorierte seine wiederholten Anrufe absichtlich.
-it-gw-0837; demnach; di conseguenza; pertanto, quindi; B2; Grundwortschatz/Adverbien; La previsione era sbagliata, di conseguenza il piano è stato cambiato.; Die Prognose war falsch, demnach wurde der Plan geändert.
-it-gw-0838; dennoch; tuttavia; ciononostante, comunque; B2; Grundwortschatz/Adverbien; Il compito era difficile, tuttavia l'abbiamo finito.; Die Aufgabe war schwer, dennoch haben wir sie beendet.
+it-gw-0837; demnach; di conseguenza; pertanto, quindi, così, perciò; B2; Grundwortschatz/Adverbien; La previsione era sbagliata, di conseguenza il piano è stato cambiato.; Die Prognose war falsch, demnach wurde der Plan geändert.
+it-gw-0838; dennoch; tuttavia; ciononostante, comunque, eppure; B2; Grundwortschatz/Adverbien; Il compito era difficile, tuttavia l'abbiamo finito.; Die Aufgabe war schwer, dennoch haben wir sie beendet.
 it-gw-0839; schäbig; squallido; malandato, trasandato, malridotto; B2; Grundwortschatz/Adjektive; Da fuori l'albergo sembrava squallido.; Das Hotel sah von außen schäbig aus.
 it-gw-0840; zunehmend; sempre più; ; B2; Grundwortschatz/Adverbien; I clienti ordinano sempre più la spesa online.; Kunden bestellen ihre Lebensmittel zunehmend online.
 it-gw-0841; vermutlich; probabilmente; presumibilmente; B2; Grundwortschatz/Adverbien; Il volo serale sarà probabilmente di nuovo in ritardo.; Der Abendflug wird vermutlich wieder Verspätung haben.
@@ -849,14 +849,14 @@ it-gw-0846; Rückschlag; la battuta d'arresto; il contrattempo, il passo indietr
 it-gw-0847; Voraussetzung; il requisito; il presupposto, la condizione; B2; Grundwortschatz/Abstrakte Begriffe; Una laurea è un requisito per questo posto.; Ein Abschluss ist eine Voraussetzung für diese Stelle.
 it-gw-0848; Einschätzung; la valutazione; la stima; B2; Grundwortschatz/Abstrakte Begriffe; Secondo la mia valutazione il rischio è piuttosto basso.; Nach meiner Einschätzung ist das Risiko eher gering.
 it-gw-0849; Vorwand; il pretesto; la scusa; B2; Grundwortschatz/Abstrakte Begriffe; Ha usato la riunione come pretesto per andarsene.; Er nutzte das Meeting als Vorwand, um zu gehen.
-it-gw-0850; Auswirkung; l'impatto; l'effetto, la ripercussione; B2; Grundwortschatz/Abstrakte Begriffe; La nuova legge ha avuto un enorme impatto sulle piccole imprese.; Das neue Gesetz hatte enorme Auswirkungen auf kleine Betriebe.
+it-gw-0850; Auswirkung; l'impatto; l'effetto, la ripercussione, la conseguenza; B2; Grundwortschatz/Abstrakte Begriffe; La nuova legge ha avuto un enorme impatto sulle piccole imprese.; Das neue Gesetz hatte enorme Auswirkungen auf kleine Betriebe.
 it-gw-0851; Wahrnehmung; la percezione; ; B2; Grundwortschatz/Abstrakte Begriffe; La nostra percezione del tempo cambia con l'età.; Unsere Wahrnehmung der Zeit verändert sich mit dem Alter.
 it-gw-0852; Verpflichtung; l'impegno; l'obbligo; B2; Grundwortschatz/Abstrakte Begriffe; Questo fine settimana ho diversi impegni familiari.; Ich habe an diesem Wochenende mehrere familiäre Verpflichtungen.
-it-gw-0853; Absicht; l'intenzione; lo scopo; B2; Grundwortschatz/Abstrakte Begriffe; Non è mai stata mia intenzione ferirti.; Es war nie meine Absicht, dich zu verletzen.
-it-gw-0854; Annahme (Vermutung); il presupposto; l'ipotesi, la supposizione; B2; Grundwortschatz/Abstrakte Begriffe; La tua conclusione si basa su un presupposto sbagliato.; Deine Schlussfolgerung beruht auf einer falschen Annahme.
+it-gw-0853; Absicht; l'intenzione; lo scopo, l'obiettivo; B2; Grundwortschatz/Abstrakte Begriffe; Non è mai stata mia intenzione ferirti.; Es war nie meine Absicht, dich zu verletzen.
+it-gw-0854; Annahme (Vermutung); il presupposto; l'ipotesi, la supposizione, l'assunto; B2; Grundwortschatz/Abstrakte Begriffe; La tua conclusione si basa su un presupposto sbagliato.; Deine Schlussfolgerung beruht auf einer falschen Annahme.
 it-gw-0855; Einwand; l'obiezione; ; B2; Grundwortschatz/Abstrakte Begriffe, Grundwortschatz/Kommunikation; Ci sono obiezioni a questa proposta?; Gibt es Einwände gegen diesen Vorschlag?
 it-gw-0856; makellos; impeccabile; perfetto, senza difetti; B2; Grundwortschatz/Adjektive; La sua esibizione al concerto è stata semplicemente impeccabile.; Ihr Auftritt beim Konzert war einfach makellos.
-it-gw-0857; Erkenntnis; la conoscenza; la scoperta, l'intuizione, la consapevolezza; B2; Grundwortschatz/Abstrakte Begriffe; Lo studio fornisce nuove conoscenze sul comportamento umano.; Die Studie liefert neue Erkenntnisse über menschliches Verhalten.
+it-gw-0857; Erkenntnis; la conoscenza; la scoperta, l'intuizione, la consapevolezza, la constatazione; B2; Grundwortschatz/Abstrakte Begriffe; Lo studio fornisce nuove conoscenze sul comportamento umano.; Die Studie liefert neue Erkenntnisse über menschliches Verhalten.
 it-gw-0858; Durchbruch; la svolta; il passo avanti decisivo; B2; Grundwortschatz/Abstrakte Begriffe; L'anno scorso i ricercatori hanno fatto una grande svolta.; Die Forscher erzielten letztes Jahr einen großen Durchbruch.
 it-gw-0859; Gewissen; la coscienza; ; B2; Grundwortschatz/Abstrakte Begriffe; La mia coscienza non mi ha permesso di mentirle.; Mein Gewissen erlaubte mir nicht, sie anzulügen.
 it-gw-0860; Hindernis; l'ostacolo; la barriera; B2; Grundwortschatz/Abstrakte Begriffe; La mancanza di soldi è per molti l'ostacolo più grande.; Geldmangel ist für viele das größte Hindernis.
@@ -872,7 +872,7 @@ it-gw-0869; Widerspruch; la contraddizione; ; B2; Grundwortschatz/Abstrakte Begr
 it-gw-0870; üppig; rigoglioso; lussureggiante; B2; Grundwortschatz/Adjektive; Dopo le piogge estive il giardino sembrava rigoglioso.; Der Garten sah nach dem Sommerregen üppig aus.
 it-gw-0871; Zweifel; il dubbio; ; B2; Grundwortschatz/Abstrakte Begriffe; Non c'è alcun dubbio sulla sua onestà.; An ihrer Ehrlichkeit besteht überhaupt kein Zweifel.
 it-gw-0872; Bewusstsein; la consapevolezza; la coscienza; B2; Grundwortschatz/Abstrakte Begriffe; La consapevolezza pubblica sulle questioni climatiche è cresciuta.; Das öffentliche Bewusstsein für Klimafragen ist gewachsen.
-it-gw-0873; Ausmaß; la portata; l'entità, l'ampiezza; B2; Grundwortschatz/Abstrakte Begriffe; L'intera portata del danno è ancora sconosciuta.; Das volle Ausmaß des Schadens ist noch unbekannt.
+it-gw-0873; Ausmaß; la portata; l'entità, l'ampiezza, la misura; B2; Grundwortschatz/Abstrakte Begriffe; L'intera portata del danno è ancora sconosciuta.; Das volle Ausmaß des Schadens ist noch unbekannt.
 it-gw-0874; Bestandteil; la componente; l'elemento, la parte; B2; Grundwortschatz/Abstrakte Begriffe; Il movimento è una componente importante di una vita sana.; Bewegung ist ein wichtiger Bestandteil eines gesunden Lebens.
 it-gw-0875; Gleichgewicht; l'equilibrio; ; B2; Grundwortschatz/Abstrakte Begriffe; Cerca di mantenere un equilibrio tra lavoro e famiglia.; Sie versucht, ein Gleichgewicht zwischen Beruf und Familie zu halten.
 it-gw-0876; Gerechtigkeit; la giustizia; l'equità; B2; Grundwortschatz/Gesellschaft; Molte persone sono scese in piazza per la giustizia.; Viele Menschen gingen für Gerechtigkeit auf die Straße.
@@ -886,17 +886,17 @@ it-gw-0883; Minderheit; la minoranza; ; B2; Grundwortschatz/Gesellschaft; La leg
 it-gw-0884; vorsorglich; per precauzione; precauzionalmente, a scopo precauzionale; B2; Grundwortschatz/Adverbien; Per precauzione abbiamo prenotato un treno prima.; Vorsorglich buchten wir einen früheren Zug.
 it-gw-0885; Wahlrecht; il diritto di voto; il suffragio; B2; Grundwortschatz/Gesellschaft; Le donne hanno ottenuto il diritto di voto nel 1918.; Frauen erhielten 1918 das Wahlrecht.
 it-gw-0886; Öffentlichkeit; l'opinione pubblica; il pubblico; B2; Grundwortschatz/Gesellschaft; Il rapporto segreto non è mai stato mostrato all'opinione pubblica.; Der geheime Bericht wurde der Öffentlichkeit nie gezeigt.
-it-gw-0887; Gemeinschaft; la comunità; ; B2; Grundwortschatz/Gesellschaft; Una comunità forte sostiene i suoi membri più deboli.; Eine starke Gemeinschaft unterstützt ihre schwächsten Mitglieder.
+it-gw-0887; Gemeinschaft; la comunità; il comune; B2; Grundwortschatz/Gesellschaft; Una comunità forte sostiene i suoi membri più deboli.; Eine starke Gemeinschaft unterstützt ihre schwächsten Mitglieder.
 it-gw-0888; Staatsbürgerschaft; la cittadinanza; la nazionalità; B2; Grundwortschatz/Gesellschaft; L'anno scorso ha richiesto la cittadinanza tedesca.; Sie beantragte letztes Jahr die deutsche Staatsbürgerschaft.
 it-gw-0889; Gesetzgebung; la legislazione; ; B2; Grundwortschatz/Gesellschaft; La nuova legislazione entra in vigore a maggio.; Die neue Gesetzgebung tritt im Mai in Kraft.
 it-gw-0890; Lebensstandard; il tenore di vita; il livello di vita; B2; Grundwortschatz/Gesellschaft; Il tenore di vita è aumentato negli ultimi decenni.; Der Lebensstandard ist in den letzten Jahrzehnten gestiegen.
-it-gw-0891; Mitgefühl; la compassione; la comprensione, l'empatia; B2; Grundwortschatz/Gefühle & Meinung; Ha mostrato grande compassione per i rifugiati.; Sie zeigte großes Mitgefühl für die Geflüchteten.
-it-gw-0892; Sehnsucht; la nostalgia; il desiderio struggente, la brama; B2; Grundwortschatz/Gefühle & Meinung; Sentiva una profonda nostalgia della sua patria.; Er spürte eine tiefe Sehnsucht nach seiner Heimat.
+it-gw-0891; Mitgefühl; la compassione; la comprensione, l'empatia, la partecipazione; B2; Grundwortschatz/Gefühle & Meinung; Ha mostrato grande compassione per i rifugiati.; Sie zeigte großes Mitgefühl für die Geflüchteten.
+it-gw-0892; Sehnsucht; la nostalgia; il desiderio struggente, la brama, il desiderio, lo struggimento; B2; Grundwortschatz/Gefühle & Meinung; Sentiva una profonda nostalgia della sua patria.; Er spürte eine tiefe Sehnsucht nach seiner Heimat.
 it-gw-0893; Verzweiflung; la disperazione; ; B2; Grundwortschatz/Gefühle & Meinung; Nella sua disperazione ha chiamato la sua amica più vecchia.; In ihrer Verzweiflung rief sie ihre älteste Freundin an.
 it-gw-0894; Zuversicht; la fiducia; l'ottimismo; B2; Grundwortschatz/Gefühle & Meinung; Guardiamo al futuro con grande fiducia.; Wir blicken mit großer Zuversicht in die Zukunft.
 it-gw-0895; Erleichterung; il sollievo; ; B2; Grundwortschatz/Gefühle & Meinung; Con mio grande sollievo i risultati delle analisi erano negativi.; Zu meiner großen Erleichterung waren die Testergebnisse negativ.
 it-gw-0896; Eifersucht; la gelosia; l'invidia; B2; Grundwortschatz/Gefühle & Meinung; La sua continua gelosia ha distrutto lentamente la relazione.; Seine ständige Eifersucht zerstörte langsam die Beziehung.
-it-gw-0897; Standpunkt; il punto di vista; l'ottica, la prospettiva; B2; Grundwortschatz/Gefühle & Meinung; Prova a vederla dal mio punto di vista.; Versuch, es von meinem Standpunkt aus zu sehen.
+it-gw-0897; Standpunkt; il punto di vista; l'ottica, la prospettiva, l'opinione; B2; Grundwortschatz/Gefühle & Meinung; Prova a vederla dal mio punto di vista.; Versuch, es von meinem Standpunkt aus zu sehen.
 it-gw-0898; Missverständnis; il malinteso; l'equivoco, il fraintendimento; B2; Grundwortschatz/Kommunikation; L'intera lite era basata su un semplice malinteso.; Der ganze Streit beruhte auf einem einfachen Missverständnis.
 it-gw-0899; auf den Punkt bringen; venire al dunque; andare al sodo, arrivare al punto; B2; Grundwortschatz/Wendungen, Grundwortschatz/Kommunikation; Per favore, vieni al dunque, abbiamo poco tempo.; Bitte bring es auf den Punkt, wir haben wenig Zeit.
 it-gw-0900; eine Rolle spielen; avere un ruolo; giocare un ruolo, contare; B2; Grundwortschatz/Wendungen; Il denaro ha un ruolo importante nelle sue decisioni.; Geld spielt bei seinen Entscheidungen eine große Rolle.
@@ -938,7 +938,7 @@ it-gw-0935; zwiespältig; ambivalente; contrastante, contraddittorio; C1; Grundw
 it-gw-0936; gewissenhaft; coscienzioso; scrupoloso, diligente; C1; Grundwortschatz/Adjektive; È una collaboratrice coscienziosa che controlla ogni dettaglio.; Sie ist eine gewissenhafte Mitarbeiterin, die jedes Detail prüft.
 it-gw-0937; unbeholfen; goffo; impacciato, maldestro; C1; Grundwortschatz/Adjektive; Le sue goffe scuse hanno solo peggiorato le cose.; Seine unbeholfene Entschuldigung machte alles nur schlimmer.
 it-gw-0938; durchdacht; ben ponderato; ben studiato, elaborato; C1; Grundwortschatz/Adjektive; Ha presentato un progetto ben ponderato per il festival.; Sie präsentierte ein durchdachtes Konzept für das Festival.
-it-gw-0939; befangen; impacciato; a disagio, inibito; C1; Grundwortschatz/Adjektive; Si sentiva impacciato davanti alla telecamera.; Er fühlte sich vor der Kamera befangen.
+it-gw-0939; befangen; impacciato; a disagio, inibito, imbarazzato, timido; C1; Grundwortschatz/Adjektive; Si sentiva impacciato davanti alla telecamera.; Er fühlte sich vor der Kamera befangen.
 it-gw-0940; ausschlaggebend; decisivo; determinante, cruciale; C1; Grundwortschatz/Adjektive; L'ultimo gol è stato decisivo per il campionato.; Das letzte Tor war ausschlaggebend für die Meisterschaft.
 it-gw-0941; unauffällig; discreto; poco appariscente, inosservato; C1; Grundwortschatz/Adjektive; Il detective ha cercato di restare il più discreto possibile.; Der Detektiv versuchte, möglichst unauffällig zu bleiben.
 it-gw-0942; hartnäckig; persistente; ostinato, tenace; C1; Grundwortschatz/Adjektive; Una tosse persistente dovrebbe essere visitata da un medico.; Ein hartnäckiger Husten sollte von einem Arzt untersucht werden.
@@ -1000,7 +1000,7 @@ it-gw-0997; Zivilcourage; il coraggio civile; il coraggio morale; C2; Grundworts
 it-gw-0998; den Nagel auf den Kopf treffen; colpire nel segno; centrare il punto, cogliere nel segno; C2; Grundwortschatz/Wendungen; La tua breve analisi colpisce nel segno.; Deine kurze Analyse trifft den Nagel auf den Kopf.
 it-gw-0999; etwas auf die lange Bank schieben; rimandare qualcosa alle calende greche; rimandare qualcosa all'infinito, mettere qualcosa nel cassetto; C2; Grundwortschatz/Wendungen; Non rimandare di nuovo le riparazioni alle calende greche.; Schieb die Reparaturen nicht wieder auf die lange Bank.
 it-gw-1000; jemandem reinen Wein einschenken; dire la verità a qualcuno senza giri di parole; parlare chiaro a qualcuno, vuotare il sacco con qualcuno; C2; Grundwortschatz/Wendungen; È ora di dire ai tuoi genitori la verità senza giri di parole.; Es ist Zeit, deinen Eltern reinen Wein einzuschenken.
-it-gw-1001; beanspruchen; rivendicare; reclamare, pretendere; C1; Grundwortschatz/Verben; Entrambi i partiti rivendicano la vittoria.; Beide Parteien beanspruchen den Sieg für sich.
+it-gw-1001; beanspruchen; rivendicare; reclamare, pretendere, esigere; C1; Grundwortschatz/Verben; Entrambi i partiti rivendicano la vittoria.; Beide Parteien beanspruchen den Sieg für sich.
 it-gw-1002; bemängeln; criticare; lamentare, contestare; C1; Grundwortschatz/Verben; Gli ispettori hanno criticato la scarsa igiene in cucina.; Die Prüfer bemängelten die schlechte Hygiene in der Küche.
 it-gw-1003; erörtern; discutere; esaminare, dibattere; C1; Grundwortschatz/Verben; La commissione discuterà a fondo la proposta la settimana prossima.; Der Ausschuss wird den Vorschlag nächste Woche ausführlich erörtern.
 it-gw-1004; einbüßen; perdere; rimetterci; C1; Grundwortschatz/Verben; Dopo lo scandalo il partito ha perso molta fiducia.; Die Partei büßte nach dem Skandal viel Vertrauen ein.

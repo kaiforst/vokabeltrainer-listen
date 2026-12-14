@@ -61,7 +61,7 @@ fb-0059; Verlobung; engagement; ; B2; Alltag/Familie/Partnerschaft; We celebrate
 fb-0060; treu; faithful; loyal; B2; Alltag/Familie/Partnerschaft; He has always been faithful to her.; Er war ihr immer treu.
 fb-0061; untreu; unfaithful; disloyal; B2; Alltag/Familie/Partnerschaft; She left him because he was unfaithful.; Sie verließ ihn, weil er untreu war.
 fb-0062; eifersüchtig; jealous; ; B2; Alltag/Familie/Partnerschaft; He gets jealous when she talks to other men.; Er wird eifersüchtig, wenn sie mit anderen Männern spricht.
-fb-0063; Eifersucht; jealousy; ; B2; Alltag/Familie/Partnerschaft; Jealousy can slowly destroy a good relationship.; Eifersucht kann eine gute Beziehung langsam zerstören.
+fb-0063; Eifersucht; jealousy; envy; B2; Alltag/Familie/Partnerschaft; Jealousy can slowly destroy a good relationship.; Eifersucht kann eine gute Beziehung langsam zerstören.
 fb-0064; Scheidung; divorce; ; B2; Alltag/Familie/Partnerschaft; After the divorce they stayed on friendly terms.; Nach der Scheidung blieben sie freundschaftlich verbunden.
 fb-0065; sich scheiden lassen; to get divorced; to divorce; B2; Alltag/Familie/Partnerschaft; They got divorced after twenty years of marriage.; Sie ließen sich nach zwanzig Ehejahren scheiden.
 fb-0066; Zuneigung; affection; fondness; C1; Alltag/Familie/Partnerschaft; She shows her affection through small kind gestures.; Sie zeigt ihre Zuneigung durch kleine liebevolle Gesten.
@@ -74,7 +74,7 @@ fb-0072; zusammen; together; ; A1; Alltag/Familie/Freundschaft; We spend the who
 fb-0073; Nachbar; neighbour; neighbor; A1; Alltag/Familie/Freundschaft; Our neighbour waters our plants during the holidays.; Unser Nachbar gießt im Urlaub unsere Pflanzen.
 fb-0074; Freundschaft; friendship; ; A2; Alltag/Familie/Freundschaft; Their friendship began in primary school.; Ihre Freundschaft begann in der Grundschule.
 fb-0075; kennen; to know; ; A2; Alltag/Familie/Freundschaft; I have known her since my childhood.; Ich kenne sie seit meiner Kindheit.
-fb-0076; kennenlernen; to get to know; to meet someone; A2; Alltag/Familie/Freundschaft; I would like to get to know your brother.; Ich möchte deinen Bruder gern kennenlernen.
+fb-0076; kennenlernen; to get to know; to meet someone, to meet; A2; Alltag/Familie/Freundschaft; I would like to get to know your brother.; Ich möchte deinen Bruder gern kennenlernen.
 fb-0077; besuchen; to visit; ; A2; Alltag/Familie/Freundschaft; We visit my grandparents every second Sunday.; Wir besuchen meine Großeltern jeden zweiten Sonntag.
 fb-0078; einladen; to invite; ; A2; Alltag/Familie/Freundschaft; She invited all her friends to the party.; Sie lud alle ihre Freunde zur Party ein.
 fb-0079; Einladung; invitation; invite; A2; Alltag/Familie/Freundschaft; Thank you very much for the kind invitation.; Vielen Dank für die freundliche Einladung.
@@ -119,7 +119,7 @@ fb-0117; Witwe; widow; ; C1; Alltag/Familie/Lebensereignisse; The widow still li
 fb-0118; Testament; will; last will; C1; Alltag/Familie/Lebensereignisse; In his will he left everything to his children.; In seinem Testament vermachte er alles seinen Kindern.
 fb-0119; Vermächtnis; legacy; bequest; C2; Alltag/Familie/Lebensereignisse; Her greatest legacy is the garden she planted.; Ihr größtes Vermächtnis ist der Garten, den sie pflanzte.
 fb-0120; entbinden; to give birth; to deliver; C2; Alltag/Familie/Lebensereignisse; She gave birth to healthy twins on Monday.; Am Montag entband sie gesunde Zwillinge.
-fb-0121; helfen; to help; ; A1; Alltag/Familie/Miteinander; I help my grandma with her shopping.; Ich helfe meiner Oma beim Einkaufen.
+fb-0121; helfen; to help; to assist; A1; Alltag/Familie/Miteinander; I help my grandma with her shopping.; Ich helfe meiner Oma beim Einkaufen.
 fb-0122; danken; to thank; ; A1; Alltag/Familie/Miteinander; I want to thank you for your help.; Ich möchte dir für deine Hilfe danken.
 fb-0123; streiten; to argue; to quarrel, to fight; A2; Alltag/Familie/Miteinander; The brothers argue about the computer every day.; Die Brüder streiten jeden Tag um den Computer.
 fb-0124; lachen; to laugh; ; A2; Alltag/Familie/Miteinander; We always laugh a lot with Uncle Peter.; Mit Onkel Peter lachen wir immer viel.
@@ -132,7 +132,7 @@ fb-0130; versprechen; to promise; ; B1; Alltag/Familie/Miteinander; He promised 
 fb-0131; sich entschuldigen; to apologise; to apologize, to say sorry; B1; Alltag/Familie/Miteinander; He apologised for his harsh words.; Er entschuldigte sich für seine harten Worte.
 fb-0132; trösten; to comfort; to console; B1; Alltag/Familie/Miteinander; She comforted the crying child with a story.; Sie tröstete das weinende Kind mit einer Geschichte.
 fb-0133; erziehen; to raise; to bring up, to educate; B1; Alltag/Familie/Miteinander; It is not easy to raise three children.; Es ist nicht leicht, drei Kinder zu erziehen.
-fb-0134; Streit; argument; quarrel, fight, dispute; B1; Alltag/Familie/Miteinander; After the argument they did not speak for days.; Nach dem Streit sprachen sie tagelang nicht miteinander.
+fb-0134; Streit; argument; quarrel, fight, dispute, conflict, disagreement; B1; Alltag/Familie/Miteinander; After the argument they did not speak for days.; Nach dem Streit sprachen sie tagelang nicht miteinander.
 fb-0135; verzeihen; to forgive; to pardon; B2; Alltag/Familie/Miteinander; Can you forgive me for being so late?; Kannst du mir verzeihen, dass ich so spät komme?
 fb-0136; sich vertragen; to make up; to get along again; B2; Alltag/Familie/Miteinander; The sisters always make up after five minutes.; Die Schwestern vertragen sich immer nach fünf Minuten.
 fb-0137; beleidigen; to insult; to offend; B2; Alltag/Familie/Miteinander; He did not mean to insult your cousin.; Er wollte deinen Cousin nicht beleidigen.
@@ -142,7 +142,7 @@ fb-0140; schätzen (jemandes Hilfe schätzen); to appreciate; to value; B2; Allt
 fb-0141; vernachlässigen; to neglect; ; B2; Alltag/Familie/Miteinander; He neglected his friends during the busy years.; Er vernachlässigte seine Freunde in den stressigen Jahren.
 fb-0142; sich versöhnen; to reconcile; to make peace; C1; Alltag/Familie/Miteinander; The brothers reconciled after many years of silence.; Die Brüder versöhnten sich nach vielen Jahren des Schweigens.
 fb-0143; Mitgefühl; compassion; sympathy; C1; Alltag/Familie/Miteinander; She showed great compassion for the grieving family.; Sie zeigte großes Mitgefühl für die trauernde Familie.
-fb-0144; einfühlsam; empathetic; sensitive, understanding; C1; Alltag/Familie/Miteinander; The doctor spoke with the parents in an empathetic way.; Der Arzt sprach einfühlsam mit den Eltern.
+fb-0144; einfühlsam; empathetic; sensitive, understanding, empathic; C1; Alltag/Familie/Miteinander; The doctor spoke with the parents in an empathetic way.; Der Arzt sprach einfühlsam mit den Eltern.
 fb-0145; Rücksicht; consideration; regard; C1; Alltag/Familie/Miteinander; Please show some consideration for your younger siblings.; Nimm bitte Rücksicht auf deine jüngeren Geschwister.
 fb-0146; bevormunden; to patronise; to patronize; C1; Alltag/Familie/Miteinander; She hates it when her parents patronise her.; Sie hasst es, wenn ihre Eltern sie bevormunden.
 fb-0147; sich anvertrauen; to confide in; to open up to; C1; Alltag/Familie/Miteinander; The boy confided in his older sister.; Der Junge vertraute sich seiner älteren Schwester an.

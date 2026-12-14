@@ -2,11 +2,11 @@
 id; Deutsch; Spanisch; Weitere Antworten; Niveau; Themen; Beispiel Spanisch; Beispiel Deutsch
 es-sb-0001; Schule; el colegio; la escuela; A1; Bildung/Schule/Schulformen; Los niños van andando al colegio todas las mañanas.; Die Kinder gehen jeden Morgen zu Fuß zur Schule.
 es-sb-0002; Lehrer; el profesor; la profesora, el maestro, la maestra; A1; Bildung/Schule/Unterricht; Nuestro profesor lo explica todo muy bien.; Unser Lehrer erklärt alles sehr gut.
-es-sb-0003; Schüler; el alumno; la alumna, el estudiante; A1; Bildung/Schule/Unterricht; Cada alumno de la clase tiene un libro.; Jeder Schüler in der Klasse hat ein Buch.
+es-sb-0003; Schüler; el alumno; la alumna, el estudiante, la estudiante; A1; Bildung/Schule/Unterricht; Cada alumno de la clase tiene un libro.; Jeder Schüler in der Klasse hat ein Buch.
 es-sb-0004; Klasse; la clase; el curso; A1; Bildung/Schule/Unterricht; En nuestra clase hay veinticinco niños.; In unserer Klasse sind fünfundzwanzig Kinder.
 es-sb-0005; Buch; el libro; ; A1; Bildung/Schule/Schulsachen; Por favor, abrid el libro por la página diez.; Bitte öffnet euer Buch auf Seite zehn.
 es-sb-0006; Heft; el cuaderno; la libreta; A1; Bildung/Schule/Schulsachen; Escribe las palabras nuevas en tu cuaderno.; Schreib die neuen Wörter in dein Heft.
-es-sb-0007; Stift; el bolígrafo; el boli, la pluma; A1; Bildung/Schule/Schulsachen; ¿Me prestas un bolígrafo?; Kann ich mir einen Stift von dir leihen?
+es-sb-0007; Stift; el bolígrafo; el boli, la pluma, el lápiz; A1; Bildung/Schule/Schulsachen; ¿Me prestas un bolígrafo?; Kann ich mir einen Stift von dir leihen?
 es-sb-0008; Bleistift; el lápiz; ; A1; Bildung/Schule/Schulsachen; Dibujo el cuadro con un lápiz.; Ich zeichne das Bild mit einem Bleistift.
 es-sb-0009; Tafel; la pizarra; el pizarrón; A1; Bildung/Schule/Unterricht; El profesor escribe la fecha en la pizarra.; Der Lehrer schreibt das Datum an die Tafel.
 es-sb-0010; Schultasche; la mochila; la cartera; A1; Bildung/Schule/Schulsachen; Hoy mi mochila pesa mucho.; Meine Schultasche ist heute sehr schwer.
@@ -14,10 +14,10 @@ es-sb-0011; lernen; aprender; estudiar; A1; Bildung/Lernen; Aprendemos diez pala
 es-sb-0012; lesen; leer; ; A1; Bildung/Lernen; Por la noche me gusta leer libros.; Ich lese abends gern Bücher.
 es-sb-0013; schreiben; escribir; ; A1; Bildung/Lernen; Los alumnos escriben un texto corto sobre su familia.; Die Schüler schreiben einen kurzen Text über ihre Familie.
 es-sb-0014; rechnen; calcular; hacer cuentas; A1; Bildung/Lernen; Primero los niños calculan con números pequeños.; Die Kinder rechnen zuerst mit kleinen Zahlen.
-es-sb-0015; fragen; preguntar; ; A1; Bildung/Schule/Unterricht; Siempre puedes preguntar si algo no está claro.; Du kannst immer fragen, wenn etwas unklar ist.
+es-sb-0015; fragen; preguntar; pedir; A1; Bildung/Schule/Unterricht; Siempre puedes preguntar si algo no está claro.; Du kannst immer fragen, wenn etwas unklar ist.
 es-sb-0016; antworten; responder; contestar; A1; Bildung/Schule/Unterricht; Piensa primero y luego responde con frases completas.; Denk zuerst nach und antworte dann in ganzen Sätzen.
-es-sb-0017; Frage; la pregunta; ; A1; Bildung/Schule/Unterricht; Tengo una pregunta sobre los deberes.; Ich habe eine Frage zu den Hausaufgaben.
-es-sb-0018; Antwort; la respuesta; ; A1; Bildung/Schule/Unterricht; La respuesta correcta está en la página siguiente.; Die richtige Antwort steht auf der nächsten Seite.
+es-sb-0017; Frage; la pregunta; la cuestión; A1; Bildung/Schule/Unterricht; Tengo una pregunta sobre los deberes.; Ich habe eine Frage zu den Hausaufgaben.
+es-sb-0018; Antwort; la respuesta; la contestación; A1; Bildung/Schule/Unterricht; La respuesta correcta está en la página siguiente.; Die richtige Antwort steht auf der nächsten Seite.
 es-sb-0019; Hausaufgaben; los deberes; la tarea, las tareas; A1; Bildung/Schule/Unterricht; Hago los deberes después de comer.; Ich mache meine Hausaufgaben nach dem Mittagessen.
 es-sb-0020; Pause (die große Pause); el recreo; el descanso; A1; Bildung/Schule/Unterricht; En el recreo largo jugamos al fútbol.; In der großen Pause spielen wir Fußball.
 es-sb-0021; Mathematik; las matemáticas; las mates; A1; Bildung/Schule/Fächer; Tenemos matemáticas los lunes y los jueves.; Montags und donnerstags haben wir Mathematik.
@@ -37,15 +37,15 @@ es-sb-0034; Stundenplan; el horario; ; A2; Bildung/Schule/Unterricht; El nuevo h
 es-sb-0035; Unterricht; las clases; la clase, la enseñanza; A2; Bildung/Schule/Unterricht; Las clases empiezan a las ocho en punto.; Der Unterricht beginnt pünktlich um acht Uhr.
 es-sb-0036; Note (eine gute Note); la nota; la calificación; A2; Bildung/Schule/Prüfungen; Sacó una buena nota en el examen.; Sie hat eine gute Note im Test bekommen.
 es-sb-0037; Zeugnis (am Ende des Schuljahres); el boletín de notas; las notas; A2; Bildung/Schule/Prüfungen; Les enseñó a sus padres el boletín de notas.; Er zeigte seinen Eltern sein Zeugnis.
-es-sb-0038; Prüfung; el examen; ; A2; Bildung/Schule/Prüfungen; El examen es el próximo viernes por la mañana.; Die Prüfung findet nächsten Freitagmorgen statt.
-es-sb-0039; Test; la prueba; el test, el control; A2; Bildung/Schule/Prüfungen; Cada dos semanas hacemos una prueba corta.; Wir schreiben alle zwei Wochen einen kurzen Test.
+es-sb-0038; Prüfung; el examen; la prueba; A2; Bildung/Schule/Prüfungen; El examen es el próximo viernes por la mañana.; Die Prüfung findet nächsten Freitagmorgen statt.
+es-sb-0039; Test; la prueba; el test, el control, el ensayo; A2; Bildung/Schule/Prüfungen; Cada dos semanas hacemos una prueba corta.; Wir schreiben alle zwei Wochen einen kurzen Test.
 es-sb-0040; bestehen (eine Prüfung bestehen); aprobar; ; A2; Bildung/Schule/Prüfungen; Estoy seguro de que vas a aprobar el examen.; Ich bin sicher, dass du die Prüfung bestehst.
 es-sb-0041; durchfallen; suspender; reprobar; A2; Bildung/Schule/Prüfungen; Nadie quiere suspender la última prueba.; Niemand will beim letzten Test durchfallen.
-es-sb-0042; üben; practicar; ; A2; Bildung/Lernen; Deberías practicar las palabras nuevas todos los días.; Du solltest die neuen Wörter jeden Tag üben.
+es-sb-0042; üben; practicar; ensayar; A2; Bildung/Lernen; Deberías practicar las palabras nuevas todos los días.; Du solltest die neuen Wörter jeden Tag üben.
 es-sb-0043; wiederholen (für die Prüfung wiederholen); repasar; ; A2; Bildung/Lernen; Vamos a repasar la gramática de la semana pasada.; Lass uns die Grammatik von letzter Woche wiederholen.
 es-sb-0044; erklären; explicar; ; A2; Bildung/Schule/Unterricht; ¿Puedes explicar otra vez esta regla, por favor?; Kannst du diese Regel bitte noch einmal erklären?
 es-sb-0045; verstehen; entender; comprender; A2; Bildung/Lernen; No he entendido la última frase.; Ich habe den letzten Satz nicht verstanden.
-es-sb-0046; vergessen; olvidar; olvidarse; A2; Bildung/Lernen; No te olvides los deberes en casa.; Vergiss deine Hausaufgaben nicht zu Hause.
+es-sb-0046; vergessen; olvidar; olvidarse, olvidarse de; A2; Bildung/Lernen; No te olvides los deberes en casa.; Vergiss deine Hausaufgaben nicht zu Hause.
 es-sb-0047; Wörterbuch; el diccionario; ; A2; Bildung/Schule/Schulsachen; Busca la palabra nueva en el diccionario.; Schlag das neue Wort im Wörterbuch nach.
 es-sb-0048; Lineal; la regla; ; A2; Bildung/Schule/Schulsachen; Traza una línea recta con la regla.; Zieh mit dem Lineal eine gerade Linie.
 es-sb-0049; Schere; las tijeras; la tijera; A2; Bildung/Schule/Schulsachen; Recorta el dibujo con las tijeras.; Schneide das Bild mit der Schere aus.
@@ -55,7 +55,7 @@ es-sb-0052; Spitzer; el sacapuntas; ; A2; Bildung/Schule/Schulsachen; Se me ha r
 es-sb-0053; Füller; la pluma estilográfica; la pluma; A2; Bildung/Schule/Schulsachen; En tercero los niños escriben con pluma estilográfica.; In der dritten Klasse schreiben die Kinder mit dem Füller.
 es-sb-0054; Taschenrechner; la calculadora; ; A2; Bildung/Schule/Schulsachen; En este ejercicio puedes usar la calculadora.; Bei dieser Aufgabe darfst du einen Taschenrechner benutzen.
 es-sb-0055; Klassenzimmer; el aula; la clase; A2; Bildung/Schule/Unterricht; Nuestra aula está en la segunda planta.; Unser Klassenzimmer ist im zweiten Stock.
-es-sb-0056; Turnhalle; el gimnasio; el polideportivo; A2; Bildung/Schule/Unterricht; Quedamos en el gimnasio para la clase de educación física.; Wir treffen uns zur Sportstunde in der Turnhalle.
+es-sb-0056; Turnhalle; el gimnasio; el polideportivo, el pabellón deportivo; A2; Bildung/Schule/Unterricht; Quedamos en el gimnasio para la clase de educación física.; Wir treffen uns zur Sportstunde in der Turnhalle.
 es-sb-0057; Schulhof; el patio; el patio del colegio; A2; Bildung/Schule/Unterricht; Los alumnos juegan en el patio durante el recreo.; Die Schüler spielen in der Pause auf dem Schulhof.
 es-sb-0058; Mensa; el comedor; la cafetería, el comedor universitario; A2; Bildung/Universität; Comemos juntos en el comedor.; Wir essen zusammen in der Mensa zu Mittag.
 es-sb-0059; Grundschule; la escuela primaria; la primaria, el colegio; A2; Bildung/Schule/Schulformen; Mi hija ha empezado este año la escuela primaria.; Meine Tochter kam dieses Jahr in die Grundschule.
@@ -65,7 +65,7 @@ es-sb-0062; weiterführende Schule; la educación secundaria; la escuela secunda
 es-sb-0063; Abschluss (einen Schulabschluss machen); el título; la titulación; B1; Bildung/Schule/Prüfungen; Un buen título abre muchas puertas en el futuro.; Ein guter Abschluss öffnet später viele Türen.
 es-sb-0064; Abitur; el bachillerato; la selectividad; B1; Bildung/Schule/Prüfungen; Aprobó el bachillerato con muy buenas notas.; Er hat sein Abitur mit sehr guten Noten bestanden.
 es-sb-0065; Universität; la universidad; ; B1; Bildung/Universität; Estudia Derecho en la universidad de Maguncia.; Sie studiert Jura an der Universität in Mainz.
-es-sb-0066; Student; el estudiante; la estudiante, el universitario, la universitaria; B1; Bildung/Universität; Cuando era estudiante vivía en un piso pequeño.; Als Student wohnte er in einer kleinen Wohnung.
+es-sb-0066; Student; el estudiante; la estudiante, el universitario, la universitaria, el alumno, la alumna; B1; Bildung/Universität; Cuando era estudiante vivía en un piso pequeño.; Als Student wohnte er in einer kleinen Wohnung.
 es-sb-0067; Vorlesung; la clase magistral; la clase, la lección; B1; Bildung/Universität; La clase magistral sobre historia europea empieza a las diez.; Die Vorlesung über europäische Geschichte beginnt um zehn.
 es-sb-0068; Seminar; el seminario; ; B1; Bildung/Universität; En el seminario comentamos un texto cada semana.; Im Seminar besprechen wir jede Woche einen Text.
 es-sb-0069; Semester; el semestre; el cuatrimestre; B1; Bildung/Universität; El nuevo semestre empieza en octubre.; Das neue Semester beginnt im Oktober.
@@ -83,7 +83,7 @@ es-sb-0080; Referat; la exposición; la presentación; B1; Bildung/Schule/Unterr
 es-sb-0081; Notizen; los apuntes; las notas; B1; Bildung/Lernen; Unos buenos apuntes te ayudan mucho antes de los exámenes.; Gute Notizen helfen dir vor Prüfungen sehr.
 es-sb-0082; auswendig lernen; aprender de memoria; memorizar; B1; Bildung/Lernen; Para el lunes tuvimos que aprender de memoria un poema.; Wir mussten für Montag ein Gedicht auswendig lernen.
 es-sb-0083; nachschlagen; buscar; consultar; B1; Bildung/Lernen; Puedes buscar las palabras desconocidas en internet.; Unbekannte Wörter kannst du online nachschlagen.
-es-sb-0084; teilnehmen; participar; tomar parte; B1; Bildung/Schule/Unterricht; Todos los alumnos tienen que participar en la semana de proyectos.; Alle Schüler müssen an der Projektwoche teilnehmen.
+es-sb-0084; teilnehmen; participar; tomar parte, asistir; B1; Bildung/Schule/Unterricht; Todos los alumnos tienen que participar en la semana de proyectos.; Alle Schüler müssen an der Projektwoche teilnehmen.
 es-sb-0085; sich anmelden; inscribirse; matricularse, apuntarse; B1; Bildung/Universität; Puedes inscribirte en el curso hasta el viernes.; Bis Freitag kannst du dich für den Kurs anmelden.
 es-sb-0086; abgeben; entregar; ; B1; Bildung/Universität; Por favor, entrega tu redacción antes de finales de mayo.; Bitte gib deinen Aufsatz bis Ende Mai ab.
 es-sb-0087; korrigieren; corregir; ; B1; Bildung/Schule/Prüfungen; La profesora corrige las pruebas el fin de semana.; Die Lehrerin korrigiert die Tests am Wochenende.
@@ -95,10 +95,10 @@ es-sb-0092; Austauschschüler; el estudiante de intercambio; la estudiante de in
 es-sb-0093; Klassenfahrt; el viaje de estudios; la excursión escolar, el viaje escolar; B1; Bildung/Schule/Unterricht; Este año el viaje de estudios es al mar Báltico.; Die Klassenfahrt geht dieses Jahr an die Ostsee.
 es-sb-0094; Elternabend; la reunión de padres; la reunión de padres y profesores; B1; Bildung/Schule/Unterricht; La próxima reunión de padres es el jueves a las siete.; Der nächste Elternabend ist am Donnerstag um sieben.
 es-sb-0095; Berufsschule; la escuela de formación profesional; el centro de formación profesional, la FP; B1; Bildung/Schule/Schulformen; Los aprendices van a la escuela de formación profesional dos veces por semana.; Auszubildende besuchen zweimal pro Woche die Berufsschule.
-es-sb-0096; Ausbildung; la formación profesional; el aprendizaje, la formación; B2; Bildung/Lernen; Después del colegio empezó una formación profesional de electricista.; Nach der Schule begann sie eine Ausbildung als Elektrikerin.
+es-sb-0096; Ausbildung; la formación profesional; el aprendizaje, la formación, la FP; B2; Bildung/Lernen; Después del colegio empezó una formación profesional de electricista.; Nach der Schule begann sie eine Ausbildung als Elektrikerin.
 es-sb-0097; Schulpflicht; la escolarización obligatoria; la enseñanza obligatoria; B2; Bildung/Bildungspolitik; En Alemania la escolarización obligatoria empieza a los seis años.; In Deutschland beginnt die Schulpflicht mit sechs Jahren.
 es-sb-0098; Lehrplan; el plan de estudios; el currículo, el temario; B2; Bildung/Schule/Unterricht; El nuevo plan de estudios da más peso a las competencias digitales.; Der neue Lehrplan legt mehr Gewicht auf digitale Kompetenzen.
-es-sb-0099; Leistung; el rendimiento; el desempeño; B2; Bildung/Schule/Prüfungen; Su rendimiento mejoró claramente en la segunda mitad del año.; Ihre Leistung verbesserte sich in der zweiten Jahreshälfte deutlich.
+es-sb-0099; Leistung; el rendimiento; el desempeño, el logro, la actuación; B2; Bildung/Schule/Prüfungen; Su rendimiento mejoró claramente en la segunda mitad del año.; Ihre Leistung verbesserte sich in der zweiten Jahreshälfte deutlich.
 es-sb-0100; Bewertung (die Bewertung durch den Lehrer); la evaluación; la calificación; B2; Bildung/Schule/Prüfungen; La evaluación de los trabajos orales suele ser difícil.; Die Bewertung mündlicher Leistungen ist oft schwierig.
 es-sb-0101; Abschlussprüfung; el examen final; ; B2; Bildung/Schule/Prüfungen; El examen final abarca la materia de dos años.; Die Abschlussprüfung umfasst den Stoff von zwei Jahren.
 es-sb-0102; Bachelorarbeit; el trabajo de fin de grado; el TFG; B2; Bildung/Universität; Está escribiendo su trabajo de fin de grado sobre energías renovables.; Er schreibt seine Bachelorarbeit über erneuerbare Energien.
@@ -117,11 +117,11 @@ es-sb-0114; Prüfungsordnung; el reglamento de exámenes; la normativa de evalua
 es-sb-0115; Leistungspunkt; el crédito; el crédito ECTS; B2; Bildung/Universität; Este seminario vale cinco créditos.; Dieses Seminar bringt fünf Leistungspunkte.
 es-sb-0116; Pflichtfach; la asignatura obligatoria; la obligatoria; B2; Bildung/Universität; La estadística es una asignatura obligatoria en esta carrera.; Statistik ist in diesem Studiengang ein Pflichtfach.
 es-sb-0117; Wahlfach; la asignatura optativa; la optativa; B2; Bildung/Universität; Este semestre eligió español como asignatura optativa.; Sie wählte dieses Semester Spanisch als Wahlfach.
-es-sb-0118; Weiterbildung; la formación continua; la formación permanente; B2; Bildung/Lernen; La empresa paga cursos de formación continua.; Die Firma bezahlt Kurse zur Weiterbildung.
+es-sb-0118; Weiterbildung; la formación continua; la formación permanente, el desarrollo profesional; B2; Bildung/Lernen; La empresa paga cursos de formación continua.; Die Firma bezahlt Kurse zur Weiterbildung.
 es-sb-0119; Fernstudium; la educación a distancia; los estudios a distancia; B2; Bildung/Universität; La educación a distancia te permite estudiar mientras trabajas.; Ein Fernstudium lässt dich neben dem Beruf studieren.
-es-sb-0120; Praktikum; las prácticas; la pasantía; B2; Bildung/Universität; Hizo las prácticas en una oficina de ingeniería.; Er machte ein Praktikum in einem Ingenieurbüro.
-es-sb-0121; Bewerbung; la solicitud; la candidatura; B2; Bildung/Universität; Su solicitud para el máster fue aceptada.; Ihre Bewerbung für den Masterstudiengang war erfolgreich.
-es-sb-0122; Lebenslauf; el currículum; el currículum vítae, el CV; B2; Bildung/Universität; Por favor, adjunta tu currículum a la solicitud.; Bitte füge der Bewerbung deinen Lebenslauf bei.
+es-sb-0120; Praktikum; las prácticas; la pasantía, el período de prácticas; B2; Bildung/Universität; Hizo las prácticas en una oficina de ingeniería.; Er machte ein Praktikum in einem Ingenieurbüro.
+es-sb-0121; Bewerbung; la solicitud; la candidatura, la solicitud de empleo; B2; Bildung/Universität; Su solicitud para el máster fue aceptada.; Ihre Bewerbung für den Masterstudiengang war erfolgreich.
+es-sb-0122; Lebenslauf; el currículum; el currículum vítae, el CV, el currículo; B2; Bildung/Universität; Por favor, adjunta tu currículum a la solicitud.; Bitte füge der Bewerbung deinen Lebenslauf bei.
 es-sb-0123; Zulassung (zum Studium); la admisión; ; B2; Bildung/Universität; Todavía espera su admisión en la universidad.; Sie wartet noch auf ihre Zulassung zur Universität.
 es-sb-0124; Einschreibung; la matrícula; la inscripción; B2; Bildung/Universität; El plazo de matrícula termina a mediados de septiembre.; Die Frist für die Einschreibung endet Mitte September.
 es-sb-0125; Abschlussfeier; la ceremonia de graduación; la graduación; B2; Bildung/Universität; Toda la familia fue a su ceremonia de graduación.; Die ganze Familie kam zu ihrer Abschlussfeier.

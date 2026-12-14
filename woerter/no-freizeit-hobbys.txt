@@ -19,9 +19,9 @@ no-fh-0016; Karte (Karten spielen); et spillkort; et kort; A1; Freizeit/Spiele; 
 no-fh-0017; Gitarre; en gitar; ; A1; Freizeit/Musik; Broren min spiller gitar hver kveld.; Mein Bruder spielt jeden Abend Gitarre.
 no-fh-0018; Kino; en kino; ; A1; Freizeit/Ausgehen; Fredag kveld går vi på kino.; Wir gehen am Freitagabend ins Kino.
 no-fh-0019; Geburtstag; en bursdag; en fødselsdag; A1; Freizeit/Feste & Feiern; Bursdagen hennes er i mai i år.; Ihr Geburtstag ist dieses Jahr im Mai.
-no-fh-0020; Geschenk; en gave; en presang; A1; Freizeit/Feste & Feiern; Denne gaven er til lillesøsteren din.; Dieses Geschenk ist für deine kleine Schwester.
+no-fh-0020; Geschenk; en gave; en presang, en present; A1; Freizeit/Feste & Feiern; Denne gaven er til lillesøsteren din.; Dieses Geschenk ist für deine kleine Schwester.
 no-fh-0021; Spaß; en moro; ei moro; A1; Freizeit/Hobbys; Vi hadde det veldig moro ved sjøen.; Wir hatten viel Spaß am See.
-no-fh-0022; hören; å høre på; å lytte til; A1; Freizeit/Musik; Jeg hører på gamle sanger på radioen.; Ich höre alte Lieder im Radio.
+no-fh-0022; hören; å høre på; å lytte til, å høre; A1; Freizeit/Musik; Jeg hører på gamle sanger på radioen.; Ich höre alte Lieder im Radio.
 no-fh-0023; fernsehen; å se på tv; å se tv; A1; Freizeit/Hobbys; Om kveldene ser vi ofte på tv sammen.; Abends sehen wir oft zusammen fern.
 no-fh-0024; kochen; å lage mat; ; A1; Freizeit/Hobbys, Alltag/Essen/Kochen; På søndager lager jeg mat til hele familien.; Sonntags koche ich für die ganze Familie.
 no-fh-0025; Garten; en hage; ; A1; Freizeit/Hobbys; Hun jobber i hagen sin hver helg.; Sie arbeitet jedes Wochenende in ihrem Garten.
@@ -37,7 +37,7 @@ no-fh-0034; sammeln; å samle; ; A2; Freizeit/Hobbys; Onkelen min samler på gam
 no-fh-0035; Sammlung; en samling; ; A2; Freizeit/Hobbys; Samlingen hans av frimerker fyller tre tykke album.; Seine Sammlung von Briefmarken füllt drei dicke Alben.
 no-fh-0036; zeichnen; å tegne; ; A2; Freizeit/Basteln & Handwerk; Hun tegner små dyr i heftet sitt.; Sie zeichnet kleine Tiere in ihr Heft.
 no-fh-0037; basteln; å knutsle; ; A2; Freizeit/Basteln & Handwerk; Barna knutsler med papir og lim.; Die Kinder basteln mit Papier und Kleber.
-no-fh-0038; Ausflug; en utflukt; en tur; A2; Freizeit/Hobbys; På søndag tar vi en utflukt til åsene.; Am Sonntag machen wir einen Ausflug in die Hügel.
+no-fh-0038; Ausflug; en utflukt; en tur, ei reise, en reise; A2; Freizeit/Hobbys; På søndag tar vi en utflukt til åsene.; Am Sonntag machen wir einen Ausflug in die Hügel.
 no-fh-0039; Picknick; en piknik; ; A2; Freizeit/Hobbys; Vi hadde en fin piknik ved elva.; Wir machten ein schönes Picknick am Fluss.
 no-fh-0040; Verein; en forening; en klubb; A2; Freizeit/Hobbys; Han har vært medlem av en sjakkforening i mange år.; Er ist seit Jahren im Schachverein.
 no-fh-0041; Mitglied; et medlem; ; A2; Freizeit/Hobbys; Hvert medlem betaler et lite beløp hvert år.; Jedes Mitglied zahlt jedes Jahr einen kleinen Beitrag.
@@ -65,9 +65,9 @@ no-fh-0062; Kartenspiel; et kortspill; ; B1; Freizeit/Spiele; Dette kortspillet 
 no-fh-0063; Wettbewerb; en konkurranse; ; B1; Freizeit/Spiele; Hun vant førstepremien i konkurransen om beste foto.; Sie gewann den ersten Preis beim Fotowettbewerb.
 no-fh-0064; Turnier; en turnering; ; B1; Freizeit/Spiele; Foreningen arrangerer en sjakkturnering hvert vår.; Der Verein organisiert jedes Frühjahr ein Schachturnier.
 no-fh-0065; Preis (einen Preis gewinnen); en premie; ; B1; Freizeit/Spiele; Premien til vinneren er en helgetur.; Der Preis für den Sieger ist eine Wochenendreise.
-no-fh-0066; Bühne; en scene; ; B1; Freizeit/Musik; Bandet gikk opp på scenen klokka ni.; Die Band betrat um neun die Bühne.
+no-fh-0066; Bühne; en scene; ei scene; B1; Freizeit/Musik; Bandet gikk opp på scenen klokka ni.; Die Band betrat um neun die Bühne.
 no-fh-0067; Auftritt; en opptreden; ; B1; Freizeit/Musik; Den første opptredenen hennes gjorde hele familien stolt.; Ihr erster Auftritt machte die ganze Familie stolz.
-no-fh-0068; Publikum; et publikum; ; B1; Freizeit/Musik; Publikum klappet i nesten ti minutter.; Das Publikum klatschte fast zehn ganze Minuten.
+no-fh-0068; Publikum; et publikum; tilskuere; B1; Freizeit/Musik; Publikum klappet i nesten ti minutter.; Das Publikum klatschte fast zehn ganze Minuten.
 no-fh-0069; Eintrittskarte; en billett; en inngangsbillett; B1; Freizeit/Ausgehen; Jeg har kjøpt to billetter til siste visning.; Ich habe zwei Eintrittskarten für die Spätvorstellung gekauft.
 no-fh-0070; Veranstaltung; et arrangement; ; B1; Freizeit/Ausgehen; Arrangementet finner sted i den gamle fabrikken.; Die Veranstaltung findet in der alten Fabrik statt.
 no-fh-0071; stattfinden; å finne sted; ; B1; Freizeit/Feste & Feiern; Festen finner sted i slutten av august.; Das Fest findet Ende August statt.
@@ -88,7 +88,7 @@ no-fh-0085; Feuerwerk; et fyrverkeri; ; B1; Freizeit/Feste & Feiern; Fyrverkerie
 no-fh-0086; Umzug (der Umzug an Karneval); et opptog; en parade; B1; Freizeit/Feste & Feiern; Det fargerike opptoget går sakte gjennom gamlebyen.; Der bunte Umzug zieht langsam durch die Altstadt.
 no-fh-0087; Kostüm; et kostyme; ; B1; Freizeit/Feste & Feiern; Kostymet hennes vant en liten premie på festen.; Ihr Kostüm gewann einen kleinen Preis auf der Party.
 no-fh-0088; Kneipe; en pub; en kneipe, en bar; B1; Freizeit/Ausgehen; Vi møtes på puben rundt hjørnet.; Wir treffen uns in der Kneipe um die Ecke.
-no-fh-0089; Zuschauer; en tilskuer; ; B1; Freizeit/Ausgehen; Hver tilskuer fikk en gratis drikke før showet.; Jeder Zuschauer bekam vor der Show ein Freigetränk.
+no-fh-0089; Zuschauer; en tilskuer; et publikum, tilskuere, en seer, en tv-seer; B1; Freizeit/Ausgehen; Hver tilskuer fikk en gratis drikke før showet.; Jeder Zuschauer bekam vor der Show ein Freigetränk.
 no-fh-0090; unterhalten; å underholde; ; B1; Freizeit/Ausgehen; Tryllekunstneren underholdt barna i en time.; Der Zauberer unterhielt die Kinder eine Stunde lang.
 no-fh-0091; Unterhaltung (gute Unterhaltung im Kino); en underholdning; ; B1; Freizeit/Ausgehen; Hotellet tilbyr underholdning for både unge og gamle.; Das Hotel bietet Unterhaltung für Jung und Alt.
 no-fh-0092; Entspannung; en avslapping; ; B1; Freizeit/Hobbys; Hagearbeid er ren avslapping for den travle moren min.; Gartenarbeit ist für meine beschäftigte Mutter pure Entspannung.

@@ -26,7 +26,7 @@ nl-al-0023; Bett; het bed; ; A1; Alltag/Zuhause/Möbel; Ik ga om tien uur naar b
 nl-al-0024; Lampe; de lamp; ; A1; Alltag/Zuhause/Möbel; Doe de lamp aan als het donker wordt.; Mach die Lampe an, wenn es dunkel wird.
 nl-al-0025; Sofa; de bank; de sofa; A2; Alltag/Zuhause/Möbel; De kat slaapt alweer op de bank.; Die Katze schläft schon wieder auf dem Sofa.
 nl-al-0026; Schrank; de kast; de kleerkast; A2; Alltag/Zuhause/Möbel; Hang je jas alsjeblieft in de kast.; Häng deine Jacke bitte in den Schrank.
-nl-al-0027; Regal; het rek; de plank, de boekenkast; A2; Alltag/Zuhause/Möbel; De schoenen staan in het rek bij de deur.; Die Schuhe stehen im Regal an der Tür.
+nl-al-0027; Regal; het rek; de plank, de boekenkast, het schap; A2; Alltag/Zuhause/Möbel; De schoenen staan in het rek bij de deur.; Die Schuhe stehen im Regal an der Tür.
 nl-al-0028; Teppich; het tapijt; het vloerkleed, het kleed; A2; Alltag/Zuhause/Möbel; Het nieuwe tapijt laat de kamer warm aanvoelen.; Der neue Teppich lässt den Raum warm wirken.
 nl-al-0029; Spiegel; de spiegel; ; A2; Alltag/Zuhause/Möbel; Ze bekeek zichzelf in de spiegel.; Sie betrachtete sich im Spiegel.
 nl-al-0030; Kissen; het kussen; ; A2; Alltag/Zuhause/Möbel; Hij legde een zacht kussen op de stoel.; Er legte ein weiches Kissen auf den Stuhl.
@@ -43,11 +43,11 @@ nl-al-0040; Löffel; de lepel; ; A1; Alltag/Zuhause/Küche; Voor de soep heb je 
 nl-al-0041; Teller; het bord; ; A1; Alltag/Zuhause/Küche; Zet de borden alsjeblieft op tafel.; Stell bitte die Teller auf den Tisch.
 nl-al-0042; Tasse; het kopje; de kop, de mok; A1; Alltag/Zuhause/Küche; Wil je een kopje thee?; Möchtest du eine Tasse Tee?
 nl-al-0043; Glas; het glas; ; A2; Alltag/Zuhause/Küche; Ze drinkt elke ochtend een glas water.; Sie trinkt jeden Morgen ein Glas Wasser.
-nl-al-0044; Herd; het fornuis; ; A2; Alltag/Zuhause/Küche; De soep staat nog op het fornuis.; Die Suppe steht noch auf dem Herd.
+nl-al-0044; Herd; het fornuis; de kookplaat; A2; Alltag/Zuhause/Küche; De soep staat nog op het fornuis.; Die Suppe steht noch auf dem Herd.
 nl-al-0045; Backofen; de oven; ; A2; Alltag/Zuhause/Küche; De taart moet in de oven bakken.; Der Kuchen muss im Backofen backen.
 nl-al-0046; Mikrowelle; de magnetron; ; A2; Alltag/Zuhause/Küche; Hij heeft de rijst in de magnetron opgewarmd.; Er hat den Reis in der Mikrowelle aufgewärmt.
 nl-al-0047; Topf; de pan; de kookpan; A2; Alltag/Zuhause/Küche; Het water in de pan kookt.; Das Wasser im Topf kocht.
-nl-al-0048; Pfanne; de koekenpan; de braadpan; A2; Alltag/Zuhause/Küche; Ze bakt de eieren in een hete koekenpan.; Sie brät die Eier in einer heißen Pfanne.
+nl-al-0048; Pfanne; de koekenpan; de braadpan, de pan, de bakpan; A2; Alltag/Zuhause/Küche; Ze bakt de eieren in een hete koekenpan.; Sie brät die Eier in einer heißen Pfanne.
 nl-al-0049; Spülmaschine; de vaatwasser; de afwasmachine, de vaatwasmachine; A2; Alltag/Zuhause/Küche; Zet je bord alsjeblieft in de vaatwasser.; Stell deinen Teller bitte in die Spülmaschine.
 nl-al-0050; Wasserkocher; de waterkoker; ; B1; Alltag/Zuhause/Küche; De waterkoker kookt water in twee minuten.; Der Wasserkocher kocht Wasser in zwei Minuten.
 nl-al-0051; Gefrierschrank; de vriezer; de diepvriezer, de vrieskast; B1; Alltag/Zuhause/Küche; In de vriezer ligt nog pizza.; Im Gefrierschrank ist noch Pizza.
@@ -59,12 +59,12 @@ nl-al-0056; Spüle; de gootsteen; de spoelbak; B2; Alltag/Zuhause/Küche; De vui
 nl-al-0057; Dosenöffner; de blikopener; ; B2; Alltag/Zuhause/Küche; Ik kan de blikopener nergens vinden.; Ich kann den Dosenöffner nirgends finden.
 nl-al-0058; Küchenmaschine; de keukenmachine; ; B2; Alltag/Zuhause/Küche; De keukenmachine hakt de groente in seconden fijn.; Die Küchenmaschine zerkleinert das Gemüse in Sekunden.
 nl-al-0059; sauber; schoon; ; A1; Alltag/Zuhause/Haushalt; De keuken is eindelijk weer schoon.; Die Küche ist endlich wieder sauber.
-nl-al-0060; schmutzig; vies; vuil; A1; Alltag/Zuhause/Haushalt; Mijn schoenen zijn vies van de tuin.; Meine Schuhe sind schmutzig vom Garten.
+nl-al-0060; schmutzig; vies; vuil, smerig; A1; Alltag/Zuhause/Haushalt; Mijn schoenen zijn vies van de tuin.; Meine Schuhe sind schmutzig vom Garten.
 nl-al-0061; waschen; wassen; ; A2; Alltag/Zuhause/Haushalt; Ik was mijn kleren op zaterdag.; Ich wasche meine Kleidung samstags.
 nl-al-0062; Waschmaschine; de wasmachine; ; A2; Alltag/Zuhause/Haushalt; De wasmachine draait in de kelder.; Die Waschmaschine läuft im Keller.
 nl-al-0063; putzen; schoonmaken; poetsen; A2; Alltag/Zuhause/Haushalt; We maken elke zaterdag het hele huis schoon.; Wir putzen jeden Samstag das ganze Haus.
 nl-al-0064; aufräumen; opruimen; ; A2; Alltag/Zuhause/Haushalt; Ruim alsjeblieft je kamer op voor het avondeten.; Räum bitte vor dem Abendessen dein Zimmer auf.
-nl-al-0065; Müll; het afval; het vuilnis; A2; Alltag/Zuhause/Haushalt; Kun je alsjeblieft het afval buiten zetten?; Kannst du bitte den Müll rausbringen?
+nl-al-0065; Müll; het afval; het vuilnis, het vuil; A2; Alltag/Zuhause/Haushalt; Kun je alsjeblieft het afval buiten zetten?; Kannst du bitte den Müll rausbringen?
 nl-al-0066; Mülleimer; de vuilnisbak; de prullenbak, de afvalbak; A2; Alltag/Zuhause/Haushalt; De vuilnisbak in de keuken is alweer vol.; Der Mülleimer in der Küche ist schon wieder voll.
 nl-al-0067; Handtuch; de handdoek; ; A2; Alltag/Zuhause/Haushalt; In de badkamer hangt een schone handdoek.; Im Badezimmer hängt ein frisches Handtuch.
 nl-al-0068; Heizung; de verwarming; ; A2; Alltag/Zuhause/Haushalt; Zet de verwarming aan, want het is koud.; Mach die Heizung an, weil es kalt ist.
@@ -90,7 +90,7 @@ nl-al-0087; verstopft; verstopt; ; C1; Alltag/Zuhause/Haushalt; De afvoer in de 
 nl-al-0088; undicht; lek; ; C1; Alltag/Zuhause/Haushalt; De oude kraan is lek en druppelt de hele nacht.; Der alte Wasserhahn ist undicht und tropft die ganze Nacht.
 nl-al-0089; Sicherung (die Sicherung ist durchgebrannt); de zekering; de stop; C1; Alltag/Zuhause/Haushalt; De zekering sloeg door toen ik de oven aanzette.; Die Sicherung flog raus, als ich den Backofen anmachte.
 nl-al-0090; entrümpeln; uitmesten; ontspullen; C2; Alltag/Zuhause/Haushalt; We willen dit weekend de kelder uitmesten.; Wir wollen am Wochenende den Keller entrümpeln.
-nl-al-0091; Werkzeug; het gereedschap; ; A2; Alltag/Zuhause/Werkzeug; Voor dit werk heb je het juiste gereedschap nodig.; Für diese Arbeit brauchst du das richtige Werkzeug.
+nl-al-0091; Werkzeug; het gereedschap; het werktuig, de tool; A2; Alltag/Zuhause/Werkzeug; Voor dit werk heb je het juiste gereedschap nodig.; Für diese Arbeit brauchst du das richtige Werkzeug.
 nl-al-0092; Hammer; de hamer; ; A2; Alltag/Zuhause/Werkzeug; Hij sloeg de spijker er met de hamer in.; Er schlug den Nagel mit dem Hammer ein.
 nl-al-0093; reparieren; repareren; herstellen, maken; B1; Alltag/Zuhause/Werkzeug; Mijn vader kan bijna alles zelf repareren.; Mein Vater kann fast alles selbst reparieren.
 nl-al-0094; Leiter (auf eine Leiter steigen); de ladder; ; B1; Alltag/Zuhause/Werkzeug; Houd de ladder vast terwijl ik omhoogklim.; Halt die Leiter fest, während ich hinaufsteige.
@@ -129,7 +129,7 @@ nl-al-0126; düngen; bemesten; mesten; C2; Alltag/Zuhause/Garten; Je zou de roze
 nl-al-0127; aufstehen (morgens aufstehen); opstaan; ; A1; Alltag/Zuhause/Tagesablauf; Ik sta elke ochtend om zeven uur op.; Ich stehe jeden Morgen um sieben auf.
 nl-al-0128; frühstücken; ontbijten; ; A1; Alltag/Zuhause/Tagesablauf; Op zondag ontbijten we samen.; Sonntags frühstücken wir zusammen.
 nl-al-0129; kochen; koken; ; A1; Alltag/Zuhause/Tagesablauf, Alltag/Essen/Kochen; Vanavond kook ik pasta voor het gezin.; Heute Abend koche ich Nudeln für die Familie.
-nl-al-0130; einkaufen; boodschappen doen; inkopen doen; A1; Alltag/Zuhause/Tagesablauf, Alltag/Einkaufen/Geschäfte; Op vrijdag doen we boodschappen in de supermarkt.; Freitags gehen wir im Supermarkt einkaufen.
+nl-al-0130; einkaufen; boodschappen doen; inkopen doen, winkelen; A1; Alltag/Zuhause/Tagesablauf, Alltag/Einkaufen/Geschäfte; Op vrijdag doen we boodschappen in de supermarkt.; Freitags gehen wir im Supermarkt einkaufen.
 nl-al-0131; duschen; douchen; ; A2; Alltag/Zuhause/Tagesablauf; Hij doucht snel voordat hij naar zijn werk gaat.; Er duscht schnell, bevor er zur Arbeit geht.
 nl-al-0132; aufwachen; wakker worden; ontwaken; A2; Alltag/Zuhause/Tagesablauf; Ik word zelfs in het weekend vroeg wakker.; Ich wache sogar am Wochenende früh auf.
 nl-al-0133; sich anziehen; zich aankleden; ; A2; Alltag/Zuhause/Tagesablauf; Kleed je snel aan, want we vertrekken zo.; Zieh dich schnell an, weil wir gleich losfahren.
@@ -144,7 +144,7 @@ nl-al-0141; ausschlafen; uitslapen; ; B2; Alltag/Zuhause/Tagesablauf; Op zondag 
 nl-al-0142; Gewohnheit; de gewoonte; ; B2; Alltag/Zuhause/Tagesablauf; Lezen voor het slapen is een fijne gewoonte geworden.; Lesen vor dem Schlafen ist eine schöne Gewohnheit geworden.
 nl-al-0143; pendeln; pendelen; forenzen; C1; Alltag/Zuhause/Tagesablauf; Hij pendelt elke dag met de trein naar Frankfurt.; Er pendelt jeden Tag mit dem Zug nach Frankfurt.
 nl-al-0144; Besorgungen machen; boodschappen doen; ; C1; Alltag/Zuhause/Tagesablauf; Ik moet in de stad een paar boodschappen doen.; Ich muss in der Stadt ein paar Besorgungen machen.
-nl-al-0145; Feierabend; het einde van de werkdag; ; C1; Alltag/Zuhause/Tagesablauf; Aan het einde van de werkdag zet ze haar computer uit.; Am Feierabend schaltet sie ihren Computer aus.
+nl-al-0145; Feierabend; het einde van de werkdag; het eind van de werkdag, na het werk; C1; Alltag/Zuhause/Tagesablauf; Aan het einde van de werkdag zet ze haar computer uit.; Am Feierabend schaltet sie ihren Computer aus.
 nl-al-0146; Morgenmuffel; geen ochtendmens; ; C1; Alltag/Zuhause/Tagesablauf; Mijn broer is echt geen ochtendmens.; Mein Bruder ist ein echter Morgenmuffel.
 nl-al-0147; aufschieben; uitstellen; ; C1; Alltag/Zuhause/Tagesablauf; Stel het schoonmaken niet uit tot morgen.; Schieb das Putzen nicht bis morgen auf.
 nl-al-0148; trödeln; treuzelen; ; C2; Alltag/Zuhause/Tagesablauf; Niet treuzelen, we moeten nu weg.; Trödel nicht, wir müssen jetzt los.

@@ -15,13 +15,13 @@ nl-km-0012; Hut; de hoed; ; A1; Alltag/Kleidung/Schuhe & Accessoires; Mijn opa d
 nl-km-0013; Schal; de sjaal; ; A1; Alltag/Kleidung/Schuhe & Accessoires; Ze heeft me met Kerstmis een warme sjaal gegeven.; Sie hat mir zu Weihnachten einen warmen Schal geschenkt.
 nl-km-0014; Handschuh; de handschoen; ; A1; Alltag/Kleidung/Schuhe & Accessoires; Ik heb een handschoen in de sneeuw verloren.; Ich habe einen Handschuh im Schnee verloren.
 nl-km-0015; Gürtel; de riem; de ceintuur, de gordel; A1; Alltag/Kleidung/Schuhe & Accessoires; Hij heeft een nieuwe riem voor zijn broek nodig.; Er braucht einen neuen Gürtel für seine Hose.
-nl-km-0016; Tasche (eine Tasche tragen); de tas; ; A1; Alltag/Kleidung/Schuhe & Accessoires; Haar tas zit vol oude kleren.; Ihre Tasche ist voller alter Kleidung.
+nl-km-0016; Tasche (eine Tasche tragen); de tas; het tasje; A1; Alltag/Kleidung/Schuhe & Accessoires; Haar tas zit vol oude kleren.; Ihre Tasche ist voller alter Kleidung.
 nl-km-0017; Knopf; de knoop; ; A1; Alltag/Kleidung/Kleidungsstücke; Gisteren is er een knoop van mijn jas gevallen.; Gestern ist ein Knopf von meinem Mantel abgefallen.
 nl-km-0018; Stiefel; de laars; ; A1; Alltag/Kleidung/Schuhe & Accessoires; Deze laarzen houden mijn voeten warm en droog.; Diese Stiefel halten meine Füße warm und trocken.
 nl-km-0019; anziehen (eine Jacke anziehen); aantrekken; aandoen; A1; Alltag/Kleidung/Kleidungsstücke; Trek alsjeblieft je schoenen aan voordat we gaan.; Bitte zieh deine Schuhe an, bevor wir gehen.
 nl-km-0020; ausziehen (die Schuhe ausziehen); uittrekken; uitdoen; A1; Alltag/Kleidung/Kleidungsstücke; Trek je natte jas bij de deur uit.; Zieh deine nasse Jacke an der Tür aus.
 nl-km-0021; tragen (eine Brille tragen); dragen; aanhebben; A1; Alltag/Kleidung/Stil; Ze draagt in de zomer graag lichte kleuren.; Sie trägt im Sommer gern helle Farben.
-nl-km-0022; kaufen; kopen; ; A1; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; Ik wil een nieuwe winterjas kopen.; Ich möchte einen neuen Wintermantel kaufen.
+nl-km-0022; kaufen; kopen; aanschaffen; A1; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; Ik wil een nieuwe winterjas kopen.; Ich möchte einen neuen Wintermantel kaufen.
 nl-km-0023; neu; nieuw; ; A1; Alltag/Kleidung/Einkauf & Passform; Mijn nieuwe schoenen zijn nog een beetje stijf.; Meine neuen Schuhe sind noch etwas steif.
 nl-km-0024; alt; oud; ; A1; Alltag/Kleidung/Einkauf & Passform; Deze oude trui is nog steeds mijn lievelingsstuk.; Dieser alte Pullover ist immer noch mein Lieblingsstück.
 nl-km-0025; Farbe (welche Farbe hat das?); de kleur; ; A1; Alltag/Kleidung/Stil; Welke kleur vind je bij overhemden het mooist?; Welche Farbe magst du bei Hemden am liebsten?
@@ -49,10 +49,10 @@ nl-km-0046; Ohrring; de oorbel; ; A2; Alltag/Kleidung/Schuhe & Accessoires; Ze h
 nl-km-0047; Regenschirm; de paraplu; ; A2; Alltag/Kleidung/Schuhe & Accessoires; Neem een paraplu mee, want later kan het gaan regenen.; Nimm einen Regenschirm mit, denn später könnte es regnen.
 nl-km-0048; Geldbeutel; de portemonnee; de beurs; A2; Alltag/Kleidung/Schuhe & Accessoires; Mijn portemonnee zit in mijn jaszak.; Mein Geldbeutel ist in meiner Jackentasche.
 nl-km-0049; Rucksack; de rugzak; de rugtas; A2; Alltag/Kleidung/Schuhe & Accessoires, Reisen/Urlaub/Gepäck; Zijn rugzak is zwaar door de boeken.; Sein Rucksack ist wegen der Bücher schwer.
-nl-km-0050; Größe; de maat; ; A2; Alltag/Kleidung/Einkauf & Passform; Heeft u dit overhemd in maat M?; Haben Sie dieses Hemd in Größe M?
+nl-km-0050; Größe; de maat; de grootte; A2; Alltag/Kleidung/Einkauf & Passform; Heeft u dit overhemd in maat M?; Haben Sie dieses Hemd in Größe M?
 nl-km-0051; anprobieren; passen; aanpassen; A2; Alltag/Kleidung/Einkauf & Passform; Mag ik deze schoenen in het bruin passen?; Kann ich diese Schuhe in Braun anprobieren?
 nl-km-0052; passen; passen; goed zitten; A2; Alltag/Kleidung/Einkauf & Passform; Deze spijkerbroek past perfect in de taille.; Diese Jeans passt an der Taille perfekt.
-nl-km-0053; eng; nauw; krap, strak; A2; Alltag/Kleidung/Einkauf & Passform; De jurk is bij de schouders te nauw.; Das Kleid ist an den Schultern zu eng.
+nl-km-0053; eng; nauw; krap, strak, smal; A2; Alltag/Kleidung/Einkauf & Passform; De jurk is bij de schouders te nauw.; Das Kleid ist an den Schultern zu eng.
 nl-km-0054; weit (eine weite Hose); wijd; ruim; A2; Alltag/Kleidung/Einkauf & Passform; Hij houdt van wijde overhemden in de zomerhitte.; Er mag weite Hemden in der Sommerhitze.
 nl-km-0055; bequem; comfortabel; gemakkelijk; A2; Alltag/Kleidung/Einkauf & Passform; Deze sportschoenen zijn echt comfortabel voor lange wandelingen.; Diese Turnschuhe sind wirklich bequem für lange Spaziergänge.
 nl-km-0056; billig; goedkoop; ; A2; Alltag/Kleidung/Einkauf & Passform; De jas was goedkoop, maar verrassend goed.; Die Jacke war billig, aber überraschend gut.
@@ -80,7 +80,7 @@ nl-km-0077; Absatz (Schuhe mit hohem Absatz); de hak; ; B1; Alltag/Kleidung/Schu
 nl-km-0078; Schnürsenkel; de veter; de schoenveter; B1; Alltag/Kleidung/Schuhe & Accessoires; Je veter zit los, kijk uit dat je niet valt.; Dein Schnürsenkel ist offen, pass auf.
 nl-km-0079; umtauschen; omruilen; ruilen; B1; Alltag/Kleidung/Einkauf & Passform; Kan ik deze trui omruilen voor een grotere?; Kann ich diesen Pullover gegen einen größeren umtauschen?
 nl-km-0080; zurückgeben; terugbrengen; teruggeven, retourneren; B1; Alltag/Kleidung/Einkauf & Passform; U kunt de schoenen binnen twee weken terugbrengen.; Sie können die Schuhe innerhalb von zwei Wochen zurückgeben.
-nl-km-0081; Rabatt; de korting; ; B1; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; Op winterjassen is er een grote korting.; Auf Winterjacken gibt es einen großen Rabatt.
+nl-km-0081; Rabatt; de korting; het rabat; B1; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; Op winterjassen is er een grote korting.; Auf Winterjacken gibt es einen großen Rabatt.
 nl-km-0082; Schaufenster; de etalage; ; B1; Alltag/Kleidung/Einkauf & Passform; De jurk in de etalage viel haar meteen op.; Das Kleid im Schaufenster fiel ihr sofort auf.
 nl-km-0083; Marke; het merk; ; B1; Alltag/Kleidung/Einkauf & Passform; Dit merk staat bekend om zijn goede kwaliteit.; Diese Marke ist für gute Qualität bekannt.
 nl-km-0084; Mode; de mode; ; B1; Alltag/Kleidung/Stil; De mode verandert elk jaar sneller.; Die Mode ändert sich jedes Jahr schneller.
@@ -111,7 +111,7 @@ nl-km-0108; Designer; de ontwerper; de designer, de modeontwerper; B2; Alltag/Kl
 nl-km-0109; Laufsteg; de catwalk; ; B2; Alltag/Kleidung/Mode & Design; De modellen liepen langzaam over de catwalk.; Die Models gingen langsam über den Laufsteg.
 nl-km-0110; Modenschau; de modeshow; ; B2; Alltag/Kleidung/Mode & Design; De modeshow in Milaan duurde twee uur.; Die Modenschau in Mailand dauerte zwei Stunden.
 nl-km-0111; Anprobe; de pasbeurt; het passen; B2; Alltag/Kleidung/Einkauf & Passform; De laatste pasbeurt voor het pak is op maandag.; Die letzte Anprobe für den Anzug ist am Montag.
-nl-km-0112; Maß; de maat; de afmeting; B2; Alltag/Kleidung/Pflege & Schneiderei; De kleermaker nam mijn maten voor het colbert.; Der Schneider nahm für das Jackett meine Maße.
+nl-km-0112; Maß; de maat; de afmeting, de mate; B2; Alltag/Kleidung/Pflege & Schneiderei; De kleermaker nam mijn maten voor het colbert.; Der Schneider nahm für das Jackett meine Maße.
 nl-km-0113; maßgeschneidert; op maat gemaakt; ; B2; Alltag/Kleidung/Pflege & Schneiderei; Hij droeg op de bruiloft een op maat gemaakt pak.; Er trug bei der Hochzeit einen maßgeschneiderten Anzug.
 nl-km-0114; Übergröße; de grote maat; de extra grote maat; B2; Alltag/Kleidung/Einkauf & Passform; De winkel heeft een grote afdeling voor grote maten.; Das Geschäft hat eine große Abteilung für Übergrößen.
 nl-km-0115; dezent; ingetogen; subtiel, discreet; B2; Alltag/Kleidung/Stil; Ze geeft de voorkeur aan ingetogen kleuren zoals beige en grijs.; Sie bevorzugt dezente Farben wie Beige und Grau.

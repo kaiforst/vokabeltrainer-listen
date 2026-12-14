@@ -2,7 +2,7 @@
 id; Deutsch; Italienisch; Weitere Antworten; Niveau; Themen; Beispiel Italienisch; Beispiel Deutsch
 it-wi-0001; Frage; la domanda; il quesito; A1; Wissenschaft/Forschung & Methode; Ogni buon esperimento comincia con una domanda semplice.; Jedes gute Experiment beginnt mit einer einfachen Frage.
 it-wi-0002; Antwort; la risposta; ; A1; Wissenschaft/Forschung & Methode; La scienza non dà sempre una risposta rapida.; Die Wissenschaft gibt nicht immer eine schnelle Antwort.
-it-wi-0003; Test; il test; la prova; A1; Wissenschaft/Forschung & Methode; Il nuovo materiale ha superato ogni test in laboratorio.; Das neue Material bestand jeden Test im Labor.
+it-wi-0003; Test; il test; la prova, la verifica, il compito in classe; A1; Wissenschaft/Forschung & Methode; Il nuovo materiale ha superato ogni test in laboratorio.; Das neue Material bestand jeden Test im Labor.
 it-wi-0004; Wissenschaft; la scienza; ; A2; Wissenschaft/Forschung & Methode; La scienza ci aiuta a capire meglio il mondo.; Die Wissenschaft hilft uns, die Welt besser zu verstehen.
 it-wi-0005; Wissenschaftler; lo scienziato; la scienziata, il ricercatore; A2; Wissenschaft/Forschung & Methode; Lo scienziato ha spiegato i suoi risultati con parole semplici.; Der Wissenschaftler erklärte seine Ergebnisse in einfachen Worten.
 it-wi-0006; Forschung; la ricerca; ; A2; Wissenschaft/Forschung & Methode; La ricerca sulle nuove batterie sta facendo rapidi progressi.; Die Forschung an neuen Batterien macht schnelle Fortschritte.
@@ -14,20 +14,20 @@ it-wi-0011; Entdeckung; la scoperta; ; B1; Wissenschaft/Forschung & Methode; La 
 it-wi-0012; erfinden; inventare; ; A2; Wissenschaft/Forschung & Methode; Vuole inventare una macchina che pulisca i fiumi.; Er will eine Maschine erfinden, die Flüsse reinigt.
 it-wi-0013; Erfindung; l'invenzione; ; B1; Wissenschaft/Forschung & Methode; La stampa a caratteri mobili è stata un'invenzione rivoluzionaria.; Der Buchdruck war eine bahnbrechende Erfindung.
 it-wi-0014; Ergebnis; il risultato; l'esito; A2; Wissenschaft/Forschung & Methode; Il risultato del test ha sorpreso tutti.; Das Ergebnis des Tests überraschte alle.
-it-wi-0015; untersuchen; esaminare; analizzare, studiare; B1; Wissenschaft/Forschung & Methode; Domani il team esaminerà i campioni d'acqua.; Das Team wird die Wasserproben morgen untersuchen.
+it-wi-0015; untersuchen; esaminare; analizzare, studiare, visitare; B1; Wissenschaft/Forschung & Methode; Domani il team esaminerà i campioni d'acqua.; Das Team wird die Wasserproben morgen untersuchen.
 it-wi-0016; Fachzeitschrift; la rivista scientifica; la rivista specializzata; C1; Wissenschaft/Forschung & Methode; Lo studio è uscito su un'importante rivista scientifica.; Die Studie erschien in einer führenden Fachzeitschrift.
 it-wi-0017; Theorie; la teoria; ; B1; Wissenschaft/Forschung & Methode; Una buona teoria si può verificare con gli esperimenti.; Eine gute Theorie lässt sich durch Experimente prüfen.
-it-wi-0018; Methode; il metodo; ; B1; Wissenschaft/Forschung & Methode; Il nuovo metodo fornisce valori molto più precisi.; Die neue Methode liefert viel genauere Werte.
-it-wi-0019; Beweis; la prova; la dimostrazione; B1; Wissenschaft/Forschung & Methode; Per questa affermazione non c'è ancora nessuna prova.; Für diese Behauptung gibt es noch keinen Beweis.
+it-wi-0018; Methode; il metodo; il sistema; B1; Wissenschaft/Forschung & Methode; Il nuovo metodo fornisce valori molto più precisi.; Die neue Methode liefert viel genauere Werte.
+it-wi-0019; Beweis; la prova; la dimostrazione, le prove; B1; Wissenschaft/Forschung & Methode; Per questa affermazione non c'è ancora nessuna prova.; Für diese Behauptung gibt es noch keinen Beweis.
 it-wi-0020; beweisen; dimostrare; provare; B1; Wissenschaft/Forschung & Methode; I dati dimostrano chiaramente che il metodo funziona.; Die Daten beweisen eindeutig, dass die Methode funktioniert.
 it-wi-0021; Hypothese; l'ipotesi; ; B2; Wissenschaft/Forschung & Methode; I risultati non confermano l'ipotesi iniziale.; Die Ergebnisse stützen die ursprüngliche Hypothese nicht.
 it-wi-0022; Daten; i dati; ; B1; Wissenschaft/Forschung & Methode; I sensori raccolgono dati giorno e notte.; Die Sensoren sammeln rund um die Uhr Daten.
 it-wi-0023; messen; misurare; ; A2; Wissenschaft/Forschung & Methode; Misuriamo la temperatura tre volte al giorno.; Wir messen die Temperatur dreimal am Tag.
 it-wi-0024; Messgenauigkeit; la precisione di misura; l'accuratezza di misura, la precisione; C2; Wissenschaft/Forschung & Methode; Il nuovo strumento raddoppia la precisione di misura del sistema.; Das neue Instrument verdoppelt die Messgenauigkeit des Systems.
 it-wi-0025; vergleichen; confrontare; paragonare; A2; Wissenschaft/Forschung & Methode; Gli alunni confrontano i risultati dei due gruppi.; Die Schüler vergleichen die Ergebnisse beider Gruppen.
-it-wi-0026; Annahme (Vermutung); il presupposto; l'assunto, la supposizione; B2; Wissenschaft/Forschung & Methode; Il modello si basa su un presupposto semplice.; Das Modell beruht auf einer einfachen Annahme.
-it-wi-0027; Erkenntnis; la constatazione; la conoscenza, l'intuizione; C1; Wissenschaft/Forschung & Methode; Lo studio ha portato a una constatazione sorprendente sul sonno.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
-it-wi-0028; Gutachten; la perizia; il parere; C1; Wissenschaft/Forschung & Methode; Il tribunale ha richiesto una perizia all'università.; Das Gericht forderte ein Gutachten der Universität an.
+it-wi-0026; Annahme (Vermutung); il presupposto; l'assunto, la supposizione, l'ipotesi; B2; Wissenschaft/Forschung & Methode; Il modello si basa su un presupposto semplice.; Das Modell beruht auf einer einfachen Annahme.
+it-wi-0027; Erkenntnis; la constatazione; la conoscenza, l'intuizione, la scoperta, la consapevolezza; C1; Wissenschaft/Forschung & Methode; Lo studio ha portato a una constatazione sorprendente sul sonno.; Die Studie führte zu einer überraschenden Erkenntnis über den Schlaf.
+it-wi-0028; Gutachten; la perizia; il parere, la relazione di valutazione; C1; Wissenschaft/Forschung & Methode; Il tribunale ha richiesto una perizia all'università.; Das Gericht forderte ein Gutachten der Universität an.
 it-wi-0029; Versuchsreihe; la serie di esperimenti; la serie di prove; C1; Wissenschaft/Forschung & Methode; La lunga serie di esperimenti ha confermato i primi risultati.; Die lange Versuchsreihe bestätigte die ersten Ergebnisse.
 it-wi-0030; Grundlagenforschung; la ricerca di base; la ricerca fondamentale; C2; Wissenschaft/Forschung & Methode; La ricerca di base spesso dà frutti solo dopo decenni.; Grundlagenforschung zahlt sich oft erst nach Jahrzehnten aus.
 it-wi-0031; Licht; la luce; ; A1; Wissenschaft/Physik; La luce è più veloce di qualsiasi altra cosa che conosciamo.; Licht ist schneller als alles andere, das wir kennen.
@@ -51,10 +51,10 @@ it-wi-0048; Quantenmechanik; la meccanica quantistica; ; C1; Wissenschaft/Physik
 it-wi-0049; Relativitätstheorie; la teoria della relatività; la relatività; C1; Wissenschaft/Physik; Einstein pubblicò la sua teoria della relatività nel 1905.; Einstein veröffentlichte seine Relativitätstheorie im Jahr 1905.
 it-wi-0050; Spannung (elektrische Spannung); la tensione; il voltaggio; B2; Wissenschaft/Physik; La tensione in questo cavo è pericolosamente alta.; Die Spannung in diesem Kabel ist gefährlich hoch.
 it-wi-0051; Brechung; la rifrazione; ; C2; Wissenschaft/Physik; La rifrazione della luce fa sembrare piegata la cannuccia.; Die Brechung des Lichts lässt den Strohhalm gebogen aussehen.
-it-wi-0052; Wechselwirkung; l'interazione; ; C1; Wissenschaft/Physik; I ricercatori studiano l'interazione tra luce e materia.; Forscher untersuchen die Wechselwirkung zwischen Licht und Materie.
+it-wi-0052; Wechselwirkung; l'interazione; l'interazione farmacologica; C1; Wissenschaft/Physik; I ricercatori studiano l'interazione tra luce e materia.; Forscher untersuchen die Wechselwirkung zwischen Licht und Materie.
 it-wi-0053; Wasser; l'acqua; ; A1; Wissenschaft/Chemie; L'acqua bolle a cento gradi Celsius.; Wasser kocht bei hundert Grad Celsius.
 it-wi-0054; Luft; l'aria; ; A1; Wissenschaft/Chemie; In montagna l'aria è pulita e fresca.; Die Luft in den Bergen ist sauber und frisch.
-it-wi-0055; Feuer; il fuoco; ; A1; Wissenschaft/Chemie; Il fuoco ha bisogno di ossigeno per continuare a bruciare.; Feuer braucht Sauerstoff, um weiterzubrennen.
+it-wi-0055; Feuer; il fuoco; l'incendio; A1; Wissenschaft/Chemie; Il fuoco ha bisogno di ossigeno per continuare a bruciare.; Feuer braucht Sauerstoff, um weiterzubrennen.
 it-wi-0056; Gold; l'oro; ; A2; Wissenschaft/Chemie; L'oro non arrugginisce e resta lucido.; Gold rostet nicht und bleibt glänzend.
 it-wi-0057; Sauerstoff; l'ossigeno; ; B1; Wissenschaft/Chemie; Il nostro sangue trasporta l'ossigeno in tutto il corpo.; Unser Blut transportiert Sauerstoff durch den ganzen Körper.
 it-wi-0058; Wasserstoff; l'idrogeno; ; B2; Wissenschaft/Chemie; L'idrogeno potrebbe diventare un importante carburante del futuro.; Wasserstoff könnte ein wichtiger Kraftstoff der Zukunft werden.
@@ -85,7 +85,7 @@ it-wi-0082; Gen; il gene; ; B2; Wissenschaft/Biologie; Un singolo gene può infl
 it-wi-0083; Vererbung; l'ereditarietà; la trasmissione ereditaria; B2; Wissenschaft/Biologie; L'ereditarietà spiega perché i figli assomigliano ai genitori.; Die Vererbung erklärt, warum Kinder ihren Eltern ähneln.
 it-wi-0084; Evolution; l'evoluzione; ; B2; Wissenschaft/Biologie; L'evoluzione agisce nell'arco di molti milioni di anni.; Die Evolution wirkt über viele Millionen Jahre.
 it-wi-0085; Art (eine bedrohte Tierart); la specie; ; B1; Wissenschaft/Biologie; Questa specie rara vive solo su un'isola.; Diese seltene Art lebt nur auf einer Insel.
-it-wi-0086; Lebensraum; l'habitat; ; B2; Wissenschaft/Biologie; Le rane stanno perdendo il loro habitat naturale.; Die Frösche verlieren ihren natürlichen Lebensraum.
+it-wi-0086; Lebensraum; l'habitat; lo spazio vitale; B2; Wissenschaft/Biologie; Le rane stanno perdendo il loro habitat naturale.; Die Frösche verlieren ihren natürlichen Lebensraum.
 it-wi-0087; Ökosystem; l'ecosistema; ; B2; Wissenschaft/Biologie; Un bosco è un ecosistema complesso con innumerevoli specie.; Ein Wald ist ein komplexes Ökosystem mit unzähligen Arten.
 it-wi-0088; Stoffwechsel; il metabolismo; ; C1; Wissenschaft/Biologie; L'attività fisica regolare accelera il metabolismo umano.; Regelmäßige Bewegung beschleunigt den menschlichen Stoffwechsel.
 it-wi-0089; Photosynthese; la fotosintesi; ; B2; Wissenschaft/Biologie; Con la fotosintesi le piante verdi producono ossigeno e zucchero.; Grüne Pflanzen erzeugen durch Photosynthese Sauerstoff und Zucker.
@@ -95,7 +95,7 @@ it-wi-0092; Artenvielfalt; la biodiversità; ; C1; Wissenschaft/Biologie; La bio
 it-wi-0093; Erbgut; il patrimonio genetico; il genoma, il materiale genetico; C1; Wissenschaft/Biologie; Il virus introduce il suo patrimonio genetico nella cellula.; Das Virus schleust sein Erbgut in die Zelle ein.
 it-wi-0094; Zellkern; il nucleo cellulare; il nucleo; C1; Wissenschaft/Biologie; Il nucleo cellulare contiene quasi tutta l'informazione genetica.; Der Zellkern enthält fast die gesamte Erbinformation.
 it-wi-0095; Zahl; il numero; ; A1; Wissenschaft/Mathematik; Il sette è il mio numero preferito in ogni gioco.; Sieben ist in jedem Spiel meine Lieblingszahl.
-it-wi-0096; rechnen; calcolare; fare i calcoli; A2; Wissenschaft/Mathematik; Oggi gli alunni calcolano senza calcolatrice.; Die Schüler rechnen heute ohne Taschenrechner.
+it-wi-0096; rechnen; calcolare; fare i calcoli, contare; A2; Wissenschaft/Mathematik; Oggi gli alunni calcolano senza calcolatrice.; Die Schüler rechnen heute ohne Taschenrechner.
 it-wi-0097; zählen; contare; ; A2; Wissenschaft/Mathematik; Il bambino sa contare fino a cento.; Der kleine Junge kann bis hundert zählen.
 it-wi-0098; Prozent; per cento; la percentuale; A2; Wissenschaft/Mathematik; Circa il settanta per cento della Terra è coperto d'acqua.; Etwa siebzig Prozent der Erde sind von Wasser bedeckt.
 it-wi-0099; Hälfte; la metà; ; A2; Wissenschaft/Mathematik; La metà degli alunni ha scelto la seconda risposta.; Die Hälfte der Schüler wählte die zweite Antwort.
@@ -110,7 +110,7 @@ it-wi-0107; Integralrechnung; il calcolo integrale; ; C2; Wissenschaft/Mathemati
 it-wi-0108; Fläche; l'area; la superficie; B1; Wissenschaft/Mathematik; Calcola l'area del rettangolo in metri quadrati.; Berechne die Fläche des Rechtecks in Quadratmetern.
 it-wi-0109; Volumen; il volume; ; B2; Wissenschaft/Mathematik; Il volume del cubo è di otto centimetri cubi.; Das Volumen des Würfels beträgt acht Kubikzentimeter.
 it-wi-0110; Winkel; l'angolo; ; B1; Wissenschaft/Mathematik; Un angolo retto misura esattamente novanta gradi.; Ein rechter Winkel hat genau neunzig Grad.
-it-wi-0111; Statistik; la statistica; ; B2; Wissenschaft/Mathematik; La statistica mostra una chiara tendenza nell'arco di dieci anni.; Die Statistik zeigt einen klaren Trend über zehn Jahre.
+it-wi-0111; Statistik; la statistica; le statistiche; B2; Wissenschaft/Mathematik; La statistica mostra una chiara tendenza nell'arco di dieci anni.; Die Statistik zeigt einen klaren Trend über zehn Jahre.
 it-wi-0112; unendlich; infinito; ; B2; Wissenschaft/Mathematik; La serie dei numeri primi è infinita.; Die Reihe der Primzahlen ist unendlich.
 it-wi-0113; Ableitung; la derivata; ; C2; Wissenschaft/Mathematik; La derivata descrive quanto velocemente cambia una funzione.; Die Ableitung beschreibt, wie schnell sich eine Funktion ändert.
 it-wi-0114; Primzahl; il numero primo; ; C1; Wissenschaft/Mathematik; Diciassette è un numero primo e anche tredici.; Siebzehn ist eine Primzahl und dreizehn auch.
@@ -121,7 +121,7 @@ it-wi-0118; Impfung; la vaccinazione; il vaccino; B1; Wissenschaft/Medizin; La v
 it-wi-0119; Heilung; la cura; la guarigione; B2; Wissenschaft/Medizin; I ricercatori cercano ancora una cura per la malattia.; Forscher suchen noch nach einer Heilung für die Krankheit.
 it-wi-0120; heilen; guarire; ; B1; Wissenschaft/Medizin; Questa piccola ferita guarirà in due settimane.; Diese kleine Wunde heilt innerhalb von zwei Wochen.
 it-wi-0121; Diagnose; la diagnosi; ; B1; Wissenschaft/Medizin; Il medico ha fatto molto rapidamente la diagnosi giusta.; Der Arzt stellte die richtige Diagnose sehr schnell.
-it-wi-0122; Behandlung; il trattamento; la terapia; B1; Wissenschaft/Medizin; Il nuovo trattamento mostra ottimi risultati.; Die neue Behandlung zeigt sehr gute Ergebnisse.
+it-wi-0122; Behandlung; il trattamento; la terapia, la cura; B1; Wissenschaft/Medizin; Il nuovo trattamento mostra ottimi risultati.; Die neue Behandlung zeigt sehr gute Ergebnisse.
 it-wi-0123; Symptom; il sintomo; ; B1; Wissenschaft/Medizin; La febbre è spesso il primo sintomo di un'infezione.; Fieber ist oft das erste Symptom einer Infektion.
 it-wi-0124; Nebenwirkung; l'effetto collaterale; ; B2; Wissenschaft/Medizin; Il mal di testa è un raro effetto collaterale di questo farmaco.; Kopfschmerzen sind eine seltene Nebenwirkung dieses Medikaments.
 it-wi-0125; klinische Studie; lo studio clinico; la sperimentazione clinica; C1; Wissenschaft/Medizin; Il nuovo farmaco viene testato in uno studio clinico.; Das neue Medikament wird in einer klinischen Studie getestet.

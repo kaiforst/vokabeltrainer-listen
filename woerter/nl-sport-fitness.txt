@@ -3,23 +3,23 @@ id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Nieder
 nl-sf-0001; Fußball; voetbal; het voetbal; A1; Freizeit/Sport/Sportarten; We spelen elke zaterdag voetbal in het park.; Wir spielen jeden Samstag im Park Fußball.
 nl-sf-0002; Ball; de bal; ; A1; Freizeit/Sport/Ausrüstung; Gooi me de bal alsjeblieft toe.; Wirf mir bitte den Ball zu.
 nl-sf-0003; schwimmen; zwemmen; ; A1; Freizeit/Sport/Sportarten; Ik zwem elke zomer in het meer.; Ich schwimme jeden Sommer im See.
-nl-sf-0004; laufen; rennen; hardlopen; A1; Freizeit/Sport/Training; Hij rent elke ochtend drie kilometer.; Er läuft jeden Morgen drei Kilometer.
+nl-sf-0004; laufen; rennen; hardlopen, lopen; A1; Freizeit/Sport/Training; Hij rent elke ochtend drie kilometer.; Er läuft jeden Morgen drei Kilometer.
 nl-sf-0005; spielen; spelen; ; A1; Freizeit/Sport/Sportarten; De kinderen spelen na school tennis.; Die Kinder spielen nach der Schule Tennis.
 nl-sf-0006; Tennis; tennis; ; A1; Freizeit/Sport/Sportarten; Ze speelt zondags tennis met haar broer.; Sie spielt sonntags mit ihrem Bruder Tennis.
 nl-sf-0007; Spiel (ein Fußballspiel ansehen); de wedstrijd; ; A1; Freizeit/Sport/Wettkampf; De wedstrijd begint vandaag om drie uur.; Das Spiel beginnt heute um drei Uhr.
 nl-sf-0008; Tor (ein Tor schießen); het doelpunt; de goal, het doel; A1; Freizeit/Sport/Wettkampf; Ons team scoorde in de laatste minuut een doelpunt.; Unsere Mannschaft schoss in der letzten Minute ein Tor.
 nl-sf-0009; Mannschaft; het team; de ploeg, het elftal; A1; Freizeit/Sport/Verein; Ons team traint twee keer per week.; Unsere Mannschaft trainiert zweimal pro Woche.
 nl-sf-0010; gewinnen; winnen; ; A1; Freizeit/Sport/Wettkampf; We willen de volgende wedstrijd winnen.; Wir wollen das nächste Spiel gewinnen.
-nl-sf-0011; verlieren; verliezen; ; A1; Freizeit/Sport/Wettkampf; Niemand verliest graag een belangrijke wedstrijd.; Niemand verliert gern ein wichtiges Spiel.
+nl-sf-0011; verlieren; verliezen; kwijtraken; A1; Freizeit/Sport/Wettkampf; Niemand verliest graag een belangrijke wedstrijd.; Niemand verliert gern ein wichtiges Spiel.
 nl-sf-0012; Sport; de sport; ; A1; Freizeit/Sport/Sportarten; Sport houdt je fit en gezond.; Sport hält dich fit und gesund.
 nl-sf-0013; springen; springen; ; A1; Freizeit/Sport/Training; De kinderen springen over het kleine touw.; Die Kinder springen über das kleine Seil.
 nl-sf-0014; tanzen; dansen; ; A1; Freizeit/Sport/Sportarten; Ze danst elke vrijdag in een groep.; Sie tanzt jeden Freitag in einer Gruppe.
 nl-sf-0015; Fahrrad; de fiets; ; A1; Freizeit/Sport/Ausrüstung; Mijn nieuwe fiets is licht en snel.; Mein neues Fahrrad ist leicht und schnell.
 nl-sf-0016; Rad fahren; fietsen; ; A1; Freizeit/Sport/Sportarten; In de zomer fietsen we naar het meer.; Im Sommer fahren wir mit dem Rad zum See.
 nl-sf-0017; Schwimmbad; het zwembad; ; A1; Freizeit/Sport/Sportarten; Het zwembad gaat 's ochtends om zeven uur open.; Das Schwimmbad öffnet morgens um sieben.
-nl-sf-0018; schnell; snel; ; A1; Freizeit/Sport/Training; Hij is op korte afstanden erg snel.; Er ist auf kurzen Strecken sehr schnell.
-nl-sf-0019; langsam; langzaam; ; A1; Freizeit/Sport/Training; Begin langzaam en word later sneller.; Beginne langsam und werde später schneller.
-nl-sf-0020; stark; sterk; ; A1; Freizeit/Sport/Training; Haar armen zijn sterk van het zwemmen.; Ihre Arme sind vom Schwimmen stark.
+nl-sf-0018; schnell; snel; vlug, hard; A1; Freizeit/Sport/Training; Hij is op korte afstanden erg snel.; Er ist auf kurzen Strecken sehr schnell.
+nl-sf-0019; langsam; langzaam; traag; A1; Freizeit/Sport/Training; Begin langzaam en word later sneller.; Beginne langsam und werde später schneller.
+nl-sf-0020; stark; sterk; krachtig, stevig; A1; Freizeit/Sport/Training; Haar armen zijn sterk van het zwemmen.; Ihre Arme sind vom Schwimmen stark.
 nl-sf-0021; Trainer; de trainer; de coach; A1; Freizeit/Sport/Verein; Onze trainer legt elke oefening heel goed uit.; Unser Trainer erklärt jede Übung sehr gut.
 nl-sf-0022; Training; de training; ; A1; Freizeit/Sport/Training; De training begint om zes uur 's avonds.; Das Training beginnt um sechs Uhr abends.
 nl-sf-0023; Punkt; het punt; ; A1; Freizeit/Sport/Wettkampf; We hebben nog één punt nodig voor de overwinning.; Wir brauchen noch einen Punkt zum Sieg.
@@ -46,7 +46,7 @@ nl-sf-0043; Turnhalle; de gymzaal; de sporthal; A2; Freizeit/Sport/Verein; De gy
 nl-sf-0044; Fitnessstudio; de sportschool; het fitnesscentrum; A2; Freizeit/Sport/Fitnessstudio; Ik ga voor het werk naar de sportschool.; Ich gehe vor der Arbeit ins Fitnessstudio.
 nl-sf-0045; Spieler; de speler; ; A2; Freizeit/Sport/Wettkampf; De beste speler kreeg een kleine prijs.; Der beste Spieler bekam einen kleinen Preis.
 nl-sf-0046; Schiedsrichter; de scheidsrechter; ; A2; Freizeit/Sport/Wettkampf; De scheidsrechter gaf de speler een gele kaart.; Der Schiedsrichter zeigte dem Spieler eine Gelbe Karte.
-nl-sf-0047; Zuschauer; de toeschouwer; de kijker; A2; Freizeit/Sport/Wettkampf; Duizenden toeschouwers zagen de laatste wedstrijd.; Tausende Zuschauer sahen das letzte Spiel.
+nl-sf-0047; Zuschauer; de toeschouwer; de kijker, het publiek, de toeschouwers; A2; Freizeit/Sport/Wettkampf; Duizenden toeschouwers zagen de laatste wedstrijd.; Tausende Zuschauer sahen das letzte Spiel.
 nl-sf-0048; Wettkampf; de wedstrijd; de competitie; A2; Freizeit/Sport/Wettkampf; Ze won haar eerste wedstrijd toen ze twaalf was.; Sie gewann ihren ersten Wettkampf mit zwölf.
 nl-sf-0049; Rennen; de race; de wedren; A2; Freizeit/Sport/Wettkampf; De race start vroeg op zondagochtend.; Das Rennen startet früh am Sonntagmorgen.
 nl-sf-0050; Sieg; de overwinning; de zege; A2; Freizeit/Sport/Wettkampf; Het team vierde de overwinning de hele nacht.; Die Mannschaft feierte den Sieg die ganze Nacht.
@@ -132,7 +132,7 @@ nl-sf-0129; Doping; de doping; ; C1; Freizeit/Sport/Wettkampf; Doping vernietigt
 nl-sf-0130; Dopingkontrolle; de dopingcontrole; de dopingtest; C1; Freizeit/Sport/Wettkampf; De winnaar moest naar de dopingcontrole.; Der Sieger musste zur Dopingkontrolle gehen.
 nl-sf-0131; Sportsgeist; de sportiviteit; ; C1; Freizeit/Sport/Wettkampf; Na de bittere nederlaag toonde hij ware sportiviteit.; Nach der bitteren Niederlage zeigte er wahren Sportsgeist.
 nl-sf-0132; Ehrenamt; het vrijwilligerswerk; ; C1; Freizeit/Sport/Verein; De vereniging draait alleen dankzij vrijwilligerswerk.; Der Verein funktioniert nur dank des Ehrenamts.
-nl-sf-0133; Vorstand; het bestuur; ; C1; Freizeit/Sport/Verein; Het bestuur besloot de gymzaal te renoveren.; Der Vorstand beschloss, die Turnhalle zu renovieren.
+nl-sf-0133; Vorstand; het bestuur; de raad van bestuur, de directie; C1; Freizeit/Sport/Verein; Het bestuur besloot de gymzaal te renoveren.; Der Vorstand beschloss, die Turnhalle zu renovieren.
 nl-sf-0134; Satzung; de statuten; het reglement; C1; Freizeit/Sport/Verein; De statuten leggen het doel van de vereniging vast.; Die Satzung legt den Zweck des Vereins fest.
 nl-sf-0135; Jahreshauptversammlung; de algemene ledenvergadering; de jaarvergadering; C1; Freizeit/Sport/Verein; De algemene ledenvergadering kiest een nieuw bestuur.; Die Jahreshauptversammlung wählt einen neuen Vorstand.
 nl-sf-0136; Nachwuchsförderung; de jeugdopleiding; de talentontwikkeling; C1; Freizeit/Sport/Verein; De vereniging investeert sterk in de jeugdopleiding.; Der Verein investiert stark in die Nachwuchsförderung.

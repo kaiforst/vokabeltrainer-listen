@@ -5,7 +5,7 @@ it-xa-0002; Gästezimmer; la camera degli ospiti; la stanza degli ospiti; A2; Al
 it-xa-0003; Kinderzimmer; la cameretta; la camera dei bambini; A1; Alltag/Zuhause/Räume; I giocattoli sono sparsi in tutta la cameretta.; Die Spielsachen liegen im ganzen Kinderzimmer verstreut.
 it-xa-0004; Dach; il tetto; ; A2; Alltag/Zuhause/Räume; Dopo la tempesta il tetto aveva bisogno di tegole nuove.; Nach dem Sturm brauchte das Dach neue Ziegel.
 it-xa-0005; Haustür; la porta di casa; la porta d'ingresso; A2; Alltag/Zuhause/Räume; Hai chiuso a chiave la porta di casa stamattina?; Hast du heute Morgen die Haustür abgeschlossen?
-it-xa-0006; Briefkasten; la cassetta delle lettere; la cassetta della posta; A2; Alltag/Zuhause/Räume; Nella cassetta delle lettere c'è una lettera per te.; Im Briefkasten ist ein Brief für dich.
+it-xa-0006; Briefkasten; la cassetta delle lettere; la cassetta della posta, la buca delle lettere, la cassetta postale; A2; Alltag/Zuhause/Räume; Nella cassetta delle lettere c'è una lettera per te.; Im Briefkasten ist ein Brief für dich.
 it-xa-0007; Mieter; l'inquilino; l'inquilina; B1; Alltag/Zuhause/Räume; Il nuovo inquilino si trasferisce qui il mese prossimo.; Der neue Mieter zieht nächsten Monat ein.
 it-xa-0008; Vermieter; il padrone di casa; la padrona di casa; B1; Alltag/Zuhause/Räume; Il nostro padrone di casa ha finalmente riparato il riscaldamento.; Unser Vermieter hat endlich die Heizung repariert.
 it-xa-0009; Miete; l'affitto; ; A2; Alltag/Zuhause/Räume; L'affitto di questo appartamento è molto alto.; Die Miete für diese Wohnung ist sehr hoch.
@@ -150,7 +150,7 @@ it-xa-0142; Eintopf; lo stufato; lo spezzatino; B1; Alltag/Essen/Mahlzeiten; Uno
 it-xa-0143; Auflauf; lo sformato; il gratin; B2; Alltag/Essen/Mahlzeiten; Ha fatto uno sformato di verdure con il formaggio sopra.; Sie hat einen Gemüseauflauf mit Käse obendrauf gemacht.
 it-xa-0144; Portion; la porzione; ; A2; Alltag/Essen/Mahlzeiten; Le porzioni in questo ristorante sono enormi.; Die Portionen in diesem Restaurant sind riesig.
 it-xa-0145; Scheibe (eine Scheibe Brot); la fetta; ; A2; Alltag/Essen/Mahlzeiten; Potrei avere un'altra fetta di pane?; Könnte ich noch eine Scheibe Brot haben?
-it-xa-0146; Kantine; la mensa; ; B1; Alltag/Essen/Restaurant; Al lavoro pranziamo in mensa.; Wir essen in der Kantine bei der Arbeit zu Mittag.
+it-xa-0146; Kantine; la mensa; la mensa aziendale; B1; Alltag/Essen/Restaurant; Al lavoro pranziamo in mensa.; Wir essen in der Kantine bei der Arbeit zu Mittag.
 it-xa-0147; Café; il bar; il caffè; A1; Alltag/Essen/Restaurant; Vediamoci al bar all'angolo della strada.; Lass uns im Café an der Ecke treffen.
 it-xa-0148; Bedienung; il servizio; ; B1; Alltag/Essen/Restaurant; Il cibo era buono, ma il servizio era lento.; Das Essen war gut, aber die Bedienung war langsam.
 it-xa-0149; Tagesgericht; il piatto del giorno; ; B1; Alltag/Essen/Restaurant; Il piatto del giorno è il pollo al curry.; Das Tagesgericht ist Hähnchencurry.
@@ -275,7 +275,7 @@ it-xa-0262; Gastgeber; il padrone di casa; la padrona di casa; B1; Alltag/Famili
 it-xa-0263; Besuch; la visita; ; A2; Alltag/Familie/Miteinander; Grazie mille per la tua visita.; Vielen Dank für deinen Besuch.
 it-xa-0264; Mitbewohner; il coinquilino; la coinquilina; B1; Alltag/Familie/Miteinander; Il mio coinquilino non lava mai i piatti.; Mein Mitbewohner spült nie ab.
 it-xa-0265; Umarmung; l'abbraccio; ; A2; Alltag/Familie/Miteinander; Ha dato un forte abbraccio a sua nonna.; Sie gab ihrer Großmutter eine feste Umarmung.
-it-xa-0266; sich verabschieden; salutarsi; congedarsi; A2; Alltag/Familie/Miteinander; Ci siamo salutati alla stazione.; Wir haben uns am Bahnhof verabschiedet.
+it-xa-0266; sich verabschieden; salutarsi; congedarsi, salutare; A2; Alltag/Familie/Miteinander; Ci siamo salutati alla stazione.; Wir haben uns am Bahnhof verabschiedet.
 it-xa-0267; begrüßen; salutare; accogliere; B1; Alltag/Familie/Miteinander; Il padrone di casa salutava ogni ospite alla porta.; Der Gastgeber begrüßte jeden Gast an der Tür.
 it-xa-0268; Erziehung; l'educazione; ; B2; Alltag/Familie/Miteinander; Ha avuto un'educazione molto severa.; Sie hatte eine strenge Erziehung.
 it-xa-0269; Kinderbetreuung; l'assistenza all'infanzia; ; B2; Alltag/Familie/Miteinander; Nelle grandi città è difficile trovare una buona assistenza all'infanzia.; Gute Kinderbetreuung ist in Großstädten schwer zu finden.

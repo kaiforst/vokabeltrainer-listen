@@ -21,7 +21,7 @@ it-et-0018; Gemüse; la verdura; le verdure, gli ortaggi; A1; Alltag/Essen/Leben
 it-et-0019; Saft; il succo; ; A1; Alltag/Essen/Getränke; Il succo d'arancia è più buono quando è fresco.; Orangensaft schmeckt am besten frisch.
 it-et-0020; Bier; la birra; ; A1; Alltag/Essen/Getränke; Ha ordinato una birra fredda al bancone.; Er bestellte ein kaltes Bier an der Theke.
 it-et-0021; Wein; il vino; ; A1; Alltag/Essen/Getränke; Abbiamo bevuto insieme una bottiglia di vino rosso.; Wir haben zusammen eine Flasche Rotwein getrunken.
-it-et-0022; Frühstück; la colazione; ; A1; Alltag/Essen/Mahlzeiten; La colazione è il mio pasto preferito della giornata.; Das Frühstück ist meine Lieblingsmahlzeit des Tages.
+it-et-0022; Frühstück; la colazione; la prima colazione; A1; Alltag/Essen/Mahlzeiten; La colazione è il mio pasto preferito della giornata.; Das Frühstück ist meine Lieblingsmahlzeit des Tages.
 it-et-0023; Mittagessen; il pranzo; ; A1; Alltag/Essen/Mahlzeiten; Il pranzo lo facciamo insieme a mezzogiorno.; Wir essen um zwölf zusammen zu Mittag.
 it-et-0024; essen; mangiare; ; A1; Alltag/Essen/Mahlzeiten; Che cosa vuoi mangiare stasera?; Was möchtest du heute Abend essen?
 it-et-0025; trinken; bere; ; A1; Alltag/Essen/Getränke; D'estate dovresti bere più acqua.; Du solltest im Sommer mehr Wasser trinken.
@@ -41,7 +41,7 @@ it-et-0038; Schokolade; il cioccolato; la cioccolata; A2; Alltag/Essen/Lebensmit
 it-et-0039; Eis (ein Eis essen); il gelato; ; A2; Alltag/Essen/Lebensmittel; I bambini vogliono il gelato dopo cena.; Die Kinder wollen nach dem Abendessen Eis.
 it-et-0040; Honig; il miele; ; A2; Alltag/Essen/Lebensmittel; Mette il miele nel tè.; Sie gibt Honig in ihren Tee.
 it-et-0041; Mehl; la farina; ; A2; Alltag/Essen/Kochen; Per l'impasto ci servono farina e uova.; Wir brauchen Mehl und Eier für den Teig.
-it-et-0042; Öl; l'olio; ; A2; Alltag/Essen/Kochen; Prima scalda un po' d'olio nella padella.; Erhitze zuerst etwas Öl in der Pfanne.
+it-et-0042; Öl; l'olio; il petrolio; A2; Alltag/Essen/Kochen; Prima scalda un po' d'olio nella padella.; Erhitze zuerst etwas Öl in der Pfanne.
 it-et-0043; Pfeffer; il pepe; ; A2; Alltag/Essen/Kochen; Aggiungi sale e pepe alla salsa.; Gib Salz und Pfeffer in die Soße.
 it-et-0044; kochen; cucinare; ; A2; Alltag/Essen/Kochen; Adoro cucinare per i miei amici.; Ich liebe es für meine Freunde zu kochen.
 it-et-0045; backen; cuocere al forno; fare, sfornare; A2; Alltag/Essen/Kochen; Questo fine settimana vogliamo cuocere il pane al forno.; Wir wollen am Wochenende Brot backen.
@@ -61,7 +61,7 @@ it-et-0058; Speisekarte; il menù; il menu, la carta; A2; Alltag/Essen/Restauran
 it-et-0059; bestellen; ordinare; ; A2; Alltag/Essen/Restaurant; Vorrei ordinare il pesce, per favore.; Ich möchte bitte den Fisch bestellen.
 it-et-0060; Rechnung (die Rechnung im Restaurant); il conto; ; A2; Alltag/Essen/Restaurant; Potremmo avere il conto, per favore?; Könnten wir bitte die Rechnung haben?
 it-et-0061; Vorspeise; l'antipasto; ; B1; Alltag/Essen/Restaurant; Come antipasto consiglio la zuppa di pomodoro.; Als Vorspeise empfehle ich die Tomatensuppe.
-it-et-0062; Hauptgericht; il piatto principale; il secondo; B1; Alltag/Essen/Restaurant; Il piatto principale era pesce alla griglia con verdure.; Das Hauptgericht war gegrillter Fisch mit Gemüse.
+it-et-0062; Hauptgericht; il piatto principale; il secondo, la portata principale; B1; Alltag/Essen/Restaurant; Il piatto principale era pesce alla griglia con verdure.; Das Hauptgericht war gegrillter Fisch mit Gemüse.
 it-et-0063; Nachtisch; il dessert; il dolce; B1; Alltag/Essen/Restaurant; Come dessert abbiamo diviso una torta al cioccolato.; Zum Nachtisch teilten wir uns einen Schokoladenkuchen.
 it-et-0064; Trinkgeld; la mancia; ; B1; Alltag/Essen/Restaurant; Ha lasciato una mancia generosa al cameriere.; Er gab dem Kellner ein großzügiges Trinkgeld.
 it-et-0065; reservieren; prenotare; riservare; B1; Alltag/Essen/Restaurant; Vorrei prenotare un tavolo per quattro persone.; Ich möchte einen Tisch für vier Personen reservieren.
@@ -69,8 +69,8 @@ it-et-0066; empfehlen; consigliare; raccomandare; B1; Alltag/Essen/Restaurant; P
 it-et-0067; Rezept (ein Rezept für Kuchen); la ricetta; ; B1; Alltag/Essen/Kochen; Questa ricetta viene dalla mia nonna italiana.; Dieses Rezept stammt von meiner italienischen Großmutter.
 it-et-0068; Zutat; l'ingrediente; ; B1; Alltag/Essen/Kochen; L'ingrediente più importante è l'aglio fresco.; Die wichtigste Zutat ist frischer Knoblauch.
 it-et-0069; würzen; condire; insaporire, speziare; B1; Alltag/Essen/Kochen; Condisci bene la carne prima di friggerla.; Würze das Fleisch gut bevor du es brätst.
-it-et-0070; probieren; assaggiare; provare; B1; Alltag/Essen/Geschmack; Devi assaggiare questo formaggio fantastico.; Du musst diesen fantastischen Käse probieren.
-it-et-0071; schmecken; sapere di; avere un sapore, avere sapore; B1; Alltag/Essen/Geschmack; La salsa dovrebbe avere un sapore leggermente dolce.; Die Soße sollte leicht süß schmecken.
+it-et-0070; probieren; assaggiare; provare, cercare di; B1; Alltag/Essen/Geschmack; Devi assaggiare questo formaggio fantastico.; Du musst diesen fantastischen Käse probieren.
+it-et-0071; schmecken; sapere di; avere un sapore, avere sapore, essere buono, avere un buon sapore, piacere; B1; Alltag/Essen/Geschmack; La salsa dovrebbe avere un sapore leggermente dolce.; Die Soße sollte leicht süß schmecken.
 it-et-0072; süß; dolce; ; B1; Alltag/Essen/Geschmack; Questo dessert è troppo dolce per me.; Dieser Nachtisch ist mir zu süß.
 it-et-0073; sauer (saure Zitronen); acido; aspro; B1; Alltag/Essen/Geschmack; La salsa al limone è piacevolmente acida.; Die Zitronensoße ist angenehm sauer.
 it-et-0074; salzig; salato; ; B1; Alltag/Essen/Geschmack; Le patatine erano decisamente troppo salate.; Die Pommes waren viel zu salzig.
@@ -118,7 +118,7 @@ it-et-0115; Mahlzeit; il pasto; ; B2; Alltag/Essen/Mahlzeiten; Un pasto caldo la
 it-et-0116; Imbiss (eine Wurst am Imbiss); la tavola calda; il chiosco, la friggitoria; B2; Alltag/Essen/Restaurant; Vicino alla stazione c'è una buona tavola calda.; In der Nähe des Bahnhofs gibt es einen guten Imbiss.
 it-et-0117; Feinschmecker; il buongustaio; la buongustaia, il gourmet; B2; Alltag/Essen/Geschmack; Mio zio è un vero buongustaio.; Mein Onkel ist ein echter Feinschmecker.
 it-et-0118; herzhaft; saporito; salato, sostanzioso; B2; Alltag/Essen/Geschmack; Preferisco una colazione saporita e salata a una dolce.; Ich mag herzhaftes Frühstück lieber als süßes.
-it-et-0119; zart; tenero; ; B2; Alltag/Essen/Geschmack; La carne era così tenera che si scioglieva in bocca.; Das Fleisch war so zart dass es zerging.
+it-et-0119; zart; tenero; delicato; B2; Alltag/Essen/Geschmack; La carne era così tenera che si scioglieva in bocca.; Das Fleisch war so zart dass es zerging.
 it-et-0120; knusprig; croccante; ; B2; Alltag/Essen/Geschmack; La pelle dell'anatra era perfettamente croccante.; Die Haut der Ente war perfekt knusprig.
 it-et-0121; saftig; succoso; ; B2; Alltag/Essen/Geschmack; L'arancia era meravigliosamente succosa e dolce.; Die Orange war wunderbar saftig und süß.
 it-et-0122; fade; insipido; scipito, sciapo; B2; Alltag/Essen/Geschmack; Senza erbe aromatiche la salsa è piuttosto insipida.; Ohne Kräuter schmeckt die Soße ziemlich fade.
@@ -130,7 +130,7 @@ it-et-0127; Gaumen; il palato; ; C1; Alltag/Essen/Geschmack; Questo vino convinc
 it-et-0128; Aroma; l'aroma; il profumo; C1; Alltag/Essen/Geschmack; L'aroma del caffè fresco riempiva la cucina.; Das Aroma von frischem Kaffee erfüllte die Küche.
 it-et-0129; Konsistenz; la consistenza; ; C1; Alltag/Essen/Geschmack; La consistenza della mousse era perfettamente liscia.; Die Konsistenz der Mousse war perfekt glatt.
 it-et-0130; anrichten; impiattare; disporre nel piatto; C1; Alltag/Essen/Kochen; Lo chef ama impiattare ogni portata con arte.; Der Koch richtet jedes Gericht gerne kunstvoll an.
-it-et-0131; verfeinern; insaporire; arricchire, affinare; C1; Alltag/Essen/Kochen; Insaporisci la salsa con un po' di panna.; Verfeinere die Soße mit etwas Sahne.
+it-et-0131; verfeinern; insaporire; arricchire, affinare, perfezionare, rifinire; C1; Alltag/Essen/Kochen; Insaporisci la salsa con un po' di panna.; Verfeinere die Soße mit etwas Sahne.
 it-et-0132; einkochen; far ridurre; ridurre, far restringere; C1; Alltag/Essen/Kochen; Fai ridurre il fondo finché si addensa bene.; Koche den Fond ein bis er schön eindickt.
 it-et-0133; marinieren; marinare; ; C1; Alltag/Essen/Kochen; Marina il pollo per tutta la notte con limone ed erbe aromatiche.; Mariniere das Hähnchen über Nacht in Zitrone und Kräutern.
 it-et-0134; pürieren; frullare; passare, ridurre in purea; C1; Alltag/Essen/Kochen; Frulla la zuppa finché è completamente liscia.; Püriere die Suppe bis sie ganz glatt ist.

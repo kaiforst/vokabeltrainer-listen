@@ -2,8 +2,8 @@
 id; Deutsch; Niederländisch; Weitere Antworten; Niveau; Themen; Beispiel Niederländisch; Beispiel Deutsch
 nl-fh-0001; Hobby; de hobby; ; A1; Freizeit/Hobbys; Mijn nieuwe hobby is het schilderen van kleine schilderijtjes.; Mein neues Hobby ist das Malen kleiner Bilder.
 nl-fh-0002; spielen; spelen; ; A1; Freizeit/Spiele; De kinderen spelen elke middag in de tuin.; Die Kinder spielen jeden Nachmittag im Garten.
-nl-fh-0003; Spiel; het spel; ; A1; Freizeit/Spiele; We hebben nog een speler nodig voor dit spel.; Wir brauchen noch einen Spieler für dieses Spiel.
-nl-fh-0004; Musik; de muziek; ; A1; Freizeit/Musik; Ze luistert naar muziek op weg naar huis.; Sie hört Musik auf dem Weg nach Hause.
+nl-fh-0003; Spiel; het spel; de game; A1; Freizeit/Spiele; We hebben nog een speler nodig voor dit spel.; Wir brauchen noch einen Spieler für dieses Spiel.
+nl-fh-0004; Musik; de muziek; muziek; A1; Freizeit/Musik; Ze luistert naar muziek op weg naar huis.; Sie hört Musik auf dem Weg nach Hause.
 nl-fh-0005; singen; zingen; ; A1; Freizeit/Musik; We zingen elke ochtend samen in de keuken.; Wir singen jeden Morgen zusammen in der Küche.
 nl-fh-0006; tanzen; dansen; ; A1; Freizeit/Ausgehen; Ze dansen de hele nacht in de kleine club.; Sie tanzen die ganze Nacht in dem kleinen Club.
 nl-fh-0007; lesen; lezen; ; A1; Freizeit/Lesen; Ik lees een paar bladzijden voor ik ga slapen.; Ich lese ein paar Seiten, bevor ich schlafe.
@@ -28,7 +28,7 @@ nl-fh-0025; Garten; de tuin; ; A1; Freizeit/Hobbys; Ze werkt elk weekend in haar
 nl-fh-0026; Brettspiel; het bordspel; ; A2; Freizeit/Spiele; Op regenachtige dagen spelen we een bordspel.; An Regentagen spielen wir ein Brettspiel.
 nl-fh-0027; Würfel (den Würfel werfen); de dobbelsteen; ; A2; Freizeit/Spiele; Gooi de dobbelsteen en ga drie vakjes vooruit.; Wirf den Würfel und ziehe drei Felder vor.
 nl-fh-0028; gewinnen; winnen; ; A2; Freizeit/Spiele; Ze wil het spel deze keer winnen.; Sie will das Spiel diesmal gewinnen.
-nl-fh-0029; verlieren; verliezen; ; A2; Freizeit/Spiele; Niemand verliest graag twee spelletjes achter elkaar.; Niemand verliert gern zwei Spiele hintereinander.
+nl-fh-0029; verlieren; verliezen; kwijtraken; A2; Freizeit/Spiele; Niemand verliest graag twee spelletjes achter elkaar.; Niemand verliert gern zwei Spiele hintereinander.
 nl-fh-0030; Konzert; het concert; ; A2; Freizeit/Musik; Het concert begint om acht uur in het park.; Das Konzert beginnt um acht im Park.
 nl-fh-0031; Lied; het lied; het liedje; A2; Freizeit/Musik; Dit lied herinnert me aan onze vakantie.; Dieses Lied erinnert mich an unseren Urlaub.
 nl-fh-0032; Klavier; de piano; ; A2; Freizeit/Musik; Ze speelt piano sinds ze zes jaar oud is.; Sie spielt Klavier, seit sie sechs Jahre alt ist.
@@ -37,21 +37,21 @@ nl-fh-0034; sammeln; verzamelen; ; A2; Freizeit/Hobbys; Mijn oom verzamelt oude 
 nl-fh-0035; Sammlung; de verzameling; de collectie; A2; Freizeit/Hobbys; Zijn verzameling postzegels vult drie dikke albums.; Seine Sammlung von Briefmarken füllt drei dicke Alben.
 nl-fh-0036; zeichnen; tekenen; ; A2; Freizeit/Basteln & Handwerk; Ze tekent kleine dieren in haar schrift.; Sie zeichnet kleine Tiere in ihr Heft.
 nl-fh-0037; basteln; knutselen; ; A2; Freizeit/Basteln & Handwerk; De kinderen knutselen met papier en lijm.; Die Kinder basteln mit Papier und Kleber.
-nl-fh-0038; Ausflug; het uitstapje; het uitje; A2; Freizeit/Hobbys; Op zondag maken we een uitstapje naar de heuvels.; Am Sonntag machen wir einen Ausflug in die Hügel.
+nl-fh-0038; Ausflug; het uitstapje; het uitje, de reis, het reisje, de trip; A2; Freizeit/Hobbys; Op zondag maken we een uitstapje naar de heuvels.; Am Sonntag machen wir einen Ausflug in die Hügel.
 nl-fh-0039; Picknick; de picknick; ; A2; Freizeit/Hobbys; We hielden een gezellige picknick aan de rivier.; Wir machten ein schönes Picknick am Fluss.
 nl-fh-0040; Verein; de vereniging; de club; A2; Freizeit/Hobbys; Hij is al jaren lid van de schaakvereniging.; Er ist seit Jahren im Schachverein.
 nl-fh-0041; Mitglied; het lid; ; A2; Freizeit/Hobbys; Elk lid betaalt elk jaar een kleine bijdrage.; Jedes Mitglied zahlt jedes Jahr einen kleinen Beitrag.
 nl-fh-0042; ausgehen; uitgaan; ; A2; Freizeit/Ausgehen; We gaan elke zaterdagavond uit met vrienden.; Wir gehen jeden Samstagabend mit Freunden aus.
 nl-fh-0043; Feier; het feest; ; A2; Freizeit/Feste & Feiern; Het feest duurde tot diep in de nacht.; Die Feier dauerte bis spät in die Nacht.
-nl-fh-0044; feiern; vieren; ; A2; Freizeit/Feste & Feiern; We vieren het einde van het schooljaar.; Wir feiern das Ende des Schuljahres.
-nl-fh-0045; Hochzeit; de bruiloft; ; A2; Freizeit/Feste & Feiern; De bruiloft vindt plaats in een klein dorp.; Die Hochzeit findet in einem kleinen Dorf statt.
+nl-fh-0044; feiern; vieren; feesten; A2; Freizeit/Feste & Feiern; We vieren het einde van het schooljaar.; Wir feiern das Ende des Schuljahres.
+nl-fh-0045; Hochzeit; de bruiloft; de trouwerij, het huwelijk; A2; Freizeit/Feste & Feiern; De bruiloft vindt plaats in een klein dorp.; Die Hochzeit findet in einem kleinen Dorf statt.
 nl-fh-0046; einladen; uitnodigen; ; A2; Freizeit/Feste & Feiern; Ze nodigen dertig gasten uit voor het tuinfeest.; Sie laden dreißig Gäste zur Gartenparty ein.
 nl-fh-0047; Einladung; de uitnodiging; ; A2; Freizeit/Feste & Feiern; De uitnodiging kwam twee weken voor het feest.; Die Einladung kam zwei Wochen vor der Party.
 nl-fh-0048; Gast; de gast; ; A2; Freizeit/Feste & Feiern; Elke gast bracht een klein cadeautje mee.; Jeder Gast brachte ein kleines Geschenk mit.
 nl-fh-0049; Spielplatz; de speeltuin; de speelplaats; A2; Freizeit/Spiele; De speeltuin achter de school is altijd vol.; Der Spielplatz hinter der Schule ist immer voll.
 nl-fh-0050; Puzzle; de puzzel; de legpuzzel; A2; Freizeit/Spiele; Deze puzzel heeft duizend kleine stukjes.; Dieses Puzzle hat tausend kleine Teile.
 nl-fh-0051; Comic; het stripboek; de strip; A2; Freizeit/Lesen; Hij leest in de trein naar huis een stripboek.; Er liest im Zug nach Hause einen Comic.
-nl-fh-0052; Zeitschrift; het tijdschrift; het blad; A2; Freizeit/Lesen; Ze koopt elke maand een tijdschrift over tuinen.; Sie kauft jeden Monat eine Zeitschrift über Gärten.
+nl-fh-0052; Zeitschrift; het tijdschrift; het blad, het magazine; A2; Freizeit/Lesen; Ze koopt elke maand een tijdschrift over tuinen.; Sie kauft jeden Monat eine Zeitschrift über Gärten.
 nl-fh-0053; fotografieren; fotograferen; ; A2; Freizeit/Hobbys; Hij fotografeert oude deuren en ramen.; Er fotografiert alte Türen und Fenster.
 nl-fh-0054; wandern; wandelen; ; A2; Freizeit/Hobbys, Natur; In de herfst wandelen we door het stille bos.; Im Herbst wandern wir durch den stillen Wald.
 nl-fh-0055; angeln; vissen; hengelen; A2; Freizeit/Hobbys; Mijn grootvader vist elke zondag aan het meer.; Mein Großvater angelt jeden Sonntag am See.
@@ -67,7 +67,7 @@ nl-fh-0064; Turnier; het toernooi; ; B1; Freizeit/Spiele; De vereniging organise
 nl-fh-0065; Preis (einen Preis gewinnen); de prijs; ; B1; Freizeit/Spiele; De prijs voor de winnaar is een weekendje weg.; Der Preis für den Sieger ist eine Wochenendreise.
 nl-fh-0066; Bühne; het podium; het toneel; B1; Freizeit/Musik; De band kwam om negen uur het podium op.; Die Band betrat um neun die Bühne.
 nl-fh-0067; Auftritt; het optreden; ; B1; Freizeit/Musik; Haar eerste optreden maakte de hele familie trots.; Ihr erster Auftritt machte die ganze Familie stolz.
-nl-fh-0068; Publikum; het publiek; ; B1; Freizeit/Musik; Het publiek klapte bijna tien minuten lang.; Das Publikum klatschte fast zehn ganze Minuten.
+nl-fh-0068; Publikum; het publiek; de toeschouwers; B1; Freizeit/Musik; Het publiek klapte bijna tien minuten lang.; Das Publikum klatschte fast zehn ganze Minuten.
 nl-fh-0069; Eintrittskarte; het toegangskaartje; het kaartje, het entreekaartje; B1; Freizeit/Ausgehen; Ik heb twee toegangskaartjes gekocht voor de late voorstelling.; Ich habe zwei Eintrittskarten für die Spätvorstellung gekauft.
 nl-fh-0070; Veranstaltung; het evenement; ; B1; Freizeit/Ausgehen; Het evenement vindt plaats in de oude fabriek.; Die Veranstaltung findet in der alten Fabrik statt.
 nl-fh-0071; stattfinden; plaatsvinden; ; B1; Freizeit/Feste & Feiern; Het feest vindt eind augustus plaats.; Das Fest findet Ende August statt.
@@ -75,12 +75,12 @@ nl-fh-0072; Schlagzeug; het drumstel; de drums; B1; Freizeit/Musik; Zijn drumste
 nl-fh-0073; Geige; de viool; ; B1; Freizeit/Musik; De viool is een moeilijk, maar mooi instrument.; Die Geige ist ein schwieriges, aber schönes Instrument.
 nl-fh-0074; Band (in einer Band spielen); de band; ; B1; Freizeit/Musik; Hun band speelt in een garage bij het station.; Ihre Band spielt in einer Garage am Bahnhof.
 nl-fh-0075; proben; repeteren; ; B1; Freizeit/Musik; De groep repeteert twee keer per week voor de show.; Die Gruppe probt zweimal pro Woche für die Show.
-nl-fh-0076; Melodie; de melodie; ; B1; Freizeit/Musik; De melodie bleef dagenlang in mijn hoofd zitten.; Die Melodie blieb mir tagelang im Kopf.
+nl-fh-0076; Melodie; de melodie; het wijsje, het deuntje; B1; Freizeit/Musik; De melodie bleef dagenlang in mijn hoofd zitten.; Die Melodie blieb mir tagelang im Kopf.
 nl-fh-0077; Roman; de roman; ; B1; Freizeit/Lesen; Ze schrijft een roman over haar grootmoeder.; Sie schreibt einen Roman über ihre Großmutter.
 nl-fh-0078; Krimi; de detective; het misdaadverhaal, de thriller; B1; Freizeit/Lesen; Ik heb de detective in één nacht uitgelezen.; Ich habe den Krimi in einer Nacht ausgelesen.
 nl-fh-0079; Gedicht; het gedicht; ; B1; Freizeit/Lesen; Hij schreef een kort gedicht voor haar verjaardag.; Er schrieb ein kurzes Gedicht zu ihrem Geburtstag.
 nl-fh-0080; Lesezeichen; de boekenlegger; de bladwijzer; B1; Freizeit/Lesen; Mijn boekenlegger is een oude ansichtkaart uit Rome.; Mein Lesezeichen ist eine alte Postkarte aus Rom.
-nl-fh-0081; Handlung (die Handlung eines Films); de plot; het plot, de verhaallijn; B1; Freizeit/Lesen; De plot van het boek zit vol verrassingen.; Die Handlung des Buches ist voller Überraschungen.
+nl-fh-0081; Handlung (die Handlung eines Films); de plot; het plot, de verhaallijn, de handeling; B1; Freizeit/Lesen; De plot van het boek zit vol verrassingen.; Die Handlung des Buches ist voller Überraschungen.
 nl-fh-0082; stricken; breien; ; B1; Freizeit/Basteln & Handwerk; Mijn tante breit warme sokken voor de hele familie.; Meine Tante strickt warme Socken für die ganze Familie.
 nl-fh-0083; nähen; naaien; ; B1; Freizeit/Basteln & Handwerk; Ze naait haar eigen kleren van oude stof.; Sie näht ihre eigenen Kleider aus altem Stoff.
 nl-fh-0084; Werkstatt; de werkplaats; ; B1; Freizeit/Basteln & Handwerk; Hij bouwt kleine tafels in zijn kleine werkplaats.; Er baut kleine Tische in seiner kleinen Werkstatt.
@@ -88,7 +88,7 @@ nl-fh-0085; Feuerwerk; het vuurwerk; ; B1; Freizeit/Feste & Feiern; Het vuurwerk
 nl-fh-0086; Umzug (der Umzug an Karneval); de optocht; de parade; B1; Freizeit/Feste & Feiern; De kleurrijke optocht trekt langzaam door de oude binnenstad.; Der bunte Umzug zieht langsam durch die Altstadt.
 nl-fh-0087; Kostüm; het kostuum; ; B1; Freizeit/Feste & Feiern; Haar kostuum won een kleine prijs op het feest.; Ihr Kostüm gewann einen kleinen Preis auf der Party.
 nl-fh-0088; Kneipe; de kroeg; het café; B1; Freizeit/Ausgehen; We ontmoeten elkaar in de kroeg om de hoek.; Wir treffen uns in der Kneipe um die Ecke.
-nl-fh-0089; Zuschauer; de toeschouwer; de kijker; B1; Freizeit/Ausgehen; Elke toeschouwer kreeg voor de show een gratis drankje.; Jeder Zuschauer bekam vor der Show ein Freigetränk.
+nl-fh-0089; Zuschauer; de toeschouwer; de kijker, het publiek, de toeschouwers; B1; Freizeit/Ausgehen; Elke toeschouwer kreeg voor de show een gratis drankje.; Jeder Zuschauer bekam vor der Show ein Freigetränk.
 nl-fh-0090; unterhalten; vermaken; amuseren; B1; Freizeit/Ausgehen; De goochelaar vermaakte de kinderen een uur lang.; Der Zauberer unterhielt die Kinder eine Stunde lang.
 nl-fh-0091; Unterhaltung (gute Unterhaltung im Kino); het vermaak; het amusement, het entertainment; B1; Freizeit/Ausgehen; Het hotel biedt vermaak voor jong en oud.; Das Hotel bietet Unterhaltung für Jung und Alt.
 nl-fh-0092; Entspannung; de ontspanning; ; B1; Freizeit/Hobbys; Tuinieren is voor mijn drukke moeder pure ontspanning.; Gartenarbeit ist für meine beschäftigte Mutter pure Entspannung.
@@ -131,7 +131,7 @@ nl-fh-0128; Stammtisch; de stamtafel; ; C1; Freizeit/Ausgehen; De stamtafel komt
 nl-fh-0129; Vernissage; de vernissage; ; C1; Freizeit/Ausgehen; We waren vrijdag uitgenodigd voor de vernissage.; Wir waren am Freitag zur Vernissage eingeladen.
 nl-fh-0130; Kunsthandwerk; de kunstnijverheid; het kunstambacht; C1; Freizeit/Basteln & Handwerk; De markt biedt kunstnijverheid uit de regio.; Der Markt bietet Kunsthandwerk aus der Region.
 nl-fh-0131; Kulisse; het decor; ; C1; Freizeit/Ausgehen; De oude haven was een perfect decor voor het stuk.; Der alte Hafen war eine perfekte Kulisse für das Stück.
-nl-fh-0132; Inszenierung; de enscenering; de regie, de opvoering; C1; Freizeit/Ausgehen; De nieuwe enscenering van de opera verdeelde de critici.; Die neue Inszenierung der Oper spaltete die Kritiker.
+nl-fh-0132; Inszenierung; de enscenering; de regie, de opvoering, de productie; C1; Freizeit/Ausgehen; De nieuwe enscenering van de opera verdeelde de critici.; Die neue Inszenierung der Oper spaltete die Kritiker.
 nl-fh-0133; Improvisation; de improvisatie; ; C1; Freizeit/Musik; Jazz leeft van improvisatie en heel goed luisteren.; Jazz lebt von Improvisation und ganz genauem Zuhören.
 nl-fh-0134; Repertoire; het repertoire; ; C1; Freizeit/Musik; Het koor breidde zijn repertoire uit met moderne liederen.; Der Chor erweiterte sein Repertoire um moderne Lieder.
 nl-fh-0135; Lampenfieber; de plankenkoorts; ; C1; Freizeit/Musik; Ook na jaren heeft ze voor concerten plankenkoorts.; Auch nach Jahren hat sie vor Konzerten Lampenfieber.

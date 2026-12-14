@@ -1,9 +1,9 @@
 # Spanisch: Kunst & Kultur
 id; Deutsch; Spanisch; Weitere Antworten; Niveau; Themen; Beispiel Spanisch; Beispiel Deutsch
 es-kk-0001; Museum; el museo; ; A1; Kultur/Kunst & Museum; Visitamos el museo el domingo por la tarde.; Wir haben das Museum am Sonntagnachmittag besucht.
-es-kk-0002; Bild; el cuadro; la imagen, la foto; A1; Kultur/Kunst & Museum; En la pared hay un cuadro precioso.; An der Wand hängt ein schönes Bild.
+es-kk-0002; Bild; el cuadro; la imagen, la foto, la fotografía; A1; Kultur/Kunst & Museum; En la pared hay un cuadro precioso.; An der Wand hängt ein schönes Bild.
 es-kk-0003; malen; pintar; ; A1; Kultur/Kunst & Museum; A mi hija le gusta pintar flores de colores.; Meine Tochter malt gern bunte Blumen.
-es-kk-0004; Kunst; el arte; ; A1; Kultur/Kunst & Museum; El arte moderno no siempre es fácil de entender.; Moderne Kunst ist nicht immer leicht zu verstehen.
+es-kk-0004; Kunst; el arte; la plástica, la educación plástica; A1; Kultur/Kunst & Museum; El arte moderno no siempre es fácil de entender.; Moderne Kunst ist nicht immer leicht zu verstehen.
 es-kk-0005; Farbe (welche Farbe hat das?); el color; ; A2; Kultur/Kunst & Museum; El azul es mi color favorito en los cuadros.; Blau ist meine Lieblingsfarbe auf Gemälden.
 es-kk-0006; Künstler; el artista; la artista; A2; Kultur/Kunst & Museum; El joven artista vende sus obras por internet.; Der junge Künstler verkauft seine Werke online.
 es-kk-0007; zeichnen; dibujar; ; A2; Kultur/Kunst & Museum; Aprendió a dibujar caras en el colegio.; Er hat in der Schule gelernt, Gesichter zu zeichnen.
@@ -32,12 +32,12 @@ es-kk-0029; Radierung; el aguafuerte; el grabado; C2; Kultur/Kunst & Museum; Est
 es-kk-0030; Mäzen; el mecenas; la mecenas; C2; Kultur/Kunst & Museum; Un rico mecenas financió al joven pintor.; Ein reicher Mäzen finanzierte den jungen Maler.
 es-kk-0031; Theater; el teatro; ; A1; Kultur/Theater & Film; Vamos al teatro una vez al mes.; Wir gehen einmal im Monat ins Theater.
 es-kk-0032; Kino; el cine; ; A1; Kultur/Theater & Film; El nuevo cine también pone películas en inglés.; Das neue Kino zeigt Filme auch auf Englisch.
-es-kk-0033; Film; la película; el filme; A1; Kultur/Theater & Film; La película empieza a las ocho de la tarde.; Der Film beginnt um acht Uhr abends.
+es-kk-0033; Film; la película; el filme, la peli; A1; Kultur/Theater & Film; La película empieza a las ocho de la tarde.; Der Film beginnt um acht Uhr abends.
 es-kk-0034; Schauspieler; el actor; la actriz; A2; Kultur/Theater & Film; El actor es famoso en todo el mundo.; Der Schauspieler ist auf der ganzen Welt berühmt.
 es-kk-0035; Bühne; el escenario; ; A2; Kultur/Theater & Film; Los niños estaban nerviosos en el gran escenario.; Die Kinder standen nervös auf der großen Bühne.
 es-kk-0036; Komödie; la comedia; ; A2; Kultur/Theater & Film; Nos reímos mucho durante la comedia.; Wir haben während der Komödie viel gelacht.
 es-kk-0037; Eintrittskarte; la entrada; el boleto, el billete; A2; Kultur/Theater & Film; Compré dos entradas para la función de la noche.; Ich habe zwei Eintrittskarten für die Abendvorstellung gekauft.
-es-kk-0038; Publikum; el público; ; B1; Kultur/Theater & Film; El público aplaudió durante casi diez minutos.; Das Publikum klatschte fast zehn Minuten lang.
+es-kk-0038; Publikum; el público; los espectadores, la audiencia; B1; Kultur/Theater & Film; El público aplaudió durante casi diez minutos.; Das Publikum klatschte fast zehn Minuten lang.
 es-kk-0039; Vorstellung (die Vorstellung beginnt); la función; la representación, el espectáculo; B1; Kultur/Theater & Film; La última función estaba completamente agotada.; Die letzte Vorstellung war komplett ausverkauft.
 es-kk-0040; Regisseur; el director; la directora, el director de cine; B1; Kultur/Theater & Film; El director explicó la escena a los actores.; Der Regisseur erklärte den Schauspielern die Szene.
 es-kk-0041; Dramaturgie; la dramaturgia; ; C2; Kultur/Theater & Film; La dramaturgia de la obra crea la tensión muy despacio.; Die Dramaturgie des Stücks baut die Spannung sehr langsam auf.
@@ -54,7 +54,7 @@ es-kk-0051; Besetzung (die Besetzung eines Films); el reparto; el elenco; B2; Ku
 es-kk-0052; Spielfilm; el largometraje; la película de ficción; B2; Kultur/Theater & Film; Su primer largometraje ganó varios premios internacionales.; Ihr erster Spielfilm gewann mehrere internationale Preise.
 es-kk-0053; Synchronisation; el doblaje; ; C1; Kultur/Theater & Film; En Alemania el doblaje de películas extranjeras es muy habitual.; In Deutschland ist die Synchronisation ausländischer Filme sehr verbreitet.
 es-kk-0054; Bühnenbild; la escenografía; el decorado; C1; Kultur/Theater & Film; La escenografía minimalista centraba la atención en los actores.; Das minimalistische Bühnenbild lenkte die Aufmerksamkeit auf die Schauspieler.
-es-kk-0055; Inszenierung; la puesta en escena; el montaje; C2; Kultur/Theater & Film; La moderna puesta en escena de la ópera dividió al público.; Die moderne Inszenierung der Oper spaltete das Publikum.
+es-kk-0055; Inszenierung; la puesta en escena; el montaje, la producción; C2; Kultur/Theater & Film; La moderna puesta en escena de la ópera dividió al público.; Die moderne Inszenierung der Oper spaltete das Publikum.
 es-kk-0056; Buch; el libro; ; A1; Kultur/Literatur; Leo un buen libro cada mes.; Ich lese jeden Monat ein gutes Buch.
 es-kk-0057; lesen; leer; ; A1; Kultur/Literatur; Le gusta leer antes de dormirse.; Sie liest gern vor dem Einschlafen.
 es-kk-0058; Autor; el autor; la autora; A2; Kultur/Literatur; El autor firmó libros después del acto.; Der Autor signierte nach der Veranstaltung Bücher.
@@ -66,15 +66,15 @@ es-kk-0063; übersetzen; traducir; ; A2; Kultur/Literatur; ¿Puedes traducir est
 es-kk-0064; Schriftsteller; el escritor; la escritora; B1; Kultur/Literatur; El escritor vivió muchos años en Praga.; Der Schriftsteller lebte viele Jahre in Prag.
 es-kk-0065; Dichter; el poeta; la poetisa, la poeta; B1; Kultur/Literatur; Goethe es el poeta alemán más famoso.; Goethe ist der berühmteste deutsche Dichter.
 es-kk-0066; Verlag; la editorial; ; B1; Kultur/Literatur; Una pequeña editorial descubrió al joven talento.; Ein kleiner Verlag entdeckte das junge Talent.
-es-kk-0067; veröffentlichen; publicar; ; B1; Kultur/Literatur; Quiere publicar su primera novela el año que viene.; Sie will nächstes Jahr ihren ersten Roman veröffentlichen.
+es-kk-0067; veröffentlichen; publicar; sacar; B1; Kultur/Literatur; Quiere publicar su primera novela el año que viene.; Sie will nächstes Jahr ihren ersten Roman veröffentlichen.
 es-kk-0068; Übersetzung; la traducción; ; B1; Kultur/Literatur; La traducción inglesa salió dos años después.; Die englische Übersetzung erschien zwei Jahre später.
-es-kk-0069; Figur; el personaje; la figura; B1; Kultur/Literatur; El personaje principal cambia por completo a lo largo de la historia.; Die Hauptfigur verändert sich im Laufe der Geschichte völlig.
+es-kk-0069; Figur; el personaje; la figura, la forma; B1; Kultur/Literatur; El personaje principal cambia por completo a lo largo de la historia.; Die Hauptfigur verändert sich im Laufe der Geschichte völlig.
 es-kk-0070; Kapitel; el capítulo; ; A2; Kultur/Literatur; Leí el primer capítulo en el tren.; Ich habe das erste Kapitel im Zug gelesen.
 es-kk-0071; Gattung (eine literarische Gattung); el género; el género literario; C1; Kultur/Literatur; El relato corto es un género literario exigente.; Die Kurzgeschichte ist eine anspruchsvolle literarische Gattung.
 es-kk-0072; Sinnbild; el emblema; el símbolo, la alegoría; C2; Kultur/Literatur; La paloma blanca sirve de emblema de la paz.; Die weiße Taube dient als Sinnbild des Friedens.
 es-kk-0073; Handlung (die Handlung eines Films); la trama; el argumento; B2; Kultur/Literatur; La trama da varios giros sorprendentes.; Die Handlung nimmt mehrere überraschende Wendungen.
 es-kk-0074; Lyrik; la poesía lírica; la lírica, la poesía; B2; Kultur/Literatur; La poesía lírica moderna a menudo prescinde por completo de la rima.; Moderne Lyrik kommt oft ganz ohne Reim aus.
-es-kk-0075; Erzählung; el relato; la narración, el cuento; B2; Kultur/Literatur; El relato transcurre en un pequeño pueblo de pescadores.; Die Erzählung spielt in einem kleinen Fischerdorf.
+es-kk-0075; Erzählung; el relato; la narración, el cuento, la historia; B2; Kultur/Literatur; El relato transcurre en un pequeño pueblo de pescadores.; Die Erzählung spielt in einem kleinen Fischerdorf.
 es-kk-0076; Sprichwort; el refrán; el proverbio, el dicho; B2; Kultur/Literatur; Un viejo refrán dice que el tiempo lo cura todo.; Ein altes Sprichwort sagt, dass Zeit alle Wunden heilt.
 es-kk-0077; Lesung; la lectura; la lectura pública; B2; Kultur/Literatur; El autor hizo una lectura en la biblioteca municipal.; Der Autor hielt eine Lesung in der Stadtbibliothek.
 es-kk-0078; Auflage (die zweite Auflage eines Buches); la edición; la tirada; C1; Kultur/Literatur; La primera edición se agotó en una semana.; Die erste Auflage war innerhalb einer Woche vergriffen.
@@ -105,7 +105,7 @@ es-kk-0102; Akkord; el acorde; ; B2; Kultur/Musik; La canción usa solo cuatro a
 es-kk-0103; Zugabe; el bis; ; C1; Kultur/Musik; El público pedía a gritos un bis.; Das Publikum rief laut nach einer Zugabe.
 es-kk-0104; Uraufführung; el estreno mundial; el estreno absoluto; C1; Kultur/Musik; El estreno mundial de la sinfonía tuvo lugar en Leipzig.; Die Uraufführung der Sinfonie fand in Leipzig statt.
 es-kk-0105; Partitur; la partitura orquestal; la partitura; C2; Kultur/Musik; El director estudió la partitura orquestal hasta muy tarde.; Der Dirigent studierte die Partitur bis spät in die Nacht.
-es-kk-0106; Haus; la casa; ; A1; Kultur/Architektur; Nuestra casa tiene un pequeño jardín detrás.; Unser Haus hat hinten einen kleinen Garten.
+es-kk-0106; Haus; la casa; el hogar; A1; Kultur/Architektur; Nuestra casa tiene un pequeño jardín detrás.; Unser Haus hat hinten einen kleinen Garten.
 es-kk-0107; Kirche; la iglesia; ; A2; Kultur/Architektur; La vieja iglesia está en el centro de la ciudad.; Die alte Kirche steht im Stadtzentrum.
 es-kk-0108; Turm; la torre; ; A2; Kultur/Architektur; Desde la torre se ve toda la ciudad.; Vom Turm aus sieht man die ganze Stadt.
 es-kk-0109; Brücke; el puente; ; A2; Kultur/Architektur; El puente une las dos partes de la ciudad.; Die Brücke verbindet die beiden Stadtteile.
@@ -136,7 +136,7 @@ es-kk-0133; Mittelalter; la Edad Media; el medievo; B1; Kultur/Geschichte; La vi
 es-kk-0134; Ritter; el caballero; ; B1; Kultur/Geschichte; El caballero llevaba una pesada armadura en la batalla.; Der Ritter trug im Kampf eine schwere Rüstung.
 es-kk-0135; Kaiser; el emperador; ; B1; Kultur/Geschichte; El emperador gobernaba un imperio enorme.; Der Kaiser herrschte über ein riesiges Reich.
 es-kk-0136; Revolution; la revolución; ; B1; Kultur/Geschichte; La revolución cambió todo el país en pocos meses.; Die Revolution veränderte das ganze Land innerhalb weniger Monate.
-es-kk-0137; Ereignis; el acontecimiento; el suceso, el evento; B1; Kultur/Geschichte; La caída del muro fue un acontecimiento histórico.; Der Mauerfall war ein historisches Ereignis.
+es-kk-0137; Ereignis; el acontecimiento; el suceso, el evento, el incidente; B1; Kultur/Geschichte; La caída del muro fue un acontecimiento histórico.; Der Mauerfall war ein historisches Ereignis.
 es-kk-0138; Chronik; la crónica; ; C2; Kultur/Geschichte; Una crónica medieval describe el gran incendio de la ciudad.; Eine mittelalterliche Chronik beschreibt den großen Stadtbrand.
 es-kk-0139; Sieg; la victoria; el triunfo; B1; Kultur/Geschichte; El general anunció la victoria a sus soldados.; Der General verkündete seinen Soldaten den Sieg.
 es-kk-0140; Archäologe; el arqueólogo; la arqueóloga; B2; Kultur/Geschichte; El arqueólogo encontró monedas romanas en el campo.; Der Archäologe fand römische Münzen auf dem Feld.

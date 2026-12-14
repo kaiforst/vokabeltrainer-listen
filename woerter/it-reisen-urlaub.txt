@@ -1,12 +1,12 @@
 # Italienisch: Reisen & Urlaub
 id; Deutsch; Italienisch; Weitere Antworten; Niveau; Themen; Beispiel Italienisch; Beispiel Deutsch
-it-ru-0001; Reise; il viaggio; ; A1; Reisen/Urlaub/Planung & Buchung; Il nostro viaggio verso la costa comincia lunedì.; Unsere Reise an die Küste beginnt am Montag.
+it-ru-0001; Reise; il viaggio; la gita; A1; Reisen/Urlaub/Planung & Buchung; Il nostro viaggio verso la costa comincia lunedì.; Unsere Reise an die Küste beginnt am Montag.
 it-ru-0002; reisen; viaggiare; ; A1; Reisen/Urlaub/Planung & Buchung; Ogni estate viaggiamo in Italia.; Wir reisen jeden Sommer nach Italien.
 it-ru-0003; Urlaub; la vacanza; le vacanze, le ferie; A1; Reisen/Urlaub/Planung & Buchung; La mia vacanza comincia venerdì prossimo dopo il lavoro.; Mein Urlaub beginnt nächsten Freitag nach der Arbeit.
 it-ru-0004; Hotel; l'albergo; l'hotel; A1; Reisen/Urlaub/Unterkunft; L'albergo è proprio sulla spiaggia.; Das Hotel liegt direkt am Strand.
 it-ru-0005; Zimmer; la camera; la stanza; A1; Reisen/Urlaub/Unterkunft; La nostra camera ha vista sul mare.; Unser Zimmer hat Blick auf das Meer.
 it-ru-0006; Koffer; la valigia; ; A1; Reisen/Urlaub/Gepäck; La mia valigia è pesante per via dei libri.; Mein Koffer ist wegen der Bücher schwer.
-it-ru-0007; Tasche (eine Tasche tragen); la borsa; ; A1; Reisen/Urlaub/Gepäck; La borsa con i biglietti è in macchina.; Die Tasche mit den Tickets liegt im Auto.
+it-ru-0007; Tasche (eine Tasche tragen); la borsa; il sacchetto, la busta; A1; Reisen/Urlaub/Gepäck; La borsa con i biglietti è in macchina.; Die Tasche mit den Tickets liegt im Auto.
 it-ru-0008; Flugzeug; l'aereo; l'aeroplano; A1; Reisen/Urlaub/Flughafen; L'aereo parte alle sei di mattina.; Das Flugzeug fliegt um sechs Uhr morgens ab.
 it-ru-0009; fliegen; volare; prendere l'aereo; A1; Reisen/Urlaub/Flughafen; Sabato mattina presto voliamo a Lisbona.; Wir fliegen am Samstag früh nach Lissabon.
 it-ru-0010; Flughafen; l'aeroporto; ; A1; Reisen/Urlaub/Flughafen; L'aeroporto è a trenta minuti dalla città.; Der Flughafen liegt dreißig Minuten von der Stadt entfernt.
@@ -15,13 +15,13 @@ it-ru-0012; Bahnhof; la stazione; la stazione ferroviaria; A1; Reisen/Urlaub/Unt
 it-ru-0013; Auto; la macchina; l'auto, l'automobile; A1; Reisen/Urlaub/Unterwegs; Andiamo in montagna in macchina.; Wir fahren mit dem Auto in die Berge.
 it-ru-0014; Bus; l'autobus; il pullman, il bus; A1; Reisen/Urlaub/Unterwegs; L'autobus per il centro storico passa ogni dieci minuti.; Der Bus in die Altstadt kommt alle zehn Minuten.
 it-ru-0015; Fahrkarte; il biglietto; ; A1; Reisen/Urlaub/Unterwegs; Un biglietto per il lago costa quattro euro.; Eine Fahrkarte zum See kostet vier Euro.
-it-ru-0016; Stadt; la città; ; A1; Reisen/Urlaub/Sightseeing; La città vecchia è bellissima alla luce della sera.; Die alte Stadt ist im Abendlicht wunderschön.
-it-ru-0017; Land (ein fremdes Land); il paese; la nazione; A1; Reisen/Urlaub/Planung & Buchung; Il Portogallo è un paese meraviglioso per una vacanza.; Portugal ist ein wunderbares Land für einen Urlaub.
+it-ru-0016; Stadt; la città; la grande città, il paese; A1; Reisen/Urlaub/Sightseeing; La città vecchia è bellissima alla luce della sera.; Die alte Stadt ist im Abendlicht wunderschön.
+it-ru-0017; Land (ein fremdes Land); il paese; la nazione, lo stato; A1; Reisen/Urlaub/Planung & Buchung; Il Portogallo è un paese meraviglioso per una vacanza.; Portugal ist ein wunderbares Land für einen Urlaub.
 it-ru-0018; Meer; il mare; ; A1; Reisen/Urlaub/Strand & Natur; A settembre il mare è caldo e calmo.; Das Meer ist im September warm und ruhig.
 it-ru-0019; Strand; la spiaggia; ; A1; Reisen/Urlaub/Strand & Natur; I bambini giocano tutto il giorno sulla spiaggia.; Die Kinder spielen den ganzen Tag am Strand.
 it-ru-0020; Sonne; il sole; ; A1; Reisen/Urlaub/Strand & Natur; Qui il sole splende quasi ogni giorno.; Die Sonne scheint hier fast jeden Tag.
 it-ru-0021; Karte (auf der Karte nachsehen); la cartina; la mappa; A1; Reisen/Urlaub/Unterwegs; Senza cartina qui ci perderemmo.; Ohne Karte wären wir hier verloren.
-it-ru-0022; Kamera; la macchina fotografica; la fotocamera; A1; Reisen/Urlaub/Sightseeing; Prendi la macchina fotografica, oggi la luce è perfetta.; Nimm die Kamera mit, das Licht ist heute perfekt.
+it-ru-0022; Kamera; la macchina fotografica; la fotocamera, la videocamera; A1; Reisen/Urlaub/Sightseeing; Prendi la macchina fotografica, oggi la luce è perfetta.; Nimm die Kamera mit, das Licht ist heute perfekt.
 it-ru-0023; Taxi; il taxi; ; A1; Reisen/Urlaub/Unterwegs; Prendiamo un taxi dall'aeroporto all'albergo.; Wir nehmen ein Taxi vom Flughafen zum Hotel.
 it-ru-0024; Straße; la strada; la via; A1; Reisen/Urlaub/Unterwegs; Questa strada porta direttamente al vecchio porto.; Diese Straße führt direkt zum alten Hafen.
 it-ru-0025; ankommen; arrivare; ; A1; Reisen/Urlaub/Unterwegs; Arriviamo a Roma tardi la sera.; Wir kommen spät am Abend in Rom an.
@@ -52,7 +52,7 @@ it-ru-0049; Badeanzug; il costume da bagno; il costume, il costume intero; A2; R
 it-ru-0050; Handtuch; l'asciugamano; il telo da mare; A2; Reisen/Urlaub/Strand & Natur; Abbiamo di nuovo dimenticato l'asciugamano grande in albergo.; Wir haben das große Handtuch wieder im Hotel vergessen.
 it-ru-0051; Schlüssel; la chiave; ; A2; Reisen/Urlaub/Unterkunft; La chiave della camera è alla reception.; Der Schlüssel für das Zimmer liegt an der Rezeption.
 it-ru-0052; Rezeption; la reception; il ricevimento, la portineria; A2; Reisen/Urlaub/Unterkunft; La reception è aperta giorno e notte.; Die Rezeption ist Tag und Nacht geöffnet.
-it-ru-0053; Frühstück; la colazione; ; A2; Reisen/Urlaub/Unterkunft; La colazione viene servita in terrazza fino alle dieci.; Das Frühstück gibt es bis zehn auf der Terrasse.
+it-ru-0053; Frühstück; la colazione; la prima colazione; A2; Reisen/Urlaub/Unterkunft; La colazione viene servita in terrazza fino alle dieci.; Das Frühstück gibt es bis zehn auf der Terrasse.
 it-ru-0054; übernachten; pernottare; dormire, passare la notte; A2; Reisen/Urlaub/Unterkunft; Pernottiamo in una piccola pensione tranquilla.; Wir übernachten in einer kleinen ruhigen Pension.
 it-ru-0055; mieten; noleggiare; affittare; A2; Reisen/Urlaub/Unterwegs; Noleggiamo delle biciclette e pedaliamo lungo la costa.; Wir mieten Fahrräder und fahren an der Küste entlang.
 it-ru-0056; Fahrrad; la bicicletta; la bici; A2; Reisen/Urlaub/Unterwegs; L'albergo presta gratis una bicicletta a ogni ospite.; Das Hotel leiht jedem Gast kostenlos ein Fahrrad.
@@ -67,16 +67,16 @@ it-ru-0064; Pension (in einer Pension übernachten); la pensione; il bed and bre
 it-ru-0065; Doppelzimmer; la camera doppia; la camera matrimoniale; B1; Reisen/Urlaub/Unterkunft; Una camera doppia con colazione costa novanta euro.; Ein Doppelzimmer mit Frühstück kostet neunzig Euro.
 it-ru-0066; Einzelzimmer; la camera singola; ; B1; Reisen/Urlaub/Unterkunft; L'ultima camera singola era già occupata ieri.; Das letzte Einzelzimmer war gestern schon vergeben.
 it-ru-0067; Halbpension; la mezza pensione; ; B1; Reisen/Urlaub/Unterkunft; Abbiamo scelto la mezza pensione perché a pranzo mangiamo fuori.; Wir wählten Halbpension, weil wir mittags unterwegs essen.
-it-ru-0068; Aussicht; la vista; ; B1; Reisen/Urlaub/Unterkunft; La vista dalla terrazza è semplicemente fantastica.; Die Aussicht von der Terrasse ist einfach fantastisch.
+it-ru-0068; Aussicht; la vista; il panorama; B1; Reisen/Urlaub/Unterkunft; La vista dalla terrazza è semplicemente fantastica.; Die Aussicht von der Terrasse ist einfach fantastisch.
 it-ru-0069; Reiseziel; la destinazione; la meta; B1; Reisen/Urlaub/Planung & Buchung; Non abbiamo ancora scelto una destinazione per l'autunno.; Wir haben noch kein Reiseziel für den Herbst gewählt.
 it-ru-0070; Buchung; la prenotazione; ; B1; Reisen/Urlaub/Planung & Buchung; La sua prenotazione è stata confermata per e-mail stamattina.; Ihre Buchung wurde heute Morgen per E-Mail bestätigt.
 it-ru-0071; stornieren; annullare; disdire, cancellare; B1; Reisen/Urlaub/Planung & Buchung; Può annullare il viaggio gratuitamente fino a maggio.; Sie können die Reise bis Mai kostenlos stornieren.
 it-ru-0072; Sicherheitskontrolle; il controllo di sicurezza; i controlli di sicurezza; B1; Reisen/Urlaub/Flughafen; La fila al controllo di sicurezza era sorprendentemente corta.; Die Schlange an der Sicherheitskontrolle war überraschend kurz.
-it-ru-0073; Bordkarte; la carta d'imbarco; ; B1; Reisen/Urlaub/Flughafen; Per favore, mostri la carta d'imbarco e il passaporto.; Bitte zeigen Sie Ihre Bordkarte und Ihren Pass.
+it-ru-0073; Bordkarte; la carta d'imbarco; il boarding pass; B1; Reisen/Urlaub/Flughafen; Per favore, mostri la carta d'imbarco e il passaporto.; Bitte zeigen Sie Ihre Bordkarte und Ihren Pass.
 it-ru-0074; einchecken; fare il check-in; ; B1; Reisen/Urlaub/Flughafen; Può fare il check-in online due giorni prima.; Sie können zwei Tage vorher online einchecken.
 it-ru-0075; Handgepäck; il bagaglio a mano; ; B1; Reisen/Urlaub/Gepäck; È consentito un solo bagaglio a mano.; Nur ein Stück Handgepäck ist erlaubt.
-it-ru-0076; Gepäckausgabe; il ritiro bagagli; il nastro bagagli; B1; Reisen/Urlaub/Flughafen; Abbiamo aspettato un'ora al ritiro bagagli.; Wir warteten eine Stunde an der Gepäckausgabe.
-it-ru-0077; Zoll; la dogana; ; B1; Reisen/Urlaub/Flughafen; Alla dogana nessuno ha voluto vedere le nostre borse.; Beim Zoll wollte niemand unsere Taschen sehen.
+it-ru-0076; Gepäckausgabe; il ritiro bagagli; il nastro bagagli, la riconsegna bagagli; B1; Reisen/Urlaub/Flughafen; Abbiamo aspettato un'ora al ritiro bagagli.; Wir warteten eine Stunde an der Gepäckausgabe.
+it-ru-0077; Zoll; la dogana; il dazio; B1; Reisen/Urlaub/Flughafen; Alla dogana nessuno ha voluto vedere le nostre borse.; Beim Zoll wollte niemand unsere Taschen sehen.
 it-ru-0078; Flugbegleiter; l'assistente di volo; lo steward, la hostess; B1; Reisen/Urlaub/Flughafen; L'assistente di volo ci ha portato acqua e caffè.; Der Flugbegleiter brachte uns Wasser und Kaffee.
 it-ru-0079; Landung; l'atterraggio; ; B1; Reisen/Urlaub/Flughafen; L'atterraggio è stato morbido nonostante il vento forte.; Die Landung war trotz des starken Windes sanft.
 it-ru-0080; landen; atterrare; ; B1; Reisen/Urlaub/Flughafen; Stanotte atterriamo a Madrid poco dopo mezzanotte.; Wir landen heute kurz nach Mitternacht in Madrid.
@@ -107,12 +107,12 @@ it-ru-0104; Verfügbarkeit; la disponibilità; ; B2; Reisen/Urlaub/Planung & Buc
 it-ru-0105; ausgebucht; al completo; esaurito, tutto esaurito; B2; Reisen/Urlaub/Unterkunft; Il piccolo albergo è al completo fino a settembre.; Das kleine Hotel ist bis September ausgebucht.
 it-ru-0106; Zwischenstopp; lo scalo; la sosta; B2; Reisen/Urlaub/Flughafen; Il nostro lungo volo fa scalo a Istanbul.; Unser langer Flug hat einen Zwischenstopp in Istanbul.
 it-ru-0107; Direktflug; il volo diretto; ; B2; Reisen/Urlaub/Flughafen; Non c'è nessun volo diretto per quest'isola.; Es gibt keinen Direktflug zu dieser Insel.
-it-ru-0108; verpassen; perdere; ; B2; Reisen/Urlaub/Unterwegs; Abbiamo quasi perso l'ultimo treno per la costa.; Wir hätten fast den letzten Zug zur Küste verpasst.
-it-ru-0109; Durchsage; l'annuncio; ; B2; Reisen/Urlaub/Flughafen; Ascoltate con attenzione l'annuncio sul vostro gate.; Bitte hören Sie genau auf die Durchsage zu Ihrem Gate.
-it-ru-0110; Entschädigung; il risarcimento; l'indennizzo; B2; Reisen/Urlaub/Flughafen; La compagnia aerea ci ha offerto un risarcimento per il volo cancellato.; Die Fluggesellschaft bot uns eine Entschädigung für den gestrichenen Flug.
+it-ru-0108; verpassen; perdere; mancare; B2; Reisen/Urlaub/Unterwegs; Abbiamo quasi perso l'ultimo treno per la costa.; Wir hätten fast den letzten Zug zur Küste verpasst.
+it-ru-0109; Durchsage; l'annuncio; l'annuncio all'altoparlante; B2; Reisen/Urlaub/Flughafen; Ascoltate con attenzione l'annuncio sul vostro gate.; Bitte hören Sie genau auf die Durchsage zu Ihrem Gate.
+it-ru-0110; Entschädigung; il risarcimento; l'indennizzo, la compensazione pecuniaria, il rimborso; B2; Reisen/Urlaub/Flughafen; La compagnia aerea ci ha offerto un risarcimento per il volo cancellato.; Die Fluggesellschaft bot uns eine Entschädigung für den gestrichenen Flug.
 it-ru-0111; Erstattung; il rimborso; ; B2; Reisen/Urlaub/Planung & Buchung; Abbiamo chiesto un rimborso per il tour annullato.; Wir beantragten eine Erstattung für die abgesagte Tour.
 it-ru-0112; Visum; il visto; ; B2; Reisen/Urlaub/Planung & Buchung; Per un soggiorno più lungo serve un visto.; Für einen längeren Aufenthalt braucht man ein Visum.
-it-ru-0113; Einreise; l'ingresso; l'entrata; B2; Reisen/Urlaub/Flughafen; L'ingresso nel paese è stato rapido grazie alle nuove macchine automatiche.; Die Einreise ging dank der neuen Automaten schnell.
+it-ru-0113; Einreise; l'ingresso; l'entrata, l'ingresso nel paese; B2; Reisen/Urlaub/Flughafen; L'ingresso nel paese è stato rapido grazie alle nuove macchine automatiche.; Die Einreise ging dank der neuen Automaten schnell.
 it-ru-0114; Zeitverschiebung; il fuso orario; la differenza di fuso orario; B2; Reisen/Urlaub/Unterwegs; La differenza di fuso orario con Tokyo è di otto ore.; Die Zeitverschiebung nach Tokio beträgt acht Stunden.
 it-ru-0115; Jetlag; il jet lag; ; B2; Reisen/Urlaub/Unterwegs; Il jet lag mi ha colpito più del previsto.; Der Jetlag traf mich härter als erwartet.
 it-ru-0116; Mietwagen; l'auto a noleggio; la macchina a noleggio; B2; Reisen/Urlaub/Unterwegs; Abbiamo ritirato l'auto a noleggio all'aeroporto.; Wir holten den Mietwagen am Flughafen ab.
@@ -132,7 +132,7 @@ it-ru-0129; Geheimtipp; la chicca; la dritta, il segreto ben custodito; C1; Reis
 it-ru-0130; abgelegen; isolato; remoto, sperduto; C1; Reisen/Urlaub/Unterkunft; La baita è isolata ma vale ogni passo.; Die Hütte liegt abgelegen, ist aber jeden Schritt wert.
 it-ru-0131; malerisch; pittoresco; ; C1; Reisen/Urlaub/Sightseeing; Il paese pittoresco attira pittori da ogni parte.; Das malerische Dorf zieht Maler von überall an.
 it-ru-0132; atemberaubend; mozzafiato; spettacolare; C1; Reisen/Urlaub/Strand & Natur; Le scogliere mozzafiato scendono a picco sul mare.; Die atemberaubenden Klippen fallen steil ins Meer ab.
-it-ru-0133; Anschlussflug; il volo di coincidenza; la coincidenza; C1; Reisen/Urlaub/Flughafen; Oggi il nostro volo di coincidenza parte da un altro terminal.; Unser Anschlussflug geht heute von einem anderen Terminal.
+it-ru-0133; Anschlussflug; il volo di coincidenza; la coincidenza, il volo in coincidenza; C1; Reisen/Urlaub/Flughafen; Oggi il nostro volo di coincidenza parte da un altro terminal.; Unser Anschlussflug geht heute von einem anderen Terminal.
 it-ru-0134; Zollerklärung; la dichiarazione doganale; ; C1; Reisen/Urlaub/Flughafen; Compilate la dichiarazione doganale prima dell'atterraggio.; Bitte füllen Sie die Zollerklärung vor der Landung aus.
 it-ru-0135; Gepäckaufbewahrung; il deposito bagagli; ; C1; Reisen/Urlaub/Gepäck; Abbiamo lasciato le borse al deposito bagagli.; Wir ließen unsere Taschen in der Gepäckaufbewahrung.
 it-ru-0136; Proviant; le provviste; i viveri; C1; Reisen/Urlaub/Unterwegs; Abbiamo comprato le provviste per il lungo viaggio in treno.; Wir kauften Proviant für die lange Zugfahrt.

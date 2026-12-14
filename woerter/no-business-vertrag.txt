@@ -1,6 +1,6 @@
 # Norwegisch: Business – Vertrag
 id; Deutsch; Norwegisch; Weitere Antworten; Niveau; Themen; Beispiel Norwegisch; Beispiel Deutsch
-no-vt-0001; Vertrag; en kontrakt; en avtale; A1; Business/Vertrag/Vertragsarten; Vi signerte kontrakten i går ettermiddag.; Wir haben den Vertrag gestern Nachmittag unterschrieben.
+no-vt-0001; Vertrag; en kontrakt; en avtale, en traktat; A1; Business/Vertrag/Vertragsarten; Vi signerte kontrakten i går ettermiddag.; Wir haben den Vertrag gestern Nachmittag unterschrieben.
 no-vt-0002; Firma; et firma; en bedrift, et selskap; A1; Business/Vertrag/Parteien; Firmaet vårt samarbeider med mange internasjonale partnere.; Unsere Firma arbeitet mit vielen internationalen Partnern.
 no-vt-0003; unterschreiben; å signere; å skrive under; A1; Business/Vertrag/Abschluss & Unterschrift; Vennligst signer dokumentet på siste side.; Bitte unterschreiben Sie das Dokument auf der letzten Seite.
 no-vt-0004; Datum; en dato; ; A1; Business/Vertrag/Abschluss & Unterschrift; Datoen på kontrakten er helt feil.; Das Datum auf dem Vertrag ist falsch.
@@ -17,20 +17,20 @@ no-vt-0014; Rechnung; en regning; en faktura; A2; Business/Vertrag/Klauseln; Vi 
 no-vt-0015; Bedingung; en betingelse; ; A2; Business/Vertrag/Klauseln; Denne betingelsen er svært viktig for oppdragsgiveren vår.; Diese Bedingung ist für unseren Auftraggeber sehr wichtig.
 no-vt-0016; Frist; en frist; en deadline; A2; Business/Vertrag/Laufzeit & Kündigung; Fristen for å betale er neste fredag.; Die Frist für die Zahlung ist nächsten Freitag.
 no-vt-0017; verlängern; å forlenge; ; A2; Business/Vertrag/Laufzeit & Kündigung; Vi ønsker å forlenge kontrakten med ett år.; Wir möchten den Vertrag um ein Jahr verlängern.
-no-vt-0018; prüfen; å gjennomgå; å kontrollere; A2; Business/Vertrag/Abschluss & Unterschrift; Advokaten vår gjennomgår kontrakten i dag.; Unser Anwalt prüft den Vertrag heute.
+no-vt-0018; prüfen; å gjennomgå; å kontrollere, å sjekke; A2; Business/Vertrag/Abschluss & Unterschrift; Advokaten vår gjennomgår kontrakten i dag.; Unser Anwalt prüft den Vertrag heute.
 no-vt-0019; Fehler; en feil; ; A2; Business/Vertrag/Streitfall; Det er en feil i den andre klausulen.; In der zweiten Klausel ist ein Fehler.
 no-vt-0020; Anwalt; en advokat; ; A2; Business/Vertrag/Streitfall, Gesellschaft/Recht; Advokaten vår fant et problem i kontrakten.; Unser Anwalt hat ein Problem im Vertrag gefunden.
 no-vt-0021; Gesetz; en lov; ; A2; Business/Vertrag/Rechtsbegriffe, Gesellschaft/Recht; Den nye loven endrer reglene for kontrakter.; Das neue Gesetz ändert die Regeln für Verträge.
 no-vt-0022; Zeitraum; en periode; et tidsrom; A2; Business/Vertrag/Laufzeit & Kündigung; Kontrakten dekker en periode på tre år.; Der Vertrag umfasst einen Zeitraum von drei Jahren.
-no-vt-0023; Betrag; et beløp; ; A2; Business/Vertrag/Klauseln; Hele beløpet forfaller etter selve leveringen.; Der gesamte Betrag ist nach der Lieferung fällig.
+no-vt-0023; Betrag; et beløp; en mengde, et omfang; A2; Business/Vertrag/Klauseln; Hele beløpet forfaller etter selve leveringen.; Der gesamte Betrag ist nach der Lieferung fällig.
 no-vt-0024; akzeptieren; å godta; å akseptere; A2; Business/Vertrag/Abschluss & Unterschrift; Vi kan ikke godta disse nye vilkårene.; Wir können diese neuen Bedingungen nicht akzeptieren.
 no-vt-0025; ablehnen; å avslå; å avvise; A2; Business/Vertrag/Abschluss & Unterschrift; Firmaet har bestemt seg for å avslå tilbudet vårt.; Die Firma hat beschlossen, unser Angebot abzulehnen.
-no-vt-0026; Vereinbarung; en avtale; ; B1; Business/Vertrag/Vertragsarten; Begge parter signerte avtalen etter lange samtaler.; Beide Seiten unterschrieben die Vereinbarung nach langen Gesprächen.
+no-vt-0026; Vereinbarung; en avtale; en overenskomst, en enighet; B1; Business/Vertrag/Vertragsarten; Begge parter signerte avtalen etter lange samtaler.; Beide Seiten unterschrieben die Vereinbarung nach langen Gesprächen.
 no-vt-0027; Kaufvertrag; en kjøpsavtale; en kjøpekontrakt; B1; Business/Vertrag/Vertragsarten; Kjøpsavtalen omfatter alle maskinene og reservedelene.; Der Kaufvertrag umfasst alle Maschinen und Ersatzteile.
 no-vt-0028; Arbeitsvertrag; en arbeidsavtale; en arbeidskontrakt, en ansettelsesavtale; B1; Business/Vertrag/Vertragsarten; Hun signerte arbeidsavtalen mandag morgen klokka ni.; Sie unterschrieb ihren Arbeitsvertrag am Montagmorgen.
 no-vt-0029; Mietvertrag; en leiekontrakt; en leieavtale; B1; Business/Vertrag/Vertragsarten; Leiekontrakten for kontoret går ut i desember.; Der Mietvertrag für das Büro endet im Dezember.
 no-vt-0030; Vertragsentwurf; et kontraktsutkast; et avtaleutkast; B1; Business/Vertrag/Vertragsarten; Send oss kontraktsutkastet innen fredag, takk.; Bitte senden Sie uns den Vertragsentwurf bis Freitag.
-no-vt-0031; befristeter Vertrag; en tidsbegrenset kontrakt; en tidsbestemt kontrakt; B1; Business/Vertrag/Vertragsarten; Han har en tidsbegrenset kontrakt til neste sommer.; Er hat einen befristeten Vertrag bis zum nächsten Sommer.
+no-vt-0031; befristeter Vertrag; en tidsbegrenset kontrakt; en tidsbestemt kontrakt, en midlertidig kontrakt; B1; Business/Vertrag/Vertragsarten; Han har en tidsbegrenset kontrakt til neste sommer.; Er hat einen befristeten Vertrag bis zum nächsten Sommer.
 no-vt-0032; unbefristeter Vertrag; en fast kontrakt; en tidsubegrenset kontrakt; B1; Business/Vertrag/Vertragsarten; Etter to år fikk hun en fast kontrakt.; Nach zwei Jahren erhielt sie einen unbefristeten Vertrag.
 no-vt-0033; Klausel; en klausul; ; B1; Business/Vertrag/Klauseln; Denne klausulen begrenser ansvaret vårt i særlige tilfeller.; Diese Klausel begrenzt unsere Haftung in besonderen Fällen.
 no-vt-0034; Anhang; et vedlegg; ; B1; Business/Vertrag/Klauseln; Alle prisene er oppført i vedlegget til kontrakten.; Die Preise sind im Anhang aufgeführt.
@@ -56,8 +56,8 @@ no-vt-0053; Risiko; en risiko; ; B1; Business/Vertrag/Haftung & Gewährleistung;
 no-vt-0054; verhandeln; å forhandle; ; B1; Business/Vertrag/Abschluss & Unterschrift; Vi forhandler om prisen neste uke.; Wir verhandeln den Preis nächste Woche.
 no-vt-0055; Verhandlung; en forhandling; ; B1; Business/Vertrag/Abschluss & Unterschrift; Forhandlingene om den nye kontrakten varte i månedevis.; Die Verhandlung über den neuen Vertrag dauerte Monate.
 no-vt-0056; Kompromiss; et kompromiss; ; B1; Business/Vertrag/Abschluss & Unterschrift; Etter lange samtaler fant begge sider et kompromiss.; Nach langen Gesprächen fanden beide Seiten einen Kompromiss.
-no-vt-0057; zustimmen; å samtykke; å gå med på; B1; Business/Vertrag/Abschluss & Unterschrift; Begge partnerne samtykker i de nye vilkårene.; Beide Partner stimmen den neuen Bedingungen zu.
-no-vt-0058; Streit; en tvist; en strid; B1; Business/Vertrag/Streitfall; Tvisten om betalingen varte i flere måneder.; Der Streit über die Zahlung dauerte mehrere Monate.
+no-vt-0057; zustimmen; å samtykke; å gå med på, å være enig; B1; Business/Vertrag/Abschluss & Unterschrift; Begge partnerne samtykker i de nye vilkårene.; Beide Partner stimmen den neuen Bedingungen zu.
+no-vt-0058; Streit; en tvist; en strid, en krangel; B1; Business/Vertrag/Streitfall; Tvisten om betalingen varte i flere måneder.; Der Streit über die Zahlung dauerte mehrere Monate.
 no-vt-0059; Gericht (vor Gericht gehen); en domstol; ; B1; Business/Vertrag/Streitfall, Gesellschaft/Recht; Saken ble brakt inn for en domstol etter mislykkede samtaler.; Der Fall ging nach gescheiterten Gesprächen vor Gericht.
 no-vt-0060; Beweis; et bevis; ; B1; Business/Vertrag/Streitfall; E-posten er et tydelig bevis på avtalen.; Die E-Mail ist ein klarer Beweis für die Vereinbarung.
 no-vt-0061; ungültig; ugyldig; ; B1; Business/Vertrag/Rechtsbegriffe; Uten underskrift er kontrakten helt ugyldig.; Ohne Unterschrift ist der Vertrag ungültig.
@@ -74,7 +74,7 @@ no-vt-0071; Mustervertrag; en standardkontrakt; en mal; B2; Business/Vertrag/Ver
 no-vt-0072; Zusatzvereinbarung; en tilleggsavtale; ; B2; Business/Vertrag/Vertragsarten; De nye prisene er fastsatt i en tilleggsavtale.; Die neuen Preise sind in einer Zusatzvereinbarung festgelegt.
 no-vt-0073; Vertraulichkeitsklausel; en konfidensialitetsklausul; en taushetsklausul; B2; Business/Vertrag/Klauseln; Konfidensialitetsklausulen i kontrakten beskytter all teknisk informasjon.; Die Vertraulichkeitsklausel schützt alle technischen Informationen.
 no-vt-0074; Vertragsstrafe; en konvensjonalbot; ; B2; Business/Vertrag/Klauseln; Ved forsinket levering gjelder en konvensjonalbot.; Bei verspäteter Lieferung gilt eine Vertragsstrafe.
-no-vt-0075; Gewährleistung; en reklamasjonsrett; ; B2; Business/Vertrag/Haftung & Gewährleistung; Reklamasjonsretten dekker alle mangler i to år.; Die Gewährleistung deckt alle Mängel für zwei Jahre ab.
+no-vt-0075; Gewährleistung; en reklamasjonsrett; en lovfestet garanti, et mangelsansvar, en garanti; B2; Business/Vertrag/Haftung & Gewährleistung; Reklamasjonsretten dekker alle mangler i to år.; Die Gewährleistung deckt alle Mängel für zwei Jahre ab.
 no-vt-0076; Haftung; et ansvar; et erstatningsansvar; B2; Business/Vertrag/Haftung & Gewährleistung; Ansvaret vårt er begrenset til kontraktsverdien.; Unsere Haftung ist auf den Vertragswert begrenzt.
 no-vt-0077; haften; å hefte; ; B2; Business/Vertrag/Haftung & Gewährleistung; Selgeren hefter for skjulte mangler ved varen.; Der Verkäufer haftet für versteckte Mängel.
 no-vt-0078; Mangel (ein Mangel am Auto); en mangel; ; B2; Business/Vertrag/Haftung & Gewährleistung; Vi fant en alvorlig mangel ved maskinen.; Wir haben einen schweren Mangel an der Maschine gefunden.
@@ -95,7 +95,7 @@ no-vt-0092; Annahme (eines Angebots); en aksept; ; B2; Business/Vertrag/Abschlus
 no-vt-0093; Verlängerungsoption; en forlengelsesopsjon; ; B2; Business/Vertrag/Laufzeit & Kündigung; Leiekontrakten inneholder en forlengelsesopsjon på fem år.; Der Mietvertrag enthält eine Verlängerungsoption für fünf Jahre.
 no-vt-0094; Probezeit; en prøvetid; ; B2; Business/Vertrag/Laufzeit & Kündigung; Prøvetiden varer i alt seks måneder.; Die Probezeit dauert insgesamt sechs Monate.
 no-vt-0095; Zahlungsverzug; en betalingsforsinkelse; ; B2; Business/Vertrag/Klauseln; Ved betalingsforsinkelse beregner vi alltid renter.; Bei Zahlungsverzug berechnen wir Zinsen.
-no-vt-0096; Mahnung; en purring; ; B2; Business/Vertrag/Klauseln; Vi sendte en purring etter fire uker.; Wir haben nach vier Wochen eine Mahnung geschickt.
+no-vt-0096; Mahnung; en purring; en betalingspåminnelse, en påminnelse, et purrebrev; B2; Business/Vertrag/Klauseln; Vi sendte en purring etter fire uker.; Wir haben nach vier Wochen eine Mahnung geschickt.
 no-vt-0097; in Kraft treten; å tre i kraft; ; B2; Business/Vertrag/Laufzeit & Kündigung; Den nye avtalen trer i kraft i januar.; Die neue Vereinbarung tritt im Januar in Kraft.
 no-vt-0098; auslaufen; å løpe ut; å utløpe; B2; Business/Vertrag/Laufzeit & Kündigung; Den gamle leveringsavtalen løper ut i slutten av mars.; Der alte Liefervertrag läuft Ende März aus.
 no-vt-0099; Ablaufdatum; en utløpsdato; ; B2; Business/Vertrag/Laufzeit & Kündigung; Vær oppmerksom på utløpsdatoen til lisensen.; Bitte beachten Sie das Ablaufdatum der Lizenz.
@@ -123,9 +123,9 @@ no-vt-0120; Verzugszinsen; morarenter; ; C1; Business/Vertrag/Haftung & Gewährl
 no-vt-0121; Präambel; en ingress; en preambel; C1; Business/Vertrag/Klauseln; Ingressen i kontrakten beskriver formålet med samarbeidet.; Die Präambel beschreibt den Zweck der Zusammenarbeit.
 no-vt-0122; Rücktritt (vom Vertrag); en heving; ; C1; Business/Vertrag/Laufzeit & Kündigung; Kjøperen sendte oss en melding om heving av kontrakten.; Der Käufer schickte uns eine Mitteilung über den Rücktritt vom Vertrag.
 no-vt-0123; widerrufen; å tilbakekalle; ; C1; Business/Vertrag/Laufzeit & Kündigung; Kunden kan tilbakekalle bestillingen innen to uker.; Der Kunde kann die Bestellung innerhalb von zwei Wochen widerrufen.
-no-vt-0124; Widerruf; en tilbakekallelse; ; C1; Business/Vertrag/Laufzeit & Kündigung; Tilbakekallelsen må nå oss før leveringen.; Der Widerruf muss uns vor der Lieferung erreichen.
+no-vt-0124; Widerruf; en tilbakekallelse; en angrerett; C1; Business/Vertrag/Laufzeit & Kündigung; Tilbakekallelsen må nå oss før leveringen.; Der Widerruf muss uns vor der Lieferung erreichen.
 no-vt-0125; stillschweigende Verlängerung; en stilltiende forlengelse; en automatisk forlengelse; C1; Business/Vertrag/Laufzeit & Kündigung; Avtalen inneholder en stilltiende forlengelse på tolv måneder.; Der Vertrag enthält eine stillschweigende Verlängerung von zwölf Monaten.
-no-vt-0126; fristlose Kündigung; en øyeblikkelig oppsigelse; ; C1; Business/Vertrag/Laufzeit & Kündigung; Et alvorlig brudd rettferdiggjør en øyeblikkelig oppsigelse.; Ein schwerer Verstoß rechtfertigt eine fristlose Kündigung.
+no-vt-0126; fristlose Kündigung; en øyeblikkelig oppsigelse; en avskjedigelse; C1; Business/Vertrag/Laufzeit & Kündigung; Et alvorlig brudd rettferdiggjør en øyeblikkelig oppsigelse.; Ein schwerer Verstoß rechtfertigt eine fristlose Kündigung.
 no-vt-0127; Vertragsgegenstand; en kontraktsgjenstand; ; C1; Business/Vertrag/Klauseln; Kontraktsgjenstanden er beskrevet i detalj i vedlegget.; Der Vertragsgegenstand wird im Detail beschrieben.
 no-vt-0128; Leistungsumfang; et leveranseomfang; ; C1; Business/Vertrag/Klauseln; Leveranseomfanget omfatter både installasjon og opplæring.; Der Leistungsumfang umfasst Installation und Schulung.
 no-vt-0129; Geltungsbereich; et virkeområde; et anvendelsesområde; C1; Business/Vertrag/Rechtsbegriffe; Virkeområdet omfatter alle de europeiske datterselskapene.; Der Geltungsbereich umfasst alle europäischen Tochtergesellschaften.
@@ -144,7 +144,7 @@ no-vt-0141; Eigentumsvorbehalt; et eiendomsforbehold; ; C2; Business/Vertrag/Kla
 no-vt-0142; Verjährung; en foreldelse; ; C2; Business/Vertrag/Rechtsbegriffe; Foreldelsen for disse kravene er tre år.; Die Verjährung für diese Ansprüche beträgt drei Jahre.
 no-vt-0143; anfechten; å bestride; å anfekte; C2; Business/Vertrag/Streitfall; Kjøperen vil bestride kontrakten på grunn av svindel.; Der Käufer will den Vertrag wegen Betrugs anfechten.
 no-vt-0144; nichtig; ugyldig; ; C2; Business/Vertrag/Rechtsbegriffe; Uten påkrevd form er avtalen ugyldig.; Ohne die erforderliche Form ist die Vereinbarung nichtig.
-no-vt-0145; Gegenleistung; en motytelse; ; C2; Business/Vertrag/Rechtsbegriffe; Etter engelsk rett trenger hver kontrakt en motytelse.; Nach englischem Recht braucht jeder Vertrag eine Gegenleistung.
+no-vt-0145; Gegenleistung; en motytelse; en gjenytelse; C2; Business/Vertrag/Rechtsbegriffe; Etter engelsk rett trenger hver kontrakt en motytelse.; Nach englischem Recht braucht jeder Vertrag eine Gegenleistung.
 no-vt-0146; Abtretung; en overdragelse; ; C2; Business/Vertrag/Rechtsbegriffe; Overdragelsen av krav krever vårt skriftlige samtykke.; Die Abtretung von Ansprüchen erfordert unsere schriftliche Zustimmung.
 no-vt-0147; schadlos halten; å holde noen skadesløs; ; C2; Business/Vertrag/Haftung & Gewährleistung; Leverandøren må holde oss skadesløse mot krav fra tredjepart.; Der Lieferant muss uns gegen Ansprüche Dritter schadlos halten.
 no-vt-0148; Bürgschaft; en kausjon; ; C2; Business/Vertrag/Haftung & Gewährleistung; Banken stilte en kausjon for den store ordren.; Die Bank stellte eine Bürgschaft für den großen Auftrag.

@@ -1,7 +1,7 @@
 # Italienisch: Technik & Computer
 id; Deutsch; Italienisch; Weitere Antworten; Niveau; Themen; Beispiel Italienisch; Beispiel Deutsch
 it-tc-0001; Computer; il computer; il PC; A1; Technik/Computer/Geräte; Il mio nuovo computer è molto veloce.; Mein neuer Computer ist sehr schnell.
-it-tc-0002; Handy; il cellulare; il telefonino; A1; Technik/Computer/Smartphone; Oggi ho dimenticato il cellulare a casa.; Ich habe mein Handy heute zu Hause vergessen.
+it-tc-0002; Handy; il cellulare; il telefonino, lo smartphone; A1; Technik/Computer/Smartphone; Oggi ho dimenticato il cellulare a casa.; Ich habe mein Handy heute zu Hause vergessen.
 it-tc-0003; Telefon; il telefono; ; A1; Technik/Computer/Geräte; In ufficio il telefono squilla di nuovo.; Das Telefon klingelt schon wieder im Büro.
 it-tc-0004; Internet; internet; la rete; A1; Technik/Computer/Internet; Usiamo internet ogni giorno.; Wir benutzen das Internet jeden Tag.
 it-tc-0005; Fernseher; il televisore; la tv, la televisione; A1; Technik/Computer/Geräte; Il televisore in soggiorno è nuovo.; Der Fernseher im Wohnzimmer ist neu.
@@ -10,16 +10,16 @@ it-tc-0007; Tastatur; la tastiera; ; A1; Technik/Computer/Geräte; Mi serve una 
 it-tc-0008; Maus (die Maus am Computer); il mouse; ; A1; Technik/Computer/Geräte; Il mouse non funziona senza pila.; Die Maus funktioniert nicht ohne Batterie.
 it-tc-0009; Drucker; la stampante; ; A1; Technik/Computer/Geräte; La stampante dell'ufficio è di nuovo rotta.; Der Drucker im Büro ist schon wieder kaputt.
 it-tc-0010; Kamera; la fotocamera; la macchina fotografica, la videocamera; A1; Technik/Computer/Geräte; Questa fotocamera fa foto molto belle.; Diese Kamera macht sehr gute Fotos.
-it-tc-0011; Laptop; il portatile; il laptop, il notebook; A1; Technik/Computer/Geräte; Ogni mattina porta il portatile al lavoro.; Sie nimmt ihren Laptop jeden Morgen mit zur Arbeit.
+it-tc-0011; Laptop; il portatile; il laptop, il notebook, il computer portatile; A1; Technik/Computer/Geräte; Ogni mattina porta il portatile al lavoro.; Sie nimmt ihren Laptop jeden Morgen mit zur Arbeit.
 it-tc-0012; Foto; la foto; la fotografia; A1; Technik/Computer/Smartphone; Mi ha mostrato una foto del suo cane.; Er zeigte mir ein Foto von seinem Hund.
 it-tc-0013; E-Mail; l'e-mail; la mail, la posta elettronica; A1; Technik/Computer/Internet, Arbeit/Beruf/Arbeitsalltag; Per favore, mandami un'e-mail con i dettagli.; Bitte schick mir eine E-Mail mit den Details.
 it-tc-0014; Kabel; il cavo; ; A1; Technik/Computer/Hardware; Il cavo è troppo corto per la mia scrivania.; Das Kabel ist zu kurz für meinen Schreibtisch.
 it-tc-0015; Batterie; la pila; la batteria; A1; Technik/Computer/Hardware; La pila della mia fotocamera è scarica.; Die Batterie in meiner Kamera ist leer.
 it-tc-0016; Taste; il tasto; il pulsante; A1; Technik/Computer/Geräte; Premi il tasto verde per iniziare il gioco.; Drück die grüne Taste, um das Spiel zu starten.
-it-tc-0017; Spiel; il gioco; il videogioco; A1; Technik/Computer/Software; Abbiamo fatto un gioco divertente al computer.; Wir haben ein lustiges Spiel am Computer gespielt.
+it-tc-0017; Spiel; il gioco; il videogioco, la partita; A1; Technik/Computer/Software; Abbiamo fatto un gioco divertente al computer.; Wir haben ein lustiges Spiel am Computer gespielt.
 it-tc-0018; anmachen; accendere; ; A1; Technik/Computer/Geräte; Puoi accendere il televisore, per favore?; Kannst du bitte den Fernseher anmachen?
 it-tc-0019; ausmachen; spegnere; ; A1; Technik/Computer/Geräte; Per favore, spegni il computer prima di uscire.; Bitte mach den Computer aus, bevor du gehst.
-it-tc-0020; Fehler; l'errore; ; A1; Technik/Computer/Software; Nel nuovo programma c'è un errore.; Es gibt einen Fehler im neuen Programm.
+it-tc-0020; Fehler; l'errore; lo sbaglio; A1; Technik/Computer/Software; Nel nuovo programma c'è un errore.; Es gibt einen Fehler im neuen Programm.
 it-tc-0021; Passwort; la password; la parola d'accesso; A2; Technik/Computer/Sicherheit; Non dovresti mai dire a nessuno la tua password.; Du solltest niemandem dein Passwort verraten.
 it-tc-0022; Datei; il file; ; A2; Technik/Computer/Dateien; Ho salvato il file sul mio portatile.; Ich habe die Datei auf meinem Laptop gespeichert.
 it-tc-0023; Ordner (ein Ordner auf dem Computer); la cartella; ; A2; Technik/Computer/Dateien; Metti tutte le foto in una cartella.; Leg alle Fotos in einen Ordner.
@@ -29,7 +29,7 @@ it-tc-0026; löschen; cancellare; eliminare; A2; Technik/Computer/Dateien; Ho ca
 it-tc-0027; herunterladen; scaricare; ; A2; Technik/Computer/Internet; Puoi scaricare l'app gratuitamente.; Du kannst die App kostenlos herunterladen.
 it-tc-0028; hochladen; caricare; fare l'upload; A2; Technik/Computer/Internet; Ha caricato il video sul sito.; Sie hat das Video auf die Webseite hochgeladen.
 it-tc-0029; klicken; cliccare; ; A2; Technik/Computer/Internet; Clicca sul link per aprire la pagina.; Klick auf den Link, um die Seite zu öffnen.
-it-tc-0030; Webseite; il sito web; il sito, la pagina web; A2; Technik/Computer/Internet; Adesso la nostra scuola ha un nuovo sito web.; Unsere Schule hat jetzt eine neue Webseite.
+it-tc-0030; Webseite; il sito web; il sito, la pagina web, il sito internet; A2; Technik/Computer/Internet; Adesso la nostra scuola ha un nuovo sito web.; Unsere Schule hat jetzt eine neue Webseite.
 it-tc-0031; App; l'app; ; A2; Technik/Computer/Smartphone; Questa app mi aiuta a imparare parole inglesi.; Diese App hilft mir, englische Wörter zu lernen.
 it-tc-0032; Programm; il programma; ; A2; Technik/Computer/Software; Il programma si avvia quando apri il portatile.; Das Programm startet, wenn du den Laptop öffnest.
 it-tc-0033; aufladen; ricaricare; caricare; A2; Technik/Computer/Smartphone; Devo ricaricare il telefono ogni notte.; Ich muss mein Handy jede Nacht aufladen.
@@ -37,7 +37,7 @@ it-tc-0034; Ladegerät; il caricabatterie; il caricatore; A2; Technik/Computer/S
 it-tc-0035; Kopfhörer; le cuffie; gli auricolari; A2; Technik/Computer/Geräte; Ascolta la musica con le cuffie.; Er hört Musik mit seinen Kopfhörern.
 it-tc-0036; Lautsprecher; l'altoparlante; la cassa, lo speaker; A2; Technik/Computer/Geräte; L'altoparlante è abbastanza forte per la festa.; Der Lautsprecher ist laut genug für die Party.
 it-tc-0037; Smartphone; lo smartphone; ; A2; Technik/Computer/Smartphone; Oggi quasi tutti hanno uno smartphone.; Fast jeder hat heutzutage ein Smartphone.
-it-tc-0038; Nachricht (eine Nachricht schicken); il messaggio; ; A2; Technik/Computer/Smartphone; Stamattina mi ha mandato un messaggio.; Sie hat mir heute Morgen eine Nachricht geschickt.
+it-tc-0038; Nachricht (eine Nachricht schicken); il messaggio; la comunicazione; A2; Technik/Computer/Smartphone; Stamattina mi ha mandato un messaggio.; Sie hat mir heute Morgen eine Nachricht geschickt.
 it-tc-0039; Benutzer; l'utente; ; A2; Technik/Computer/Software; Il nuovo utente ha bisogno prima di una password.; Der neue Benutzer braucht zuerst ein Passwort.
 it-tc-0040; Benutzername; il nome utente; ; A2; Technik/Computer/Sicherheit; Per favore, inserisci il tuo nome utente e la tua password.; Bitte gib deinen Benutzernamen und dein Passwort ein.
 it-tc-0041; Suchmaschine; il motore di ricerca; ; A2; Technik/Computer/Internet; Ho trovato la risposta con un motore di ricerca.; Ich habe die Antwort mit einer Suchmaschine gefunden.
@@ -62,11 +62,11 @@ it-tc-0059; Einstellung (die Einstellungen am Handy); l'impostazione; ; B1; Tech
 it-tc-0060; Virus; il virus; ; B1; Technik/Computer/Sicherheit; Un virus può distruggere rapidamente file importanti.; Ein Virus kann wichtige Dateien schnell zerstören.
 it-tc-0061; Sicherheit; la sicurezza; ; B1; Technik/Computer/Sicherheit; Su internet la sicurezza è molto importante.; Sicherheit ist im Internet sehr wichtig.
 it-tc-0062; sicher; sicuro; ; B1; Technik/Computer/Sicherheit; Scegli una password sicura con molti caratteri.; Wähle ein sicheres Passwort mit vielen Zeichen.
-it-tc-0063; Netzwerk; la rete; la rete informatica; B1; Technik/Computer/Internet; Tutti i computer dell'ufficio condividono una rete.; Alle Computer im Büro teilen sich ein Netzwerk.
+it-tc-0063; Netzwerk; la rete; la rete informatica, la rete di contatti, il network; B1; Technik/Computer/Internet; Tutti i computer dell'ufficio condividono una rete.; Alle Computer im Büro teilen sich ein Netzwerk.
 it-tc-0064; Server; il server; ; B1; Technik/Computer/Internet; Il server è stato fuori uso per due ore.; Der Server war zwei Stunden lang ausgefallen.
 it-tc-0065; Browser; il browser; ; B1; Technik/Computer/Internet; Apri il sito in un altro browser.; Öffne die Webseite in einem anderen Browser.
 it-tc-0066; Link; il link; il collegamento; B1; Technik/Computer/Internet; Il link nell'e-mail non funzionava.; Der Link in der E-Mail hat nicht funktioniert.
-it-tc-0067; Anhang; l'allegato; ; B1; Technik/Computer/Internet; Ho mandato il rapporto come allegato.; Ich habe den Bericht als Anhang geschickt.
+it-tc-0067; Anhang; l'allegato; l'appendice; B1; Technik/Computer/Internet; Ho mandato il rapporto come allegato.; Ich habe den Bericht als Anhang geschickt.
 it-tc-0068; Posteingang; la posta in arrivo; ; B1; Technik/Computer/Internet; La mia posta in arrivo è piena di vecchie e-mail.; Mein Posteingang ist voll mit alten E-Mails.
 it-tc-0069; Cloud; il cloud; la nuvola; B1; Technik/Computer/Dateien; Salva tutte le sue foto nel cloud.; Sie speichert alle ihre Fotos in der Cloud.
 it-tc-0070; Daten; i dati; ; B1; Technik/Computer/Dateien; L'app raccoglie dati sui suoi utenti.; Die App sammelt Daten über ihre Benutzer.
@@ -89,7 +89,7 @@ it-tc-0086; künstliche Intelligenz; l'intelligenza artificiale; l'IA; B1; Techn
 it-tc-0087; Roboter; il robot; ; B1; Technik/Computer/Künstliche Intelligenz; In questa fabbrica un robot costruisce le auto.; Ein Roboter baut die Autos in dieser Fabrik.
 it-tc-0088; programmieren; programmare; ; B1; Technik/Computer/Software; Ha imparato a programmare a dodici anni.; Sie hat mit zwölf Jahren programmieren gelernt.
 it-tc-0089; entwickeln; sviluppare; ; B1; Technik/Computer/Software; Il team sviluppa una nuova app per gli agricoltori.; Das Team entwickelt eine neue App für Landwirte.
-it-tc-0090; kopieren; copiare; ; B1; Technik/Computer/Dateien; Per favore, copia i file sulla chiavetta USB.; Kopiere bitte die Dateien auf den USB-Stick.
+it-tc-0090; kopieren; copiare; fotocopiare; B1; Technik/Computer/Dateien; Per favore, copia i file sulla chiavetta USB.; Kopiere bitte die Dateien auf den USB-Stick.
 it-tc-0091; Verschlüsselung; la cifratura; la crittografia; B2; Technik/Computer/Sicherheit; Una cifratura forte protegge bene i tuoi messaggi privati.; Starke Verschlüsselung schützt deine privaten Nachrichten gut.
 it-tc-0092; verschlüsseln; criptare; cifrare, crittografare; B2; Technik/Computer/Sicherheit; L'app cripta automaticamente tutti i messaggi.; Die App verschlüsselt alle Nachrichten automatisch.
 it-tc-0093; Datenschutz; la protezione dei dati; la privacy, la tutela dei dati; B2; Technik/Computer/Sicherheit; In Europa la protezione dei dati viene presa molto sul serio.; Datenschutz wird in Europa sehr ernst genommen.

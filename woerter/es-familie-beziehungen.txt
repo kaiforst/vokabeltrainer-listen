@@ -4,7 +4,7 @@ es-fb-0001; Familie; la familia; ; A1; Alltag/Familie/Verwandtschaft; Mi familia
 es-fb-0002; Mutter (Vater und Mutter); la madre; la mamá, mamá; A1; Alltag/Familie/Verwandtschaft; Mi madre me llama todos los domingos por la noche.; Meine Mutter ruft mich jeden Sonntagabend an.
 es-fb-0003; Vater; el padre; el papá, papá; A1; Alltag/Familie/Verwandtschaft; Su padre trabaja en el aeropuerto.; Sein Vater arbeitet am Flughafen.
 es-fb-0004; Eltern; los padres; ; A1; Alltag/Familie/Verwandtschaft; Mis padres llevan treinta años casados.; Meine Eltern sind seit dreißig Jahren verheiratet.
-es-fb-0005; Kind; el niño; la niña; A1; Alltag/Familie/Verwandtschaft; El niño está jugando con el perro.; Das Kind spielt mit dem Hund.
+es-fb-0005; Kind; el niño; la niña, el crío; A1; Alltag/Familie/Verwandtschaft; El niño está jugando con el perro.; Das Kind spielt mit dem Hund.
 es-fb-0006; Sohn; el hijo; ; A1; Alltag/Familie/Verwandtschaft; Su hijo está aprendiendo a montar en bici.; Ihr Sohn lernt gerade Fahrrad fahren.
 es-fb-0007; Tochter; la hija; ; A1; Alltag/Familie/Verwandtschaft; Nuestra hija empieza el colegio el año que viene.; Unsere Tochter kommt nächstes Jahr in die Schule.
 es-fb-0008; Bruder; el hermano; ; A1; Alltag/Familie/Verwandtschaft; Mi hermano es un año mayor que yo.; Mein Bruder ist ein Jahr älter als ich.
@@ -45,7 +45,7 @@ es-fb-0042; Freundin (meine feste Freundin); la novia; ; A1; Alltag/Familie/Part
 es-fb-0043; Liebe; el amor; ; A1; Alltag/Familie/Partnerschaft; El amor es lo más importante de la vida.; Liebe ist das Wichtigste im Leben.
 es-fb-0044; lieben; querer; amar; A2; Alltag/Familie/Partnerschaft; Te quiero más que a nada en el mundo.; Ich liebe dich über alles.
 es-fb-0045; Paar; la pareja; el par; A2; Alltag/Familie/Partnerschaft; La joven pareja se va a vivir junta.; Das junge Paar zieht zusammen.
-es-fb-0046; Partner; el compañero; la compañera, la pareja; A2; Alltag/Familie/Partnerschaft; Habla cada decisión con su compañero.; Sie bespricht jede Entscheidung mit ihrem Partner.
+es-fb-0046; Partner; el compañero; la compañera, la pareja, el socio, la socia, el colaborador; A2; Alltag/Familie/Partnerschaft; Habla cada decisión con su compañero.; Sie bespricht jede Entscheidung mit ihrem Partner.
 es-fb-0047; küssen; besar; ; A2; Alltag/Familie/Partnerschaft; Se besaron bajo el viejo roble.; Sie küssten sich unter der alten Eiche.
 es-fb-0048; Kuss; el beso; ; A2; Alltag/Familie/Partnerschaft; Le dio un beso rápido para despedirse.; Sie gab ihm zum Abschied einen schnellen Kuss.
 es-fb-0049; Single; sin pareja; soltero, soltera; A2; Alltag/Familie/Partnerschaft; Está sin pareja desde el verano pasado.; Er ist seit letztem Sommer Single.
@@ -62,7 +62,7 @@ es-fb-0059; Verlobung; el compromiso; la pedida de mano; B2; Alltag/Familie/Part
 es-fb-0060; treu; fiel; leal; B2; Alltag/Familie/Partnerschaft; Siempre le ha sido fiel.; Er war ihr immer treu.
 es-fb-0061; untreu; infiel; desleal; B2; Alltag/Familie/Partnerschaft; Lo dejó porque le era infiel.; Sie verließ ihn, weil er untreu war.
 es-fb-0062; eifersüchtig; celoso; ; B2; Alltag/Familie/Partnerschaft; Se pone celoso cuando ella habla con otros hombres.; Er wird eifersüchtig, wenn sie mit anderen Männern spricht.
-es-fb-0063; Eifersucht; los celos; ; B2; Alltag/Familie/Partnerschaft; Los celos pueden destruir poco a poco una buena relación.; Eifersucht kann eine gute Beziehung langsam zerstören.
+es-fb-0063; Eifersucht; los celos; la envidia; B2; Alltag/Familie/Partnerschaft; Los celos pueden destruir poco a poco una buena relación.; Eifersucht kann eine gute Beziehung langsam zerstören.
 es-fb-0064; Scheidung; el divorcio; ; B2; Alltag/Familie/Partnerschaft; Después del divorcio siguieron siendo amigos.; Nach der Scheidung blieben sie freundschaftlich verbunden.
 es-fb-0065; sich scheiden lassen; divorciarse; ; B2; Alltag/Familie/Partnerschaft; Se divorciaron tras veinte años de matrimonio.; Sie ließen sich nach zwanzig Ehejahren scheiden.
 es-fb-0066; Zuneigung; el cariño; el afecto; C1; Alltag/Familie/Partnerschaft; Muestra su cariño con pequeños gestos amables.; Sie zeigt ihre Zuneigung durch kleine liebevolle Gesten.
@@ -70,12 +70,12 @@ es-fb-0067; Lebensgefährte; el compañero sentimental; la compañera sentimenta
 es-fb-0068; Seitensprung; la aventura; la infidelidad, el lío; C1; Alltag/Familie/Partnerschaft; La aventura casi destruye su largo matrimonio.; Der Seitensprung hätte ihre lange Ehe fast zerstört.
 es-fb-0069; sich auseinanderleben; distanciarse; alejarse; C1; Alltag/Familie/Partnerschaft; Con los años, la pareja se fue distanciando poco a poco.; Über die Jahre lebte sich das Paar langsam auseinander.
 es-fb-0070; Zweisamkeit; la intimidad en pareja; la vida en pareja, el tiempo en pareja; C2; Alltag/Familie/Partnerschaft; Disfrutan de la tranquila intimidad en pareja en las largas noches de invierno.; Sie genießen stille Zweisamkeit an langen Winterabenden.
-es-fb-0071; treffen; quedar; encontrarse, reunirse, ver; A1; Alltag/Familie/Freundschaft; Hoy quedamos con nuestros amigos en el parque.; Wir treffen heute unsere Freunde im Park.
-es-fb-0072; zusammen; juntos; ; A1; Alltag/Familie/Freundschaft; Pasamos juntos todo el fin de semana.; Wir verbringen das ganze Wochenende zusammen.
+es-fb-0071; treffen; quedar; encontrarse, reunirse, ver, quedar con, encontrarse con; A1; Alltag/Familie/Freundschaft; Hoy quedamos con nuestros amigos en el parque.; Wir treffen heute unsere Freunde im Park.
+es-fb-0072; zusammen; juntos; juntas; A1; Alltag/Familie/Freundschaft; Pasamos juntos todo el fin de semana.; Wir verbringen das ganze Wochenende zusammen.
 es-fb-0073; Nachbar; el vecino; la vecina; A1; Alltag/Familie/Freundschaft; Nuestro vecino nos riega las plantas en vacaciones.; Unser Nachbar gießt im Urlaub unsere Pflanzen.
 es-fb-0074; Freundschaft; la amistad; ; A2; Alltag/Familie/Freundschaft; Su amistad empezó en la escuela primaria.; Ihre Freundschaft begann in der Grundschule.
 es-fb-0075; kennen; conocer; ; A2; Alltag/Familie/Freundschaft; La conozco desde mi infancia.; Ich kenne sie seit meiner Kindheit.
-es-fb-0076; kennenlernen; llegar a conocer; conocer; A2; Alltag/Familie/Freundschaft; Me gustaría llegar a conocer a tu hermano.; Ich möchte deinen Bruder gern kennenlernen.
+es-fb-0076; kennenlernen; llegar a conocer; conocer, encontrarse con alguien, quedar con alguien, conocer a alguien; A2; Alltag/Familie/Freundschaft; Me gustaría llegar a conocer a tu hermano.; Ich möchte deinen Bruder gern kennenlernen.
 es-fb-0077; besuchen; visitar; ir a ver; A2; Alltag/Familie/Freundschaft; Visitamos a mis abuelos cada dos domingos.; Wir besuchen meine Großeltern jeden zweiten Sonntag.
 es-fb-0078; einladen; invitar; ; A2; Alltag/Familie/Freundschaft; Invitó a todos sus amigos a la fiesta.; Sie lud alle ihre Freunde zur Party ein.
 es-fb-0079; Einladung; la invitación; ; A2; Alltag/Familie/Freundschaft; Muchas gracias por la amable invitación.; Vielen Dank für die freundliche Einladung.
@@ -83,7 +83,7 @@ es-fb-0080; Bekannte; la conocida; el conocido; B1; Alltag/Familie/Freundschaft;
 es-fb-0081; Vertrauen; la confianza; ; B1; Alltag/Familie/Freundschaft; La confianza crece despacio, pero se puede romper rápido.; Vertrauen wächst langsam, kann aber schnell zerbrechen.
 es-fb-0082; sich verstehen; llevarse bien; entenderse; B1; Alltag/Familie/Freundschaft; Mi hermana y yo nos llevamos muy bien.; Meine Schwester und ich verstehen uns richtig gut.
 es-fb-0083; Kumpel; el colega; el amigo, el compa; B1; Alltag/Familie/Freundschaft; Se fue a pescar con sus viejos colegas.; Er ging mit seinen alten Kumpels angeln.
-es-fb-0084; unterstützen; apoyar; ayudar; B1; Alltag/Familie/Freundschaft; Los verdaderos amigos te apoyan en los momentos difíciles.; Wahre Freunde unterstützen dich in schweren Zeiten.
+es-fb-0084; unterstützen; apoyar; ayudar, respaldar; B1; Alltag/Familie/Freundschaft; Los verdaderos amigos te apoyan en los momentos difíciles.; Wahre Freunde unterstützen dich in schweren Zeiten.
 es-fb-0085; sich anfreunden; hacerse amigo; hacerse amiga, hacer amigos; B2; Alltag/Familie/Freundschaft; Enseguida se hizo amiga de sus nuevos compañeros.; Sie freundete sich schnell mit ihren neuen Kollegen an.
 es-fb-0086; Clique; la pandilla; el grupo de amigos, la panda; B2; Alltag/Familie/Freundschaft; Nuestra antigua pandilla todavía se reúne cada Nochevieja.; Unsere alte Clique trifft sich noch jedes Silvester.
 es-fb-0087; verlässlich; fiable; de confianza, confiable; B2; Alltag/Familie/Freundschaft; Un amigo fiable vale más que el oro.; Ein verlässlicher Freund ist mehr wert als Gold.
@@ -93,7 +93,7 @@ es-fb-0090; Seelenverwandte; el alma gemela; ; C2; Alltag/Familie/Freundschaft; 
 es-fb-0091; Geburtstag; el cumpleaños; ; A1; Alltag/Familie/Lebensereignisse, Freizeit/Feste & Feiern; Celebramos su cumpleaños con una tarta grande.; Wir feiern ihren Geburtstag mit einem großen Kuchen.
 es-fb-0092; Geschenk; el regalo; ; A1; Alltag/Familie/Lebensereignisse; Compró un regalo para su mejor amigo.; Er kaufte ein Geschenk für seinen besten Freund.
 es-fb-0093; Hochzeit; la boda; el casamiento; A2; Alltag/Familie/Lebensereignisse, Freizeit/Feste & Feiern; La boda se celebra en una pequeña iglesia.; Die Hochzeit findet in einer kleinen Kirche statt.
-es-fb-0094; heiraten; casarse; ; A2; Alltag/Familie/Lebensereignisse; Se van a casar la próxima primavera.; Sie werden nächsten Frühling heiraten.
+es-fb-0094; heiraten; casarse; casarse con; A2; Alltag/Familie/Lebensereignisse; Se van a casar la próxima primavera.; Sie werden nächsten Frühling heiraten.
 es-fb-0095; Geburt; el nacimiento; el parto; A2; Alltag/Familie/Lebensereignisse; El nacimiento de su hija lo cambió todo.; Die Geburt ihrer Tochter veränderte alles.
 es-fb-0096; geboren werden; nacer; ; A2; Alltag/Familie/Lebensereignisse; Nuestro hijo nació una noche de nieve.; Unser Sohn wurde in einer verschneiten Nacht geboren.
 es-fb-0097; feiern; celebrar; festejar; A2; Alltag/Familie/Lebensereignisse; Celebramos cada cumpleaños con toda la familia.; Wir feiern jeden Geburtstag mit der ganzen Familie.
@@ -115,7 +115,7 @@ es-fb-0112; Erbe (das Erbe der Großeltern); la herencia; ; B2; Alltag/Familie/L
 es-fb-0113; Standesamt; el registro civil; el juzgado; B2; Alltag/Familie/Lebensereignisse; Se casaron en la intimidad en el registro civil.; Sie heirateten in aller Stille auf dem Standesamt.
 es-fb-0114; Trauung; la ceremonia de boda; la ceremonia nupcial, el enlace; C1; Alltag/Familie/Lebensereignisse; La ceremonia de boda tuvo lugar en el antiguo ayuntamiento.; Die Trauung fand im alten Rathaus statt.
 es-fb-0115; Nachwuchs; la descendencia; el bebé, los hijos; C1; Alltag/Familie/Lebensereignisse; La joven pareja espera descendencia para mayo.; Das junge Paar erwartet im Mai Nachwuchs.
-es-fb-0116; Elternzeit; el permiso parental; la baja por paternidad, la baja por maternidad; C1; Alltag/Familie/Lebensereignisse; Se tomó seis meses de permiso parental.; Er nahm sechs Monate Elternzeit.
+es-fb-0116; Elternzeit; el permiso parental; la baja por paternidad, la baja por maternidad, el permiso de paternidad, la baja de paternidad, la excedencia, la excedencia por cuidado de hijos; C1; Alltag/Familie/Lebensereignisse; Se tomó seis meses de permiso parental.; Er nahm sechs Monate Elternzeit.
 es-fb-0117; Witwe; la viuda; ; C1; Alltag/Familie/Lebensereignisse; La viuda sigue viviendo en su antigua casa.; Die Witwe lebt noch in ihrem alten Haus.
 es-fb-0118; Testament; el testamento; ; C1; Alltag/Familie/Lebensereignisse; En su testamento se lo dejó todo a sus hijos.; In seinem Testament vermachte er alles seinen Kindern.
 es-fb-0119; Vermächtnis; el legado; ; C2; Alltag/Familie/Lebensereignisse; Su mayor legado es el jardín que plantó.; Ihr größtes Vermächtnis ist der Garten, den sie pflanzte.
@@ -128,12 +128,12 @@ es-fb-0125; weinen; llorar; ; A2; Alltag/Familie/Miteinander; La niña lloró po
 es-fb-0126; anrufen; llamar; llamar por teléfono, telefonear; A2; Alltag/Familie/Miteinander; Llama a tu madre, por favor, que está preocupada.; Ruf bitte deine Mutter an, sie macht sich Sorgen.
 es-fb-0127; schenken; regalar; ; A2; Alltag/Familie/Miteinander; Le regalamos al abuelo una radio nueva.; Wir schenkten Opa ein neues Radio.
 es-fb-0128; umarmen; abrazar; ; B1; Alltag/Familie/Miteinander; Abrazó a su padre en la estación.; Sie umarmte ihren Vater am Bahnhof.
-es-fb-0129; sich kümmern um; cuidar de; ocuparse de, cuidar; B1; Alltag/Familie/Miteinander; Cuida de su madre enferma.; Sie kümmert sich um ihre kranke Mutter.
+es-fb-0129; sich kümmern um; cuidar de; ocuparse de, cuidar, encargarse de; B1; Alltag/Familie/Miteinander; Cuida de su madre enferma.; Sie kümmert sich um ihre kranke Mutter.
 es-fb-0130; versprechen; prometer; ; B1; Alltag/Familie/Miteinander; Le prometió a su hijo una excursión al zoo.; Er versprach seinem Sohn einen Ausflug in den Zoo.
 es-fb-0131; sich entschuldigen; disculparse; pedir perdón, pedir disculpas; B1; Alltag/Familie/Miteinander; Se disculpó por sus duras palabras.; Er entschuldigte sich für seine harten Worte.
 es-fb-0132; trösten; consolar; ; B1; Alltag/Familie/Miteinander; Consoló al niño que lloraba con un cuento.; Sie tröstete das weinende Kind mit einer Geschichte.
 es-fb-0133; erziehen; educar; criar; B1; Alltag/Familie/Miteinander; No es fácil educar a tres hijos.; Es ist nicht leicht, drei Kinder zu erziehen.
-es-fb-0134; Streit; la discusión; la pelea, la riña; B1; Alltag/Familie/Miteinander; Después de la discusión no se hablaron durante días.; Nach dem Streit sprachen sie tagelang nicht miteinander.
+es-fb-0134; Streit; la discusión; la pelea, la riña, la disputa, el conflicto, la controversia; B1; Alltag/Familie/Miteinander; Después de la discusión no se hablaron durante días.; Nach dem Streit sprachen sie tagelang nicht miteinander.
 es-fb-0135; verzeihen; perdonar; ; B2; Alltag/Familie/Miteinander; ¿Me perdonas por llegar tan tarde?; Kannst du mir verzeihen, dass ich so spät komme?
 es-fb-0136; sich vertragen; hacer las paces; volver a llevarse bien; B2; Alltag/Familie/Miteinander; Las hermanas siempre hacen las paces a los cinco minutos.; Die Schwestern vertragen sich immer nach fünf Minuten.
 es-fb-0137; beleidigen; insultar; ofender; B2; Alltag/Familie/Miteinander; No quería insultar a tu primo.; Er wollte deinen Cousin nicht beleidigen.

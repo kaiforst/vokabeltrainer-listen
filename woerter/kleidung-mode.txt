@@ -55,10 +55,10 @@ km-0053; eng; tight; narrow; A2; Alltag/Kleidung/Einkauf & Passform; The dress i
 km-0054; weit (eine weite Hose); wide; loose; A2; Alltag/Kleidung/Einkauf & Passform; He likes wide shirts in the summer heat.; Er mag weite Hemden in der Sommerhitze.
 km-0055; bequem; comfortable; comfy; A2; Alltag/Kleidung/Einkauf & Passform; These sneakers are really comfortable for long walks.; Diese Turnschuhe sind wirklich bequem für lange Spaziergänge.
 km-0056; billig; cheap; inexpensive; A2; Alltag/Kleidung/Einkauf & Passform; The jacket was cheap but surprisingly good.; Die Jacke war billig, aber überraschend gut.
-km-0057; teuer; expensive; ; A2; Alltag/Kleidung/Einkauf & Passform; This coat is too expensive for me.; Dieser Mantel ist mir zu teuer.
+km-0057; teuer; expensive; costly; A2; Alltag/Kleidung/Einkauf & Passform; This coat is too expensive for me.; Dieser Mantel ist mir zu teuer.
 km-0058; Umkleidekabine; fitting room; changing room; A2; Alltag/Kleidung/Einkauf & Passform; The fitting room is at the back.; Die Umkleidekabine ist hinten im Laden.
-km-0059; Kasse; checkout; cash register; A2; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; There was a long line at the checkout.; An der Kasse war eine lange Schlange.
-km-0060; Preis (ein günstiger Preis); price; ; A2; Alltag/Kleidung/Einkauf & Passform; The price is lower during the sale.; Der Preis ist im Schlussverkauf niedriger.
+km-0059; Kasse; checkout; cash register, till; A2; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; There was a long line at the checkout.; An der Kasse war eine lange Schlange.
+km-0060; Preis (ein günstiger Preis); price; cost; A2; Alltag/Kleidung/Einkauf & Passform; The price is lower during the sale.; Der Preis ist im Schlussverkauf niedriger.
 km-0061; Stoff (Stoff für ein Kleid); fabric; material, cloth; B1; Alltag/Kleidung/Stoffe & Muster; This fabric feels very soft on the skin.; Dieser Stoff fühlt sich auf der Haut sehr weich an.
 km-0062; Baumwolle; cotton; ; B1; Alltag/Kleidung/Stoffe & Muster; The shirt is made of pure cotton.; Das Hemd ist aus reiner Baumwolle.
 km-0063; Wolle; wool; ; B1; Alltag/Kleidung/Stoffe & Muster; Wool keeps you warm even when wet.; Wolle hält warm, selbst wenn sie nass ist.
@@ -79,7 +79,7 @@ km-0077; Absatz (Schuhe mit hohem Absatz); heel; ; B1; Alltag/Kleidung/Schuhe & 
 km-0078; Schnürsenkel; shoelace; bootlace; B1; Alltag/Kleidung/Schuhe & Accessoires; Your shoelace is open, be careful.; Dein Schnürsenkel ist offen, pass auf.
 km-0079; umtauschen; to exchange; to swap; B1; Alltag/Kleidung/Einkauf & Passform; Can I exchange this sweater for a larger one?; Kann ich diesen Pullover gegen einen größeren umtauschen?
 km-0080; zurückgeben; to return; to give back; B1; Alltag/Kleidung/Einkauf & Passform; You can return the shoes within two weeks.; Sie können die Schuhe innerhalb von zwei Wochen zurückgeben.
-km-0081; Rabatt; discount; reduction; B1; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; There is a big discount on winter jackets.; Auf Winterjacken gibt es einen großen Rabatt.
+km-0081; Rabatt; discount; reduction, price reduction; B1; Alltag/Kleidung/Einkauf & Passform, Alltag/Einkaufen; There is a big discount on winter jackets.; Auf Winterjacken gibt es einen großen Rabatt.
 km-0082; Schaufenster; shop window; display window; B1; Alltag/Kleidung/Einkauf & Passform; The dress in the shop window caught her eye.; Das Kleid im Schaufenster fiel ihr sofort auf.
 km-0083; Marke; brand; label; B1; Alltag/Kleidung/Einkauf & Passform; This brand is known for good quality.; Diese Marke ist für gute Qualität bekannt.
 km-0084; Mode; fashion; ; B1; Alltag/Kleidung/Stil; Fashion changes faster every single year.; Die Mode ändert sich jedes Jahr schneller.
@@ -110,7 +110,7 @@ km-0108; Designer; designer; fashion designer; B2; Alltag/Kleidung/Mode & Design
 km-0109; Laufsteg; catwalk; runway; B2; Alltag/Kleidung/Mode & Design; The models walked slowly down the catwalk.; Die Models gingen langsam über den Laufsteg.
 km-0110; Modenschau; fashion show; ; B2; Alltag/Kleidung/Mode & Design; The fashion show in Milan lasted two hours.; Die Modenschau in Mailand dauerte zwei Stunden.
 km-0111; Anprobe; fitting; try-on; B2; Alltag/Kleidung/Einkauf & Passform; The final fitting for the suit is on Monday.; Die letzte Anprobe für den Anzug ist am Montag.
-km-0112; Maß; measurement; ; B2; Alltag/Kleidung/Pflege & Schneiderei; The tailor took my measurements for the jacket.; Der Schneider nahm für das Jackett meine Maße.
+km-0112; Maß; measurement; measure; B2; Alltag/Kleidung/Pflege & Schneiderei; The tailor took my measurements for the jacket.; Der Schneider nahm für das Jackett meine Maße.
 km-0113; maßgeschneidert; tailor-made; custom-made; B2; Alltag/Kleidung/Pflege & Schneiderei; He wore a tailor-made suit at the wedding.; Er trug bei der Hochzeit einen maßgeschneiderten Anzug.
 km-0114; Übergröße; plus size; oversize; B2; Alltag/Kleidung/Einkauf & Passform; The store has a large plus size section.; Das Geschäft hat eine große Abteilung für Übergrößen.
 km-0115; dezent; subtle; understated; B2; Alltag/Kleidung/Stil; She prefers subtle colors like beige and gray.; Sie bevorzugt dezente Farben wie Beige und Grau.

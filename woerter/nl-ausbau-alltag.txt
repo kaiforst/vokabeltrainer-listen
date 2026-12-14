@@ -15,7 +15,7 @@ nl-xa-0012; Speisekammer; de voorraadkast; de provisiekast, de provisiekamer; B2
 nl-xa-0013; Dachrinne; de dakgoot; de goot; C1; Alltag/Zuhause/Räume; De dakgoot zit alweer vol bladeren.; Die Dachrinne ist schon wieder voller Laub.
 nl-xa-0014; Abfluss; de afvoer; het afvoerputje; B2; Alltag/Zuhause/Räume; Haren hebben de afvoer in de douche verstopt.; Haare haben den Abfluss in der Dusche verstopft.
 nl-xa-0015; Fußbodenheizung; de vloerverwarming; ; C1; Alltag/Zuhause/Räume; De badkamer heeft vloerverwarming, daarom zijn de tegels warm.; Das Bad hat Fußbodenheizung, deshalb sind die Fliesen warm.
-nl-xa-0016; Kaution; de borg; de waarborgsom; B2; Alltag/Zuhause/Räume; We hebben onze borg bij het verhuizen teruggekregen.; Wir haben unsere Kaution beim Auszug zurückbekommen.
+nl-xa-0016; Kaution; de borg; de waarborgsom, de borgsom; B2; Alltag/Zuhause/Räume; We hebben onze borg bij het verhuizen teruggekregen.; Wir haben unsere Kaution beim Auszug zurückbekommen.
 nl-xa-0017; Untermieter; de onderhuurder; ; C1; Alltag/Zuhause/Räume; Ze verhuren een kleine kamer aan een onderhuurder.; Sie vermieten ein kleines Zimmer an einen Untermieter.
 nl-xa-0018; gemütlich; gezellig; knus; A2; Alltag/Zuhause/Räume; Jullie woonkamer is in de winter echt gezellig.; Euer Wohnzimmer ist im Winter wirklich gemütlich.
 nl-xa-0019; möbliert; gemeubileerd; gemeubeld; B2; Alltag/Zuhause/Räume; Hij zoekt een gemeubileerde kamer in de buurt van de universiteit.; Er sucht ein möbliertes Zimmer in der Nähe der Uni.
@@ -50,7 +50,7 @@ nl-xa-0047; tapezieren; behangen; ; B2; Alltag/Zuhause/Haushalt; Mijn vader heef
 nl-xa-0431; Tapete; het behang; het behangpapier; B1; Alltag/Zuhause/Haushalt; We hebben behang met kleine bloemetjes uitgezocht.; Wir haben eine Tapete mit kleinen Blumen ausgesucht.
 nl-xa-0432; Farbe (ein Eimer Farbe); de verf; ; A2; Alltag/Zuhause/Haushalt; We hebben nog twee blikken witte verf nodig.; Wir brauchen noch zwei Dosen weiße Farbe.
 nl-xa-0433; Lack; de lak; de vernis; B2; Alltag/Zuhause/Haushalt; De oude tafel heeft een nieuwe laag lak nodig.; Der alte Tisch braucht eine neue Schicht Lack.
-nl-xa-0048; unordentlich; rommelig; slordig; A2; Alltag/Zuhause/Haushalt; Je bureau is altijd zo rommelig.; Dein Schreibtisch ist immer so unordentlich.
+nl-xa-0048; unordentlich; rommelig; slordig, onordelijk; A2; Alltag/Zuhause/Haushalt; Je bureau is altijd zo rommelig.; Dein Schreibtisch ist immer so unordentlich.
 nl-xa-0049; staubig; stoffig; ; B1; Alltag/Zuhause/Haushalt; De oude boeken op zolder zijn erg stoffig.; Die alten Bücher auf dem Dachboden sind sehr staubig.
 nl-xa-0050; Schneebesen; de garde; ; B2; Alltag/Zuhause/Küche; Klop de slagroom stijf met de garde.; Schlag die Sahne mit dem Schneebesen steif.
 nl-xa-0051; Nudelholz; de deegroller; ; B2; Alltag/Zuhause/Küche; Rol het deeg uit met de deegroller.; Roll den Teig mit dem Nudelholz aus.
@@ -271,7 +271,7 @@ nl-xa-0258; Vorfahr; de voorouder; de voorvader; B2; Alltag/Familie/Verwandtscha
 nl-xa-0259; Nachkomme; de nakomeling; de afstammeling; C1; Alltag/Familie/Verwandtschaft; Hij heeft meer dan veertig nakomelingen.; Er hat mehr als vierzig Nachkommen.
 nl-xa-0260; Ähnlichkeit; de gelijkenis; de overeenkomst; B2; Alltag/Familie/Verwandtschaft; Tussen de twee zussen bestaat een grote gelijkenis.; Zwischen den beiden Schwestern besteht eine große Ähnlichkeit.
 nl-xa-0261; ähneln; lijken op; ; B2; Alltag/Familie/Verwandtschaft; Ze lijkt steeds meer op haar moeder.; Sie ähnelt ihrer Mutter immer mehr.
-nl-xa-0262; Gastgeber; de gastheer; ; B1; Alltag/Familie/Miteinander; Neem een klein cadeautje mee voor de gastheer.; Bring dem Gastgeber ein kleines Geschenk mit.
+nl-xa-0262; Gastgeber; de gastheer; de gastvrouw; B1; Alltag/Familie/Miteinander; Neem een klein cadeautje mee voor de gastheer.; Bring dem Gastgeber ein kleines Geschenk mit.
 nl-xa-0263; Besuch; het bezoek; ; A2; Alltag/Familie/Miteinander; Hartelijk dank voor je bezoek.; Vielen Dank für deinen Besuch.
 nl-xa-0264; Mitbewohner; de huisgenoot; de medebewoner; B1; Alltag/Familie/Miteinander; Mijn huisgenoot doet nooit de afwas.; Mein Mitbewohner spült nie ab.
 nl-xa-0265; Umarmung; de omhelzing; de knuffel; A2; Alltag/Familie/Miteinander; Ze gaf haar oma een stevige omhelzing.; Sie gab ihrer Großmutter eine feste Umarmung.

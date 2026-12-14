@@ -18,12 +18,12 @@ nt-0016; Baum; tree; ; A1; Natur/Pflanzen; The old tree gives us shade in summer
 nt-0017; Blume; flower; ; A1; Natur/Pflanzen; She picked a flower for her mother.; Sie pflückte eine Blume für ihre Mutter.
 nt-0018; Gras; grass; ; A1; Natur/Pflanzen; The grass is still wet from the rain.; Das Gras ist noch nass vom Regen.
 nt-0019; Blatt (ein Blatt am Baum); leaf; ; A1; Natur/Pflanzen; A yellow leaf fell from the tree.; Ein gelbes Blatt fiel vom Baum.
-nt-0020; Wald; forest; woods; A1; Natur/Landschaft; We walk through the forest every Sunday.; Wir gehen jeden Sonntag durch den Wald.
+nt-0020; Wald; forest; woods, wood; A1; Natur/Landschaft; We walk through the forest every Sunday.; Wir gehen jeden Sonntag durch den Wald.
 nt-0021; Berg; mountain; ; A1; Natur/Landschaft; The mountain is covered with snow in winter.; Der Berg ist im Winter mit Schnee bedeckt.
 nt-0022; See; lake; ; A1; Natur/Landschaft; We swim in the lake every summer.; Wir schwimmen jeden Sommer im See.
 nt-0023; Fluss; river; ; A1; Natur/Landschaft; The river flows slowly through the valley.; Der Fluss fließt langsam durch das Tal.
 nt-0024; Meer; sea; ocean; A1; Natur/Landschaft; The children play by the sea all day.; Die Kinder spielen den ganzen Tag am Meer.
-nt-0025; Garten; garden; ; A1; Natur/Pflanzen; We grow tomatoes in our small garden.; Wir ziehen Tomaten in unserem kleinen Garten.
+nt-0025; Garten; garden; yard; A1; Natur/Pflanzen; We grow tomatoes in our small garden.; Wir ziehen Tomaten in unserem kleinen Garten.
 nt-0026; Ziege; goat; ; A2; Natur/Tiere/Haustiere; The goat climbs on the rocks easily.; Die Ziege klettert mühelos auf die Felsen.
 nt-0027; Esel; donkey; ; A2; Natur/Tiere/Haustiere; The donkey carries the bags up the hill.; Der Esel trägt die Taschen den Hügel hinauf.
 nt-0028; Fuchs; fox; ; A2; Natur/Tiere/Wildtiere; A fox crossed the road in front of us.; Ein Fuchs überquerte vor uns die Straße.
@@ -74,13 +74,13 @@ nt-0072; Beute; prey; ; B1; Natur/Tiere/Wildtiere; The owl silently approaches i
 nt-0073; Herde; herd; ; B1; Natur/Tiere/Wildtiere; A herd of cows blocked the small road.; Eine Herde Kühe blockierte die kleine Straße.
 nt-0074; Schwarm; swarm; flock; B1; Natur/Tiere/Insekten; A swarm of bees settled in the old tree.; Ein Bienenschwarm ließ sich im alten Baum nieder.
 nt-0075; Art (eine bedrohte Tierart); species; ; B1; Natur/Tiere/Wildtiere; This butterfly species is very rare here.; Diese Schmetterlingsart ist hier sehr selten.
-nt-0076; Lebensraum; habitat; ; B1; Natur/Tiere/Wildtiere; Wetlands are an important habitat for many birds.; Feuchtgebiete sind ein wichtiger Lebensraum für viele Vögel.
+nt-0076; Lebensraum; habitat; living space; B1; Natur/Tiere/Wildtiere; Wetlands are an important habitat for many birds.; Feuchtgebiete sind ein wichtiger Lebensraum für viele Vögel.
 nt-0077; Umwelt; environment; ; B1; Natur/Landschaft; We should all protect our environment better.; Wir sollten alle unsere Umwelt besser schützen.
 nt-0078; Naturschutz; nature conservation; conservation; B1; Natur/Landschaft; Nature conservation starts in your own garden.; Naturschutz beginnt im eigenen Garten.
 nt-0079; Gebirge; mountain range; mountains; B1; Natur/Landschaft; The mountain range separates the two countries.; Das Gebirge trennt die beiden Länder.
 nt-0080; Tal; valley; ; B1; Natur/Landschaft; A small village lies deep in the valley.; Tief im Tal liegt ein kleines Dorf.
 nt-0081; Ufer; shore; bank; B1; Natur/Landschaft; We had a picnic on the shore of the lake.; Wir machten ein Picknick am Ufer des Sees.
-nt-0082; Küste; coast; coastline; B1; Natur/Landschaft; The rough coast attracts many photographers.; Die raue Küste zieht viele Fotografen an.
+nt-0082; Küste; coast; coastline, shore; B1; Natur/Landschaft; The rough coast attracts many photographers.; Die raue Küste zieht viele Fotografen an.
 nt-0083; Bach; stream; brook, creek; B1; Natur/Landschaft; A clear stream runs behind the house.; Hinter dem Haus fließt ein klarer Bach.
 nt-0084; Teich; pond; ; B1; Natur/Landschaft; Frogs and dragonflies live at our pond.; An unserem Teich leben Frösche und Libellen.
 nt-0085; Wüste; desert; ; B1; Natur/Landschaft; Hardly anything grows in the dry desert.; In der trockenen Wüste wächst kaum etwas.
@@ -106,7 +106,7 @@ nt-0104; Greifvogel; bird of prey; raptor; B2; Natur/Tiere/Vögel; We watched a 
 nt-0105; Zugvogel; migratory bird; ; B2; Natur/Tiere/Vögel; Many migratory birds rest here in autumn.; Viele Zugvögel rasten hier im Herbst.
 nt-0106; Winterschlaf; hibernation; ; B2; Natur/Tiere/Wildtiere; Hedgehogs go into hibernation in November.; Igel gehen im November in den Winterschlaf.
 nt-0107; brüten; to brood; to incubate; B2; Natur/Tiere/Vögel; The swans brood on the small island.; Die Schwäne brüten auf der kleinen Insel.
-nt-0108; jagen; to hunt; ; B2; Natur/Tiere/Wildtiere; Foxes mostly hunt at dusk and at night.; Füchse jagen meist in der Dämmerung und nachts.
+nt-0108; jagen; to hunt; to chase; B2; Natur/Tiere/Wildtiere; Foxes mostly hunt at dusk and at night.; Füchse jagen meist in der Dämmerung und nachts.
 nt-0109; Köder; bait; lure; B2; Natur/Tiere/Wildtiere; The angler put fresh bait on the hook.; Der Angler steckte frischen Köder an den Haken.
 nt-0110; Falle; trap; ; B2; Natur/Tiere/Wildtiere; The researchers set a harmless trap with a camera.; Die Forscher stellten eine harmlose Falle mit Kamera auf.
 nt-0111; Aussterben; extinction; ; B2; Natur/Tiere/Wildtiere; Many insect species are threatened with extinction.; Viele Insektenarten sind vom Aussterben bedroht.

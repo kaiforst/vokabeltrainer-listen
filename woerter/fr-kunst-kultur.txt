@@ -1,9 +1,9 @@
 # Französisch: Kunst & Kultur
 id; Deutsch; Französisch; Weitere Antworten; Niveau; Themen; Beispiel Französisch; Beispiel Deutsch
 fr-kk-0001; Museum; le musée; ; A1; Kultur/Kunst & Museum; Nous avons visité le musée dimanche après-midi.; Wir haben das Museum am Sonntagnachmittag besucht.
-fr-kk-0002; Bild; l'image; le tableau; A1; Kultur/Kunst & Museum; Il y a une belle image au mur.; An der Wand hängt ein schönes Bild.
-fr-kk-0003; malen; peindre; ; A1; Kultur/Kunst & Museum; Ma fille aime peindre des fleurs colorées.; Meine Tochter malt gern bunte Blumen.
-fr-kk-0004; Kunst; l'art; ; A1; Kultur/Kunst & Museum; L'art moderne n'est pas toujours facile à comprendre.; Moderne Kunst ist nicht immer leicht zu verstehen.
+fr-kk-0002; Bild; l'image; le tableau, la photo; A1; Kultur/Kunst & Museum; Il y a une belle image au mur.; An der Wand hängt ein schönes Bild.
+fr-kk-0003; malen; peindre; dessiner; A1; Kultur/Kunst & Museum; Ma fille aime peindre des fleurs colorées.; Meine Tochter malt gern bunte Blumen.
+fr-kk-0004; Kunst; l'art; les arts plastiques, le dessin; A1; Kultur/Kunst & Museum; L'art moderne n'est pas toujours facile à comprendre.; Moderne Kunst ist nicht immer leicht zu verstehen.
 fr-kk-0005; Farbe (welche Farbe hat das?); la couleur; ; A2; Kultur/Kunst & Museum; Le bleu est ma couleur préférée dans les tableaux.; Blau ist meine Lieblingsfarbe auf Gemälden.
 fr-kk-0006; Künstler; l'artiste; ; A2; Kultur/Kunst & Museum; Le jeune artiste vend ses œuvres en ligne.; Der junge Künstler verkauft seine Werke online.
 fr-kk-0007; zeichnen; dessiner; ; A2; Kultur/Kunst & Museum; Il a appris à dessiner des visages à l'école.; Er hat in der Schule gelernt, Gesichter zu zeichnen.
@@ -36,8 +36,8 @@ fr-kk-0033; Film; le film; ; A1; Kultur/Theater & Film; Le film commence à huit
 fr-kk-0034; Schauspieler; l'acteur; le comédien, l'actrice; A2; Kultur/Theater & Film; L'acteur est célèbre dans le monde entier.; Der Schauspieler ist auf der ganzen Welt berühmt.
 fr-kk-0035; Bühne; la scène; ; A2; Kultur/Theater & Film; Les enfants se tenaient nerveusement sur la grande scène.; Die Kinder standen nervös auf der großen Bühne.
 fr-kk-0036; Komödie; la comédie; ; A2; Kultur/Theater & Film; Nous avons beaucoup ri pendant la comédie.; Wir haben während der Komödie viel gelacht.
-fr-kk-0037; Eintrittskarte; le billet; le ticket, la place; A2; Kultur/Theater & Film; J'ai acheté deux billets pour la représentation du soir.; Ich habe zwei Eintrittskarten für die Abendvorstellung gekauft.
-fr-kk-0038; Publikum; le public; ; B1; Kultur/Theater & Film; Le public a applaudi pendant presque dix minutes.; Das Publikum klatschte fast zehn Minuten lang.
+fr-kk-0037; Eintrittskarte; le billet; le ticket, la place, le billet d'entrée; A2; Kultur/Theater & Film; J'ai acheté deux billets pour la représentation du soir.; Ich habe zwei Eintrittskarten für die Abendvorstellung gekauft.
+fr-kk-0038; Publikum; le public; les spectateurs, l'auditoire; B1; Kultur/Theater & Film; Le public a applaudi pendant presque dix minutes.; Das Publikum klatschte fast zehn Minuten lang.
 fr-kk-0039; Vorstellung (die Vorstellung beginnt); la représentation; le spectacle, la séance; B1; Kultur/Theater & Film; La dernière représentation était complètement à guichets fermés.; Die letzte Vorstellung war komplett ausverkauft.
 fr-kk-0040; Regisseur; le metteur en scène; le réalisateur, la réalisatrice; B1; Kultur/Theater & Film; Le metteur en scène a expliqué la scène aux acteurs.; Der Regisseur erklärte den Schauspielern die Szene.
 fr-kk-0041; Dramaturgie; la dramaturgie; ; C2; Kultur/Theater & Film; La dramaturgie de la pièce construit la tension très lentement.; Die Dramaturgie des Stücks baut die Spannung sehr langsam auf.
@@ -54,27 +54,27 @@ fr-kk-0051; Besetzung (die Besetzung eines Films); la distribution; le casting; 
 fr-kk-0052; Spielfilm; le long métrage; le long-métrage; B2; Kultur/Theater & Film; Son premier long métrage a remporté plusieurs prix internationaux.; Ihr erster Spielfilm gewann mehrere internationale Preise.
 fr-kk-0053; Synchronisation; le doublage; ; C1; Kultur/Theater & Film; En Allemagne, le doublage des films étrangers est très répandu.; In Deutschland ist die Synchronisation ausländischer Filme sehr verbreitet.
 fr-kk-0054; Bühnenbild; le décor; la scénographie; C1; Kultur/Theater & Film; Le décor minimaliste attirait l'attention sur les acteurs.; Das minimalistische Bühnenbild lenkte die Aufmerksamkeit auf die Schauspieler.
-fr-kk-0055; Inszenierung; la mise en scène; ; C2; Kultur/Theater & Film; La mise en scène moderne de l'opéra a divisé le public.; Die moderne Inszenierung der Oper spaltete das Publikum.
+fr-kk-0055; Inszenierung; la mise en scène; la production; C2; Kultur/Theater & Film; La mise en scène moderne de l'opéra a divisé le public.; Die moderne Inszenierung der Oper spaltete das Publikum.
 fr-kk-0056; Buch; le livre; ; A1; Kultur/Literatur; Je lis un bon livre chaque mois.; Ich lese jeden Monat ein gutes Buch.
 fr-kk-0057; lesen; lire; ; A1; Kultur/Literatur; Elle aime lire avant de s'endormir.; Sie liest gern vor dem Einschlafen.
 fr-kk-0058; Autor; l'auteur; l'auteure, l'autrice; A2; Kultur/Literatur; L'auteur a dédicacé des livres après l'événement.; Der Autor signierte nach der Veranstaltung Bücher.
 fr-kk-0059; Roman; le roman; ; A2; Kultur/Literatur; Ce roman parle d'une longue amitié.; In diesem Roman geht es um eine lange Freundschaft.
 fr-kk-0060; Gedicht; le poème; ; A2; Kultur/Literatur; Nous avons appris un court poème par cœur.; Wir haben ein kurzes Gedicht auswendig gelernt.
 fr-kk-0061; Märchen; le conte de fées; le conte; A2; Kultur/Literatur; Mamie raconte aux enfants un vieux conte de fées.; Oma erzählt den Kindern ein altes Märchen.
-fr-kk-0062; Bibliothek; la bibliothèque; ; A2; Kultur/Literatur; La bibliothèque est ouverte jusqu'à dix heures du soir.; Die Bibliothek ist bis zehn Uhr abends geöffnet.
+fr-kk-0062; Bibliothek; la bibliothèque; la BU; A2; Kultur/Literatur; La bibliothèque est ouverte jusqu'à dix heures du soir.; Die Bibliothek ist bis zehn Uhr abends geöffnet.
 fr-kk-0063; übersetzen; traduire; ; A2; Kultur/Literatur; Peux-tu traduire cette phrase en anglais ?; Kannst du diesen Satz ins Englische übersetzen?
 fr-kk-0064; Schriftsteller; l'écrivain; l'écrivaine; B1; Kultur/Literatur; L'écrivain a vécu de nombreuses années à Prague.; Der Schriftsteller lebte viele Jahre in Prag.
 fr-kk-0065; Dichter; le poète; la poétesse; B1; Kultur/Literatur; Goethe est le poète allemand le plus célèbre.; Goethe ist der berühmteste deutsche Dichter.
 fr-kk-0066; Verlag; la maison d'édition; l'éditeur; B1; Kultur/Literatur; Une petite maison d'édition a découvert le jeune talent.; Ein kleiner Verlag entdeckte das junge Talent.
 fr-kk-0067; veröffentlichen; publier; ; B1; Kultur/Literatur; Elle veut publier son premier roman l'année prochaine.; Sie will nächstes Jahr ihren ersten Roman veröffentlichen.
 fr-kk-0068; Übersetzung; la traduction; ; B1; Kultur/Literatur; La traduction anglaise est parue deux ans plus tard.; Die englische Übersetzung erschien zwei Jahre später.
-fr-kk-0069; Figur; le personnage; ; B1; Kultur/Literatur; Le personnage principal change complètement au fil de l'histoire.; Die Hauptfigur verändert sich im Laufe der Geschichte völlig.
+fr-kk-0069; Figur; le personnage; la silhouette, la figure, la forme; B1; Kultur/Literatur; Le personnage principal change complètement au fil de l'histoire.; Die Hauptfigur verändert sich im Laufe der Geschichte völlig.
 fr-kk-0070; Kapitel; le chapitre; ; A2; Kultur/Literatur; J'ai lu le premier chapitre dans le train.; Ich habe das erste Kapitel im Zug gelesen.
 fr-kk-0071; Gattung (eine literarische Gattung); le genre; le genre littéraire; C1; Kultur/Literatur; La nouvelle est un genre littéraire exigeant.; Die Kurzgeschichte ist eine anspruchsvolle literarische Gattung.
 fr-kk-0072; Sinnbild; l'emblème; le symbole, l'allégorie; C2; Kultur/Literatur; La colombe blanche sert d'emblème de la paix.; Die weiße Taube dient als Sinnbild des Friedens.
-fr-kk-0073; Handlung (die Handlung eines Films); l'intrigue; l'action; B2; Kultur/Literatur; L'intrigue prend plusieurs tournures surprenantes.; Die Handlung nimmt mehrere überraschende Wendungen.
+fr-kk-0073; Handlung (die Handlung eines Films); l'intrigue; l'action, l'histoire; B2; Kultur/Literatur; L'intrigue prend plusieurs tournures surprenantes.; Die Handlung nimmt mehrere überraschende Wendungen.
 fr-kk-0074; Lyrik; la poésie; ; B2; Kultur/Literatur; La poésie moderne se passe souvent complètement de rimes.; Moderne Lyrik kommt oft ganz ohne Reim aus.
-fr-kk-0075; Erzählung; le récit; la nouvelle; B2; Kultur/Literatur; Le récit se déroule dans un petit village de pêcheurs.; Die Erzählung spielt in einem kleinen Fischerdorf.
+fr-kk-0075; Erzählung; le récit; la nouvelle, l'histoire; B2; Kultur/Literatur; Le récit se déroule dans un petit village de pêcheurs.; Die Erzählung spielt in einem kleinen Fischerdorf.
 fr-kk-0076; Sprichwort; le proverbe; le dicton; B2; Kultur/Literatur; Un vieux proverbe dit que le temps guérit toutes les blessures.; Ein altes Sprichwort sagt, dass Zeit alle Wunden heilt.
 fr-kk-0077; Lesung; la lecture publique; la lecture; B2; Kultur/Literatur; L'auteur a donné une lecture publique à la bibliothèque municipale.; Der Autor hielt eine Lesung in der Stadtbibliothek.
 fr-kk-0078; Auflage (die zweite Auflage eines Buches); l'édition; le tirage; C1; Kultur/Literatur; La première édition a été épuisée en une semaine.; Die erste Auflage war innerhalb einer Woche vergriffen.
@@ -113,7 +113,7 @@ fr-kk-0110; Gebäude; le bâtiment; l'édifice, l'immeuble; A2; Kultur/Architekt
 fr-kk-0111; Schloss (ein Schloss besichtigen); le château; le palais; B1; Kultur/Architektur, Reisen/Urlaub/Sightseeing; Le château sur la colline attire de nombreux touristes.; Das Schloss auf dem Hügel zieht viele Touristen an.
 fr-kk-0112; Architekt; l'architecte; ; B1; Kultur/Architektur; L'architecte a conçu une école moderne.; Der Architekt entwarf ein modernes Schulgebäude.
 fr-kk-0113; Architektur; l'architecture; ; B1; Kultur/Architektur; Elle étudie l'architecture dans une université à Munich.; Sie studiert Architektur an einer Universität in München.
-fr-kk-0114; Denkmal; le monument; le mémorial; B1; Kultur/Architektur; Le monument nous rappelle les victimes de la guerre.; Das Denkmal erinnert uns an die Opfer des Krieges.
+fr-kk-0114; Denkmal; le monument; le mémorial, la statue; B1; Kultur/Architektur; Le monument nous rappelle les victimes de la guerre.; Das Denkmal erinnert uns an die Opfer des Krieges.
 fr-kk-0115; Dom; la cathédrale; ; B1; Kultur/Architektur; La cathédrale de Cologne est visible de loin.; Der Kölner Dom ist von Weitem sichtbar.
 fr-kk-0116; Baudenkmal; le monument historique; ; C1; Kultur/Architektur; L'ancien hôtel de ville est un monument historique.; Das alte Rathaus ist ein Baudenkmal.
 fr-kk-0117; Fachwerkhaus; la maison à colombages; ; C1; Kultur/Architektur; La famille a restauré une vieille maison à colombages.; Die Familie restaurierte ein altes Fachwerkhaus.
@@ -136,7 +136,7 @@ fr-kk-0133; Mittelalter; le Moyen Âge; ; B1; Kultur/Geschichte; La vie au Moyen
 fr-kk-0134; Ritter; le chevalier; ; B1; Kultur/Geschichte; Le chevalier portait une lourde armure au combat.; Der Ritter trug im Kampf eine schwere Rüstung.
 fr-kk-0135; Kaiser; l'empereur; ; B1; Kultur/Geschichte; L'empereur régnait sur un immense empire.; Der Kaiser herrschte über ein riesiges Reich.
 fr-kk-0136; Revolution; la révolution; ; B1; Kultur/Geschichte; La révolution a transformé tout le pays en quelques mois.; Die Revolution veränderte das ganze Land innerhalb weniger Monate.
-fr-kk-0137; Ereignis; l'événement; l'évènement; B1; Kultur/Geschichte; La chute du mur a été un événement historique.; Der Mauerfall war ein historisches Ereignis.
+fr-kk-0137; Ereignis; l'événement; l'évènement, l'incident; B1; Kultur/Geschichte; La chute du mur a été un événement historique.; Der Mauerfall war ein historisches Ereignis.
 fr-kk-0138; Chronik; la chronique; ; C2; Kultur/Geschichte; Une chronique médiévale décrit le grand incendie de la ville.; Eine mittelalterliche Chronik beschreibt den großen Stadtbrand.
 fr-kk-0139; Sieg; la victoire; ; B1; Kultur/Geschichte; Le général a annoncé la victoire à ses soldats.; Der General verkündete seinen Soldaten den Sieg.
 fr-kk-0140; Archäologe; l'archéologue; ; B2; Kultur/Geschichte; L'archéologue a trouvé des pièces romaines dans le champ.; Der Archäologe fand römische Münzen auf dem Feld.

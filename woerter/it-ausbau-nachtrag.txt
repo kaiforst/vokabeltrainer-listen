@@ -4,7 +4,7 @@ it-xf-0001; anfangen; cominciare; iniziare; A1; Allgemein/Verben; Il film cominc
 it-xf-0002; aussehen; sembrare; avere l'aria, apparire; A1; Allgemein/Verben; Oggi sembri davvero stanco, va tutto bene?; Du siehst heute richtig müde aus, ist alles in Ordnung?
 it-xf-0003; anschauen; guardare; ; A1; Allgemein/Verben; Più tardi posso guardare le foto delle tue vacanze?; Kann ich mir später deine Urlaubsfotos anschauen?
 it-xf-0004; liegen (im Bett liegen); essere sdraiato; stare sdraiato, giacere; A1; Allgemein/Verben; Il gatto è sdraiato sul divano al sole.; Die Katze liegt auf dem Sofa in der Sonne.
-it-xf-0005; leben; vivere; abitare; A1; Allgemein/Verben; I miei nonni vivono in un piccolo paese sul mare.; Meine Großeltern leben in einem kleinen Dorf am Meer.
+it-xf-0005; leben (lange leben); vivere; abitare; A1; Allgemein/Verben; I miei nonni vivono in un piccolo paese sul mare.; Meine Großeltern leben in einem kleinen Dorf am Meer.
 it-xf-0006; dürfen; potere; avere il permesso di; A1; Allgemein/Verben; I bambini non possono giocare nel cantiere.; Kinder dürfen nicht auf der Baustelle spielen.
 it-xf-0007; aufmachen; aprire; ; A1; Allgemein/Verben; Puoi aprire la finestra, per favore? Fa molto caldo.; Kannst du bitte das Fenster aufmachen? Es ist sehr warm.
 it-xf-0008; passieren; succedere; accadere; A2; Allgemein/Verben; Che cosa è successo oggi a scuola? Sembri triste.; Was ist heute in der Schule passiert? Du siehst traurig aus.
@@ -78,7 +78,7 @@ it-xf-0075; Logik; la logica; ; B1; Allgemein/Denken & Sprechen; Non riesco a se
 it-xf-0076; Beschreibung; la descrizione; ; A2; Allgemein/Denken & Sprechen; Leggi con attenzione la descrizione dell'appartamento.; Lies die Beschreibung der Wohnung sorgfältig durch.
 it-xf-0077; Begründung; la motivazione; la giustificazione; B2; Allgemein/Denken & Sprechen; La tua risposta è giusta, ma manca la motivazione.; Deine Antwort ist richtig, aber die Begründung fehlt.
 it-xf-0078; Mitteilung; la comunicazione; il messaggio; B1; Allgemein/Denken & Sprechen; Oggi abbiamo ricevuto una breve comunicazione dalla scuola.; Wir haben heute eine kurze Mitteilung von der Schule bekommen.
-it-xf-0079; Versprechen; la promessa; ; A2; Allgemein/Denken & Sprechen; Mi hai fatto una promessa, quindi mantienila.; Du hast mir ein Versprechen gegeben, also halte es.
+it-xf-0079; das Versprechen; la promessa; ; A2; Allgemein/Denken & Sprechen; Mi hai fatto una promessa, quindi mantienila.; Du hast mir ein Versprechen gegeben, also halte es.
 it-xf-0080; Gewissheit; la certezza; ; B2; Allgemein/Denken & Sprechen; Adesso sappiamo con certezza che il piano funziona.; Jetzt wissen wir mit Gewissheit, dass der Plan funktioniert.
 it-xf-0081; Vorstellung (keine Vorstellung haben); l'idea; ; B2; Allgemein/Denken & Sprechen; Non ho la minima idea di come sia il nuovo appartamento.; Ich habe keine Vorstellung, wie die neue Wohnung aussieht.
 it-xf-0082; Zustimmung; l'approvazione; il consenso, l'accordo, l'intesa; B2; Allgemein/Denken & Sprechen; Il progetto ha bisogno dell'approvazione di tutti i genitori.; Der Plan braucht die Zustimmung aller Eltern.
@@ -124,7 +124,7 @@ it-xf-0121; mitfühlend; compassionevole; empatico, comprensivo; B2; Mensch/Char
 it-xf-0122; verständnisvoll; comprensivo; compassionevole, empatico; B2; Mensch/Charakter; Sono fortunato ad avere genitori così comprensivi.; Ich habe Glück, so verständnisvolle Eltern zu haben.
 it-xf-0123; angeben (sich wichtig machen); darsi delle arie; vantarsi; B1; Mensch/Charakter; Si dà sempre delle arie con il suo telefono costoso.; Er gibt immer mit seinem teuren Handy an.
 it-xf-0124; prahlen; vantarsi; darsi delle arie; B2; Mensch/Charakter; Le piace vantarsi dei suoi bei voti.; Sie prahlt gern mit ihren guten Noten.
-it-xf-0125; Stolz; l'orgoglio; la fierezza; B1; Mensch/Gefühle; Quando suo figlio ha vinto, i suoi occhi erano pieni di orgoglio.; Als sein Sohn gewann, waren seine Augen voller Stolz.
+it-xf-0125; der Stolz; l'orgoglio; la fierezza; B1; Mensch/Gefühle; Quando suo figlio ha vinto, i suoi occhi erano pieni di orgoglio.; Als sein Sohn gewann, waren seine Augen voller Stolz.
 it-xf-0126; sich sorgen; preoccuparsi; essere preoccupato; B1; Mensch/Gefühle; I miei genitori si preoccupano quando torno tardi.; Meine Eltern sorgen sich, wenn ich spät nach Hause komme.
 it-xf-0127; von; da; di; A1; Allgemein/Kleine Wörter; Ho ricevuto una lunga lettera da mia zia.; Ich habe einen langen Brief von meiner Tante bekommen.
 it-xf-0128; aus (ich komme aus Berlin); da; di; A1; Allgemein/Kleine Wörter; Il mio migliore amico viene dalla Germania.; Mein bester Freund kommt aus Deutschland.
@@ -162,7 +162,7 @@ it-xf-0159; vorbei (die Ferien sind vorbei); finito; passato; A2; Allgemein/Zeit
 it-xf-0160; vergangen; passato; scorso; B1; Allgemein/Zeit; Nelle settimane passate è piovuto molto.; In den vergangenen Wochen hat es viel geregnet.
 it-xf-0161; gegenwärtig; attuale; presente, corrente; B2; Allgemein/Zeit; La situazione attuale è difficile per molte famiglie.; Die gegenwärtige Lage ist für viele Familien schwierig.
 it-xf-0162; dort; lì; là; A1; Allgemein/Raum; Vedi quella casa rossa lì in fondo?; Siehst du das rote Haus dort hinten?
-it-xf-0163; weg; via; lontano; A2; Allgemein/Raum; Vai via, voglio stare da solo!; Geh weg, ich will allein sein!
+it-xf-0163; weg (Geh weg!); via; lontano; A2; Allgemein/Raum; Vai via, voglio stare da solo!; Geh weg, ich will allein sein!
 it-xf-0164; herum; intorno; attorno, in giro; B1; Allgemein/Raum; Abbiamo camminato intorno al lago per un'ora.; Wir sind eine Stunde um den See herum gelaufen.
 it-xf-0165; um (um das Haus herum); intorno a; attorno a; A2; Allgemein/Raum; Ci siamo seduti intorno al fuoco e abbiamo cantato.; Wir saßen um das Feuer und haben gesungen.
 it-xf-0166; über (über die Stadt fliegen); sopra; su, oltre; A2; Allgemein/Raum; Un piccolo aereo è passato sopra la nostra casa.; Ein kleines Flugzeug ist über unser Haus geflogen.
@@ -197,7 +197,7 @@ it-xf-0195; Versuch (beim ersten Versuch); il tentativo; la prova; B1; Allgemein
 it-xf-0196; Mühe; la fatica; lo sforzo; B1; Allgemein/Begriffe; È stata una bella fatica, ma ne è valsa la pena.; Es war eine ziemliche Mühe, aber es hat sich gelohnt.
 it-xf-0197; Gefahr; il pericolo; ; A2; Allgemein/Begriffe; I medici dicono che adesso è fuori pericolo.; Die Ärzte sagen, er ist jetzt außer Gefahr.
 it-xf-0198; Schutz; la protezione; ; B1; Allgemein/Begriffe; Questa crema offre una buona protezione dal sole.; Diese Creme bietet guten Schutz vor der Sonne.
-it-xf-0199; Durcheinander; il disordine; la confusione; B1; Allgemein/Begriffe; Dopo la festa in cucina c'era un disordine totale.; Nach der Party war in der Küche ein totales Durcheinander.
+it-xf-0199; das Durcheinander; il disordine; la confusione; B1; Allgemein/Begriffe; Dopo la festa in cucina c'era un disordine totale.; Nach der Party war in der Küche ein totales Durcheinander.
 it-xf-0200; Zufall; la coincidenza; il caso; B1; Allgemein/Begriffe; Che coincidenza incontrarti proprio qui a Firenze!; Was für ein Zufall, dich ausgerechnet hier in Florenz zu treffen!
 it-xf-0201; Pech; la sfortuna; ; A2; Allgemein/Begriffe; In vacanza abbiamo avuto sfortuna con il tempo.; Wir hatten im Urlaub Pech mit dem Wetter.
 it-xf-0202; Ruhe; la tranquillità; la calma, la pace; B1; Allgemein/Begriffe; Ho bisogno di un po' di tranquillità per fare i compiti.; Ich brauche etwas Ruhe, um meine Hausaufgaben zu machen.
@@ -238,7 +238,7 @@ it-xf-0236; Vorsicht; la prudenza; la cautela, l'attenzione; B1; Allgemein/Begri
 it-xf-0237; Absage; l'annullamento; la cancellazione; B1; Allgemein/Begriffe; L'annullamento del concerto ha deluso molti fan.; Die Absage des Konzerts hat viele Fans enttäuscht.
 it-xf-0238; Zusage; l'ammissione; la risposta positiva, la conferma; B2; Allgemein/Begriffe; Dopo tanta attesa ho finalmente ricevuto l'ammissione all'università!; Ich habe endlich eine Zusage von der Universität bekommen!
 it-xf-0239; Ursache; la causa; il motivo, la ragione; B1; Allgemein/Begriffe; La polizia cerca ancora la causa dell'incendio.; Die Polizei sucht noch nach der Ursache des Feuers.
-it-xf-0240; Nutzen; il vantaggio; l'utilità, il beneficio; B2; Allgemein/Begriffe; Fare sport regolarmente porta un grande vantaggio alla salute.; Regelmäßige Bewegung hat einen großen Nutzen für die Gesundheit.
+it-xf-0240; der Nutzen; il vantaggio; l'utilità, il beneficio; B2; Allgemein/Begriffe; Fare sport regolarmente porta un grande vantaggio alla salute.; Regelmäßige Bewegung hat einen großen Nutzen für die Gesundheit.
 it-xf-0241; Eignung; l'idoneità; l'attitudine, la capacità, l'abilità, la competenza; B2; Allgemein/Begriffe; Il test verifica la tua idoneità al lavoro.; Der Test prüft deine Eignung für den Beruf.
 it-xf-0242; Tat; l'azione; il gesto, l'atto; B2; Allgemein/Begriffe; Salvare il cane dal fiume è stata un'azione coraggiosa.; Den Hund aus dem Fluss zu retten war eine mutige Tat.
 it-xf-0243; Aktivität; l'attività; l'occupazione; B1; Allgemein/Begriffe; D'estate nuotare è la mia attività preferita.; Schwimmen ist im Sommer meine liebste Aktivität.
@@ -252,8 +252,8 @@ it-xf-0250; Reihenfolge; l'ordine; la sequenza; B1; Allgemein/Begriffe; Metti qu
 it-xf-0251; Typ (ein neuer Typ von Handy); il tipo; il genere; B1; Allgemein/Begriffe; Questo tipo di riscaldamento è molto economico.; Dieser Typ von Heizung ist sehr sparsam.
 it-xf-0252; Typ (ein netter Typ); il tipo; il tizio; B1; Allgemein/Begriffe; Chi è quel tipo accanto a tua sorella?; Wer ist der Typ neben deiner Schwester?
 it-xf-0253; Kerl; il tipo; il tizio, il ragazzo; B1; Allgemein/Begriffe; È davvero un tipo simpatico, ti piacerà.; Er ist ein echt netter Kerl, du wirst ihn mögen.
-it-xf-0254; Weise; il modo; la maniera; B1; Allgemein/Begriffe; L'ha spiegato in modo molto semplice.; Sie hat es auf sehr einfache Weise erklärt.
-it-xf-0255; Vorhaben; il progetto; il piano, l'intenzione; B2; Allgemein/Begriffe; A causa del tempo abbiamo dovuto rinunciare al nostro progetto.; Wegen des Wetters mussten wir unser Vorhaben aufgeben.
+it-xf-0254; Weise (auf diese Weise); il modo; la maniera; B1; Allgemein/Begriffe; L'ha spiegato in modo molto semplice.; Sie hat es auf sehr einfache Weise erklärt.
+it-xf-0255; das Vorhaben; il progetto; il piano, l'intenzione; B2; Allgemein/Begriffe; A causa del tempo abbiamo dovuto rinunciare al nostro progetto.; Wegen des Wetters mussten wir unser Vorhaben aufgeben.
 it-xf-0256; Zeug; la roba; ; B1; Allgemein/Begriffe; Puoi togliere la tua roba dal tavolo, per favore?; Kannst du bitte dein Zeug vom Tisch nehmen?
 it-xf-0257; Kram; la roba; le cianfrusaglie; B2; Allgemein/Begriffe; La soffitta è piena di roba vecchia.; Der Dachboden ist voll mit altem Kram.
 it-xf-0258; Heimat; la patria; il paese d'origine, la casa; B1; Allgemein/Begriffe; Dopo la guerra molte persone hanno dovuto lasciare la loro patria.; Nach dem Krieg mussten viele Menschen ihre Heimat verlassen.
@@ -267,7 +267,7 @@ it-xf-0265; Anblick; lo spettacolo; la vista; B2; Allgemein/Begriffe; Il tramont
 it-xf-0266; Chance; la possibilità; l'opportunità, l'occasione; A2; Allgemein/Begriffe; Questa è la tua ultima possibilità, non sprecarla!; Das ist deine letzte Chance, verschwende sie nicht!
 it-xf-0267; Einblick; lo sguardo; la visione; B2; Allgemein/Begriffe; Il viaggio ci ha offerto uno sguardo sulla vita in fattoria.; Die Reise hat uns einen Einblick in das Leben auf einem Bauernhof gegeben.
 it-xf-0268; Erlebnis; l'esperienza; ; B1; Allgemein/Begriffe; Il concerto è stato un'esperienza indimenticabile per tutti noi.; Das Konzert war für uns alle ein unvergessliches Erlebnis.
-it-xf-0269; Gefallen; il favore; la cortesia; B1; Allgemein/Begriffe; Mi fai un favore e dai da mangiare al mio gatto?; Kannst du mir einen Gefallen tun und meine Katze füttern?
+it-xf-0269; der Gefallen; il favore; la cortesia; B1; Allgemein/Begriffe; Mi fai un favore e dai da mangiare al mio gatto?; Kannst du mir einen Gefallen tun und meine Katze füttern?
 it-xf-0270; Haltung (eine kritische Haltung); l'atteggiamento; ; B2; Allgemein/Begriffe; Ha un atteggiamento molto positivo verso la vita.; Sie hat eine sehr positive Haltung zum Leben.
 it-xf-0271; Illusion; l'illusione; ; B2; Allgemein/Begriffe; Non farti illusioni, l'esame sarà difficile.; Mach dir keine Illusionen, die Prüfung wird schwer.
 it-xf-0272; Missgeschick; l'inconveniente; la disavventura, il contrattempo; B2; Allgemein/Begriffe; Mi è capitato un piccolo inconveniente con la macchinetta del caffè.; Mir ist ein kleines Missgeschick mit der Kaffeemaschine passiert.
@@ -292,11 +292,11 @@ it-xf-0290; Garage; il garage; ; A2; Alltag/Zuhause/Räume; Ogni sera papà mett
 it-xf-0291; Schornstein; il camino; il comignolo; B1; Alltag/Zuhause/Räume; Dal camino della vecchia casa usciva del fumo.; Aus dem Schornstein des alten Hauses kam Rauch.
 it-xf-0292; Hof (der Hof hinter dem Haus); il cortile; ; B1; Alltag/Zuhause/Garten; I bambini giocano a calcio nel cortile.; Die Kinder spielen im Hof Fußball.
 it-xf-0293; Grundstück; il terreno; il lotto, il sito, il luogo; B2; Alltag/Zuhause/Garten; Hanno comprato un terreno e vogliono costruire una casa.; Sie haben ein Grundstück gekauft und wollen ein Haus bauen.
-it-xf-0294; Essen; il cibo; il pasto, gli alimenti, il mangiare; A1; Alltag/Essen/Mahlzeiten; In questo ristorante il cibo è davvero buono.; Das Essen in diesem Restaurant ist richtig gut.
+it-xf-0294; das Essen; il cibo; il pasto, gli alimenti, il mangiare; A1; Alltag/Essen/Mahlzeiten; In questo ristorante il cibo è davvero buono.; Das Essen in diesem Restaurant ist richtig gut.
 it-xf-0295; Lebensmittel; gli alimenti; i generi alimentari, il cibo, il mangiare; A2; Alltag/Essen/Lebensmittel; Questi alimenti vanno conservati in frigorifero.; Diese Lebensmittel müssen im Kühlschrank aufbewahrt werden.
 it-xf-0296; Forelle; la trota; ; B2; Alltag/Essen/Lebensmittel; Per cena abbiamo mangiato trota fresca con patate.; Zum Abendessen gab es frische Forelle mit Kartoffeln.
 it-xf-0297; zubereiten; preparare; ; B1; Alltag/Essen/Kochen; Questo piatto si prepara in soli venti minuti.; Dieses Gericht ist in nur zwanzig Minuten zubereitet.
-it-xf-0298; Laden; il negozio; la bottega; A2; Alltag/Einkaufen/Geschäfte; Il piccolo negozio all'angolo vende pane fresco.; Der kleine Laden an der Ecke verkauft frisches Brot.
+it-xf-0298; der Laden; il negozio; la bottega; A2; Alltag/Einkaufen/Geschäfte; Il piccolo negozio all'angolo vende pane fresco.; Der kleine Laden an der Ecke verkauft frisches Brot.
 it-xf-0299; Geldverschwendung; lo spreco di denaro; lo spreco di soldi; B1; Alltag/Einkaufen/Geld; Comprare queste scarpe così care è uno spreco di denaro.; Diese teuren Schuhe zu kaufen ist Geldverschwendung.
 it-xf-0300; Großstadt; la grande città; la metropoli, la città; A2; Alltag/Stadt/Stadtleben; Preferirei vivere in campagna che in una grande città.; Ich würde lieber auf dem Land als in einer Großstadt leben.
 it-xf-0301; Bürogebäude; il palazzo di uffici; l'edificio per uffici; B1; Alltag/Stadt/Gebäude; Mia madre lavora al decimo piano di un palazzo di uffici.; Meine Mutter arbeitet im zehnten Stock eines Bürogebäudes.
@@ -330,7 +330,7 @@ it-xf-0328; Krankenpfleger; l'infermiere; ; B1; Arbeit/Beruf/Berufe; Mio fratell
 it-xf-0329; Altenpfleger; l'operatore sociosanitario; l'operatrice sociosanitaria; B2; Arbeit/Beruf/Berufe; Mio zio lavora come operatore sociosanitario in una casa di riposo.; Mein Onkel arbeitet als Altenpfleger in einem Altenheim.
 it-xf-0330; Chemiker; il chimico; la chimica; B2; Arbeit/Beruf/Berufe; Lavora come chimico e sviluppa nuovi farmaci.; Er arbeitet als Chemiker und entwickelt neue Medikamente.
 it-xf-0331; Makler; l'agente immobiliare; ; B2; Arbeit/Beruf/Berufe; Abbiamo trovato il nuovo appartamento tramite un agente immobiliare.; Wir haben unsere neue Wohnung über einen Makler gefunden.
-it-xf-0332; Gärtnern; il giardinaggio; ; B1; Freizeit/Hobbys; Mia nonna dedica al giardinaggio ogni minuto libero.; Meine Oma verbringt jede freie Minute mit Gärtnern.
+it-xf-0332; das Gärtnern; il giardinaggio; ; B1; Freizeit/Hobbys; Mia nonna dedica al giardinaggio ogni minuto libero.; Meine Oma verbringt jede freie Minute mit Gärtnern.
 it-xf-0333; Tanzkurs; il corso di ballo; il corso di danza; A2; Freizeit/Hobbys; Ci siamo conosciuti a un corso di ballo due anni fa.; Wir haben uns vor zwei Jahren in einem Tanzkurs kennengelernt.
 it-xf-0334; Fotoapparat; la macchina fotografica; ; A2; Freizeit/Hobbys; In vacanza ho portato la mia vecchia macchina fotografica.; Ich habe meinen alten Fotoapparat mit in den Urlaub genommen.
 it-xf-0335; Tagebuch; il diario; ; A2; Freizeit/Hobbys; Ogni sera prima di dormire scrive nel suo diario.; Sie schreibt jeden Abend vor dem Schlafen in ihr Tagebuch.

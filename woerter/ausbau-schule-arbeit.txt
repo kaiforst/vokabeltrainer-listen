@@ -10,7 +10,7 @@ xb-0007; Schuljahr; school year; ; A2; Bildung/Schule/Unterricht; The new school
 xb-0008; Schulweg; way to school; ; A2; Bildung/Schule/Unterricht; My way to school takes about twenty minutes.; Mein Schulweg dauert etwa zwanzig Minuten.
 xb-0009; Schulbus; school bus; ; A1; Bildung/Schule/Unterricht; The school bus leaves at half past seven.; Der Schulbus fährt um halb acht ab.
 xb-0010; Diktat; dictation; ; A2; Bildung/Schule/Unterricht; We are writing a dictation in English tomorrow.; Morgen schreiben wir ein Diktat in Englisch.
-xb-0011; Nachsitzen; detention; ; B1; Bildung/Schule/Unterricht; He had to stay for detention after school.; Er musste nach der Schule zum Nachsitzen bleiben.
+xb-0011; das Nachsitzen; detention; ; B1; Bildung/Schule/Unterricht; He had to stay for detention after school.; Er musste nach der Schule zum Nachsitzen bleiben.
 xb-0012; Schulordnung; school rules; ; B1; Bildung/Schule/Unterricht; Mobile phones are not allowed according to the school rules.; Laut Schulordnung sind Handys nicht erlaubt.
 xb-0013; Anwesenheit; attendance; presence; B2; Bildung/Schule/Unterricht; The teacher checks attendance at the start of every lesson.; Der Lehrer prüft zu Beginn jeder Stunde die Anwesenheit.
 xb-0014; anwesend; present; ; B1; Bildung/Schule/Unterricht; All the pupils in my class are present today.; Heute sind alle Schüler meiner Klasse anwesend.
@@ -117,8 +117,8 @@ xb-0114; Infinitiv; infinitive; ; B2; Bildung/Sprache/Grammatik; Look up the inf
 xb-0115; Nebensatz; subordinate clause; dependent clause; C1; Bildung/Sprache/Grammatik; In German the verb goes at the end of a subordinate clause.; Im Deutschen steht das Verb am Ende des Nebensatzes.
 xb-0116; Hauptsatz; main clause; ; C1; Bildung/Sprache/Grammatik; Every sentence has at least one main clause.; Jeder Satz hat mindestens einen Hauptsatz.
 xb-0117; Subjekt; subject; ; B1; Bildung/Sprache/Grammatik; In this sentence the subject is my brother.; In diesem Satz ist mein Bruder das Subjekt.
-xb-0118; Aktiv; active voice; active; B2; Bildung/Sprache/Grammatik; Rewrite the sentence in the active voice.; Schreib den Satz im Aktiv neu.
-xb-0119; Passiv; passive voice; passive; B2; Bildung/Sprache/Grammatik; Newspapers often use the passive voice.; Zeitungen verwenden oft das Passiv.
+xb-0118; das Aktiv; active voice; active; B2; Bildung/Sprache/Grammatik; Rewrite the sentence in the active voice.; Schreib den Satz im Aktiv neu.
+xb-0119; das Passiv; passive voice; passive; B2; Bildung/Sprache/Grammatik; Newspapers often use the passive voice.; Zeitungen verwenden oft das Passiv.
 xb-0120; Gegenwartsform; present tense; present; B1; Bildung/Sprache/Grammatik; Put all the verbs into the present tense.; Setz alle Verben in die Gegenwartsform.
 xb-0121; Vergangenheitsform; past tense; past; B1; Bildung/Sprache/Grammatik; The story is told in the past tense.; Die Geschichte wird in der Vergangenheitsform erzählt.
 xb-0122; Zukunftsform; future tense; future; B1; Bildung/Sprache/Grammatik; We use will to form the future tense.; Mit will bilden wir die Zukunftsform.
@@ -259,7 +259,7 @@ xb-0256; Webcam; webcam; ; A2; Technik/Computer/Geräte; My webcam does not work
 xb-0257; Scanner; scanner; ; B1; Technik/Computer/Geräte; Put the document on the scanner face down.; Leg das Dokument mit der Schrift nach unten auf den Scanner.
 xb-0258; Fernbedienung; remote control; remote; A2; Technik/Computer/Geräte; Where is the remote control for the television?; Wo ist die Fernbedienung für den Fernseher?
 xb-0259; Digitalkamera; digital camera; ; A2; Technik/Computer/Geräte; Today most people use their phone instead of a digital camera.; Heute benutzen die meisten ihr Handy statt einer Digitalkamera.
-xb-0260; Objektiv; lens; camera lens; B2; Technik/Computer/Geräte; He bought a new lens for his camera.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
+xb-0260; das Objektiv; lens; camera lens; B2; Technik/Computer/Geräte; He bought a new lens for his camera.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
 xb-0261; Stativ; tripod; ; C1; Technik/Computer/Geräte; For night photos you should use a tripod.; Für Nachtaufnahmen solltest du ein Stativ benutzen.
 xb-0262; Smartwatch; smartwatch; smart watch; B1; Technik/Computer/Geräte; My smartwatch counts my steps every day.; Meine Smartwatch zählt jeden Tag meine Schritte.
 xb-0263; Drohne; drone; ; B1; Technik/Computer/Geräte; The drone filmed the whole village from above.; Die Drohne filmte das ganze Dorf von oben.
@@ -439,4 +439,4 @@ xb-0436; Postleitzahl; postcode; zip code, postal code; A1; Medien/Kommunikation
 xb-0437; Briefumschlag; envelope; ; A2; Medien/Kommunikation/Telefon & Post; Put the letter in an envelope and add a stamp.; Steck den Brief in einen Briefumschlag und kleb eine Marke drauf.
 xb-0438; Briefkasten; letterbox; postbox, mailbox; A2; Medien/Kommunikation/Telefon & Post; There was a postcard from Spain in the letterbox.; Im Briefkasten war eine Postkarte aus Spanien.
 xb-0439; Päckchen; small parcel; packet; B1; Medien/Kommunikation/Telefon & Post; My grandmother sent me a small parcel with biscuits.; Meine Oma hat mir ein Päckchen mit Keksen geschickt.
-xb-0440; Einschreiben; registered letter; registered mail, registered post; B2; Medien/Kommunikation/Telefon & Post; Important documents should be sent by registered letter.; Wichtige Dokumente sollte man per Einschreiben schicken.
+xb-0440; das Einschreiben; registered letter; registered mail, registered post; B2; Medien/Kommunikation/Telefon & Post; Important documents should be sent by registered letter.; Wichtige Dokumente sollte man per Einschreiben schicken.

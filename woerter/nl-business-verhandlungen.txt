@@ -8,7 +8,7 @@ nl-vh-0005; Frage; de vraag; ; A1; Business/Verhandlung/Vorbereitung; Mag ik u e
 nl-vh-0006; Angebot; de offerte; het aanbod, de aanbieding, de inschrijving; A2; Business/Verhandlung/Angebot; Hartelijk dank voor uw offerte, wij bekijken die.; Vielen Dank für Ihr Angebot, wir prüfen es.
 nl-vh-0007; Vertrag; het contract; de overeenkomst, het verdrag; A2; Business/Verhandlung/Abschluss; Wij kunnen het contract vrijdag ondertekenen.; Wir können den Vertrag am Freitag unterschreiben.
 nl-vh-0008; Kunde; de klant; ; A2; Business/Verhandlung/Positionen; De klant wil een lagere prijs.; Der Kunde möchte einen niedrigeren Preis.
-nl-vh-0009; Treffen; de bijeenkomst; de meeting, de ontmoeting; A2; Business/Verhandlung/Vorbereitung; Onze volgende bijeenkomst is maandagochtend.; Unser nächstes Treffen ist am Montagmorgen.
+nl-vh-0009; das Treffen; de bijeenkomst; de meeting, de ontmoeting; A2; Business/Verhandlung/Vorbereitung; Onze volgende bijeenkomst is maandagochtend.; Unser nächstes Treffen ist am Montagmorgen.
 nl-vh-0010; Rabatt; de korting; het rabat; A2; Business/Verhandlung/Angebot; Kunt u ons tien procent korting geven?; Können Sie uns zehn Prozent Rabatt geben?
 nl-vh-0011; Bedingung; de voorwaarde; ; A2; Business/Verhandlung/Positionen; Wij nemen uw offerte onder één voorwaarde aan.; Wir nehmen Ihr Angebot unter einer Bedingung an.
 nl-vh-0012; unterschreiben; ondertekenen; tekenen; A2; Business/Verhandlung/Abschluss; Onderteken het contract alstublieft op de laatste pagina.; Bitte unterschreiben Sie den Vertrag auf der letzten Seite.
@@ -20,7 +20,7 @@ nl-vh-0017; Lösung; de oplossing; ; A2; Business/Verhandlung/Zugeständnisse; L
 nl-vh-0018; vorschlagen; voorstellen; suggereren; A2; Business/Verhandlung/Angebot; Ik stel voor dat we eerst over de prijs praten.; Ich schlage vor, dass wir zuerst über den Preis sprechen.
 nl-vh-0019; zustimmen; instemmen; akkoord gaan, toestemmen, het eens zijn; A2; Business/Verhandlung/Abschluss; Wij stemmen in met uw nieuwe voorstel.; Wir stimmen Ihrem neuen Vorschlag zu.
 nl-vh-0020; Lieferung; de levering; de zending, de bezorging; A2; Business/Verhandlung/Positionen; De levering komt over twee weken aan.; Die Lieferung kommt in zwei Wochen an.
-nl-vh-0021; Kosten; de kosten; ; A2; Business/Verhandlung/Angebot; De kosten zijn hoger dan gedacht.; Die Kosten sind höher als gedacht.
+nl-vh-0021; die Kosten; de kosten; ; A2; Business/Verhandlung/Angebot; De kosten zijn hoger dan gedacht.; Die Kosten sind höher als gedacht.
 nl-vh-0022; bezahlen; betalen; ; A2; Business/Verhandlung/Abschluss; Wij betalen de factuur binnen dertig dagen.; Wir bezahlen die Rechnung innerhalb von dreißig Tagen.
 nl-vh-0023; Termin; de afspraak; ; A2; Business/Verhandlung/Vorbereitung; Kunnen we een afspraak maken voor volgende week dinsdag?; Können wir einen Termin für nächsten Dienstag vereinbaren?
 nl-vh-0024; vorbereiten; voorbereiden; klaarmaken, bereiden; A2; Business/Verhandlung/Vorbereitung; Wij moeten ons goed op de bijeenkomst voorbereiden.; Wir müssen uns gut auf das Treffen vorbereiten.
@@ -44,7 +44,7 @@ nl-vh-0041; Interesse; de interesse; de belangstelling; B1; Business/Verhandlung
 nl-vh-0042; Position; de positie; het standpunt, de ligging; B1; Business/Verhandlung/Positionen; Kunt u alstublieft uw positie over de prijs uitleggen?; Bitte erklären Sie Ihre Position zum Preis.
 nl-vh-0043; Strategie; de strategie; ; B1; Business/Verhandlung/Taktik; Wij hebben een duidelijke strategie voor de gesprekken nodig.; Wir brauchen eine klare Strategie für die Gespräche.
 nl-vh-0044; Druck; de druk; ; B1; Business/Verhandlung/Taktik; Zij oefenen grote druk op ons uit.; Sie üben großen Druck auf uns aus.
-nl-vh-0045; Vertrauen; het vertrouwen; ; B1; Business/Verhandlung/Positionen; Vertrouwen is de basis van goede zakelijke relaties.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
+nl-vh-0045; das Vertrauen; het vertrouwen; ; B1; Business/Verhandlung/Positionen; Vertrouwen is de basis van goede zakelijke relaties.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
 nl-vh-0046; Risiko; het risico; ; B1; Business/Verhandlung/Positionen; Dit contract brengt een hoog financieel risico met zich mee.; Dieser Vertrag birgt ein hohes finanzielles Risiko.
 nl-vh-0047; Vorteil; het voordeel; het nut, de baat; B1; Business/Verhandlung/Taktik; Deze oplossing heeft een groot voordeel voor u.; Diese Lösung hat einen großen Vorteil für Sie.
 nl-vh-0048; Nachteil; het nadeel; ; B1; Business/Verhandlung/Einwände; Het grootste nadeel is de lange levertijd.; Der größte Nachteil ist die lange Lieferzeit.
@@ -59,7 +59,7 @@ nl-vh-0056; flexibel; flexibel; ; B1; Business/Verhandlung/Zugeständnisse; Wat 
 nl-vh-0057; fair; eerlijk; fair; B1; Business/Verhandlung/Positionen; Wij willen een eerlijke deal voor beide partijen.; Wir wollen ein faires Geschäft für beide Seiten.
 nl-vh-0058; Abschluss (der Abschluss eines Geschäfts); de afsluiting; de afronding; B1; Business/Verhandlung/Abschluss; Wij staan vlak voor de afsluiting van de deal.; Wir stehen kurz vor dem Abschluss des Geschäfts.
 nl-vh-0059; abschließen (einen Vertrag abschließen); afsluiten; sluiten; B1; Business/Verhandlung/Abschluss; Wij sloten het contract na twee bijeenkomsten af.; Wir schlossen den Vertrag nach zwei Treffen ab.
-nl-vh-0060; Bedenken; de bedenkingen; de twijfels, de zorgen; B1; Business/Verhandlung/Einwände; Wij hebben nog enkele bedenkingen over de kosten.; Wir haben noch einige Bedenken wegen der Kosten.
+nl-vh-0060; die Bedenken; de bedenkingen; de twijfels, de zorgen; B1; Business/Verhandlung/Einwände; Wij hebben nog enkele bedenkingen over de kosten.; Wir haben noch einige Bedenken wegen der Kosten.
 nl-vh-0061; Hauptpunkt; het hoofdpunt; het belangrijkste punt; B1; Business/Verhandlung/Vorbereitung; Het hoofdpunt vandaag is de nieuwe prijs.; Der Hauptpunkt heute ist der neue Preis.
 nl-vh-0062; klären; ophelderen; verhelderen, verduidelijken; B1; Business/Verhandlung/Einwände; Wij moeten nog een paar open vragen ophelderen.; Wir müssen noch ein paar offene Fragen klären.
 nl-vh-0063; bestätigen; bevestigen; ; B1; Business/Verhandlung/Abschluss; Bevestig de bestelling alstublieft per e-mail.; Bitte bestätigen Sie die Bestellung per E-Mail.

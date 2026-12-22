@@ -23,14 +23,14 @@ fr-et-0020; Bier; la bière; ; A1; Alltag/Essen/Getränke; Il a commandé une bi
 fr-et-0021; Wein; le vin; ; A1; Alltag/Essen/Getränke; Nous avons bu ensemble une bouteille de vin rouge.; Wir haben zusammen eine Flasche Rotwein getrunken.
 fr-et-0022; Frühstück; le petit-déjeuner; le petit déjeuner; A1; Alltag/Essen/Mahlzeiten; Le petit-déjeuner est mon repas préféré de la journée.; Das Frühstück ist meine Lieblingsmahlzeit des Tages.
 fr-et-0023; Mittagessen; le déjeuner; le repas de midi; A1; Alltag/Essen/Mahlzeiten; À midi, nous prenons le déjeuner ensemble.; Wir essen um zwölf zusammen zu Mittag.
-fr-et-0024; essen; manger; ; A1; Alltag/Essen/Mahlzeiten; Qu'est-ce que tu veux manger ce soir ?; Was möchtest du heute Abend essen?
+fr-et-0024; essen (einen Apfel essen); manger; ; A1; Alltag/Essen/Mahlzeiten; Qu'est-ce que tu veux manger ce soir ?; Was möchtest du heute Abend essen?
 fr-et-0025; trinken; boire; ; A1; Alltag/Essen/Getränke; Tu devrais boire plus d'eau en été.; Du solltest im Sommer mehr Wasser trinken.
 fr-et-0026; Abendessen; le dîner; le souper; A2; Alltag/Essen/Mahlzeiten; Le dîner est prêt à sept heures ce soir.; Das Abendessen ist heute um sieben fertig.
 fr-et-0027; Kartoffel; la pomme de terre; la patate; A2; Alltag/Essen/Lebensmittel; Épluche une pomme de terre pour la salade, s'il te plaît.; Schäl bitte eine Kartoffel für den Salat.
 fr-et-0028; Tomate; la tomate; ; A2; Alltag/Essen/Lebensmittel; Coupe la tomate en petits morceaux.; Schneide die Tomate in kleine Stücke.
 fr-et-0029; Zwiebel; l'oignon; ; A2; Alltag/Essen/Lebensmittel; L'oignon me fait pleurer.; Die Zwiebel bringt meine Augen zum Tränen.
 fr-et-0030; Banane; la banane; ; A2; Alltag/Essen/Lebensmittel; Une banane est un bon en-cas avant le sport.; Eine Banane ist ein guter Snack vor dem Sport.
-fr-et-0031; Orange; l'orange; ; A2; Alltag/Essen/Lebensmittel; Cette orange est sucrée et très juteuse.; Diese Orange ist süß und sehr saftig.
+fr-et-0031; die Orange; l'orange; ; A2; Alltag/Essen/Lebensmittel; Cette orange est sucrée et très juteuse.; Diese Orange ist süß und sehr saftig.
 fr-et-0032; Erdbeere; la fraise; ; A2; Alltag/Essen/Lebensmittel; Chaque fraise de ce panier a l'air parfaite.; Jede Erdbeere in diesem Korb sieht perfekt aus.
 fr-et-0033; Huhn (Huhn mit Reis); le poulet; ; A2; Alltag/Essen/Lebensmittel; Aujourd'hui, il y a du poulet avec du riz.; Es gibt heute Huhn mit Reis.
 fr-et-0034; Wurst; la saucisse; le saucisson; A2; Alltag/Essen/Lebensmittel; Il a acheté une saucisse au marché.; Er hat auf dem Markt eine Wurst gekauft.
@@ -45,7 +45,7 @@ fr-et-0042; Öl; l'huile; ; A2; Alltag/Essen/Kochen; Fais d'abord chauffer un pe
 fr-et-0043; Pfeffer; le poivre; ; A2; Alltag/Essen/Kochen; Ajoute du sel et du poivre à la sauce.; Gib Salz und Pfeffer in die Soße.
 fr-et-0044; kochen; cuisiner; faire la cuisine, préparer à manger; A2; Alltag/Essen/Kochen; J'adore cuisiner pour mes amis.; Ich liebe es für meine Freunde zu kochen.
 fr-et-0045; backen; cuire au four; faire cuire, pâtisser; A2; Alltag/Essen/Kochen; Ce week-end, nous voulons cuire notre propre pain au four.; Wir wollen am Wochenende Brot backen.
-fr-et-0046; braten; faire frire; rôtir, poêler, faire revenir; A2; Alltag/Essen/Kochen; Fais frire les oignons jusqu'à ce qu'ils soient dorés, s'il te plaît.; Brate die Zwiebeln bitte goldbraun an.
+fr-et-0046; braten (in der Pfanne braten); faire frire; rôtir, poêler, faire revenir; A2; Alltag/Essen/Kochen; Fais frire les oignons jusqu'à ce qu'ils soient dorés, s'il te plaît.; Brate die Zwiebeln bitte goldbraun an.
 fr-et-0047; schneiden; couper; trancher; A2; Alltag/Essen/Kochen; Tu peux me couper le pain ?; Kannst du das Brot für mich schneiden?
 fr-et-0048; Pfanne; la poêle; ; A2; Alltag/Essen/Kochen; Les œufs sont encore dans la poêle.; Die Eier sind noch in der Pfanne.
 fr-et-0049; Topf; la casserole; la marmite; A2; Alltag/Essen/Kochen; Mets les pommes de terre dans une grande casserole.; Gib die Kartoffeln in einen großen Topf.

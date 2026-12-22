@@ -20,7 +20,7 @@ fr-bb-0017; Kunde; le client; la cliente; A1; Business/Büro/Geschäftspartner; 
 fr-bb-0018; Frage; la question; ; A1; Business/Büro/Meetings; Avez-vous une question sur le plan ?; Haben Sie eine Frage zum Plan?
 fr-bb-0019; Antwort; la réponse; ; A1; Business/Büro/E-Mail & Telefon; J'ai besoin de votre réponse d'ici demain matin.; Ich brauche Ihre Antwort bis morgen früh.
 fr-bb-0020; Meeting; la réunion; le meeting; A1; Business/Büro/Meetings; La réunion commence à dix heures dans la salle deux.; Das Meeting beginnt um zehn in Raum zwei.
-fr-bb-0021; Unternehmen; l'entreprise; la société; A2; Business/Büro/Geschäftspartner; L'entreprise ouvre un nouveau bureau à Hambourg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
+fr-bb-0021; das Unternehmen; l'entreprise; la société; A2; Business/Büro/Geschäftspartner; L'entreprise ouvre un nouveau bureau à Hambourg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
 fr-bb-0022; Besprechungsraum; la salle de réunion; la salle de conférence; A2; Business/Büro/Meetings; La salle de réunion est libre après le déjeuner.; Der Besprechungsraum ist nach dem Mittagessen frei.
 fr-bb-0023; Projekt; le projet; ; A2; Business/Büro/Projekte; Notre projet démarre début mai.; Unser Projekt startet Anfang Mai.
 fr-bb-0024; Plan; le plan; ; A2; Business/Büro/Projekte; Le plan pour l'année prochaine est presque prêt.; Der Plan für nächstes Jahr ist fast fertig.
@@ -88,7 +88,7 @@ fr-bb-0085; Ziel; l'objectif; le but, l'intention; B1; Business/Büro/Projekte; 
 fr-bb-0086; Ergebnis; le résultat; ; B1; Business/Büro/Projekte; Le résultat du test a été très positif.; Das Ergebnis des Tests war sehr positiv.
 fr-bb-0087; Bericht; le rapport; le compte rendu, l'enregistrement, le procès-verbal, le reportage; B1; Business/Büro/Projekte; Le rapport mensuel doit être rendu le premier du mois.; Der monatliche Bericht ist am Ersten fällig.
 fr-bb-0088; Budget; le budget; ; B1; Business/Büro/Finanzen; Le budget du marketing a été augmenté cette année.; Das Budget für Marketing wurde dieses Jahr erhöht.
-fr-bb-0089; Kosten; les coûts; le coût, les frais; B1; Business/Büro/Finanzen; Les coûts du projet augmentent rapidement.; Die Kosten für das Projekt steigen schnell.
+fr-bb-0089; die Kosten; les coûts; le coût, les frais; B1; Business/Büro/Finanzen; Les coûts du projet augmentent rapidement.; Die Kosten für das Projekt steigen schnell.
 fr-bb-0090; Gewinn; le bénéfice; le profit; B1; Business/Büro/Finanzen; L'entreprise a réalisé un bon bénéfice l'année dernière.; Das Unternehmen machte letztes Jahr einen guten Gewinn.
 fr-bb-0091; Verlust; la perte; ; B2; Business/Büro/Finanzen; La société a annoncé une perte au deuxième trimestre.; Die Firma meldete im zweiten Quartal einen Verlust.
 fr-bb-0092; Umsatz; le chiffre d'affaires; le CA; B2; Business/Büro/Finanzen; Notre chiffre d'affaires a progressé de dix pour cent cette année.; Unser Umsatz wuchs dieses Jahr um zehn Prozent.

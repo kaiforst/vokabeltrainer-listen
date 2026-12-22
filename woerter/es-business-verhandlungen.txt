@@ -8,7 +8,7 @@ es-vh-0005; Frage; la pregunta; la cuestión; A1; Business/Verhandlung/Vorbereit
 es-vh-0006; Angebot; la oferta; el presupuesto, la propuesta, la proposición, la cotización, la promoción; A2; Business/Verhandlung/Angebot; Muchas gracias por su oferta, la estamos estudiando.; Vielen Dank für Ihr Angebot, wir prüfen es.
 es-vh-0007; Vertrag; el contrato; el acuerdo, el tratado; A2; Business/Verhandlung/Abschluss; Podemos firmar el contrato el viernes.; Wir können den Vertrag am Freitag unterschreiben.
 es-vh-0008; Kunde; el cliente; la clienta; A2; Business/Verhandlung/Positionen; El cliente quiere un precio más bajo.; Der Kunde möchte einen niedrigeren Preis.
-es-vh-0009; Treffen; la reunión; el encuentro; A2; Business/Verhandlung/Vorbereitung; Nuestra próxima reunión es el lunes por la mañana.; Unser nächstes Treffen ist am Montagmorgen.
+es-vh-0009; das Treffen; la reunión; el encuentro; A2; Business/Verhandlung/Vorbereitung; Nuestra próxima reunión es el lunes por la mañana.; Unser nächstes Treffen ist am Montagmorgen.
 es-vh-0010; Rabatt; el descuento; la rebaja; A2; Business/Verhandlung/Angebot; ¿Nos puede hacer un diez por ciento de descuento?; Können Sie uns zehn Prozent Rabatt geben?
 es-vh-0011; Bedingung; la condición; el requisito; A2; Business/Verhandlung/Positionen; Aceptamos su oferta con una condición.; Wir nehmen Ihr Angebot unter einer Bedingung an.
 es-vh-0012; unterschreiben; firmar; ; A2; Business/Verhandlung/Abschluss; Por favor, firme el contrato en la última página.; Bitte unterschreiben Sie den Vertrag auf der letzten Seite.
@@ -20,7 +20,7 @@ es-vh-0017; Lösung; la solución; ; A2; Business/Verhandlung/Zugeständnisse; B
 es-vh-0018; vorschlagen; proponer; sugerir; A2; Business/Verhandlung/Angebot; Propongo que hablemos primero del precio.; Ich schlage vor, dass wir zuerst über den Preis sprechen.
 es-vh-0019; zustimmen; estar de acuerdo; aprobar, dar el visto bueno, consentir, coincidir, acordar, aceptar, dar la razón; A2; Business/Verhandlung/Abschluss; Estamos de acuerdo con su nueva propuesta.; Wir stimmen Ihrem neuen Vorschlag zu.
 es-vh-0020; Lieferung; la entrega; el envío, el suministro, el reparto, el pedido; A2; Business/Verhandlung/Positionen; La entrega llegará dentro de dos semanas.; Die Lieferung kommt in zwei Wochen an.
-es-vh-0021; Kosten; los costes; los costos, los gastos, el coste, el costo; A2; Business/Verhandlung/Angebot; Los costes son más altos de lo que pensábamos.; Die Kosten sind höher als gedacht.
+es-vh-0021; die Kosten; los costes; los costos, los gastos, el coste, el costo; A2; Business/Verhandlung/Angebot; Los costes son más altos de lo que pensábamos.; Die Kosten sind höher als gedacht.
 es-vh-0022; bezahlen; pagar; abonar; A2; Business/Verhandlung/Abschluss; Pagamos la factura en un plazo de treinta días.; Wir bezahlen die Rechnung innerhalb von dreißig Tagen.
 es-vh-0023; Termin; la cita; la fecha, la hora; A2; Business/Verhandlung/Vorbereitung; ¿Podemos fijar una cita para el próximo martes?; Können wir einen Termin für nächsten Dienstag vereinbaren?
 es-vh-0024; vorbereiten; preparar; prepararse; A2; Business/Verhandlung/Vorbereitung; Tenemos que preparar bien la reunión.; Wir müssen uns gut auf das Treffen vorbereiten.
@@ -44,7 +44,7 @@ es-vh-0041; Interesse; el interés; ; B1; Business/Verhandlung/Positionen; Ambas
 es-vh-0042; Position; la postura; la posición, el puesto, la situación; B1; Business/Verhandlung/Positionen; Por favor, explique su postura sobre el precio.; Bitte erklären Sie Ihre Position zum Preis.
 es-vh-0043; Strategie; la estrategia; ; B1; Business/Verhandlung/Taktik; Necesitamos una estrategia clara para las conversaciones.; Wir brauchen eine klare Strategie für die Gespräche.
 es-vh-0044; Druck; la presión; ; B1; Business/Verhandlung/Taktik; Ejercen mucha presión sobre nosotros.; Sie üben großen Druck auf uns aus.
-es-vh-0045; Vertrauen; la confianza; ; B1; Business/Verhandlung/Positionen; La confianza es la base de unas buenas relaciones comerciales.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
+es-vh-0045; das Vertrauen; la confianza; ; B1; Business/Verhandlung/Positionen; La confianza es la base de unas buenas relaciones comerciales.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
 es-vh-0046; Risiko; el riesgo; ; B1; Business/Verhandlung/Positionen; Este contrato conlleva un alto riesgo financiero.; Dieser Vertrag birgt ein hohes finanzielles Risiko.
 es-vh-0047; Vorteil; la ventaja; el beneficio, la utilidad; B1; Business/Verhandlung/Taktik; Esta solución tiene una gran ventaja para usted.; Diese Lösung hat einen großen Vorteil für Sie.
 es-vh-0048; Nachteil; la desventaja; el inconveniente; B1; Business/Verhandlung/Einwände; La mayor desventaja es el largo plazo de entrega.; Der größte Nachteil ist die lange Lieferzeit.
@@ -59,7 +59,7 @@ es-vh-0056; flexibel; flexible; ; B1; Business/Verhandlung/Zugeständnisse; En c
 es-vh-0057; fair; justo; equitativo; B1; Business/Verhandlung/Positionen; Queremos un negocio justo para ambas partes.; Wir wollen ein faires Geschäft für beide Seiten.
 es-vh-0058; Abschluss (der Abschluss eines Geschäfts); el cierre; la conclusión; B1; Business/Verhandlung/Abschluss; Estamos muy cerca del cierre del negocio.; Wir stehen kurz vor dem Abschluss des Geschäfts.
 es-vh-0059; abschließen (einen Vertrag abschließen); cerrar; concluir, formalizar; B1; Business/Verhandlung/Abschluss; Cerramos el contrato después de dos reuniones.; Wir schlossen den Vertrag nach zwei Treffen ab.
-es-vh-0060; Bedenken; las dudas; las reservas, las preocupaciones, los reparos; B1; Business/Verhandlung/Einwände; Todavía tenemos algunas dudas sobre los costes.; Wir haben noch einige Bedenken wegen der Kosten.
+es-vh-0060; die Bedenken; las dudas; las reservas, las preocupaciones, los reparos; B1; Business/Verhandlung/Einwände; Todavía tenemos algunas dudas sobre los costes.; Wir haben noch einige Bedenken wegen der Kosten.
 es-vh-0061; Hauptpunkt; el punto principal; el punto clave; B1; Business/Verhandlung/Vorbereitung; Hoy el punto principal es el nuevo precio.; Der Hauptpunkt heute ist der neue Preis.
 es-vh-0062; klären; aclarar; ; B1; Business/Verhandlung/Einwände; Todavía tenemos que aclarar algunas cuestiones pendientes.; Wir müssen noch ein paar offene Fragen klären.
 es-vh-0063; bestätigen; confirmar; ; B1; Business/Verhandlung/Abschluss; Por favor, confirme el pedido por correo electrónico.; Bitte bestätigen Sie die Bestellung per E-Mail.

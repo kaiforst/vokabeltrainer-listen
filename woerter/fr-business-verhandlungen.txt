@@ -8,7 +8,7 @@ fr-vh-0005; Frage; la question; ; A1; Business/Verhandlung/Vorbereitung; Puis-je
 fr-vh-0006; Angebot; l'offre; le devis, la proposition, la promotion; A2; Business/Verhandlung/Angebot; Merci pour votre offre, nous allons l'examiner.; Vielen Dank für Ihr Angebot, wir prüfen es.
 fr-vh-0007; Vertrag; le contrat; le traité; A2; Business/Verhandlung/Abschluss; Nous pouvons signer le contrat vendredi.; Wir können den Vertrag am Freitag unterschreiben.
 fr-vh-0008; Kunde; le client; la cliente; A2; Business/Verhandlung/Positionen; Le client souhaite un prix plus bas.; Der Kunde möchte einen niedrigeren Preis.
-fr-vh-0009; Treffen; la rencontre; la réunion, le rendez-vous; A2; Business/Verhandlung/Vorbereitung; Notre prochaine rencontre a lieu lundi matin.; Unser nächstes Treffen ist am Montagmorgen.
+fr-vh-0009; das Treffen; la rencontre; la réunion, le rendez-vous; A2; Business/Verhandlung/Vorbereitung; Notre prochaine rencontre a lieu lundi matin.; Unser nächstes Treffen ist am Montagmorgen.
 fr-vh-0010; Rabatt; la remise; le rabais, la réduction; A2; Business/Verhandlung/Angebot; Pouvez-vous nous accorder une remise de dix pour cent ?; Können Sie uns zehn Prozent Rabatt geben?
 fr-vh-0011; Bedingung; la condition; ; A2; Business/Verhandlung/Positionen; Nous acceptons votre offre à une condition.; Wir nehmen Ihr Angebot unter einer Bedingung an.
 fr-vh-0012; unterschreiben; signer; ; A2; Business/Verhandlung/Abschluss; Veuillez signer le contrat à la dernière page.; Bitte unterschreiben Sie den Vertrag auf der letzten Seite.
@@ -20,7 +20,7 @@ fr-vh-0017; Lösung; la solution; ; A2; Business/Verhandlung/Zugeständnisse; Tr
 fr-vh-0018; vorschlagen; proposer; suggérer; A2; Business/Verhandlung/Angebot; Je propose que nous parlions d'abord du prix.; Ich schlage vor, dass wir zuerst über den Preis sprechen.
 fr-vh-0019; zustimmen; être d'accord; approuver, accepter, donner son accord, consentir; A2; Business/Verhandlung/Abschluss; Nous sommes d'accord avec votre nouvelle proposition.; Wir stimmen Ihrem neuen Vorschlag zu.
 fr-vh-0020; Lieferung; la livraison; ; A2; Business/Verhandlung/Positionen; La livraison arrivera dans deux semaines.; Die Lieferung kommt in zwei Wochen an.
-fr-vh-0021; Kosten; les coûts; le coût, les frais; A2; Business/Verhandlung/Angebot; Les coûts sont plus élevés que prévu.; Die Kosten sind höher als gedacht.
+fr-vh-0021; die Kosten; les coûts; le coût, les frais; A2; Business/Verhandlung/Angebot; Les coûts sont plus élevés que prévu.; Die Kosten sind höher als gedacht.
 fr-vh-0022; bezahlen; payer; régler; A2; Business/Verhandlung/Abschluss; Nous paierons la facture sous trente jours.; Wir bezahlen die Rechnung innerhalb von dreißig Tagen.
 fr-vh-0023; Termin; le rendez-vous; ; A2; Business/Verhandlung/Vorbereitung; Pouvons-nous fixer un rendez-vous pour mardi prochain ?; Können wir einen Termin für nächsten Dienstag vereinbaren?
 fr-vh-0024; vorbereiten; préparer; se préparer; A2; Business/Verhandlung/Vorbereitung; Nous devons bien nous préparer à la rencontre.; Wir müssen uns gut auf das Treffen vorbereiten.
@@ -44,7 +44,7 @@ fr-vh-0041; Interesse; l'intérêt; ; B1; Business/Verhandlung/Positionen; Les d
 fr-vh-0042; Position; la position; le point de vue, la situation, le poste; B1; Business/Verhandlung/Positionen; Veuillez expliquer votre position sur le prix.; Bitte erklären Sie Ihre Position zum Preis.
 fr-vh-0043; Strategie; la stratégie; ; B1; Business/Verhandlung/Taktik; Nous avons besoin d'une stratégie claire pour les discussions.; Wir brauchen eine klare Strategie für die Gespräche.
 fr-vh-0044; Druck; la pression; ; B1; Business/Verhandlung/Taktik; Ils exercent une forte pression sur nous.; Sie üben großen Druck auf uns aus.
-fr-vh-0045; Vertrauen; la confiance; ; B1; Business/Verhandlung/Positionen; La confiance est la base de bonnes relations d'affaires.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
+fr-vh-0045; das Vertrauen; la confiance; ; B1; Business/Verhandlung/Positionen; La confiance est la base de bonnes relations d'affaires.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
 fr-vh-0046; Risiko; le risque; ; B1; Business/Verhandlung/Positionen; Ce contrat comporte un risque financier élevé.; Dieser Vertrag birgt ein hohes finanzielles Risiko.
 fr-vh-0047; Vorteil; l'avantage; le bénéfice, l'utilité; B1; Business/Verhandlung/Taktik; Cette solution présente un grand avantage pour vous.; Diese Lösung hat einen großen Vorteil für Sie.
 fr-vh-0048; Nachteil; l'inconvénient; le désavantage; B1; Business/Verhandlung/Einwände; Le principal inconvénient est le long délai de livraison.; Der größte Nachteil ist die lange Lieferzeit.
@@ -59,7 +59,7 @@ fr-vh-0056; flexibel; flexible; souple; B1; Business/Verhandlung/Zugeständnisse
 fr-vh-0057; fair; équitable; juste, correct; B1; Business/Verhandlung/Positionen; Nous voulons un accord équitable pour les deux parties.; Wir wollen ein faires Geschäft für beide Seiten.
 fr-vh-0058; Abschluss (der Abschluss eines Geschäfts); la conclusion; la finalisation, la signature; B1; Business/Verhandlung/Abschluss; Nous sommes proches de la conclusion de l'affaire.; Wir stehen kurz vor dem Abschluss des Geschäfts.
 fr-vh-0059; abschließen (einen Vertrag abschließen); conclure; ; B1; Business/Verhandlung/Abschluss; Nous avons conclu le contrat après deux rencontres.; Wir schlossen den Vertrag nach zwei Treffen ab.
-fr-vh-0060; Bedenken; les inquiétudes; les doutes, les réserves, les préoccupations; B1; Business/Verhandlung/Einwände; Nous avons encore quelques inquiétudes au sujet des coûts.; Wir haben noch einige Bedenken wegen der Kosten.
+fr-vh-0060; die Bedenken; les inquiétudes; les doutes, les réserves, les préoccupations; B1; Business/Verhandlung/Einwände; Nous avons encore quelques inquiétudes au sujet des coûts.; Wir haben noch einige Bedenken wegen der Kosten.
 fr-vh-0061; Hauptpunkt; le point principal; le point clé, le point essentiel; B1; Business/Verhandlung/Vorbereitung; Le point principal aujourd'hui, c'est le nouveau prix.; Der Hauptpunkt heute ist der neue Preis.
 fr-vh-0062; klären; clarifier; éclaircir, régler; B1; Business/Verhandlung/Einwände; Nous devons encore clarifier quelques questions en suspens.; Wir müssen noch ein paar offene Fragen klären.
 fr-vh-0063; bestätigen; confirmer; ; B1; Business/Verhandlung/Abschluss; Veuillez confirmer la commande par e-mail.; Bitte bestätigen Sie die Bestellung per E-Mail.

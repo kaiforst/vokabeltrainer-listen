@@ -16,7 +16,7 @@ fr-vm-0013; rechts; à droite; droite, droit; A1; Reisen/Verkehr/Wegbeschreibung
 fr-vm-0014; geradeaus; tout droit; ; A1; Reisen/Verkehr/Wegbeschreibung; Allez tout droit jusqu'à l'église.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
 fr-vm-0015; Taxi; le taxi; ; A1; Reisen/Verkehr/Auto; Hier soir, nous avons pris un taxi à l'aéroport.; Wir haben gestern Abend vom Flughafen ein Taxi genommen.
 fr-vm-0016; U-Bahn; le métro; ; A1; Reisen/Verkehr/Bus & Bahn; Ici, le métro passe toutes les cinq minutes.; Die U-Bahn fährt hier alle fünf Minuten.
-fr-vm-0017; Weg; le chemin; la route; A1; Reisen/Verkehr/Wegbeschreibung; Pouvez-vous m'indiquer le chemin du port ?; Können Sie mir den Weg zum Hafen zeigen?
+fr-vm-0017; der Weg; le chemin; la route; A1; Reisen/Verkehr/Wegbeschreibung; Pouvez-vous m'indiquer le chemin du port ?; Können Sie mir den Weg zum Hafen zeigen?
 fr-vm-0018; Brücke; le pont; ; A1; Reisen/Verkehr/Straße & Regeln; Le vieux pont traverse le large fleuve.; Die alte Brücke führt über den breiten Fluss.
 fr-vm-0019; Karte (auf der Karte nachsehen); la carte; ; A1; Reisen/Verkehr/Wegbeschreibung; Nous avons regardé la carte avant le trajet.; Wir haben uns vor der Fahrt die Karte angesehen.
 fr-vm-0020; schnell; rapide; vite, rapidement; A1; Reisen/Verkehr/Straße & Regeln; Ce nouveau train est très rapide et confortable.; Dieser neue Zug ist sehr schnell und bequem.
@@ -39,11 +39,11 @@ fr-vm-0036; Gleis; la voie; ; A2; Reisen/Verkehr/Bus & Bahn; Aujourd'hui, votre 
 fr-vm-0037; Bahnsteig; le quai; ; A2; Reisen/Verkehr/Bus & Bahn; Beaucoup de gens attendaient sur le quai.; Viele Menschen warteten auf dem Bahnsteig.
 fr-vm-0038; Fahrplan; l'horaire; les horaires; A2; Reisen/Verkehr/Bus & Bahn; Le nouvel horaire entre en vigueur en décembre.; Der neue Fahrplan gilt ab Dezember.
 fr-vm-0039; umsteigen; changer; changer de train, prendre une correspondance; A2; Reisen/Verkehr/Bus & Bahn; Vous devez changer à Francfort.; Sie müssen in Frankfurt umsteigen.
-fr-vm-0040; einsteigen; monter; embarquer; A2; Reisen/Verkehr/Bus & Bahn; Montez vite, s'il vous plaît, les portes se ferment.; Bitte steigen Sie schnell ein, die Türen schließen.
+fr-vm-0040; einsteigen (in den Bus); monter; embarquer; A2; Reisen/Verkehr/Bus & Bahn; Montez vite, s'il vous plaît, les portes se ferment.; Bitte steigen Sie schnell ein, die Türen schließen.
 fr-vm-0041; aussteigen; descendre; ; A2; Reisen/Verkehr/Bus & Bahn; Nous descendons à la prochaine station.; Wir steigen an der nächsten Station aus.
 fr-vm-0042; Helm; le casque; ; A2; Reisen/Verkehr/Fahrrad; Porte toujours un casque quand tu fais du vélo.; Trag immer einen Helm, wenn du Rad fährst.
 fr-vm-0043; Rad (am Fahrzeug); la roue; ; A2; Reisen/Verkehr/Fahrrad; La roue avant de mon vélo est cassée.; Das Vorderrad meines Fahrrads ist kaputt.
-fr-vm-0044; Reifen; le pneu; ; A2; Reisen/Verkehr/Auto; Le pneu gauche perd lentement de l'air.; Der linke Reifen verliert langsam Luft.
+fr-vm-0044; der Reifen; le pneu; ; A2; Reisen/Verkehr/Auto; Le pneu gauche perd lentement de l'air.; Der linke Reifen verliert langsam Luft.
 fr-vm-0045; Bremse; le frein; ; A2; Reisen/Verkehr/Fahrrad; Vérifie les freins avant chaque longue sortie.; Prüfe die Bremsen vor jeder langen Tour.
 fr-vm-0046; bremsen; freiner; ; A2; Reisen/Verkehr/Auto; Il a dû freiner brusquement à cause d'un chat.; Er musste wegen einer Katze plötzlich bremsen.
 fr-vm-0047; Motor; le moteur; ; A2; Reisen/Verkehr/Auto; Ces derniers temps, le moteur fait un bruit bizarre.; Der Motor macht in letzter Zeit ein seltsames Geräusch.

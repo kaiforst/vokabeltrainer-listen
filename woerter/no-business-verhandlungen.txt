@@ -8,7 +8,7 @@ no-vh-0005; Frage; et spørsmål; ; A1; Business/Verhandlung/Vorbereitung; Kan j
 no-vh-0006; Angebot; et tilbud; ; A2; Business/Verhandlung/Angebot; Tusen takk for tilbudet deres, vi ser på det.; Vielen Dank für Ihr Angebot, wir prüfen es.
 no-vh-0007; Vertrag; en kontrakt; en avtale, en traktat; A2; Business/Verhandlung/Abschluss; Vi kan skrive under kontrakten på fredag.; Wir können den Vertrag am Freitag unterschreiben.
 no-vh-0008; Kunde; en kunde; ; A2; Business/Verhandlung/Positionen; Kunden ønsker seg en lavere pris nå.; Der Kunde möchte einen niedrigeren Preis.
-no-vh-0009; Treffen; et møte; ; A2; Business/Verhandlung/Vorbereitung; Det neste møtet vårt er mandag morgen.; Unser nächstes Treffen ist am Montagmorgen.
+no-vh-0009; das Treffen; et møte; ; A2; Business/Verhandlung/Vorbereitung; Det neste møtet vårt er mandag morgen.; Unser nächstes Treffen ist am Montagmorgen.
 no-vh-0010; Rabatt; en rabatt; ; A2; Business/Verhandlung/Angebot; Kan dere gi oss ti prosent rabatt?; Können Sie uns zehn Prozent Rabatt geben?
 no-vh-0011; Bedingung; en betingelse; ; A2; Business/Verhandlung/Positionen; Vi godtar tilbudet deres på én betingelse.; Wir nehmen Ihr Angebot unter einer Bedingung an.
 no-vh-0012; unterschreiben; å signere; å skrive under; A2; Business/Verhandlung/Abschluss; Signer kontrakten på siste side, takk.; Bitte unterschreiben Sie den Vertrag auf der letzten Seite.
@@ -20,7 +20,7 @@ no-vh-0017; Lösung; en løsning; ; A2; Business/Verhandlung/Zugeständnisse; La
 no-vh-0018; vorschlagen; å foreslå; ; A2; Business/Verhandlung/Angebot; Jeg foreslår at vi snakker om prisen først.; Ich schlage vor, dass wir zuerst über den Preis sprechen.
 no-vh-0019; zustimmen; å være enig; å samtykke, å gå med på; A2; Business/Verhandlung/Abschluss; Vi kan være enige i ditt nye forslag.; Wir können Ihrem neuen Vorschlag zustimmen.
 no-vh-0020; Lieferung; en levering; en leveranse; A2; Business/Verhandlung/Positionen; Leveringen kommer fram om to uker.; Die Lieferung kommt in zwei Wochen an.
-no-vh-0021; Kosten; kostnader; utgifter; A2; Business/Verhandlung/Angebot; Kostnadene er høyere enn vi trodde.; Die Kosten sind höher als gedacht.
+no-vh-0021; die Kosten; kostnader; utgifter; A2; Business/Verhandlung/Angebot; Kostnadene er høyere enn vi trodde.; Die Kosten sind höher als gedacht.
 no-vh-0022; bezahlen; å betale; ; A2; Business/Verhandlung/Abschluss; Vi betaler regningen innen tretti dager.; Wir bezahlen die Rechnung innerhalb von dreißig Tagen.
 no-vh-0023; Termin; en avtale; en time; A2; Business/Verhandlung/Vorbereitung; Kan vi lage en avtale om et møte neste tirsdag?; Können wir einen Termin für nächsten Dienstag vereinbaren?
 no-vh-0024; vorbereiten; å forberede; å gjøre klar; A2; Business/Verhandlung/Vorbereitung; Vi må forberede oss godt til møtet.; Wir müssen uns gut auf das Treffen vorbereiten.
@@ -44,7 +44,7 @@ no-vh-0041; Interesse; en interesse; ; B1; Business/Verhandlung/Positionen; Begg
 no-vh-0042; Position; et standpunkt; en posisjon; B1; Business/Verhandlung/Positionen; Vil du forklare standpunktet ditt om prisen?; Bitte erklären Sie Ihre Position zum Preis.
 no-vh-0043; Strategie; en strategi; ; B1; Business/Verhandlung/Taktik; Vi trenger en tydelig strategi for samtalene.; Wir brauchen eine klare Strategie für die Gespräche.
 no-vh-0044; Druck; et press; et trykk; B1; Business/Verhandlung/Taktik; De legger et stort press på oss i forhandlingene.; Sie üben großen Druck auf uns aus.
-no-vh-0045; Vertrauen; en tillit; ; B1; Business/Verhandlung/Positionen; Tillit er grunnlaget for gode forretningsforhold.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
+no-vh-0045; das Vertrauen; en tillit; ; B1; Business/Verhandlung/Positionen; Tillit er grunnlaget for gode forretningsforhold.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
 no-vh-0046; Risiko; en risiko; ; B1; Business/Verhandlung/Positionen; Denne kontrakten har en høy økonomisk risiko.; Dieser Vertrag birgt ein hohes finanzielles Risiko.
 no-vh-0047; Vorteil; en fordel; en nytte; B1; Business/Verhandlung/Taktik; Denne løsningen har en stor fordel for deg.; Diese Lösung hat einen großen Vorteil für Sie.
 no-vh-0048; Nachteil; en ulempe; ; B1; Business/Verhandlung/Einwände; Den største ulempen er den lange leveringstiden.; Der größte Nachteil ist die lange Lieferzeit.
@@ -59,7 +59,7 @@ no-vh-0056; flexibel; fleksibel; ; B1; Business/Verhandlung/Zugeständnisse; Vi 
 no-vh-0057; fair; rettferdig; fair; B1; Business/Verhandlung/Positionen; Vi vil ha en rettferdig avtale for begge parter.; Wir wollen ein faires Geschäft für beide Seiten.
 no-vh-0058; Abschluss (der Abschluss eines Geschäfts); en avtaleinngåelse; ; B1; Business/Verhandlung/Abschluss; Vi er veldig nær avtaleinngåelsen med kunden i Bergen.; Wir sind kurz vor dem Abschluss mit dem Kunden in Bergen.
 no-vh-0059; abschließen (einen Vertrag abschließen); å inngå; ; B1; Business/Verhandlung/Abschluss; Vi inngikk kontrakten etter to møter.; Wir schlossen den Vertrag nach zwei Treffen ab.
-no-vh-0060; Bedenken; betenkeligheter; ; B1; Business/Verhandlung/Einwände; Vi har fortsatt noen betenkeligheter på grunn av kostnadene.; Wir haben noch einige Bedenken wegen der Kosten.
+no-vh-0060; die Bedenken; betenkeligheter; ; B1; Business/Verhandlung/Einwände; Vi har fortsatt noen betenkeligheter på grunn av kostnadene.; Wir haben noch einige Bedenken wegen der Kosten.
 no-vh-0061; Hauptpunkt; et hovedpunkt; ; B1; Business/Verhandlung/Vorbereitung; Hovedpunktet i dag er den nye prisen.; Der Hauptpunkt heute ist der neue Preis.
 no-vh-0062; klären; å avklare; ; B1; Business/Verhandlung/Einwände; Vi må avklare noen åpne spørsmål.; Wir müssen noch ein paar offene Fragen klären.
 no-vh-0063; bestätigen; å bekrefte; ; B1; Business/Verhandlung/Abschluss; Kan du bekrefte bestillingen på e-post?; Bitte bestätigen Sie die Bestellung per E-Mail.

@@ -9,7 +9,7 @@ eg-0007; Bäckerei; bakery; baker's; A1; Alltag/Einkaufen/Geschäfte; The bakery
 eg-0008; teuer; expensive; costly; A1; Alltag/Einkaufen/Preise; This watch is too expensive for me.; Diese Uhr ist mir zu teuer.
 eg-0009; billig; cheap; inexpensive; A1; Alltag/Einkaufen/Preise; The shoes were cheap but good.; Die Schuhe waren billig aber gut.
 eg-0010; bezahlen; to pay; ; A1; Alltag/Einkaufen/Bezahlen; Can I pay with card here?; Kann ich hier mit Karte bezahlen?
-eg-0011; kosten; to cost; ; A1; Alltag/Einkaufen/Preise; How much does this bag cost?; Wie viel kostet diese Tasche?
+eg-0011; kosten (viel Geld kosten); to cost; ; A1; Alltag/Einkaufen/Preise; How much does this bag cost?; Wie viel kostet diese Tasche?
 eg-0012; Euro; euro; ; A1; Alltag/Einkaufen/Geld; The bread costs two euro fifty.; Das Brot kostet zwei Euro fünfzig.
 eg-0013; Kasse; checkout; till, cash register; A1; Alltag/Einkaufen/Bezahlen; Please wait at the checkout over there.; Bitte warten Sie dort an der Kasse.
 eg-0014; Tasche (eine Tasche tragen); bag; ; A1; Alltag/Einkaufen/Geschäfte; Do you need a bag for that?; Brauchen Sie dafür eine Tasche?
@@ -92,7 +92,7 @@ eg-0090; Ausgaben; expenses; expenditure, spending; B1; Alltag/Einkaufen/Geld; W
 eg-0091; Einkommen; income; earnings; B1; Alltag/Einkaufen/Geld; Their income is enough for a small flat.; Ihr Einkommen reicht für eine kleine Wohnung.
 eg-0092; leihen (jemandem etwas); to lend; to loan; B1; Alltag/Einkaufen/Geld; Can you lend me ten euros until tomorrow?; Kannst du mir bis morgen zehn Euro leihen?
 eg-0093; borgen; to borrow; ; B1; Alltag/Einkaufen/Geld; I had to borrow money for the ticket.; Ich musste mir Geld für das Ticket borgen.
-eg-0094; Schulden; debts; debt; B1; Alltag/Einkaufen/Geld; He paid off his debts within a year.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
+eg-0094; die Schulden; debts; debt; B1; Alltag/Einkaufen/Geld; He paid off his debts within a year.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
 eg-0095; Mehrwertsteuer; value added tax; VAT, sales tax; B1; Alltag/Einkaufen/Preise; The price already includes value added tax.; Im Preis ist die Mehrwertsteuer bereits enthalten.
 eg-0096; Verbraucher; consumer; customer; B2; Alltag/Einkaufen/Geschäfte; Every consumer has the right to clear information.; Jeder Verbraucher hat ein Recht auf klare Informationen.
 eg-0097; Einzelhandel; retail; retail trade; B2; Alltag/Einkaufen/Geschäfte; Many jobs in retail were cut last year.; Im Einzelhandel wurden letztes Jahr viele Stellen gestrichen.

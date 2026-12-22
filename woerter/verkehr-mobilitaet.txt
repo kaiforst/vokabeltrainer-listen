@@ -15,7 +15,7 @@ vm-0013; rechts; right; on the right; A1; Reisen/Verkehr/Wegbeschreibung; The po
 vm-0014; geradeaus; straight ahead; straight on; A1; Reisen/Verkehr/Wegbeschreibung; Go straight ahead until you reach the church.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
 vm-0015; Taxi; taxi; cab; A1; Reisen/Verkehr/Auto; We took a taxi from the airport last night.; Wir haben gestern Abend vom Flughafen ein Taxi genommen.
 vm-0016; U-Bahn; underground; subway, metro, tube; A1; Reisen/Verkehr/Bus & Bahn; The underground runs every five minutes here.; Die U-Bahn fährt hier alle fünf Minuten.
-vm-0017; Weg; way; path, route; A1; Reisen/Verkehr/Wegbeschreibung; Can you show me the way to the harbour?; Können Sie mir den Weg zum Hafen zeigen?
+vm-0017; der Weg; way; path, route; A1; Reisen/Verkehr/Wegbeschreibung; Can you show me the way to the harbour?; Können Sie mir den Weg zum Hafen zeigen?
 vm-0018; Brücke; bridge; ; A1; Reisen/Verkehr/Straße & Regeln; The old bridge crosses the wide river.; Die alte Brücke führt über den breiten Fluss.
 vm-0019; Karte (auf der Karte nachsehen); map; ; A1; Reisen/Verkehr/Wegbeschreibung; We looked at the map before the trip.; Wir haben uns vor der Fahrt die Karte angesehen.
 vm-0020; schnell; fast; quick, quickly; A1; Reisen/Verkehr/Straße & Regeln; This new train is very fast and comfortable.; Dieser neue Zug ist sehr schnell und bequem.
@@ -38,11 +38,11 @@ vm-0036; Gleis; track; platform; A2; Reisen/Verkehr/Bus & Bahn; Your train leave
 vm-0037; Bahnsteig; platform; ; A2; Reisen/Verkehr/Bus & Bahn; Many people were waiting on the platform.; Viele Menschen warteten auf dem Bahnsteig.
 vm-0038; Fahrplan; timetable; schedule; A2; Reisen/Verkehr/Bus & Bahn; The new timetable starts in December.; Der neue Fahrplan gilt ab Dezember.
 vm-0039; umsteigen; to change trains; to transfer, to change; A2; Reisen/Verkehr/Bus & Bahn; You have to change trains in Frankfurt.; Sie müssen in Frankfurt umsteigen.
-vm-0040; einsteigen; to get on; to board; A2; Reisen/Verkehr/Bus & Bahn; Please get on quickly, the doors are closing.; Bitte steigen Sie schnell ein, die Türen schließen.
+vm-0040; einsteigen (in den Bus); to get on; to board; A2; Reisen/Verkehr/Bus & Bahn; Please get on quickly, the doors are closing.; Bitte steigen Sie schnell ein, die Türen schließen.
 vm-0041; aussteigen; to get off; ; A2; Reisen/Verkehr/Bus & Bahn; We get off at the next station.; Wir steigen an der nächsten Station aus.
 vm-0042; Helm; helmet; ; A2; Reisen/Verkehr/Fahrrad; Always wear a helmet when you cycle.; Trag immer einen Helm, wenn du Rad fährst.
 vm-0043; Rad (am Fahrzeug); wheel; ; A2; Reisen/Verkehr/Fahrrad; The front wheel of my bike is broken.; Das Vorderrad meines Fahrrads ist kaputt.
-vm-0044; Reifen; tyre; tire; A2; Reisen/Verkehr/Auto; The left tyre is losing air slowly.; Der linke Reifen verliert langsam Luft.
+vm-0044; der Reifen; tyre; tire; A2; Reisen/Verkehr/Auto; The left tyre is losing air slowly.; Der linke Reifen verliert langsam Luft.
 vm-0045; Bremse; brake; ; A2; Reisen/Verkehr/Fahrrad; Check the brakes before every long ride.; Prüfe die Bremsen vor jeder langen Tour.
 vm-0046; bremsen; to brake; ; A2; Reisen/Verkehr/Auto; He had to brake suddenly for a cat.; Er musste wegen einer Katze plötzlich bremsen.
 vm-0047; Motor; engine; motor; A2; Reisen/Verkehr/Auto; The engine makes a strange noise lately.; Der Motor macht in letzter Zeit ein seltsames Geräusch.

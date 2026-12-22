@@ -10,7 +10,7 @@ no-xe-0007; drehen; å vri; å dreie; A2; Allgemein/Verben; Vri nøkkelen to gan
 no-xe-0008; enden; å ende; å slutte; A2; Allgemein/Verben; Historien ender med et stort bryllup.; Die Geschichte endet mit einer großen Hochzeit.
 no-xe-0009; drücken; å trykke; ; A2; Allgemein/Verben; Trykk på den grønne knappen for å starte maskinen.; Drück den grünen Knopf, um die Maschine zu starten.
 no-xe-0010; stören; å forstyrre; ; A2; Allgemein/Verben; Beklager at jeg forstyrrer, men jeg har et spørsmål.; Entschuldigung, dass ich störe, aber ich habe eine Frage.
-no-xe-0011; verstecken; å gjemme; å skjule; A2; Allgemein/Verben; Hvor har du gjemt alle bursdagsgavene til mamma?; Wo hast du die Geburtstagsgeschenke für Mama versteckt?
+no-xe-0011; verstecken (den Schlüssel verstecken); å gjemme; å skjule; A2; Allgemein/Verben; Hvor har du gjemt alle bursdagsgavene til mamma?; Wo hast du die Geburtstagsgeschenke für Mama versteckt?
 no-xe-0012; wecken; å vekke; ; A2; Allgemein/Verben; Vekk meg i morgen tidlig klokka sju.; Bitte weck mich morgen früh um sieben.
 no-xe-0013; mischen; å blande; ; A2; Allgemein/Verben; Bland den blå og den gule fargen sammen.; Misch die blaue und die gelbe Farbe zusammen.
 no-xe-0014; heben; å løfte; ; B1; Allgemein/Verben; Kan du hjelpe meg å løfte denne tunge kassen?; Kannst du mir helfen, diese schwere Kiste zu heben?
@@ -24,7 +24,7 @@ no-xe-0021; sich weigern; å nekte; ; B1; Allgemein/Verben; Han nektet å svare 
 no-xe-0022; begleiten; å følge; ; B1; Allgemein/Verben; Kan du følge meg til legen i morgen?; Kannst du mich morgen zum Arzt begleiten?
 no-xe-0023; belohnen; å belønne; ; B1; Allgemein/Verben; Hunden ble belønnet med en godbit.; Der Hund wurde mit einem Leckerli belohnt.
 no-xe-0024; verwenden; å bruke; å benytte; B1; Allgemein/Verben; Til denne suppen bruker vi bare ferske grønnsaker.; Für diese Suppe verwenden wir nur frisches Gemüse.
-no-xe-0025; nutzen; å utnytte; å benytte seg av; B1; Allgemein/Verben; Utnytt fritiden til å slappe litt av.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
+no-xe-0025; nutzen (das Internet nutzen); å utnytte; å benytte seg av; B1; Allgemein/Verben; Utnytt fritiden til å slappe litt av.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
 no-xe-0026; beobachten; å observere; å iaktta; B1; Allgemein/Verben; Vi observerte fuglene fra kjøkkenvinduet vårt.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
 no-xe-0027; bestimmen; å bestemme; å avgjøre; B1; Allgemein/Verben; Hvem er det som bestemmer hva vi gjør i helga?; Wer bestimmt, was wir am Wochenende machen?
 no-xe-0028; bieten; å tilby; å by på; B1; Allgemein/Verben; Hotellet tilbyr en fantastisk utsikt over havet.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
@@ -73,7 +73,7 @@ no-xe-0070; erzeugen; å skape; ; B2; Allgemein/Verben; Denne stadige støyen sk
 no-xe-0071; gelten; å gjelde; å være gyldig; B2; Allgemein/Verben; Denne regelen gjelder for alle i klassen.; Diese Regel gilt für alle in der Klasse.
 no-xe-0072; gleichen; å ligne; ; B2; Allgemein/Verben; De to søstrene ligner veldig på hverandre.; Die beiden Schwestern gleichen sich sehr.
 no-xe-0073; senken; å senke; å redusere; B2; Allgemein/Verben; Butikken har senket prisene sine denne uken.; Der Laden hat diese Woche seine Preise gesenkt.
-no-xe-0074; wagen; å våge; ; B2; Allgemein/Verben; Ingen våget å si et eneste ord.; Niemand wagte es, ein einziges Wort zu sagen.
+no-xe-0074; wagen (etwas Neues wagen); å våge; ; B2; Allgemein/Verben; Ingen våget å si et eneste ord.; Niemand wagte es, ein einziges Wort zu sagen.
 no-xe-0075; sich eignen; å egne seg; ; B2; Allgemein/Verben; Dette rommet egner seg godt til små møter.; Dieser Raum eignet sich für kleine Treffen.
 no-xe-0076; sich bemühen; å anstrenge seg; å bestrebe seg; B2; Allgemein/Verben; Hun anstrengte seg virkelig for å være vennlig.; Sie hat sich wirklich bemüht, freundlich zu sein.
 no-xe-0077; befestigen; å feste; ; B2; Allgemein/Verben; Fest skiltet på døra med teip.; Befestige das Schild mit Klebeband an der Tür.
@@ -194,7 +194,7 @@ no-xe-0191; gemeinsam; sammen; ; B1; Allgemein/Kleine Wörter; Vi lagde mat samm
 no-xe-0192; da (da es spät ist); siden; ettersom; B1; Allgemein/Kleine Wörter; Siden det regnet, ble vi hjemme.; Da es regnete, blieben wir zu Hause.
 no-xe-0193; wozu; til hva; ; B1; Allgemein/Kleine Wörter; Til hva trenger du alle de pengene?; Wozu brauchst du das ganze Geld?
 no-xe-0194; gegenseitig; gjensidig; ; B2; Allgemein/Kleine Wörter; Vi hjelper hverandre gjensidig med leksene.; Wir helfen uns gegenseitig bei den Hausaufgaben.
-no-xe-0195; dank; takket være; ; B2; Allgemein/Kleine Wörter; Takket være hjelpen din ble vi ferdige i tide.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
+no-xe-0195; dank (dank deiner Hilfe); takket være; ; B2; Allgemein/Kleine Wörter; Takket være hjelpen din ble vi ferdige i tide.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
 no-xe-0196; sodass; slik at; så; B2; Allgemein/Kleine Wörter; Det var tett tåke, slik at vi nesten ikke så noe.; Es war sehr neblig, sodass wir fast nichts sahen.
 no-xe-0197; indem; ved å; ; B2; Allgemein/Kleine Wörter; Du kan spare penger ved å lage mat hjemme.; Du kannst Geld sparen, indem du zu Hause kochst.
 no-xe-0198; ebenfalls; også; likeledes; B2; Allgemein/Kleine Wörter; Broren min studerer også medisin i Oslo.; Mein Bruder studiert ebenfalls Medizin in Oslo.

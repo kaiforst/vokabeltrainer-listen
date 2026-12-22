@@ -7,7 +7,7 @@ vh-0005; Frage; question; ; A1; Business/Verhandlung/Vorbereitung; May I ask you
 vh-0006; Angebot; offer; quote, bid, quotation, proposal, deal, supply; A2; Business/Verhandlung/Angebot; Thank you for your offer, we will check it.; Vielen Dank für Ihr Angebot, wir prüfen es.
 vh-0007; Vertrag; contract; agreement, treaty; A2; Business/Verhandlung/Abschluss; We can sign the contract on Friday.; Wir können den Vertrag am Freitag unterschreiben.
 vh-0008; Kunde; customer; client; A2; Business/Verhandlung/Positionen; The customer wants a lower price.; Der Kunde möchte einen niedrigeren Preis.
-vh-0009; Treffen; meeting; ; A2; Business/Verhandlung/Vorbereitung; Our next meeting is on Monday morning.; Unser nächstes Treffen ist am Montagmorgen.
+vh-0009; das Treffen; meeting; ; A2; Business/Verhandlung/Vorbereitung; Our next meeting is on Monday morning.; Unser nächstes Treffen ist am Montagmorgen.
 vh-0010; Rabatt; discount; price reduction, reduction; A2; Business/Verhandlung/Angebot; Can you give us a discount of ten percent?; Können Sie uns zehn Prozent Rabatt geben?
 vh-0011; Bedingung; condition; term, requirement; A2; Business/Verhandlung/Positionen; We accept your offer under one condition.; Wir nehmen Ihr Angebot unter einer Bedingung an.
 vh-0012; unterschreiben; to sign; ; A2; Business/Verhandlung/Abschluss; Please sign the contract on the last page.; Bitte unterschreiben Sie den Vertrag auf der letzten Seite.
@@ -19,7 +19,7 @@ vh-0017; Lösung; solution; ; A2; Business/Verhandlung/Zugeständnisse; Let us f
 vh-0018; vorschlagen; to suggest; to propose; A2; Business/Verhandlung/Angebot; I suggest we talk about the price first.; Ich schlage vor, dass wir zuerst über den Preis sprechen.
 vh-0019; zustimmen; to agree; to consent, to agree to, to agree with; A2; Business/Verhandlung/Abschluss; We agree to your new proposal.; Wir stimmen Ihrem neuen Vorschlag zu.
 vh-0020; Lieferung; delivery; shipment, consignment; A2; Business/Verhandlung/Positionen; The delivery will arrive in two weeks.; Die Lieferung kommt in zwei Wochen an.
-vh-0021; Kosten; costs; expenses, cost, expenditure; A2; Business/Verhandlung/Angebot; The costs are higher than we thought.; Die Kosten sind höher als gedacht.
+vh-0021; die Kosten; costs; expenses, cost, expenditure; A2; Business/Verhandlung/Angebot; The costs are higher than we thought.; Die Kosten sind höher als gedacht.
 vh-0022; bezahlen; to pay; ; A2; Business/Verhandlung/Abschluss; We will pay the invoice within thirty days.; Wir bezahlen die Rechnung innerhalb von dreißig Tagen.
 vh-0023; Termin; appointment; date; A2; Business/Verhandlung/Vorbereitung; Can we arrange an appointment for next Tuesday?; Können wir einen Termin für nächsten Dienstag vereinbaren?
 vh-0024; vorbereiten; to prepare; ; A2; Business/Verhandlung/Vorbereitung; We need to prepare well for the meeting.; Wir müssen uns gut auf das Treffen vorbereiten.
@@ -43,7 +43,7 @@ vh-0041; Interesse; interest; ; B1; Business/Verhandlung/Positionen; Both compan
 vh-0042; Position; position; standpoint; B1; Business/Verhandlung/Positionen; Please explain your position on the price.; Bitte erklären Sie Ihre Position zum Preis.
 vh-0043; Strategie; strategy; ; B1; Business/Verhandlung/Taktik; We need a clear strategy for the talks.; Wir brauchen eine klare Strategie für die Gespräche.
 vh-0044; Druck; pressure; ; B1; Business/Verhandlung/Taktik; They put a lot of pressure on us.; Sie üben großen Druck auf uns aus.
-vh-0045; Vertrauen; trust; confidence; B1; Business/Verhandlung/Positionen; Trust is the basis of good business relations.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
+vh-0045; das Vertrauen; trust; confidence; B1; Business/Verhandlung/Positionen; Trust is the basis of good business relations.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
 vh-0046; Risiko; risk; ; B1; Business/Verhandlung/Positionen; This contract carries a high financial risk.; Dieser Vertrag birgt ein hohes finanzielles Risiko.
 vh-0047; Vorteil; advantage; benefit; B1; Business/Verhandlung/Taktik; This solution has one big advantage for you.; Diese Lösung hat einen großen Vorteil für Sie.
 vh-0048; Nachteil; disadvantage; drawback; B1; Business/Verhandlung/Einwände; The main disadvantage is the long delivery time.; Der größte Nachteil ist die lange Lieferzeit.
@@ -58,7 +58,7 @@ vh-0056; flexibel; flexible; ; B1; Business/Verhandlung/Zugeständnisse; We are 
 vh-0057; fair; fair; ; B1; Business/Verhandlung/Positionen; We want a fair deal for both sides.; Wir wollen ein faires Geschäft für beide Seiten.
 vh-0058; Abschluss (der Abschluss eines Geschäfts); conclusion; closing; B1; Business/Verhandlung/Abschluss; We are close to the conclusion of the deal.; Wir stehen kurz vor dem Abschluss des Geschäfts.
 vh-0059; abschließen (einen Vertrag abschließen); to conclude; to close; B1; Business/Verhandlung/Abschluss; We concluded the contract after two meetings.; Wir schlossen den Vertrag nach zwei Treffen ab.
-vh-0060; Bedenken; concerns; doubts; B1; Business/Verhandlung/Einwände; We still have some concerns about the costs.; Wir haben noch einige Bedenken wegen der Kosten.
+vh-0060; die Bedenken; concerns; doubts; B1; Business/Verhandlung/Einwände; We still have some concerns about the costs.; Wir haben noch einige Bedenken wegen der Kosten.
 vh-0061; Hauptpunkt; main point; key point; B1; Business/Verhandlung/Vorbereitung; The main point today is the new price.; Der Hauptpunkt heute ist der neue Preis.
 vh-0062; klären; to clarify; ; B1; Business/Verhandlung/Einwände; We need to clarify a few open questions.; Wir müssen noch ein paar offene Fragen klären.
 vh-0063; bestätigen; to confirm; ; B1; Business/Verhandlung/Abschluss; Please confirm the order by email.; Bitte bestätigen Sie die Bestellung per E-Mail.

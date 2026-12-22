@@ -10,7 +10,7 @@ it-xb-0007; Schuljahr; l'anno scolastico; ; A2; Bildung/Schule/Unterricht; Il nu
 it-xb-0008; Schulweg; la strada per la scuola; il tragitto casa-scuola; A2; Bildung/Schule/Unterricht; Sulla strada per la scuola passo davanti al parco.; Auf meinem Schulweg komme ich am Park vorbei.
 it-xb-0009; Schulbus; lo scuolabus; il pulmino della scuola; A1; Bildung/Schule/Unterricht; Lo scuolabus parte alle sette e mezza.; Der Schulbus fährt um halb acht ab.
 it-xb-0010; Diktat; il dettato; ; A2; Bildung/Schule/Unterricht; Domani facciamo un dettato di inglese.; Morgen schreiben wir ein Diktat in Englisch.
-it-xb-0011; Nachsitzen; restare a scuola per punizione; ; B1; Bildung/Schule/Unterricht; Ieri è dovuto restare a scuola per punizione dopo le lezioni.; Er musste gestern nach der Schule zum Nachsitzen bleiben.
+it-xb-0011; das Nachsitzen; restare a scuola per punizione; ; B1; Bildung/Schule/Unterricht; Ieri è dovuto restare a scuola per punizione dopo le lezioni.; Er musste gestern nach der Schule zum Nachsitzen bleiben.
 it-xb-0012; Schulordnung; il regolamento scolastico; il regolamento d'istituto; B1; Bildung/Schule/Unterricht; Secondo il regolamento scolastico i cellulari sono vietati.; Laut Schulordnung sind Handys nicht erlaubt.
 it-xb-0013; Anwesenheit; la presenza; ; B2; Bildung/Schule/Unterricht; La presenza alle lezioni è obbligatoria per tutti gli studenti.; Die Anwesenheit im Unterricht ist für alle Schüler Pflicht.
 it-xb-0014; anwesend; presente; ; B1; Bildung/Schule/Unterricht; Oggi tutti gli alunni della mia classe sono presenti.; Heute sind alle Schüler meiner Klasse anwesend.
@@ -117,8 +117,8 @@ it-xb-0114; Infinitiv; l'infinito; ; B2; Bildung/Sprache/Grammatik; Cerca l'infi
 it-xb-0115; Nebensatz; la proposizione subordinata; la subordinata, la frase subordinata, la frase secondaria; C1; Bildung/Sprache/Grammatik; In tedesco il verbo va alla fine della proposizione subordinata.; Im Deutschen steht das Verb am Ende des Nebensatzes.
 it-xb-0116; Hauptsatz; la proposizione principale; la principale, la frase principale; C1; Bildung/Sprache/Grammatik; Ogni periodo ha almeno una proposizione principale.; Jeder Satz hat mindestens einen Hauptsatz.
 it-xb-0117; Subjekt; il soggetto; ; B1; Bildung/Sprache/Grammatik; In questa frase il soggetto è mio fratello.; In diesem Satz ist mein Bruder das Subjekt.
-it-xb-0118; Aktiv; la forma attiva; l'attivo; B2; Bildung/Sprache/Grammatik; Riscrivi la frase alla forma attiva.; Schreib den Satz im Aktiv neu.
-it-xb-0119; Passiv; la forma passiva; il passivo; B2; Bildung/Sprache/Grammatik; I giornali usano spesso la forma passiva.; Zeitungen verwenden oft das Passiv.
+it-xb-0118; das Aktiv; la forma attiva; l'attivo; B2; Bildung/Sprache/Grammatik; Riscrivi la frase alla forma attiva.; Schreib den Satz im Aktiv neu.
+it-xb-0119; das Passiv; la forma passiva; il passivo; B2; Bildung/Sprache/Grammatik; I giornali usano spesso la forma passiva.; Zeitungen verwenden oft das Passiv.
 it-xb-0120; Gegenwartsform; il presente; ; B1; Bildung/Sprache/Grammatik; Metti tutti i verbi al presente.; Setz alle Verben in die Gegenwartsform.
 it-xb-0121; Vergangenheitsform; il passato; il tempo passato; B1; Bildung/Sprache/Grammatik; La storia è raccontata al passato.; Die Geschichte wird in der Vergangenheitsform erzählt.
 it-xb-0122; Zukunftsform; il futuro; ; B1; Bildung/Sprache/Grammatik; Andrò e vedrò sono due verbi al futuro.; Andrò und vedrò sind zwei Verben in der Zukunftsform.
@@ -259,7 +259,7 @@ it-xb-0256; Webcam; la webcam; ; A2; Technik/Computer/Geräte; La mia webcam non
 it-xb-0257; Scanner; lo scanner; ; B1; Technik/Computer/Geräte; Metti il documento sullo scanner a faccia in giù.; Leg das Dokument mit der Schrift nach unten auf den Scanner.
 it-xb-0258; Fernbedienung; il telecomando; ; A2; Technik/Computer/Geräte; Dov'è finito il telecomando del televisore?; Wo ist die Fernbedienung für den Fernseher geblieben?
 it-xb-0259; Digitalkamera; la fotocamera digitale; la macchina fotografica digitale; A2; Technik/Computer/Geräte; Oggi molti usano il telefono invece della fotocamera digitale.; Heute benutzen die meisten ihr Handy statt einer Digitalkamera.
-it-xb-0260; Objektiv; l'obiettivo; ; B2; Technik/Computer/Geräte; Ha comprato un nuovo obiettivo per la sua macchina fotografica.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
+it-xb-0260; das Objektiv; l'obiettivo; ; B2; Technik/Computer/Geräte; Ha comprato un nuovo obiettivo per la sua macchina fotografica.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
 it-xb-0261; Stativ; il treppiede; il cavalletto; C1; Technik/Computer/Geräte; Per le foto notturne dovresti usare un treppiede.; Für Nachtaufnahmen solltest du ein Stativ benutzen.
 it-xb-0262; Smartwatch; lo smartwatch; ; B1; Technik/Computer/Geräte; Il mio smartwatch conta i miei passi ogni giorno.; Meine Smartwatch zählt jeden Tag meine Schritte.
 it-xb-0263; Drohne; il drone; ; B1; Technik/Computer/Geräte; Il drone ha filmato tutto il paese dall'alto.; Die Drohne filmte das ganze Dorf von oben.
@@ -439,4 +439,4 @@ it-xb-0436; Postleitzahl; il codice postale; il codice di avviamento postale; A1
 it-xb-0437; Briefumschlag; la busta; ; A2; Medien/Kommunikation/Telefon & Post; Metti la lettera in una busta e attacca un francobollo.; Steck den Brief in einen Briefumschlag und kleb eine Marke drauf.
 it-xb-0438; Briefkasten; la cassetta delle lettere; la buca delle lettere, la cassetta postale, la cassetta della posta; A2; Medien/Kommunikation/Telefon & Post; Nella cassetta delle lettere c'era una cartolina dalla Spagna.; Im Briefkasten war eine Postkarte aus Spanien.
 it-xb-0439; Päckchen; il pacchetto; il piccolo pacco; B1; Medien/Kommunikation/Telefon & Post; Mia nonna mi ha mandato un pacchetto con dei biscotti.; Meine Oma hat mir ein Päckchen mit Keksen geschickt.
-it-xb-0440; Einschreiben; la raccomandata; la lettera raccomandata; B2; Medien/Kommunikation/Telefon & Post; I documenti importanti andrebbero spediti per raccomandata.; Wichtige Dokumente sollte man per Einschreiben schicken.
+it-xb-0440; das Einschreiben; la raccomandata; la lettera raccomandata; B2; Medien/Kommunikation/Telefon & Post; I documenti importanti andrebbero spediti per raccomandata.; Wichtige Dokumente sollte man per Einschreiben schicken.

@@ -6,7 +6,7 @@ no-rc-0003; Preis (ein günstiger Preis); en pris; ; A1; Business/Rechnungswesen
 no-rc-0004; kaufen; å kjøpe; ; A1; Business/Rechnungswesen/Rechnung & Zahlung; Vi skal kjøpe nye datamaskiner til kontoret.; Wir wollen neue Computer für das Büro kaufen.
 no-rc-0005; Konto; en konto; en bankkonto; A1; Business/Rechnungswesen/Buchhaltung; Pengene kom inn på kontoen vår mandag.; Das Geld kam am Montag auf unserem Konto an.
 no-rc-0006; Rechnung; en regning; en faktura; A2; Business/Rechnungswesen/Rechnung & Zahlung; Vi sender regningen rett etter leveringen.; Wir senden die Rechnung direkt nach der Lieferung.
-no-rc-0007; Kosten; kostnader; utgifter; A2; Business/Rechnungswesen/Budget; Kostnadene ved turen ble høyere enn planlagt.; Die Kosten für das Projekt sind zu hoch.
+no-rc-0007; die Kosten; kostnader; utgifter; A2; Business/Rechnungswesen/Budget; Kostnadene ved turen ble høyere enn planlagt.; Die Kosten für das Projekt sind zu hoch.
 no-rc-0008; Steuer; en skatt; ; A2; Business/Rechnungswesen/Steuern; Hver bedrift må betale skatt av overskuddet.; Jedes Unternehmen muss Steuern auf seinen Gewinn zahlen.
 no-rc-0009; Gehalt; en lønn; ei lønn; A2; Business/Rechnungswesen/Buchhaltung; Lønnen din utbetales den siste arbeidsdagen.; Ihr Gehalt wird am letzten Arbeitstag gezahlt.
 no-rc-0010; Betrag; et beløp; en mengde, et omfang; A2; Business/Rechnungswesen/Rechnung & Zahlung; Vennligst sjekk beløpet på fakturaen nøye.; Bitte prüfen Sie den Betrag auf der Rechnung genau.
@@ -35,7 +35,7 @@ no-rc-0032; Umsatz; en omsetning; ; B1; Business/Rechnungswesen/Controlling & Ke
 no-rc-0033; Einnahmen; inntekter; ; B1; Business/Rechnungswesen/Buchhaltung; Inntektene fra nettsalget øker hver måned.; Die Einnahmen aus dem Onlineverkauf steigen jeden Monat.
 no-rc-0034; Ausgaben; utgifter; ; B1; Business/Rechnungswesen/Budget; Vi må kutte utgiftene våre neste år.; Wir müssen unsere Ausgaben im nächsten Jahr reduzieren.
 no-rc-0035; Bilanz; en balanse; ; B1; Business/Rechnungswesen/Bilanz & GuV; Balansen viser eiendeler og gjeld i et selskap.; Die Bilanz zeigt Vermögen und Schulden eines Unternehmens.
-no-rc-0036; Schulden; ei gjeld; en gjeld, gjeld; B1; Business/Rechnungswesen/Bilanz & GuV; Firmaet betalte tilbake gjelden sin i løpet av tre år.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
+no-rc-0036; die Schulden; ei gjeld; en gjeld, gjeld; B1; Business/Rechnungswesen/Bilanz & GuV; Firmaet betalte tilbake gjelden sin i løpet av tre år.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
 no-rc-0037; Kredit; et lån; en kreditt; B1; Business/Rechnungswesen/Buchhaltung; Selskapet tok opp et lån til nye maskiner.; Das Unternehmen nahm einen Kredit für neue Maschinen auf.
 no-rc-0038; Zinsen; renter; ; B1; Business/Rechnungswesen/Buchhaltung; Banken tar fem prosent renter på lånet.; Die Bank verlangt fünf Prozent Zinsen auf den Kredit.
 no-rc-0039; Anzahlung; et depositum; en forskuddsbetaling; B1; Business/Rechnungswesen/Rechnung & Zahlung; Vi krever et depositum på tjue prosent.; Wir verlangen eine Anzahlung von zwanzig Prozent.
@@ -82,8 +82,8 @@ no-rc-0079; Quartalsbericht; en kvartalsrapport; ; B2; Business/Rechnungswesen/C
 no-rc-0080; Buchführung; en bokføring; ; B2; Business/Rechnungswesen/Buchhaltung; Nøyaktig bokføring er grunnlaget for hvert regnskap.; Eine genaue Buchführung ist die Grundlage jedes Abschlusses.
 no-rc-0081; doppelte Buchführung; dobbelt bokholderi; ; B2; Business/Rechnungswesen/Buchhaltung; Dobbelt bokholderi registrerer hver transaksjon på to kontoer.; Die doppelte Buchführung erfasst jede Transaktion auf zwei Konten.
 no-rc-0082; Hauptbuch; ei hovedbok; en hovedbok; B2; Business/Rechnungswesen/Buchhaltung; Alle kontoene blir samlet i hovedboka til slutt.; Alle Konten werden im Hauptbuch zusammengeführt.
-no-rc-0083; Soll; en debetside; ; B2; Business/Rechnungswesen/Buchhaltung; Beløpet ble bokført på debetsiden av kontoen i går.; Der Betrag wurde im Soll gebucht.
-no-rc-0084; Haben; en kreditside; ; B2; Business/Rechnungswesen/Buchhaltung; Betalingen står på kreditsiden av kontoen din.; Die Zahlung erscheint im Haben des Kontos.
+no-rc-0083; das Soll; en debetside; ; B2; Business/Rechnungswesen/Buchhaltung; Beløpet ble bokført på debetsiden av kontoen i går.; Der Betrag wurde im Soll gebucht.
+no-rc-0084; das Haben; en kreditside; ; B2; Business/Rechnungswesen/Buchhaltung; Betalingen står på kreditsiden av kontoen din.; Die Zahlung erscheint im Haben des Kontos.
 no-rc-0085; Inventur; en varetelling; en lagertelling; B2; Business/Rechnungswesen/Buchhaltung; Vi gjør en fullstendig varetelling ved årsskiftet.; Wir machen am Jahresende eine komplette Inventur.
 no-rc-0086; Lagerbestand; en lagerbeholdning; ; B2; Business/Rechnungswesen/Bilanz & GuV; En høy lagerbeholdning binder mye kapital i bedriften.; Ein hoher Lagerbestand bindet viel Kapital.
 no-rc-0087; Rückstellung; en avsetning; ; B2; Business/Rechnungswesen/Bilanz & GuV; Vi gjorde en avsetning for mulige saksomkostninger.; Wir bildeten eine Rückstellung für mögliche Prozesskosten.

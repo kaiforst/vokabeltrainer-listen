@@ -28,7 +28,7 @@ sf-0026; Handball; handball; ; A2; Freizeit/Sport/Sportarten; Handball is very p
 sf-0027; Volleyball; volleyball; ; A2; Freizeit/Sport/Sportarten; We played volleyball on the beach yesterday.; Wir haben gestern am Strand Volleyball gespielt.
 sf-0028; Tischtennis; table tennis; ping-pong; A2; Freizeit/Sport/Sportarten; They play table tennis in the break.; In der Pause spielen sie Tischtennis.
 sf-0029; Leichtathletik; athletics; track and field; A2; Freizeit/Sport/Sportarten; She has done athletics since primary school.; Sie macht seit der Grundschule Leichtathletik.
-sf-0030; Turnen; gymnastics; ; A2; Freizeit/Sport/Sportarten; Gymnastics needs strength and good balance.; Turnen braucht Kraft und ein gutes Gleichgewicht.
+sf-0030; das Turnen; gymnastics; ; A2; Freizeit/Sport/Sportarten; Gymnastics needs strength and good balance.; Turnen braucht Kraft und ein gutes Gleichgewicht.
 sf-0031; joggen; to jog; ; A2; Freizeit/Sport/Training; I jog through the forest twice a week.; Ich jogge zweimal pro Woche durch den Wald.
 sf-0032; wandern; to hike; ; A2; Freizeit/Sport/Sportarten; In autumn we hike in the mountains.; Im Herbst wandern wir in den Bergen.
 sf-0033; reiten; to ride; to ride a horse; A2; Freizeit/Sport/Sportarten; She learned to ride at the age of six.; Sie lernte mit sechs Jahren reiten.
@@ -47,7 +47,7 @@ sf-0045; Spieler; player; ; A2; Freizeit/Sport/Wettkampf; The best player got a 
 sf-0046; Schiedsrichter; referee; umpire; A2; Freizeit/Sport/Wettkampf; The referee showed the player a yellow card.; Der Schiedsrichter zeigte dem Spieler eine Gelbe Karte.
 sf-0047; Zuschauer; spectator; viewer, audience; A2; Freizeit/Sport/Wettkampf; Thousands of spectators watched the final game.; Tausende Zuschauer sahen das letzte Spiel.
 sf-0048; Wettkampf; competition; contest; A2; Freizeit/Sport/Wettkampf; She won her first competition at twelve.; Sie gewann ihren ersten Wettkampf mit zwölf.
-sf-0049; Rennen; race; ; A2; Freizeit/Sport/Wettkampf; The race starts early on Sunday morning.; Das Rennen startet früh am Sonntagmorgen.
+sf-0049; das Rennen; race; ; A2; Freizeit/Sport/Wettkampf; The race starts early on Sunday morning.; Das Rennen startet früh am Sonntagmorgen.
 sf-0050; Sieg; victory; win; A2; Freizeit/Sport/Wettkampf; The team celebrated the victory all night.; Die Mannschaft feierte den Sieg die ganze Nacht.
 sf-0051; Niederlage; defeat; loss; A2; Freizeit/Sport/Wettkampf; After the defeat the players were very quiet.; Nach der Niederlage waren die Spieler sehr still.
 sf-0052; Medaille; medal; ; A2; Freizeit/Sport/Wettkampf; She wears her medal with great pride.; Sie trägt ihre Medaille mit großem Stolz.
@@ -74,7 +74,7 @@ sf-0072; Runde; lap; round; B1; Freizeit/Sport/Training; She swims twenty laps e
 sf-0073; Halbzeit; half-time; ; B1; Freizeit/Sport/Wettkampf; At half-time the score was still zero zero.; Zur Halbzeit stand es noch null zu null.
 sf-0074; Verlängerung (nach neunzig Minuten); extra time; overtime; B1; Freizeit/Sport/Wettkampf; The final was decided in extra time.; Das Finale wurde in der Verlängerung entschieden.
 sf-0075; Elfmeter; penalty kick; penalty; B1; Freizeit/Sport/Wettkampf; He scored the penalty kick with ease.; Er verwandelte den Elfmeter mit Leichtigkeit.
-sf-0076; Abseits; offside; ; B1; Freizeit/Sport/Wettkampf; The goal did not count because of offside.; Das Tor zählte wegen Abseits nicht.
+sf-0076; das Abseits; offside; ; B1; Freizeit/Sport/Wettkampf; The goal did not count because of offside.; Das Tor zählte wegen Abseits nicht.
 sf-0077; Foul; foul; ; B1; Freizeit/Sport/Wettkampf; The referee saw the hard foul immediately.; Der Schiedsrichter sah das harte Foul sofort.
 sf-0078; Angriff; attack; offence; B1; Freizeit/Sport/Wettkampf; Our next attack led to a quick goal.; Unser nächster Angriff führte zu einem schnellen Tor.
 sf-0079; Verteidigung; defence; defense; B1; Freizeit/Sport/Wettkampf; A strong defence wins many tight games.; Eine starke Verteidigung gewinnt viele enge Spiele.

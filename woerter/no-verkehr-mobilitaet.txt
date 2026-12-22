@@ -16,7 +16,7 @@ no-vm-0013; rechts; til høyre; på høyre side; A1; Reisen/Verkehr/Wegbeschreib
 no-vm-0014; geradeaus; rett frem; like frem; A1; Reisen/Verkehr/Wegbeschreibung; Gå rett frem til du kommer til kirka.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
 no-vm-0015; Taxi; en drosje; en taxi; A1; Reisen/Verkehr/Auto; Vi tok en drosje fra flyplassen i går kveld.; Wir haben gestern Abend vom Flughafen ein Taxi genommen.
 no-vm-0016; U-Bahn; en t-bane; en undergrunnsbane, en tunnelbane; A1; Reisen/Verkehr/Bus & Bahn; T-banen går hvert femte minutt her.; Die U-Bahn fährt hier alle fünf Minuten.
-no-vm-0017; Weg; en vei; ; A1; Reisen/Verkehr/Wegbeschreibung; Kan du vise meg veien til havna?; Können Sie mir den Weg zum Hafen zeigen?
+no-vm-0017; der Weg; en vei; ; A1; Reisen/Verkehr/Wegbeschreibung; Kan du vise meg veien til havna?; Können Sie mir den Weg zum Hafen zeigen?
 no-vm-0018; Brücke; ei bru; en bru; A1; Reisen/Verkehr/Straße & Regeln; Den gamle brua fører over den brede elva.; Die alte Brücke führt über den breiten Fluss.
 no-vm-0019; Karte (auf der Karte nachsehen); et kart; ; A1; Reisen/Verkehr/Wegbeschreibung; Vi så på kartet før vi kjørte.; Wir haben uns vor der Fahrt die Karte angesehen.
 no-vm-0020; schnell; rask; kjapp, hurtig, fort, raskt; A1; Reisen/Verkehr/Straße & Regeln; Dette nye toget er veldig raskt og behagelig.; Dieser neue Zug ist sehr schnell und bequem.
@@ -39,11 +39,11 @@ no-vm-0036; Gleis; et spor; ; A2; Reisen/Verkehr/Bus & Bahn; Toget ditt går i d
 no-vm-0037; Bahnsteig; en perrong; en plattform; A2; Reisen/Verkehr/Bus & Bahn; Mange sto og ventet på perrongen.; Viele Menschen warteten auf dem Bahnsteig.
 no-vm-0038; Fahrplan; en rutetabell; en ruteplan; A2; Reisen/Verkehr/Bus & Bahn; Den nye rutetabellen gjelder fra desember.; Der neue Fahrplan gilt ab Dezember.
 no-vm-0039; umsteigen; å bytte tog; ; A2; Reisen/Verkehr/Bus & Bahn; Du må bytte tog i Oslo.; Du musst in Oslo umsteigen.
-no-vm-0040; einsteigen; å stige på; å gå om bord; A2; Reisen/Verkehr/Bus & Bahn; Du må stige på raskt, dørene lukkes.; Du musst schnell einsteigen, die Türen schließen.
+no-vm-0040; einsteigen (in den Bus); å stige på; å gå om bord; A2; Reisen/Verkehr/Bus & Bahn; Du må stige på raskt, dørene lukkes.; Du musst schnell einsteigen, die Türen schließen.
 no-vm-0041; aussteigen; å stige av; å gå av; A2; Reisen/Verkehr/Bus & Bahn; Vi stiger av ved neste stasjon.; Wir steigen an der nächsten Station aus.
 no-vm-0042; Helm; en hjelm; ; A2; Reisen/Verkehr/Fahrrad; Bruk alltid hjelm når du sykler.; Trag immer einen Helm, wenn du Rad fährst.
 no-vm-0043; Rad (am Fahrzeug); et hjul; ; A2; Reisen/Verkehr/Fahrrad; Forhjulet på sykkelen min er ødelagt.; Das Vorderrad meines Fahrrads ist kaputt.
-no-vm-0044; Reifen; et dekk; ; A2; Reisen/Verkehr/Auto; Det venstre dekket mister sakte luft.; Der linke Reifen verliert langsam Luft.
+no-vm-0044; der Reifen; et dekk; ; A2; Reisen/Verkehr/Auto; Det venstre dekket mister sakte luft.; Der linke Reifen verliert langsam Luft.
 no-vm-0045; Bremse; en brems; ; A2; Reisen/Verkehr/Fahrrad; Sjekk bremsene før hver lange tur.; Prüfe die Bremsen vor jeder langen Tour.
 no-vm-0046; bremsen; å bremse; ; A2; Reisen/Verkehr/Auto; Han måtte bremse hardt på grunn av en katt.; Er musste wegen einer Katze plötzlich bremsen.
 no-vm-0047; Motor; en motor; ; A2; Reisen/Verkehr/Auto; Motoren har laget en rar lyd i det siste.; Der Motor macht in letzter Zeit ein seltsames Geräusch.

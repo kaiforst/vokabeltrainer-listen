@@ -9,7 +9,7 @@ fr-gc-0006; Liebe; l'amour; ; A1; Mensch/Gefühle/Emotionen; L'amour est la chos
 fr-gc-0007; lieben; aimer; adorer; A1; Mensch/Gefühle/Emotionen; J'aime ma famille plus que tout.; Ich liebe meine Familie über alles.
 fr-gc-0008; lachen; rire; ; A1; Mensch/Gefühle/Emotionen; Nous rions beaucoup quand nous sommes ensemble.; Wir lachen viel, wenn wir zusammen sind.
 fr-gc-0009; weinen; pleurer; ; A1; Mensch/Gefühle/Emotionen; Le bébé pleure quand il a faim.; Das Baby weint, wenn es Hunger hat.
-fr-gc-0010; lächeln; sourire; ; A1; Mensch/Gefühle/Emotionen; Elle sourit chaque fois qu'elle le voit.; Sie lächelt jedes Mal, wenn sie ihn sieht.
+fr-gc-0010; lächeln (freundlich lächeln); sourire; ; A1; Mensch/Gefühle/Emotionen; Elle sourit chaque fois qu'elle le voit.; Sie lächelt jedes Mal, wenn sie ihn sieht.
 fr-gc-0011; nett; sympathique; sympa, gentil, aimable, agréable; A1; Mensch/Gefühle/Charakter; Notre nouveau voisin est vraiment sympathique.; Unser neuer Nachbar ist wirklich nett.
 fr-gc-0012; freundlich; aimable; sympathique, gentil; A1; Mensch/Gefühle/Charakter; Le personnel de ce magasin est très aimable.; Das Personal in diesem Laden ist sehr freundlich.
 fr-gc-0013; wütend; en colère; furieux, fâché; A1; Mensch/Gefühle/Emotionen; Il se met en colère quand le bus est en retard.; Er wird wütend, wenn der Bus zu spät kommt.
@@ -57,7 +57,7 @@ fr-gc-0054; geduldig; patient; ; A2; Mensch/Gefühle/Charakter; Un bon professeu
 fr-gc-0055; ungeduldig; impatient; ; A2; Mensch/Gefühle/Charakter; Il devient impatient quand il doit attendre.; Er wird ungeduldig, wenn er warten muss.
 fr-gc-0056; Humor; l'humour; ; A2; Mensch/Gefühle/Charakter; Son humour pince-sans-rire fait rire tout le monde.; Ihr trockener Humor bringt alle zum Lachen.
 fr-gc-0057; Charakter; le caractère; la personnalité; A2; Mensch/Gefühle/Charakter; Le caractère d'une personne se révèle dans les moments difficiles.; Der Charakter eines Menschen zeigt sich in schwierigen Momenten.
-fr-gc-0058; Verhalten; le comportement; la conduite; A2; Mensch/Gefühle/Verhalten; Son comportement pendant la réunion a surpris tout le monde.; Sein Verhalten in der Besprechung überraschte alle.
+fr-gc-0058; das Verhalten; le comportement; la conduite; A2; Mensch/Gefühle/Verhalten; Son comportement pendant la réunion a surpris tout le monde.; Sein Verhalten in der Besprechung überraschte alle.
 fr-gc-0059; streiten; se disputer; se quereller; A2; Mensch/Gefühle/Verhalten, Mensch/Gefühle/Beziehungen; Les frères se disputent tous les jours pour des broutilles.; Die Brüder streiten täglich über Kleinigkeiten.
 fr-gc-0060; lieb; gentil; adorable, mignon; A2; Mensch/Gefühle/Charakter; C'était très gentil de sa part de m'aider.; Es war sehr lieb von ihr zu helfen.
 fr-gc-0061; enttäuscht; déçu; ; B1; Mensch/Gefühle/Emotionen; Il a été déçu par les résultats du test.; Er war von den Testergebnissen enttäuscht.
@@ -66,11 +66,11 @@ fr-gc-0063; eifersüchtig; jaloux; ; B1; Mensch/Gefühle/Beziehungen; Il devient
 fr-gc-0064; Eifersucht; la jalousie; l'envie; B1; Mensch/Gefühle/Beziehungen; La jalousie peut détruire même des relations solides.; Eifersucht kann selbst starke Beziehungen zerstören.
 fr-gc-0065; neidisch; envieux; jaloux; B1; Mensch/Gefühle/Emotionen; Elle est envieuse du succès de sa collègue.; Sie ist neidisch auf den Erfolg ihrer Kollegin.
 fr-gc-0066; Neid; l'envie; la jalousie; B1; Mensch/Gefühle/Emotionen; Sa nouvelle voiture a suscité l'envie des voisins.; Sein neues Auto sorgte für Neid unter den Nachbarn.
-fr-gc-0067; stolz; fier; ; B1; Mensch/Gefühle/Emotionen; Les parents sont fiers de leur fille.; Die Eltern sind stolz auf ihre Tochter.
+fr-gc-0067; stolz (ein stolzer Vater); fier; ; B1; Mensch/Gefühle/Emotionen; Les parents sont fiers de leur fille.; Die Eltern sind stolz auf ihre Tochter.
 fr-gc-0068; dankbar; reconnaissant; ; B1; Mensch/Gefühle/Emotionen; Je te suis reconnaissant pour tout ton soutien.; Ich bin dankbar für all deine Unterstützung.
 fr-gc-0069; sich schämen; avoir honte; ; B1; Mensch/Gefühle/Emotionen; Il a honte de sa remarque impolie.; Er schämt sich für seine unhöfliche Bemerkung.
 fr-gc-0070; Scham; la honte; la gêne; B1; Mensch/Gefühle/Emotionen; À ce souvenir, elle a rougi de honte.; Sie errötete vor Scham bei der Erinnerung.
-fr-gc-0071; Schuld; la culpabilité; la faute; B1; Mensch/Gefühle/Emotionen; Il ressentait une profonde culpabilité à cause de l'accident.; Er fühlte tiefe Schuld wegen des Unfalls.
+fr-gc-0071; die Schuld; la culpabilité; la faute; B1; Mensch/Gefühle/Emotionen; Il ressentait une profonde culpabilité à cause de l'accident.; Er fühlte tiefe Schuld wegen des Unfalls.
 fr-gc-0072; schuldig; coupable; ; B1; Mensch/Gefühle/Emotionen; Elle se sentait coupable d'avoir oublié le rendez-vous.; Sie fühlte sich schuldig, weil sie den Termin vergessen hatte.
 fr-gc-0073; erleichtert; soulagé; ; B1; Mensch/Gefühle/Emotionen; Nous avons été soulagés quand la tempête est passée.; Wir waren erleichtert, als der Sturm vorüber war.
 fr-gc-0074; Erleichterung; le soulagement; ; B1; Mensch/Gefühle/Emotionen; Après l'examen, elle a poussé un soupir de soulagement.; Nach der Prüfung seufzte sie vor Erleichterung.
@@ -78,7 +78,7 @@ fr-gc-0075; besorgt; inquiet; soucieux, anxieux; B1; Mensch/Gefühle/Emotionen; 
 fr-gc-0076; aufgeregt; excité; impatient, fébrile, nerveux, enthousiaste; B1; Mensch/Gefühle/Stimmungen; Les enfants sont tout excités à cause de la sortie scolaire.; Die Kinder sind wegen des Schulausflugs aufgeregt.
 fr-gc-0077; Aufregung; l'agitation; l'excitation, l'énervement; B1; Mensch/Gefühle/Stimmungen; Dans toute cette agitation, elle a oublié ses clés.; In der ganzen Aufregung vergaß sie ihre Schlüssel.
 fr-gc-0078; verliebt; amoureux; ; B1; Mensch/Gefühle/Beziehungen; Ces deux-là sont amoureux l'un de l'autre depuis des années.; Die beiden sind seit Jahren ineinander verliebt.
-fr-gc-0079; vertrauen; faire confiance; avoir confiance; B1; Mensch/Gefühle/Beziehungen; Tu peux lui faire confiance, même pour tes secrets.; Du kannst ihr jedes Geheimnis anvertrauen.
+fr-gc-0079; vertrauen (jemandem vertrauen); faire confiance; avoir confiance; B1; Mensch/Gefühle/Beziehungen; Tu peux lui faire confiance, même pour tes secrets.; Du kannst ihr jedes Geheimnis anvertrauen.
 fr-gc-0080; Dankbarkeit; la gratitude; la reconnaissance; B1; Mensch/Gefühle/Emotionen; Elle a exprimé sa gratitude dans une longue lettre.; Sie drückte ihre Dankbarkeit mit einem langen Brief aus.
 fr-gc-0081; Mitleid; la pitié; ; B1; Mensch/Gefühle/Emotionen; Il a eu pitié du chat errant qui avait froid.; Er hatte Mitleid mit der frierenden Streunerkatze.
 fr-gc-0082; Mitgefühl; la compassion; la sympathie; B1; Mensch/Gefühle/Emotionen; La vraie compassion, c'est écouter sans juger les autres.; Wahres Mitgefühl bedeutet zuzuhören, ohne andere zu verurteilen.

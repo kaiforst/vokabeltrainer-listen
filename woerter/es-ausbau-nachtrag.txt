@@ -4,7 +4,7 @@ es-xf-0001; anfangen; empezar; comenzar, iniciar; A1; Allgemein/Verben; La pelí
 es-xf-0002; aussehen; parecer; ; A1; Allgemein/Verben; Hoy pareces muy cansado, ¿estás bien?; Du siehst heute sehr müde aus, geht es dir gut?
 es-xf-0003; anschauen; mirar; ver; A1; Allgemein/Verben; ¿Puedo mirar luego tus fotos de las vacaciones?; Kann ich mir später deine Urlaubsfotos anschauen?
 es-xf-0004; liegen (im Bett liegen); estar tumbado; estar acostado, yacer; A1; Allgemein/Verben; El gato está tumbado al sol en el sofá.; Die Katze liegt in der Sonne auf dem Sofa.
-es-xf-0005; leben; vivir; ; A1; Allgemein/Verben; Mis abuelos viven en un pueblo pequeño junto al mar.; Meine Großeltern leben in einem kleinen Dorf am Meer.
+es-xf-0005; leben (lange leben); vivir; ; A1; Allgemein/Verben; Mis abuelos viven en un pueblo pequeño junto al mar.; Meine Großeltern leben in einem kleinen Dorf am Meer.
 es-xf-0006; dürfen; poder; tener permiso; A1; Allgemein/Verben; Los niños no pueden jugar en la obra.; Kinder dürfen nicht auf der Baustelle spielen.
 es-xf-0007; aufmachen; abrir; ; A1; Allgemein/Verben; ¿Puedes abrir la ventana, por favor? Hace mucho calor.; Kannst du bitte das Fenster aufmachen? Es ist sehr warm.
 es-xf-0008; passieren; pasar; ocurrir, suceder; A2; Allgemein/Verben; ¿Qué ha pasado hoy en el colegio? Pareces triste.; Was ist heute in der Schule passiert? Du siehst traurig aus.
@@ -78,7 +78,7 @@ es-xf-0075; Logik; la lógica; ; B1; Allgemein/Denken & Sprechen; No consigo seg
 es-xf-0076; Beschreibung; la descripción; ; A2; Allgemein/Denken & Sprechen; Lee con atención la descripción del piso.; Lies die Beschreibung der Wohnung sorgfältig durch.
 es-xf-0077; Begründung; la justificación; ; B2; Allgemein/Denken & Sprechen; Tu respuesta es correcta, pero falta la justificación.; Deine Antwort ist richtig, aber die Begründung fehlt.
 es-xf-0078; Mitteilung; el mensaje; la comunicación, el aviso; B1; Allgemein/Denken & Sprechen; Hoy hemos recibido un mensaje corto del colegio.; Wir haben heute eine kurze Mitteilung von der Schule bekommen.
-es-xf-0079; Versprechen; la promesa; ; A2; Allgemein/Denken & Sprechen; Me hiciste una promesa, así que cúmplela, por favor.; Du hast mir ein Versprechen gegeben, also halte es bitte.
+es-xf-0079; das Versprechen; la promesa; ; A2; Allgemein/Denken & Sprechen; Me hiciste una promesa, así que cúmplela, por favor.; Du hast mir ein Versprechen gegeben, also halte es bitte.
 es-xf-0080; Gewissheit; la certeza; la seguridad; B2; Allgemein/Denken & Sprechen; Ahora sabemos con certeza que el plan funciona.; Jetzt wissen wir mit Gewissheit, dass der Plan funktioniert.
 es-xf-0081; Vorstellung (keine Vorstellung haben); la idea; la noción; B2; Allgemein/Denken & Sprechen; No tengo ni idea de cómo es el piso nuevo.; Ich habe keine Vorstellung, wie die neue Wohnung aussieht.
 es-xf-0082; Zustimmung; la aprobación; el consentimiento, el acuerdo, la conformidad, el consenso; B2; Allgemein/Denken & Sprechen; El plan necesita la aprobación de todos los padres.; Der Plan braucht die Zustimmung aller Eltern.
@@ -124,7 +124,7 @@ es-xf-0121; mitfühlend; compasivo; comprensivo; B2; Mensch/Charakter; La enferm
 es-xf-0122; verständnisvoll; comprensivo; compasivo; B2; Mensch/Charakter; Tengo suerte de tener unos padres tan comprensivos.; Ich habe Glück, so verständnisvolle Eltern zu haben.
 es-xf-0123; angeben (sich wichtig machen); presumir; fardar; B1; Mensch/Charakter; Siempre presume de su móvil caro.; Er gibt immer mit seinem teuren Handy an.
 es-xf-0124; prahlen; jactarse; presumir, alardear, fanfarronear; B2; Mensch/Charakter; Le gusta jactarse de sus buenas notas.; Sie prahlt gern mit ihren guten Noten.
-es-xf-0125; Stolz; el orgullo; ; B1; Mensch/Gefühle; Sus ojos estaban llenos de orgullo cuando ganó su hijo.; Seine Augen waren voller Stolz, als sein Sohn gewann.
+es-xf-0125; der Stolz; el orgullo; ; B1; Mensch/Gefühle; Sus ojos estaban llenos de orgullo cuando ganó su hijo.; Seine Augen waren voller Stolz, als sein Sohn gewann.
 es-xf-0126; sich sorgen; preocuparse; estar preocupado; B1; Mensch/Gefühle; Mis padres se preocupan cuando llego tarde a casa.; Meine Eltern sorgen sich, wenn ich spät nach Hause komme.
 es-xf-0127; von; de; desde; A1; Allgemein/Kleine Wörter; He recibido una carta larga de mi tía.; Ich habe einen langen Brief von meiner Tante bekommen.
 es-xf-0128; aus (ich komme aus Berlin); de; ; A1; Allgemein/Kleine Wörter; Mi mejor amiga es de Italia.; Meine beste Freundin kommt aus Italien.
@@ -162,7 +162,7 @@ es-xf-0159; vorbei (die Ferien sind vorbei); terminado; acabado; A2; Allgemein/Z
 es-xf-0160; vergangen; pasado; último; B1; Allgemein/Zeit; Durante las semanas pasadas ha llovido mucho.; In den vergangenen Wochen hat es viel geregnet.
 es-xf-0161; gegenwärtig; actual; presente; B2; Allgemein/Zeit; La situación actual es difícil para muchas familias.; Die gegenwärtige Lage ist für viele Familien schwierig.
 es-xf-0162; dort; allí; ahí, allá; A1; Allgemein/Raum; ¿Ves aquella casa roja de allí?; Siehst du das rote Haus dort drüben?
-es-xf-0163; weg; fuera; lejos; A2; Allgemein/Raum; ¡Fuera de aquí, quiero estar solo!; Geh weg, ich will allein sein!
+es-xf-0163; weg (Geh weg!); fuera; lejos; A2; Allgemein/Raum; ¡Fuera de aquí, quiero estar solo!; Geh weg, ich will allein sein!
 es-xf-0164; herum; alrededor; alrededor de, por; B1; Allgemein/Raum; Caminamos alrededor del lago en una hora.; Wir sind in einer Stunde um den See herum gelaufen.
 es-xf-0165; um (um das Haus herum); alrededor de; ; A2; Allgemein/Raum; Nos sentamos alrededor del fuego y cantamos canciones.; Wir saßen um das Feuer und sangen Lieder.
 es-xf-0166; über (über die Stadt fliegen); por encima de; sobre, encima de; A2; Allgemein/Raum; Una avioneta pasó por encima de nuestra casa.; Ein kleines Flugzeug ist über unser Haus geflogen.
@@ -197,7 +197,7 @@ es-xf-0195; Versuch (beim ersten Versuch); el intento; ; B1; Allgemein/Begriffe;
 es-xf-0196; Mühe; el esfuerzo; la molestia; B1; Allgemein/Begriffe; Gracias por el esfuerzo que has hecho con la fiesta.; Danke für die Mühe, die du dir mit der Party gemacht hast.
 es-xf-0197; Gefahr; el peligro; ; A2; Allgemein/Begriffe; Los médicos dicen que ya está fuera de peligro.; Die Ärzte sagen, er ist jetzt außer Gefahr.
 es-xf-0198; Schutz; la protección; ; B1; Allgemein/Begriffe; Esta crema ofrece una buena protección contra el sol.; Diese Creme bietet guten Schutz vor der Sonne.
-es-xf-0199; Durcheinander; el desorden; el lío; B1; Allgemein/Begriffe; Después de la fiesta la cocina era un desorden total.; Nach der Party war in der Küche ein totales Durcheinander.
+es-xf-0199; das Durcheinander; el desorden; el lío; B1; Allgemein/Begriffe; Después de la fiesta la cocina era un desorden total.; Nach der Party war in der Küche ein totales Durcheinander.
 es-xf-0200; Zufall; la casualidad; la coincidencia; B1; Allgemein/Begriffe; ¡Qué casualidad encontrarte aquí en la playa!; Was für ein Zufall, dich hier am Strand zu treffen!
 es-xf-0201; Pech; la mala suerte; ; A2; Allgemein/Begriffe; En las vacaciones tuvimos mala suerte con el tiempo.; Wir hatten im Urlaub Pech mit dem Wetter.
 es-xf-0202; Ruhe; la tranquilidad; la calma; B1; Allgemein/Begriffe; Necesito un poco de tranquilidad para hacer los deberes.; Ich brauche etwas Ruhe, um meine Hausaufgaben zu machen.
@@ -238,7 +238,7 @@ es-xf-0236; Vorsicht; la precaución; el cuidado; B1; Allgemein/Begriffe; Conduc
 es-xf-0237; Absage; la cancelación; la anulación; B1; Allgemein/Begriffe; La cancelación del concierto decepcionó a muchos fans.; Die Absage des Konzerts hat viele Fans enttäuscht.
 es-xf-0238; Zusage; la aceptación; la admisión, la confirmación; B2; Allgemein/Begriffe; ¡Por fin he recibido la aceptación de la universidad!; Ich habe endlich eine Zusage von der Universität bekommen!
 es-xf-0239; Ursache; la causa; el motivo, la razón; B1; Allgemein/Begriffe; La policía todavía busca la causa del incendio.; Die Polizei sucht noch nach der Ursache des Brandes.
-es-xf-0240; Nutzen; el beneficio; la utilidad, la ventaja; B2; Allgemein/Begriffe; Hacer ejercicio con regularidad tiene un gran beneficio para la salud.; Regelmäßige Bewegung hat einen großen Nutzen für die Gesundheit.
+es-xf-0240; der Nutzen; el beneficio; la utilidad, la ventaja; B2; Allgemein/Begriffe; Hacer ejercicio con regularidad tiene un gran beneficio para la salud.; Regelmäßige Bewegung hat einen großen Nutzen für die Gesundheit.
 es-xf-0241; Eignung; la aptitud; la idoneidad, la capacidad, la habilidad; B2; Allgemein/Begriffe; La prueba evalúa tu aptitud para la profesión.; Der Test prüft deine Eignung für den Beruf.
 es-xf-0242; Tat; el acto; la acción, el hecho; B2; Allgemein/Begriffe; Rescatar al perro del río fue un acto valiente.; Den Hund aus dem Fluss zu retten war eine mutige Tat.
 es-xf-0243; Aktivität; la actividad; la ocupación; B1; Allgemein/Begriffe; En verano nadar es mi actividad favorita.; Im Sommer ist Schwimmen meine liebste Aktivität.
@@ -252,8 +252,8 @@ es-xf-0250; Reihenfolge; el orden; ; B1; Allgemein/Begriffe; Pon las imágenes e
 es-xf-0251; Typ (ein neuer Typ von Handy); el tipo; la clase; B1; Allgemein/Begriffe; Este tipo de calefacción ahorra mucha energía.; Dieser Typ von Heizung spart viel Energie.
 es-xf-0252; Typ (ein netter Typ); el tipo; el tío; B1; Allgemein/Begriffe; ¿Quién es ese tipo que está al lado de tu hermana?; Wer ist der Typ neben deiner Schwester?
 es-xf-0253; Kerl; el tío; el tipo, el chico; B1; Allgemein/Begriffe; Es un tío muy majo, te va a caer bien.; Er ist ein echt netter Kerl, du wirst ihn mögen.
-es-xf-0254; Weise; la manera; el modo, la forma; B1; Allgemein/Begriffe; Lo explicó de una manera muy sencilla.; Sie hat es auf sehr einfache Weise erklärt.
-es-xf-0255; Vorhaben; el plan; el proyecto; B2; Allgemein/Begriffe; Por culpa del tiempo tuvimos que renunciar a nuestro plan.; Wegen des Wetters mussten wir unser Vorhaben aufgeben.
+es-xf-0254; Weise (auf diese Weise); la manera; el modo, la forma; B1; Allgemein/Begriffe; Lo explicó de una manera muy sencilla.; Sie hat es auf sehr einfache Weise erklärt.
+es-xf-0255; das Vorhaben; el plan; el proyecto; B2; Allgemein/Begriffe; Por culpa del tiempo tuvimos que renunciar a nuestro plan.; Wegen des Wetters mussten wir unser Vorhaben aufgeben.
 es-xf-0256; Zeug; las cosas; los trastos; B1; Allgemein/Begriffe; ¿Puedes quitar tus cosas de la mesa, por favor?; Kannst du bitte dein Zeug vom Tisch nehmen?
 es-xf-0257; Kram; los trastos; las cosas; B2; Allgemein/Begriffe; El desván está lleno de trastos viejos.; Der Dachboden ist voll mit altem Kram.
 es-xf-0258; Heimat; la patria; la tierra natal, el hogar, la casa; B1; Allgemein/Begriffe; Después de la guerra mucha gente tuvo que abandonar su patria.; Nach dem Krieg mussten viele Menschen ihre Heimat verlassen.
@@ -267,7 +267,7 @@ es-xf-0265; Anblick; la vista; el espectáculo; B2; Allgemein/Begriffe; La puest
 es-xf-0266; Chance; la oportunidad; ; A2; Allgemein/Begriffe; Es tu última oportunidad, ¡no la desaproveches!; Das ist deine letzte Chance, also verschwende sie nicht!
 es-xf-0267; Einblick; la visión; ; B2; Allgemein/Begriffe; El viaje nos dio una visión de la vida en una granja.; Die Reise gab uns einen Einblick in das Leben auf dem Bauernhof.
 es-xf-0268; Erlebnis; la experiencia; la vivencia; B1; Allgemein/Begriffe; El concierto fue una experiencia inolvidable para todos.; Das Konzert war für uns alle ein unvergessliches Erlebnis.
-es-xf-0269; Gefallen; el favor; ; B1; Allgemein/Begriffe; ¿Me haces un favor y le das de comer a mi gato?; Kannst du mir einen Gefallen tun und meine Katze füttern?
+es-xf-0269; der Gefallen; el favor; ; B1; Allgemein/Begriffe; ¿Me haces un favor y le das de comer a mi gato?; Kannst du mir einen Gefallen tun und meine Katze füttern?
 es-xf-0270; Haltung (eine kritische Haltung); la actitud; ; B2; Allgemein/Begriffe; Tiene una actitud muy positiva ante la vida.; Sie hat eine sehr positive Haltung zum Leben.
 es-xf-0271; Illusion; la ilusión; ; B2; Allgemein/Begriffe; No te hagas ilusiones, el examen será difícil.; Mach dir keine Illusionen, die Prüfung wird schwer.
 es-xf-0272; Missgeschick; el percance; el contratiempo; B2; Allgemein/Begriffe; He tenido un pequeño percance con la cafetera.; Ich hatte ein kleines Missgeschick mit der Kaffeemaschine.
@@ -292,11 +292,11 @@ es-xf-0290; Garage; el garaje; ; A2; Alltag/Zuhause/Räume; Papá mete el coche 
 es-xf-0291; Schornstein; la chimenea; ; B1; Alltag/Zuhause/Räume; Salía humo negro de la chimenea de la casa vecina.; Aus dem Schornstein des Nachbarhauses kam schwarzer Rauch.
 es-xf-0292; Hof (der Hof hinter dem Haus); el patio; ; B1; Alltag/Zuhause/Garten; Los niños juegan al fútbol en el patio.; Die Kinder spielen im Hof Fußball.
 es-xf-0293; Grundstück; el terreno; la parcela, el solar, el sitio, el lugar, la ubicación; B2; Alltag/Zuhause/Garten; Han comprado un terreno y quieren construir una casa.; Sie haben ein Grundstück gekauft und wollen ein Haus bauen.
-es-xf-0294; Essen; la comida; los alimentos; A1; Alltag/Essen/Mahlzeiten; La comida de este restaurante está muy buena.; Das Essen in diesem Restaurant ist richtig gut.
+es-xf-0294; das Essen; la comida; los alimentos; A1; Alltag/Essen/Mahlzeiten; La comida de este restaurante está muy buena.; Das Essen in diesem Restaurant ist richtig gut.
 es-xf-0295; Lebensmittel; los alimentos; la comida; A2; Alltag/Essen/Lebensmittel; Compramos los alimentos los sábados en el mercado.; Unsere Lebensmittel kaufen wir samstags auf dem Markt.
 es-xf-0296; Forelle; la trucha; ; B2; Alltag/Essen/Lebensmittel; Para cenar había trucha fresca con patatas.; Zum Abendessen gab es frische Forelle mit Kartoffeln.
 es-xf-0297; zubereiten; preparar; ; B1; Alltag/Essen/Kochen; Este plato se prepara en solo veinte minutos.; Dieses Gericht ist in nur zwanzig Minuten zubereitet.
-es-xf-0298; Laden; la tienda; ; A2; Alltag/Einkaufen/Geschäfte; La pequeña tienda de la esquina vende pan recién hecho.; Der kleine Laden an der Ecke verkauft frisches Brot.
+es-xf-0298; der Laden; la tienda; ; A2; Alltag/Einkaufen/Geschäfte; La pequeña tienda de la esquina vende pan recién hecho.; Der kleine Laden an der Ecke verkauft frisches Brot.
 es-xf-0299; Geldverschwendung; el derroche de dinero; el despilfarro; B1; Alltag/Einkaufen/Geld; Esos zapatos tan caros son un auténtico derroche de dinero.; Diese teuren Schuhe sind wirklich eine reine Geldverschwendung.
 es-xf-0300; Großstadt; la gran ciudad; la ciudad; A2; Alltag/Stadt/Stadtleben; Preferiría vivir en el campo que en una gran ciudad.; Ich würde lieber auf dem Land als in einer Großstadt leben.
 es-xf-0301; Bürogebäude; el edificio de oficinas; ; B1; Alltag/Stadt/Gebäude; Mi madre trabaja en la décima planta de un edificio de oficinas.; Meine Mutter arbeitet im zehnten Stock eines Bürogebäudes.
@@ -330,7 +330,7 @@ es-xf-0328; Krankenpfleger; el enfermero; la enfermera; B1; Arbeit/Beruf/Berufe;
 es-xf-0329; Altenpfleger; el cuidador de ancianos; la cuidadora de ancianos; B2; Arbeit/Beruf/Berufe; Mi tío trabaja de cuidador de ancianos en una residencia.; Mein Onkel arbeitet als Altenpfleger in einem Pflegeheim.
 es-xf-0330; Chemiker; el químico; la química; B2; Arbeit/Beruf/Berufe; Como químico, desarrolla nuevos medicamentos para una empresa farmacéutica.; Als Chemiker entwickelt er neue Medikamente für eine Pharmafirma.
 es-xf-0331; Makler; el agente inmobiliario; la agente inmobiliaria; B2; Arbeit/Beruf/Berufe; Encontramos nuestro piso nuevo a través de un agente inmobiliario.; Wir haben unsere neue Wohnung über einen Makler gefunden.
-es-xf-0332; Gärtnern; la jardinería; ; B1; Freizeit/Hobbys; Mi abuela dedica cada minuto libre a la jardinería.; Meine Oma verbringt jede freie Minute mit Gärtnern.
+es-xf-0332; das Gärtnern; la jardinería; ; B1; Freizeit/Hobbys; Mi abuela dedica cada minuto libre a la jardinería.; Meine Oma verbringt jede freie Minute mit Gärtnern.
 es-xf-0333; Tanzkurs; el curso de baile; las clases de baile; A2; Freizeit/Hobbys; Nos conocimos hace dos años en un curso de baile.; Wir haben uns vor zwei Jahren in einem Tanzkurs kennengelernt.
 es-xf-0334; Fotoapparat; la cámara de fotos; la cámara; A2; Freizeit/Hobbys; Me llevé mi vieja cámara de fotos de vacaciones.; Ich habe meinen alten Fotoapparat mit in den Urlaub genommen.
 es-xf-0335; Tagebuch; el diario; ; A2; Freizeit/Hobbys; Cada noche antes de dormir escribe en su diario.; Sie schreibt jeden Abend vor dem Schlafen in ihr Tagebuch.

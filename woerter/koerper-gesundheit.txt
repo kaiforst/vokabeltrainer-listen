@@ -1,6 +1,6 @@
 id; Deutsch; Englisch; Weitere Antworten; Niveau; Themen; Beispiel Englisch; Beispiel Deutsch
 kg-0001; Kopf; head; ; A1; Gesundheit/Körper; My head hurts after the long meeting.; Mein Kopf tut nach der langen Besprechung weh.
-kg-0002; Arm; arm; ; A1; Gesundheit/Körper; She broke her arm last winter.; Sie hat sich letzten Winter den Arm gebrochen.
+kg-0002; der Arm; arm; ; A1; Gesundheit/Körper; She broke her arm last winter.; Sie hat sich letzten Winter den Arm gebrochen.
 kg-0003; Bein; leg; ; A1; Gesundheit/Körper; His left leg is still very weak.; Sein linkes Bein ist noch sehr schwach.
 kg-0004; Hand; hand; ; A1; Gesundheit/Körper; Please wash your hands before dinner.; Bitte wasch dir vor dem Abendessen die Hände.
 kg-0005; Fuß; foot; ; A1; Gesundheit/Körper; My right foot hurts when I walk.; Mein rechter Fuß tut beim Gehen weh.
@@ -32,7 +32,7 @@ kg-0030; Haut; skin; ; A2; Gesundheit/Körper; Dry skin needs a good cream in wi
 kg-0031; Blut; blood; ; A2; Gesundheit/Körper; The nurse took some blood this morning.; Die Schwester hat heute Morgen Blut abgenommen.
 kg-0032; Zunge; tongue; ; A2; Gesundheit/Körper; I burned my tongue on the hot tea.; Ich habe mir die Zunge am heißen Tee verbrannt.
 kg-0033; Lippe; lip; ; A2; Gesundheit/Körper; Her lower lip is dry and cracked.; Ihre Unterlippe ist trocken und rissig.
-kg-0034; Husten; cough; ; A2; Gesundheit/Symptome; His cough kept the whole family awake.; Sein Husten hielt die ganze Familie wach.
+kg-0034; der Husten; cough; ; A2; Gesundheit/Symptome; His cough kept the whole family awake.; Sein Husten hielt die ganze Familie wach.
 kg-0035; Schnupfen; runny nose; head cold; A2; Gesundheit/Symptome; I have a runny nose and sneeze a lot.; Ich habe Schnupfen und niese viel.
 kg-0036; Erkältung; cold; ; A2; Gesundheit/Krankheiten; A cold usually lasts about one week.; Eine Erkältung dauert meistens etwa eine Woche.
 kg-0037; Kopfschmerzen; headache; ; A2; Gesundheit/Symptome; I had a bad headache all afternoon.; Ich hatte den ganzen Nachmittag starke Kopfschmerzen.

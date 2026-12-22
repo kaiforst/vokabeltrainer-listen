@@ -100,7 +100,7 @@ ap-0097; Abschiebung; deportation; removal; B2; Business/Airport/Grenze und Zoll
 ap-0098; Flugsteig; gate; departure gate; A1; Business/Airport/Boarding; Your flight departs from gate B27.; Ihr Flug geht von Flugsteig B27 ab.
 ap-0099; Abflugbereich; departure lounge; departure area, departures; A2; Business/Airport/Boarding; You can wait in the departure lounge until boarding starts.; Sie können im Abflugbereich warten, bis das Einsteigen beginnt.
 ap-0100; Wartebereich am Gate; gate area; holding area, gate lounge; A2; Business/Airport/Boarding; Please stay in the gate area, the flight may leave early.; Bitte bleiben Sie im Wartebereich am Gate, der Flug könnte früher starten.
-ap-0101; Einsteigen; boarding; ; A2; Business/Airport/Boarding; Boarding begins 40 minutes before departure.; Das Einsteigen beginnt 40 Minuten vor dem Abflug.
+ap-0101; das Einsteigen; boarding; ; A2; Business/Airport/Boarding; Boarding begins 40 minutes before departure.; Das Einsteigen beginnt 40 Minuten vor dem Abflug.
 ap-0102; Einsteigezeit; boarding time; ; A2; Business/Airport/Boarding; The boarding time is printed on your boarding pass.; Die Einsteigezeit steht auf Ihrer Bordkarte.
 ap-0103; Gate-Schluss; gate closing time; gate closure; B1; Business/Airport/Boarding; The gate closing time is 15 minutes before departure.; Der Gate-Schluss ist 15 Minuten vor dem Abflug.
 ap-0104; letzter Aufruf; final call; last call; A2; Business/Airport/Boarding; This is the final call for flight LH 412 to Chicago.; Dies ist der letzte Aufruf für Flug LH 412 nach Chicago.

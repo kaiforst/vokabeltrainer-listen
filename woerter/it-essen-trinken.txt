@@ -23,14 +23,14 @@ it-et-0020; Bier; la birra; ; A1; Alltag/Essen/Getränke; Ha ordinato una birra 
 it-et-0021; Wein; il vino; ; A1; Alltag/Essen/Getränke; Abbiamo bevuto insieme una bottiglia di vino rosso.; Wir haben zusammen eine Flasche Rotwein getrunken.
 it-et-0022; Frühstück; la colazione; la prima colazione; A1; Alltag/Essen/Mahlzeiten; La colazione è il mio pasto preferito della giornata.; Das Frühstück ist meine Lieblingsmahlzeit des Tages.
 it-et-0023; Mittagessen; il pranzo; ; A1; Alltag/Essen/Mahlzeiten; Il pranzo lo facciamo insieme a mezzogiorno.; Wir essen um zwölf zusammen zu Mittag.
-it-et-0024; essen; mangiare; ; A1; Alltag/Essen/Mahlzeiten; Che cosa vuoi mangiare stasera?; Was möchtest du heute Abend essen?
+it-et-0024; essen (einen Apfel essen); mangiare; ; A1; Alltag/Essen/Mahlzeiten; Che cosa vuoi mangiare stasera?; Was möchtest du heute Abend essen?
 it-et-0025; trinken; bere; ; A1; Alltag/Essen/Getränke; D'estate dovresti bere più acqua.; Du solltest im Sommer mehr Wasser trinken.
 it-et-0026; Abendessen; la cena; ; A2; Alltag/Essen/Mahlzeiten; Stasera la cena è pronta alle sette.; Das Abendessen ist heute um sieben fertig.
 it-et-0027; Kartoffel; la patata; ; A2; Alltag/Essen/Lebensmittel; Per favore, sbuccia una patata per l'insalata.; Schäl bitte eine Kartoffel für den Salat.
 it-et-0028; Tomate; il pomodoro; ; A2; Alltag/Essen/Lebensmittel; Taglia il pomodoro a pezzetti.; Schneide die Tomate in kleine Stücke.
 it-et-0029; Zwiebel; la cipolla; ; A2; Alltag/Essen/Lebensmittel; La cipolla mi fa lacrimare gli occhi.; Die Zwiebel bringt meine Augen zum Tränen.
 it-et-0030; Banane; la banana; ; A2; Alltag/Essen/Lebensmittel; Una banana è un buon spuntino prima dello sport.; Eine Banane ist ein guter Snack vor dem Sport.
-it-et-0031; Orange; l'arancia; ; A2; Alltag/Essen/Lebensmittel; Questa arancia è dolce e molto succosa.; Diese Orange ist süß und sehr saftig.
+it-et-0031; die Orange; l'arancia; ; A2; Alltag/Essen/Lebensmittel; Questa arancia è dolce e molto succosa.; Diese Orange ist süß und sehr saftig.
 it-et-0032; Erdbeere; la fragola; ; A2; Alltag/Essen/Lebensmittel; Ogni fragola in questo cestino sembra perfetta.; Jede Erdbeere in diesem Korb sieht perfekt aus.
 it-et-0033; Huhn (Huhn mit Reis); il pollo; ; A2; Alltag/Essen/Lebensmittel; Oggi c'è pollo con riso.; Es gibt heute Huhn mit Reis.
 it-et-0034; Wurst; la salsiccia; il salame, il würstel; A2; Alltag/Essen/Lebensmittel; Ha comprato una salsiccia al mercato.; Er hat auf dem Markt eine Wurst gekauft.
@@ -45,7 +45,7 @@ it-et-0042; Öl; l'olio; il petrolio; A2; Alltag/Essen/Kochen; Prima scalda un p
 it-et-0043; Pfeffer; il pepe; ; A2; Alltag/Essen/Kochen; Aggiungi sale e pepe alla salsa.; Gib Salz und Pfeffer in die Soße.
 it-et-0044; kochen; cucinare; ; A2; Alltag/Essen/Kochen; Adoro cucinare per i miei amici.; Ich liebe es für meine Freunde zu kochen.
 it-et-0045; backen; cuocere al forno; fare, sfornare; A2; Alltag/Essen/Kochen; Questo fine settimana vogliamo cuocere il pane al forno.; Wir wollen am Wochenende Brot backen.
-it-et-0046; braten; friggere; arrostire, soffriggere; A2; Alltag/Essen/Kochen; Per favore, friggi le cipolle finché sono dorate.; Brate die Zwiebeln bitte goldbraun an.
+it-et-0046; braten (in der Pfanne braten); friggere; arrostire, soffriggere; A2; Alltag/Essen/Kochen; Per favore, friggi le cipolle finché sono dorate.; Brate die Zwiebeln bitte goldbraun an.
 it-et-0047; schneiden; tagliare; affettare; A2; Alltag/Essen/Kochen; Puoi tagliare il pane per me?; Kannst du das Brot für mich schneiden?
 it-et-0048; Pfanne; la padella; ; A2; Alltag/Essen/Kochen; Le uova sono ancora nella padella.; Die Eier sind noch in der Pfanne.
 it-et-0049; Topf; la pentola; ; A2; Alltag/Essen/Kochen; Metti le patate in una pentola grande.; Gib die Kartoffeln in einen großen Topf.

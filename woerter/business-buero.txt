@@ -19,7 +19,7 @@ bb-0017; Kunde; customer; client; A1; Business/Büro/Geschäftspartner; The cust
 bb-0018; Frage; question; ; A1; Business/Büro/Meetings; Do you have a question about the plan?; Haben Sie eine Frage zum Plan?
 bb-0019; Antwort; answer; reply, response; A1; Business/Büro/E-Mail & Telefon; I need your answer by tomorrow morning.; Ich brauche Ihre Antwort bis morgen früh.
 bb-0020; Meeting; meeting; ; A1; Business/Büro/Meetings; The meeting starts at ten in room two.; Das Meeting beginnt um zehn in Raum zwei.
-bb-0021; Unternehmen; company; business, enterprise; A2; Business/Büro/Geschäftspartner; The company opens a new office in Hamburg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
+bb-0021; das Unternehmen; company; business, enterprise; A2; Business/Büro/Geschäftspartner; The company opens a new office in Hamburg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
 bb-0022; Besprechungsraum; meeting room; conference room; A2; Business/Büro/Meetings; The meeting room is free after lunch.; Der Besprechungsraum ist nach dem Mittagessen frei.
 bb-0023; Projekt; project; ; A2; Business/Büro/Projekte; Our project starts at the beginning of May.; Unser Projekt startet Anfang Mai.
 bb-0024; Plan; plan; ; A2; Business/Büro/Projekte; The plan for next year is almost ready.; Der Plan für nächstes Jahr ist fast fertig.
@@ -87,7 +87,7 @@ bb-0085; Ziel; goal; objective, target, aim, purpose; B1; Business/Büro/Projekt
 bb-0086; Ergebnis; result; outcome; B1; Business/Büro/Projekte; The result of the test was very positive.; Das Ergebnis des Tests war sehr positiv.
 bb-0087; Bericht; report; record; B1; Business/Büro/Projekte; The monthly report is due on the first.; Der monatliche Bericht ist am Ersten fällig.
 bb-0088; Budget; budget; ; B1; Business/Büro/Finanzen; The budget for marketing was increased this year.; Das Budget für Marketing wurde dieses Jahr erhöht.
-bb-0089; Kosten; costs; expenditure, cost, expenses; B1; Business/Büro/Finanzen; The costs for the project are rising quickly.; Die Kosten für das Projekt steigen schnell.
+bb-0089; die Kosten; costs; expenditure, cost, expenses; B1; Business/Büro/Finanzen; The costs for the project are rising quickly.; Die Kosten für das Projekt steigen schnell.
 bb-0090; Gewinn; profit; gain, earnings; B1; Business/Büro/Finanzen; The company made a good profit last year.; Das Unternehmen machte letztes Jahr einen guten Gewinn.
 bb-0091; Verlust; loss; ; B2; Business/Büro/Finanzen; The firm reported a loss in the second quarter.; Die Firma meldete im zweiten Quartal einen Verlust.
 bb-0092; Umsatz; turnover; revenue, sales; B2; Business/Büro/Finanzen; Our turnover grew by ten percent this year.; Unser Umsatz wuchs dieses Jahr um zehn Prozent.

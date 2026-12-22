@@ -16,7 +16,7 @@ it-vm-0013; rechts; a destra; destra; A1; Reisen/Verkehr/Wegbeschreibung; L'uffi
 it-vm-0014; geradeaus; dritto; diritto, sempre dritto; A1; Reisen/Verkehr/Wegbeschreibung; Vada dritto fino alla chiesa.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
 it-vm-0015; Taxi; il taxi; ; A1; Reisen/Verkehr/Auto; Ieri sera abbiamo preso un taxi dall'aeroporto.; Wir haben gestern Abend vom Flughafen ein Taxi genommen.
 it-vm-0016; U-Bahn; la metropolitana; la metro; A1; Reisen/Verkehr/Bus & Bahn; Qui la metropolitana passa ogni cinque minuti.; Die U-Bahn fährt hier alle fünf Minuten.
-it-vm-0017; Weg; la via; la strada, il percorso; A1; Reisen/Verkehr/Wegbeschreibung; Mi sa indicare la via per il porto?; Können Sie mir den Weg zum Hafen zeigen?
+it-vm-0017; der Weg; la via; la strada, il percorso; A1; Reisen/Verkehr/Wegbeschreibung; Mi sa indicare la via per il porto?; Können Sie mir den Weg zum Hafen zeigen?
 it-vm-0018; Brücke; il ponte; ; A1; Reisen/Verkehr/Straße & Regeln; Il vecchio ponte attraversa il fiume largo.; Die alte Brücke führt über den breiten Fluss.
 it-vm-0019; Karte (auf der Karte nachsehen); la cartina; la mappa; A1; Reisen/Verkehr/Wegbeschreibung; Prima del viaggio abbiamo guardato la cartina.; Wir haben uns vor der Fahrt die Karte angesehen.
 it-vm-0020; schnell; veloce; rapido, velocemente, rapidamente, in fretta; A1; Reisen/Verkehr/Straße & Regeln; Questo treno nuovo è molto veloce e comodo.; Dieser neue Zug ist sehr schnell und bequem.
@@ -39,11 +39,11 @@ it-vm-0036; Gleis; il binario; ; A2; Reisen/Verkehr/Bus & Bahn; Oggi il suo tren
 it-vm-0037; Bahnsteig; la banchina; il marciapiede; A2; Reisen/Verkehr/Bus & Bahn; Molte persone aspettavano sulla banchina.; Viele Menschen warteten auf dem Bahnsteig.
 it-vm-0038; Fahrplan; l'orario; l'orario dei treni, l'orario dei mezzi; A2; Reisen/Verkehr/Bus & Bahn; Il nuovo orario è valido da dicembre.; Der neue Fahrplan gilt ab Dezember.
 it-vm-0039; umsteigen; cambiare; cambiare treno; A2; Reisen/Verkehr/Bus & Bahn; Deve cambiare a Francoforte.; Sie müssen in Frankfurt umsteigen.
-it-vm-0040; einsteigen; salire; ; A2; Reisen/Verkehr/Bus & Bahn; Salite in fretta, per favore, le porte si chiudono.; Bitte steigen Sie schnell ein, die Türen schließen.
+it-vm-0040; einsteigen (in den Bus); salire; ; A2; Reisen/Verkehr/Bus & Bahn; Salite in fretta, per favore, le porte si chiudono.; Bitte steigen Sie schnell ein, die Türen schließen.
 it-vm-0041; aussteigen; scendere; ; A2; Reisen/Verkehr/Bus & Bahn; Scendiamo alla prossima stazione.; Wir steigen an der nächsten Station aus.
 it-vm-0042; Helm; il casco; ; A2; Reisen/Verkehr/Fahrrad; Metti sempre il casco quando vai in bicicletta.; Trag immer einen Helm, wenn du Rad fährst.
 it-vm-0043; Rad (am Fahrzeug); la ruota; ; A2; Reisen/Verkehr/Fahrrad; La ruota anteriore della mia bici è rotta.; Das Vorderrad meines Fahrrads ist kaputt.
-it-vm-0044; Reifen; lo pneumatico; la gomma, il pneumatico; A2; Reisen/Verkehr/Auto; Lo pneumatico sinistro perde aria lentamente.; Der linke Reifen verliert langsam Luft.
+it-vm-0044; der Reifen; lo pneumatico; la gomma, il pneumatico; A2; Reisen/Verkehr/Auto; Lo pneumatico sinistro perde aria lentamente.; Der linke Reifen verliert langsam Luft.
 it-vm-0045; Bremse; il freno; ; A2; Reisen/Verkehr/Fahrrad; Controlla i freni prima di ogni lungo giro.; Prüfe die Bremsen vor jeder langen Tour.
 it-vm-0046; bremsen; frenare; ; A2; Reisen/Verkehr/Auto; Ha dovuto frenare all'improvviso per un gatto.; Er musste wegen einer Katze plötzlich bremsen.
 it-vm-0047; Motor; il motore; ; A2; Reisen/Verkehr/Auto; Ultimamente il motore fa un rumore strano.; Der Motor macht in letzter Zeit ein seltsames Geräusch.

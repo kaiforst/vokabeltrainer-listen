@@ -9,7 +9,7 @@ nl-gc-0006; Liebe; de liefde; ; A1; Mensch/Gefühle/Emotionen; Liefde is het bel
 nl-gc-0007; lieben; houden van; liefhebben; A1; Mensch/Gefühle/Emotionen; Ik hou van mijn familie boven alles.; Ich liebe meine Familie über alles.
 nl-gc-0008; lachen; lachen; ; A1; Mensch/Gefühle/Emotionen; We lachen veel als we samen zijn.; Wir lachen viel, wenn wir zusammen sind.
 nl-gc-0009; weinen; huilen; ; A1; Mensch/Gefühle/Emotionen; De baby huilt als hij honger heeft.; Das Baby weint, wenn es Hunger hat.
-nl-gc-0010; lächeln; glimlachen; ; A1; Mensch/Gefühle/Emotionen; Ze glimlacht elke keer als ze hem ziet.; Sie lächelt jedes Mal, wenn sie ihn sieht.
+nl-gc-0010; lächeln (freundlich lächeln); glimlachen; ; A1; Mensch/Gefühle/Emotionen; Ze glimlacht elke keer als ze hem ziet.; Sie lächelt jedes Mal, wenn sie ihn sieht.
 nl-gc-0011; nett; aardig; vriendelijk, lief, leuk; A1; Mensch/Gefühle/Charakter; Onze nieuwe buurman is echt aardig.; Unser neuer Nachbar ist wirklich nett.
 nl-gc-0012; freundlich; vriendelijk; aardig, lief; A1; Mensch/Gefühle/Charakter; Het personeel in deze winkel is heel vriendelijk.; Das Personal in diesem Laden ist sehr freundlich.
 nl-gc-0013; wütend; woedend; boos, kwaad; A1; Mensch/Gefühle/Emotionen; Hij wordt woedend als de bus te laat komt.; Er wird wütend, wenn der Bus zu spät kommt.
@@ -57,7 +57,7 @@ nl-gc-0054; geduldig; geduldig; ; A2; Mensch/Gefühle/Charakter; Een goede leraa
 nl-gc-0055; ungeduldig; ongeduldig; ; A2; Mensch/Gefühle/Charakter; Hij wordt ongeduldig als hij moet wachten.; Er wird ungeduldig, wenn er warten muss.
 nl-gc-0056; Humor; de humor; ; A2; Mensch/Gefühle/Charakter; Haar droge humor brengt iedereen aan het lachen.; Ihr trockener Humor bringt alle zum Lachen.
 nl-gc-0057; Charakter; het karakter; ; A2; Mensch/Gefühle/Charakter; Het karakter van een mens toont zich in moeilijke momenten.; Der Charakter eines Menschen zeigt sich in schwierigen Momenten.
-nl-gc-0058; Verhalten; het gedrag; ; A2; Mensch/Gefühle/Verhalten; Zijn gedrag in de vergadering verraste iedereen.; Sein Verhalten in der Besprechung überraschte alle.
+nl-gc-0058; das Verhalten; het gedrag; ; A2; Mensch/Gefühle/Verhalten; Zijn gedrag in de vergadering verraste iedereen.; Sein Verhalten in der Besprechung überraschte alle.
 nl-gc-0059; streiten; ruziemaken; ruziën, kibbelen; A2; Mensch/Gefühle/Verhalten, Mensch/Gefühle/Beziehungen; De broers maken dagelijks ruzie over kleine dingen.; Die Brüder streiten täglich über Kleinigkeiten.
 nl-gc-0060; lieb; lief; ; A2; Mensch/Gefühle/Charakter; Het was heel lief van haar om te helpen.; Es war sehr lieb von ihr zu helfen.
 nl-gc-0061; enttäuscht; teleurgesteld; ; B1; Mensch/Gefühle/Emotionen; Hij was teleurgesteld over de testresultaten.; Er war von den Testergebnissen enttäuscht.
@@ -66,11 +66,11 @@ nl-gc-0063; eifersüchtig; jaloers; ; B1; Mensch/Gefühle/Beziehungen; Hij wordt
 nl-gc-0064; Eifersucht; de jaloezie; de afgunst, de jaloersheid; B1; Mensch/Gefühle/Beziehungen; Jaloezie kan zelfs sterke relaties kapotmaken.; Eifersucht kann selbst starke Beziehungen zerstören.
 nl-gc-0065; neidisch; jaloers; afgunstig; B1; Mensch/Gefühle/Emotionen; Ze is jaloers op het succes van haar collega.; Sie ist neidisch auf den Erfolg ihrer Kollegin.
 nl-gc-0066; Neid; de afgunst; de nijd, de jaloezie; B1; Mensch/Gefühle/Emotionen; Zijn nieuwe auto zorgde voor afgunst onder de buren.; Sein neues Auto sorgte für Neid unter den Nachbarn.
-nl-gc-0067; stolz; trots; ; B1; Mensch/Gefühle/Emotionen; De ouders zijn trots op hun dochter.; Die Eltern sind stolz auf ihre Tochter.
+nl-gc-0067; stolz (ein stolzer Vater); trots; ; B1; Mensch/Gefühle/Emotionen; De ouders zijn trots op hun dochter.; Die Eltern sind stolz auf ihre Tochter.
 nl-gc-0068; dankbar; dankbaar; ; B1; Mensch/Gefühle/Emotionen; Ik ben dankbaar voor al je steun.; Ich bin dankbar für all deine Unterstützung.
 nl-gc-0069; sich schämen; zich schamen; ; B1; Mensch/Gefühle/Emotionen; Hij schaamt zich voor zijn onbeleefde opmerking.; Er schämt sich für seine unhöfliche Bemerkung.
 nl-gc-0070; Scham; de schaamte; ; B1; Mensch/Gefühle/Emotionen; Ze werd rood van schaamte bij de herinnering.; Sie errötete vor Scham bei der Erinnerung.
-nl-gc-0071; Schuld; de schuld; ; B1; Mensch/Gefühle/Emotionen; Hij voelde diepe schuld door het ongeluk.; Er fühlte tiefe Schuld wegen des Unfalls.
+nl-gc-0071; die Schuld; de schuld; ; B1; Mensch/Gefühle/Emotionen; Hij voelde diepe schuld door het ongeluk.; Er fühlte tiefe Schuld wegen des Unfalls.
 nl-gc-0072; schuldig; schuldig; ; B1; Mensch/Gefühle/Emotionen; Ze voelde zich schuldig omdat ze de afspraak was vergeten.; Sie fühlte sich schuldig, weil sie den Termin vergessen hatte.
 nl-gc-0073; erleichtert; opgelucht; ; B1; Mensch/Gefühle/Emotionen; We waren opgelucht toen de storm voorbij was.; Wir waren erleichtert, als der Sturm vorüber war.
 nl-gc-0074; Erleichterung; de opluchting; ; B1; Mensch/Gefühle/Emotionen; Na het examen zuchtte ze van opluchting.; Nach der Prüfung seufzte sie vor Erleichterung.
@@ -78,7 +78,7 @@ nl-gc-0075; besorgt; bezorgd; ongerust; B1; Mensch/Gefühle/Emotionen; Zijn oude
 nl-gc-0076; aufgeregt; opgewonden; zenuwachtig; B1; Mensch/Gefühle/Stimmungen; De kinderen zijn opgewonden over het schoolreisje.; Die Kinder sind wegen des Schulausflugs aufgeregt.
 nl-gc-0077; Aufregung; de opwinding; de drukte; B1; Mensch/Gefühle/Stimmungen; In alle opwinding vergat ze haar sleutels.; In der ganzen Aufregung vergaß sie ihre Schlüssel.
 nl-gc-0078; verliebt; verliefd; ; B1; Mensch/Gefühle/Beziehungen; De twee zijn al jaren verliefd op elkaar.; Die beiden sind seit Jahren ineinander verliebt.
-nl-gc-0079; vertrauen; vertrouwen; ; B1; Mensch/Gefühle/Beziehungen; Je kunt haar volledig vertrouwen.; Du kannst ihr voll und ganz vertrauen.
+nl-gc-0079; vertrauen (jemandem vertrauen); vertrouwen; ; B1; Mensch/Gefühle/Beziehungen; Je kunt haar volledig vertrouwen.; Du kannst ihr voll und ganz vertrauen.
 nl-gc-0080; Dankbarkeit; de dankbaarheid; ; B1; Mensch/Gefühle/Emotionen; Ze uitte haar dankbaarheid met een lange brief.; Sie drückte ihre Dankbarkeit mit einem langen Brief aus.
 nl-gc-0081; Mitleid; het medelijden; ; B1; Mensch/Gefühle/Emotionen; Hij had medelijden met de koude zwerfkat.; Er hatte Mitleid mit der frierenden Streunerkatze.
 nl-gc-0082; Mitgefühl; het medeleven; de compassie, het mededogen; B1; Mensch/Gefühle/Emotionen; Echt medeleven betekent luisteren zonder anderen te veroordelen.; Wahres Mitgefühl bedeutet zuzuhören, ohne andere zu verurteilen.

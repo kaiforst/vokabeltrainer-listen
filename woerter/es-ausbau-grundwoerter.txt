@@ -10,7 +10,7 @@ es-xe-0007; drehen; girar; dar la vuelta; A2; Allgemein/Verben; Gira la llave do
 es-xe-0008; enden; terminar; acabar; A2; Allgemein/Verben; La historia termina con una gran boda.; Die Geschichte endet mit einer großen Hochzeit.
 es-xe-0009; drücken; pulsar; apretar, presionar; A2; Allgemein/Verben; Pulsa el botón verde para encender la máquina.; Drück den grünen Knopf, um die Maschine zu starten.
 es-xe-0010; stören; molestar; ; A2; Allgemein/Verben; Perdona que te moleste, pero tengo una pregunta.; Entschuldigung, dass ich störe, aber ich habe eine Frage.
-es-xe-0011; verstecken; esconder; ocultar; A2; Allgemein/Verben; ¿Dónde has escondido los regalos de cumpleaños?; Wo hast du die Geburtstagsgeschenke versteckt?
+es-xe-0011; verstecken (den Schlüssel verstecken); esconder; ocultar; A2; Allgemein/Verben; ¿Dónde has escondido los regalos de cumpleaños?; Wo hast du die Geburtstagsgeschenke versteckt?
 es-xe-0012; wecken; despertar; ; A2; Allgemein/Verben; Por favor, despiértame mañana a las siete.; Bitte weck mich morgen früh um sieben.
 es-xe-0013; mischen; mezclar; ; A2; Allgemein/Verben; Mezcla la pintura azul con la amarilla.; Misch die blaue und die gelbe Farbe zusammen.
 es-xe-0014; heben; levantar; alzar; B1; Allgemein/Verben; ¿Me ayudas a levantar esta caja tan pesada?; Kannst du mir helfen, diese schwere Kiste zu heben?
@@ -24,7 +24,7 @@ es-xe-0021; sich weigern; negarse; ; B1; Allgemein/Verben; Se negó a responder 
 es-xe-0022; begleiten; acompañar; ; B1; Allgemein/Verben; ¿Puedes acompañarme mañana por la mañana al médico?; Kannst du mich morgen Vormittag zum Arzt begleiten?
 es-xe-0023; belohnen; recompensar; premiar; B1; Allgemein/Verben; Recompensaron al perro con una golosina.; Der Hund wurde mit einem Leckerli belohnt.
 es-xe-0024; verwenden; utilizar; usar, emplear; B1; Allgemein/Verben; Para esta sopa solo utilizamos verdura fresca.; Für diese Suppe verwenden wir nur frisches Gemüse.
-es-xe-0025; nutzen; aprovechar; utilizar; B1; Allgemein/Verben; Aprovecha el tiempo libre para relajarte un poco.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
+es-xe-0025; nutzen (das Internet nutzen); aprovechar; utilizar; B1; Allgemein/Verben; Aprovecha el tiempo libre para relajarte un poco.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
 es-xe-0026; beobachten; observar; ; B1; Allgemein/Verben; Observamos los pájaros desde la ventana de la cocina.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
 es-xe-0027; bestimmen; decidir; determinar, establecer, fijar; B1; Allgemein/Verben; ¿Quién decide lo que hacemos este fin de semana?; Wer bestimmt, was wir am Wochenende machen?
 es-xe-0028; bieten; ofrecer; ; B1; Allgemein/Verben; El hotel ofrece una vista maravillosa del mar.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
@@ -73,7 +73,7 @@ es-xe-0070; erzeugen; producir; generar; B2; Allgemein/Verben; Este ruido consta
 es-xe-0071; gelten; valer; ser válido, aplicarse; B2; Allgemein/Verben; Esta norma vale para todos los de la clase.; Diese Regel gilt für alle in der Klasse.
 es-xe-0072; gleichen; parecerse; ; B2; Allgemein/Verben; Las dos hermanas se parecen muchísimo.; Die beiden Schwestern gleichen sich sehr.
 es-xe-0073; senken; bajar; reducir; B2; Allgemein/Verben; La tienda ha bajado sus precios esta semana.; Der Laden hat diese Woche seine Preise gesenkt.
-es-xe-0074; wagen; atreverse; osar; B2; Allgemein/Verben; Nadie se atrevió a decir ni una sola palabra.; Niemand wagte es, ein einziges Wort zu sagen.
+es-xe-0074; wagen (etwas Neues wagen); atreverse; osar; B2; Allgemein/Verben; Nadie se atrevió a decir ni una sola palabra.; Niemand wagte es, ein einziges Wort zu sagen.
 es-xe-0075; sich eignen; ser adecuado; servir; B2; Allgemein/Verben; Esta sala es adecuada para reuniones pequeñas.; Dieser Raum eignet sich für kleine Treffen.
 es-xe-0076; sich bemühen; esforzarse; procurar; B2; Allgemein/Verben; De verdad se esforzó por ser amable.; Sie hat sich wirklich bemüht, freundlich zu sein.
 es-xe-0077; befestigen; fijar; sujetar; B2; Allgemein/Verben; Fija el cartel a la puerta con cinta adhesiva.; Befestige das Schild mit Klebeband an der Tür.
@@ -194,7 +194,7 @@ es-xe-0191; gemeinsam; juntos; conjuntamente; B1; Allgemein/Kleine Wörter; Anoc
 es-xe-0192; da (da es spät ist); como; ya que, puesto que; B1; Allgemein/Kleine Wörter; Como llovía, nos quedamos en casa.; Da es regnete, blieben wir zu Hause.
 es-xe-0193; wozu; para qué; ; B1; Allgemein/Kleine Wörter; ¿Para qué necesitas todo ese dinero?; Wozu brauchst du das ganze Geld?
 es-xe-0194; gegenseitig; mutuamente; mutuo, recíproco; B2; Allgemein/Kleine Wörter; Nos ayudamos mutuamente con los deberes.; Wir helfen uns gegenseitig bei den Hausaufgaben.
-es-xe-0195; dank; gracias a; ; B2; Allgemein/Kleine Wörter; Gracias a tu ayuda terminamos a tiempo.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
+es-xe-0195; dank (dank deiner Hilfe); gracias a; ; B2; Allgemein/Kleine Wörter; Gracias a tu ayuda terminamos a tiempo.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
 es-xe-0196; sodass; de modo que; de manera que, así que; B2; Allgemein/Kleine Wörter; Había mucha niebla, de modo que apenas veíamos nada.; Es war sehr neblig, sodass wir kaum etwas sehen konnten.
 es-xe-0198; ebenfalls; también; igualmente, asimismo; B2; Allgemein/Kleine Wörter; Mi hermano también estudia Medicina en Salamanca.; Mein Bruder studiert ebenfalls Medizin in Salamanca.
 es-xe-0199; möglicherweise; posiblemente; quizás, tal vez; B2; Allgemein/Kleine Wörter; Posiblemente el tren llegue con un poco de retraso.; Der Zug wird möglicherweise etwas Verspätung haben.

@@ -10,7 +10,7 @@ it-eg-0007; Bäckerei; la panetteria; il panificio, il forno; A1; Alltag/Einkauf
 it-eg-0008; teuer; caro; costoso; A1; Alltag/Einkaufen/Preise; Questo orologio è troppo caro per me.; Diese Uhr ist mir zu teuer.
 it-eg-0009; billig; a buon mercato; economico; A1; Alltag/Einkaufen/Preise; Le scarpe erano a buon mercato ma buone.; Die Schuhe waren billig aber gut.
 it-eg-0010; bezahlen; pagare; ; A1; Alltag/Einkaufen/Bezahlen; Posso pagare con la carta qui?; Kann ich hier mit Karte bezahlen?
-it-eg-0011; kosten; costare; ; A1; Alltag/Einkaufen/Preise; Quanto costa questa borsa?; Wie viel kostet diese Tasche?
+it-eg-0011; kosten (viel Geld kosten); costare; ; A1; Alltag/Einkaufen/Preise; Quanto costa questa borsa?; Wie viel kostet diese Tasche?
 it-eg-0012; Euro; l'euro; ; A1; Alltag/Einkaufen/Geld; Il pane costa due euro e cinquanta.; Das Brot kostet zwei Euro fünfzig.
 it-eg-0013; Kasse; la cassa; ; A1; Alltag/Einkaufen/Bezahlen; Per favore, aspetti alla cassa laggiù.; Bitte warten Sie dort an der Kasse.
 it-eg-0014; Tasche (eine Tasche tragen); la borsa; il sacchetto, la busta; A1; Alltag/Einkaufen/Geschäfte; Le serve una borsa per questo?; Brauchen Sie dafür eine Tasche?
@@ -93,7 +93,7 @@ it-eg-0090; Ausgaben; le spese; le uscite; B1; Alltag/Einkaufen/Geld; Annotiamo 
 it-eg-0091; Einkommen; il reddito; le entrate, il guadagno; B1; Alltag/Einkaufen/Geld; Il loro reddito basta per un piccolo appartamento.; Ihr Einkommen reicht für eine kleine Wohnung.
 it-eg-0092; leihen (jemandem etwas); prestare; ; B1; Alltag/Einkaufen/Geld; Mi puoi prestare dieci euro fino a domani?; Kannst du mir bis morgen zehn Euro leihen?
 it-eg-0093; borgen; farsi prestare; prendere in prestito; B1; Alltag/Einkaufen/Geld; Ho dovuto farmi prestare dei soldi per il biglietto.; Ich musste mir Geld für das Ticket borgen.
-it-eg-0094; Schulden; i debiti; il debito; B1; Alltag/Einkaufen/Geld; Ha saldato i suoi debiti entro un anno.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
+it-eg-0094; die Schulden; i debiti; il debito; B1; Alltag/Einkaufen/Geld; Ha saldato i suoi debiti entro un anno.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
 it-eg-0095; Mehrwertsteuer; l'IVA; l'imposta sul valore aggiunto; B1; Alltag/Einkaufen/Preise; Il prezzo comprende già l'IVA.; Im Preis ist die Mehrwertsteuer bereits enthalten.
 it-eg-0096; Verbraucher; il consumatore; la consumatrice; B2; Alltag/Einkaufen/Geschäfte; Ogni consumatore ha diritto a informazioni chiare.; Jeder Verbraucher hat ein Recht auf klare Informationen.
 it-eg-0097; Einzelhandel; il commercio al dettaglio; la vendita al dettaglio, il retail; B2; Alltag/Einkaufen/Geschäfte; L'anno scorso nel commercio al dettaglio sono stati tagliati molti posti di lavoro.; Im Einzelhandel wurden letztes Jahr viele Stellen gestrichen.

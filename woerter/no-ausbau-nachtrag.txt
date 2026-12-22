@@ -4,7 +4,7 @@ no-xf-0001; anfangen; å begynne; å starte; A1; Allgemein/Verben; Filmen begynn
 no-xf-0002; aussehen; å se ut; å virke, å se ut til; A1; Allgemein/Verben; Du ser virkelig sliten ut i dag, går det bra?; Du siehst heute richtig müde aus, geht es dir gut?
 no-xf-0003; anschauen; å se på; ; A1; Allgemein/Verben; Kan jeg se på feriebildene dine senere?; Kann ich mir später deine Urlaubsfotos anschauen?
 no-xf-0004; liegen (im Bett liegen); å ligge; ; A1; Allgemein/Verben; Katten ligger i sofaen i sola.; Die Katze liegt auf dem Sofa in der Sonne.
-no-xf-0005; leben; å leve; å bo; A1; Allgemein/Verben; Besteforeldrene mine lever fortsatt, og de er veldig friske.; Meine Großeltern leben noch, und sie sind sehr gesund.
+no-xf-0005; leben (lange leben); å leve; å bo; A1; Allgemein/Verben; Besteforeldrene mine lever fortsatt, og de er veldig friske.; Meine Großeltern leben noch, und sie sind sehr gesund.
 no-xf-0006; dürfen; å ha lov til; å få lov til, å få lov, å kunne; A1; Allgemein/Verben; Barn har ikke lov til å leke på byggeplassen.; Kinder dürfen nicht auf der Baustelle spielen.
 no-xf-0007; aufmachen; å åpne; å åpne noe; A1; Allgemein/Verben; Kan du åpne vinduet, takk? Det er veldig varmt.; Könntest du bitte das Fenster aufmachen? Es ist sehr warm.
 no-xf-0008; passieren; å skje; å hende; A2; Allgemein/Verben; Hva skjedde på skolen i dag? Du ser lei deg ut.; Was ist heute in der Schule passiert? Du siehst traurig aus.
@@ -79,7 +79,7 @@ no-xf-0075; Logik; en logikk; ; B1; Allgemein/Denken & Sprechen; Jeg klarer ikke
 no-xf-0076; Beschreibung; en beskrivelse; ; A2; Allgemein/Denken & Sprechen; Vær så snill og les beskrivelsen av leiligheten nøye.; Lies die Beschreibung der Wohnung sorgfältig durch.
 no-xf-0077; Begründung; en begrunnelse; ; B2; Allgemein/Denken & Sprechen; Svaret ditt er riktig, men begrunnelsen mangler.; Deine Antwort ist richtig, aber die Begründung fehlt.
 no-xf-0078; Mitteilung; en melding; en beskjed; B1; Allgemein/Denken & Sprechen; Vi fikk en kort melding fra skolen i dag.; Wir haben heute eine kurze Mitteilung von der Schule bekommen.
-no-xf-0079; Versprechen; et løfte; ; A2; Allgemein/Denken & Sprechen; Du ga meg et løfte, så hold det.; Du hast mir ein Versprechen gegeben, also halte es bitte.
+no-xf-0079; das Versprechen; et løfte; ; A2; Allgemein/Denken & Sprechen; Du ga meg et løfte, så hold det.; Du hast mir ein Versprechen gegeben, also halte es bitte.
 no-xf-0080; Gewissheit; en visshet; ; B2; Allgemein/Denken & Sprechen; Nå har vi visshet om at planen fungerer.; Jetzt wissen wir mit Gewissheit, dass der Plan funktioniert.
 no-xf-0081; Vorstellung (keine Vorstellung haben); en forestilling; ; B2; Allgemein/Denken & Sprechen; Jeg har ingen forestilling om hvordan den nye leiligheten ser ut.; Ich habe keine Vorstellung, wie die neue Wohnung aussieht.
 no-xf-0082; Zustimmung; en godkjenning; et samtykke, en avtale, en overenskomst, en enighet; B2; Allgemein/Denken & Sprechen; Planen krever godkjenning fra alle foreldrene.; Der Plan braucht die Zustimmung aller Eltern.
@@ -125,7 +125,7 @@ no-xf-0121; mitfühlend; medfølende; forståelsesfull; B2; Mensch/Charakter; Sy
 no-xf-0122; verständnisvoll; forståelsesfull; medfølende; B2; Mensch/Charakter; Jeg er heldig som har så forståelsesfulle foreldre.; Ich habe Glück, so verständnisvolle Eltern zu haben.
 no-xf-0123; angeben (sich wichtig machen); å skryte; ; B1; Mensch/Charakter; Han skryter alltid av den dyre mobilen sin.; Er gibt immer mit seinem teuren Handy an.
 no-xf-0124; prahlen; å prale; å skryte; B2; Mensch/Charakter; Hun praler gjerne av de gode karakterene sine.; Sie prahlt gern mit ihren guten Noten.
-no-xf-0125; Stolz; en stolthet; ; B1; Mensch/Gefühle; Øynene hans var fulle av stolthet da sønnen vant.; Seine Augen waren voller Stolz, als sein Sohn gewann.
+no-xf-0125; der Stolz; en stolthet; ; B1; Mensch/Gefühle; Øynene hans var fulle av stolthet da sønnen vant.; Seine Augen waren voller Stolz, als sein Sohn gewann.
 no-xf-0126; sich sorgen; å bekymre seg; å uroe seg; B1; Mensch/Gefühle; Foreldrene mine bekymrer seg når jeg kommer sent hjem.; Meine Eltern sorgen sich, wenn ich spät nach Hause komme.
 no-xf-0127; von; fra; av; A1; Allgemein/Kleine Wörter; Jeg har fått et langt brev fra tanta mi.; Ich habe einen langen Brief von meiner Tante bekommen.
 no-xf-0128; aus (ich komme aus Berlin); fra; ; A1; Allgemein/Kleine Wörter; Den beste venninnen min kommer fra Italia.; Meine beste Freundin kommt aus Italien.
@@ -163,7 +163,7 @@ no-xf-0159; vorbei (die Ferien sind vorbei); over; forbi; A2; Allgemein/Zeit; So
 no-xf-0160; vergangen; siste; forrige, forgangen, tidligere; B1; Allgemein/Zeit; De siste ukene har det regnet mye.; In den vergangenen Wochen hat es viel geregnet.
 no-xf-0161; gegenwärtig; nåværende; aktuell, gjeldende; B2; Allgemein/Zeit; Den nåværende situasjonen er vanskelig for mange familier.; Die gegenwärtige Lage ist für viele Familien schwierig.
 no-xf-0162; dort; der; ; A1; Allgemein/Raum; Ser du det røde huset der borte?; Siehst du das rote Haus dort drüben?
-no-xf-0163; weg; vekk; bort; A2; Allgemein/Raum; Gå vekk, jeg vil være alene!; Geh weg, ich will allein sein!
+no-xf-0163; weg (Geh weg!); vekk; bort; A2; Allgemein/Raum; Gå vekk, jeg vil være alene!; Geh weg, ich will allein sein!
 no-xf-0164; herum; rundt; omkring; B1; Allgemein/Raum; Vi gikk rundt sjøen på en time.; Wir sind in einer Stunde um den See herum gelaufen.
 no-xf-0165; um (um das Haus herum); rundt; ; A2; Allgemein/Raum; Vi satt rundt bålet og sang sanger.; Wir saßen um das Feuer und sangen Lieder.
 no-xf-0166; über (über die Stadt fliegen); over; ; A2; Allgemein/Raum; Et lite fly fløy over huset vårt.; Ein kleines Flugzeug ist über unser Haus geflogen.
@@ -199,7 +199,7 @@ no-xf-0195; Versuch (beim ersten Versuch); et forsøk; ; B1; Allgemein/Begriffe;
 no-xf-0196; Mühe; en umake; ; B1; Allgemein/Begriffe; Takk for umaken du har gjort deg med festen.; Danke für die Mühe, die du dir mit der Party gemacht hast.
 no-xf-0197; Gefahr; en fare; ; A2; Allgemein/Begriffe; Legene sier at han er utenfor fare nå.; Die Ärzte sagen, er ist jetzt außer Gefahr.
 no-xf-0198; Schutz; en beskyttelse; et vern; B1; Allgemein/Begriffe; Denne kremen gir god beskyttelse mot sola.; Diese Creme bietet guten Schutz vor der Sonne.
-no-xf-0199; Durcheinander; et rot; ; B1; Allgemein/Begriffe; Etter festen var det et helt rot på kjøkkenet.; Nach der Party war in der Küche ein totales Durcheinander.
+no-xf-0199; das Durcheinander; et rot; ; B1; Allgemein/Begriffe; Etter festen var det et helt rot på kjøkkenet.; Nach der Party war in der Küche ein totales Durcheinander.
 no-xf-0200; Zufall; en tilfeldighet; et sammentreff; B1; Allgemein/Begriffe; For en tilfeldighet å treffe deg her!; Was für ein Zufall, dich hier zu treffen!
 no-xf-0201; Pech; en uflaks; ; A2; Allgemein/Begriffe; Vi hadde uflaks med været på ferien.; Wir hatten im Urlaub Pech mit dem Wetter.
 no-xf-0202; Ruhe; en ro; fred og ro; B1; Allgemein/Begriffe; Jeg trenger litt ro for å gjøre leksene mine.; Ich brauche etwas Ruhe, um meine Hausaufgaben zu machen.
@@ -240,7 +240,7 @@ no-xf-0236; Vorsicht; en forsiktighet; ; B1; Allgemein/Begriffe; Kjør med forsi
 no-xf-0237; Absage; en avlysning; ; B1; Allgemein/Begriffe; Avlysningen av konserten skuffet mange fans.; Die Absage des Konzerts hat viele Fans enttäuscht.
 no-xf-0238; Zusage; et positivt svar; et tilsagn; B2; Allgemein/Begriffe; Jeg har endelig fått et positivt svar fra universitetet!; Ich habe endlich eine Zusage von der Universität bekommen!
 no-xf-0239; Ursache; en årsak; en grunn; B1; Allgemein/Begriffe; Politiet leter fortsatt etter årsaken til brannen.; Die Polizei sucht noch nach der Ursache des Feuers.
-no-xf-0240; Nutzen; en nytte; en fordel; B2; Allgemein/Begriffe; Regelmessig mosjon er til stor nytte for helsen.; Regelmäßige Bewegung hat einen großen Nutzen für die Gesundheit.
+no-xf-0240; der Nutzen; en nytte; en fordel; B2; Allgemein/Begriffe; Regelmessig mosjon er til stor nytte for helsen.; Regelmäßige Bewegung hat einen großen Nutzen für die Gesundheit.
 no-xf-0241; Eignung; en egnethet; en skikkethet, en evne, en dyktighet; B2; Allgemein/Begriffe; Testen vurderer egnetheten din for yrket.; Der Test prüft deine Eignung für den Beruf.
 no-xf-0242; Tat; en handling; en gjerning, en aksjon; B2; Allgemein/Begriffe; Å redde hunden fra elva var en modig handling.; Den Hund aus dem Fluss zu retten war eine mutige Tat.
 no-xf-0243; Aktivität; en aktivitet; et tidsfordriv; B1; Allgemein/Begriffe; Svømming er min favorittaktivitet om sommeren.; Schwimmen ist im Sommer meine liebste Aktivität.
@@ -254,8 +254,8 @@ no-xf-0250; Reihenfolge; en rekkefølge; ; B1; Allgemein/Begriffe; Legg bildene 
 no-xf-0251; Typ (ein neuer Typ von Handy); en type; ; B1; Allgemein/Begriffe; Denne typen oppvarming er veldig økonomisk.; Dieser Typ von Heizung ist sehr sparsam.
 no-xf-0252; Typ (ein netter Typ); en fyr; ; B1; Allgemein/Begriffe; Hvem er fyren ved siden av søsteren din?; Wer ist der Typ neben deiner Schwester?
 no-xf-0253; Kerl; en kar; en fyr; B1; Allgemein/Begriffe; Han er en skikkelig hyggelig kar, du kommer til å like ham.; Er ist ein echt netter Kerl, du wirst ihn mögen.
-no-xf-0254; Weise; en måte; ; B1; Allgemein/Begriffe; Hun forklarte det på en veldig enkel måte.; Sie hat es auf sehr einfache Weise erklärt.
-no-xf-0255; Vorhaben; en plan; et forehavende, et prosjekt; B2; Allgemein/Begriffe; På grunn av været måtte vi gi opp planen vår.; Wegen des Wetters mussten wir unser Vorhaben aufgeben.
+no-xf-0254; Weise (auf diese Weise); en måte; ; B1; Allgemein/Begriffe; Hun forklarte det på en veldig enkel måte.; Sie hat es auf sehr einfache Weise erklärt.
+no-xf-0255; das Vorhaben; en plan; et forehavende, et prosjekt; B2; Allgemein/Begriffe; På grunn av været måtte vi gi opp planen vår.; Wegen des Wetters mussten wir unser Vorhaben aufgeben.
 no-xf-0256; Zeug; ting; saker, greier, ting og tang; B1; Allgemein/Begriffe; Kan du ta tingene dine vekk fra bordet?; Kannst du bitte dein Zeug vom Tisch nehmen?
 no-xf-0257; Kram; et skrap; greier, ting og tang; B2; Allgemein/Begriffe; Loftet er fullt av gammelt skrap.; Der Dachboden ist voll mit altem Kram.
 no-xf-0258; Heimat; et hjemland; et hjem; B1; Allgemein/Begriffe; Etter krigen måtte mange mennesker forlate hjemlandet sitt.; Nach dem Krieg mussten viele Menschen ihre Heimat verlassen.
@@ -269,7 +269,7 @@ no-xf-0265; Anblick; et syn; ; B2; Allgemein/Begriffe; Solnedgangen over havet v
 no-xf-0266; Chance; en sjanse; en mulighet; A2; Allgemein/Begriffe; Dette er din siste sjanse, så ikke kast den bort!; Das ist deine letzte Chance, also verschwende sie nicht!
 no-xf-0267; Einblick; et innblikk; ; B2; Allgemein/Begriffe; Reisen ga oss et innblikk i livet på en gård.; Die Reise hat uns einen Einblick in das Leben auf einem Bauernhof gegeben.
 no-xf-0268; Erlebnis; en opplevelse; ; B1; Allgemein/Begriffe; Konserten var en uforglemmelig opplevelse for oss alle.; Das Konzert war für uns alle ein unvergessliches Erlebnis.
-no-xf-0269; Gefallen; en tjeneste; en vennetjeneste; B1; Allgemein/Begriffe; Kan du gjøre meg en tjeneste og mate katten min?; Kannst du mir einen Gefallen tun und meine Katze füttern?
+no-xf-0269; der Gefallen; en tjeneste; en vennetjeneste; B1; Allgemein/Begriffe; Kan du gjøre meg en tjeneste og mate katten min?; Kannst du mir einen Gefallen tun und meine Katze füttern?
 no-xf-0270; Haltung (eine kritische Haltung); en holdning; ; B2; Allgemein/Begriffe; Hun har en veldig positiv holdning til livet.; Sie hat eine sehr positive Haltung zum Leben.
 no-xf-0271; Illusion; en illusjon; ; B2; Allgemein/Begriffe; Ikke gjør deg noen illusjoner, prøven blir vanskelig.; Mach dir keine Illusionen, die Prüfung wird schwer.
 no-xf-0272; Missgeschick; et uhell; ; B2; Allgemein/Begriffe; Jeg hadde et lite uhell med kaffemaskinen.; Mir ist ein kleines Missgeschick mit der Kaffeemaschine passiert.
@@ -294,11 +294,11 @@ no-xf-0290; Garage; en garasje; ; A2; Alltag/Zuhause/Räume; Pappa setter bilen 
 no-xf-0291; Schornstein; en skorstein; ; B1; Alltag/Zuhause/Räume; Det kom røyk ut av skorsteinen.; Aus dem Schornstein kam Rauch.
 no-xf-0292; Hof (der Hof hinter dem Haus); en gårdsplass; en bakgård; B1; Alltag/Zuhause/Garten; Barna spiller fotball på gårdsplassen etter skolen hver dag.; Die Kinder spielen im Hof Fußball.
 no-xf-0293; Grundstück; ei tomt; en tomt; B2; Alltag/Zuhause/Garten; De har kjøpt en tomt og vil bygge hus.; Sie haben ein Grundstück gekauft und wollen ein Haus bauen.
-no-xf-0294; Essen; mat; en mat, matvarer; A1; Alltag/Essen/Mahlzeiten; Maten på denne restauranten er skikkelig god.; Das Essen in diesem Restaurant ist richtig gut.
+no-xf-0294; das Essen; mat; en mat, matvarer; A1; Alltag/Essen/Mahlzeiten; Maten på denne restauranten er skikkelig god.; Das Essen in diesem Restaurant ist richtig gut.
 no-xf-0295; Lebensmittel; matvarer; en mat; A2; Alltag/Essen/Lebensmittel; Vi kjøper matvarene våre på torget hver lørdag.; Unsere Lebensmittel kaufen wir samstags auf dem Markt.
 no-xf-0296; Forelle; ei ørret; en ørret; B2; Alltag/Essen/Lebensmittel; Til middag var det fersk ørret med poteter.; Zum Abendessen gab es frische Forelle mit Kartoffeln.
 no-xf-0297; zubereiten; å tilberede; å lage, å forberede, å gjøre klar; B1; Alltag/Essen/Kochen; Denne retten kan tilberedes på bare tjue minutter.; Dieses Gericht ist in nur zwanzig Minuten zubereitet.
-no-xf-0298; Laden; en butikk; ; A2; Alltag/Einkaufen/Geschäfte; Den lille butikken på hjørnet selger ferskt brød.; Der kleine Laden an der Ecke verkauft frisches Brot.
+no-xf-0298; der Laden; en butikk; ; A2; Alltag/Einkaufen/Geschäfte; Den lille butikken på hjørnet selger ferskt brød.; Der kleine Laden an der Ecke verkauft frisches Brot.
 no-xf-0299; Geldverschwendung; en pengesløsing; ; B1; Alltag/Einkaufen/Geld; Disse dyre skoene er bare pengesløsing.; Diese teuren Schuhe sind Geldverschwendung.
 no-xf-0300; Großstadt; en storby; en by; A2; Alltag/Stadt/Stadtleben; Jeg vil heller bo på landet enn i en storby.; Ich würde lieber auf dem Land als in einer Großstadt leben.
 no-xf-0301; Bürogebäude; et kontorbygg; en kontorbygning; B1; Alltag/Stadt/Gebäude; Moren min jobber i tiende etasje i et kontorbygg.; Meine Mutter arbeitet im zehnten Stock eines Bürogebäudes.
@@ -332,7 +332,7 @@ no-xf-0328; Krankenpfleger; en sykepleier; ; B1; Arbeit/Beruf/Berufe; Broren min
 no-xf-0329; Altenpfleger; en helsefagarbeider; en omsorgsarbeider; B2; Arbeit/Beruf/Berufe; Onkelen min jobber som helsefagarbeider på et sykehjem.; Mein Onkel arbeitet als Altenpfleger in einem Pflegeheim.
 no-xf-0330; Chemiker; en kjemiker; ; B2; Arbeit/Beruf/Berufe; Som kjemiker utvikler han nye medisiner.; Als Chemiker entwickelt er neue Medikamente.
 no-xf-0331; Makler; en eiendomsmegler; en megler; B2; Arbeit/Beruf/Berufe; Vi fant den nye leiligheten vår gjennom en eiendomsmegler.; Wir haben unsere neue Wohnung über einen Makler gefunden.
-no-xf-0332; Gärtnern; hagearbeid; hagestell; B1; Freizeit/Hobbys; Bestemor bruker hvert ledige minutt på hagearbeid.; Meine Oma verbringt jede freie Minute mit Gärtnern.
+no-xf-0332; das Gärtnern; hagearbeid; hagestell; B1; Freizeit/Hobbys; Bestemor bruker hvert ledige minutt på hagearbeid.; Meine Oma verbringt jede freie Minute mit Gärtnern.
 no-xf-0333; Tanzkurs; et dansekurs; ; A2; Freizeit/Hobbys; Vi ble kjent på et dansekurs for to år siden.; Wir haben uns vor zwei Jahren in einem Tanzkurs kennengelernt.
 no-xf-0334; Fotoapparat; et kamera; et fotoapparat; A2; Freizeit/Hobbys; Jeg tok med det gamle kameraet mitt på ferie.; Ich habe meinen alten Fotoapparat mit in den Urlaub genommen.
 no-xf-0335; Tagebuch; ei dagbok; en dagbok; A2; Freizeit/Hobbys; Hun skriver i dagboken sin hver kveld før hun legger seg.; Sie schreibt jeden Abend vor dem Schlafen in ihr Tagebuch.

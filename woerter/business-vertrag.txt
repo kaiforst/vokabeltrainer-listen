@@ -44,12 +44,12 @@ vt-0042; Auftragnehmer; contractor; ; B1; Business/Vertrag/Parteien; The contrac
 vt-0043; Auftraggeber; client; principal, customer; B1; Business/Vertrag/Parteien; The client pays after the final inspection.; Der Auftraggeber zahlt nach der letzten Prüfung.
 vt-0044; Zeuge; witness; ; B1; Business/Vertrag/Abschluss & Unterschrift; A witness was present when the contract was signed.; Ein Zeuge war bei der Unterzeichnung des Vertrags anwesend.
 vt-0045; Pflicht; duty; obligation; B1; Business/Vertrag/Rechtsbegriffe; It is our duty to inform the client quickly.; Es ist unsere Pflicht, den Auftraggeber schnell zu informieren.
-vt-0046; Recht; right; ; B1; Business/Vertrag/Rechtsbegriffe; You have the right to cancel within fourteen days.; Sie haben das Recht, innerhalb von vierzehn Tagen zu kündigen.
+vt-0046; das Recht; right; ; B1; Business/Vertrag/Rechtsbegriffe; You have the right to cancel within fourteen days.; Sie haben das Recht, innerhalb von vierzehn Tagen zu kündigen.
 vt-0047; Regelung; regulation; rule, arrangement; B1; Business/Vertrag/Rechtsbegriffe; The new regulation applies to all our contracts.; Die neue Regelung gilt für alle unsere Verträge.
 vt-0048; Zahlung; payment; ; B1; Business/Vertrag/Klauseln; The first payment is due after the signing.; Die erste Zahlung ist nach der Unterzeichnung fällig.
 vt-0049; Rabatt; discount; price reduction, reduction; B1; Business/Vertrag/Klauseln; We offer a discount for early payment.; Wir bieten einen Rabatt für frühzeitige Zahlung an.
 vt-0050; Garantie; guarantee; warranty; B1; Business/Vertrag/Haftung & Gewährleistung; The machine comes with a three-year guarantee.; Die Maschine hat eine Garantie von drei Jahren.
-vt-0051; Schaden; damage; loss, harm; B1; Business/Vertrag/Haftung & Gewährleistung; The damage was caused during the transport.; Der Schaden entstand während des Transports.
+vt-0051; der Schaden; damage; loss, harm; B1; Business/Vertrag/Haftung & Gewährleistung; The damage was caused during the transport.; Der Schaden entstand während des Transports.
 vt-0052; Versicherung; insurance; ; B1; Business/Vertrag/Haftung & Gewährleistung; The insurance covers damage during the delivery.; Die Versicherung deckt Schäden während der Lieferung ab.
 vt-0053; Risiko; risk; ; B1; Business/Vertrag/Haftung & Gewährleistung; The supplier carries the risk until the delivery.; Der Lieferant trägt das Risiko bis zur Lieferung.
 vt-0054; verhandeln; to negotiate; to bargain; B1; Business/Vertrag/Abschluss & Unterschrift; We will negotiate the price next week.; Wir verhandeln den Preis nächste Woche.

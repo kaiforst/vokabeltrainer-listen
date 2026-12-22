@@ -20,7 +20,7 @@ gw-0018; Satz; sentence; ; A1; Grundwortschatz/Kommunikation; Please read the fi
 gw-0019; Sprache; language; ; A1; Grundwortschatz/Kommunikation; English is an easy language for me.; Englisch ist eine leichte Sprache für mich.
 gw-0020; buchstabieren; to spell; ; A1; Grundwortschatz/Kommunikation; Can you spell your name for me?; Kannst du deinen Namen für mich buchstabieren?
 gw-0021; sein; to be; ; A1; Grundwortschatz/Verben; I want to be at home now.; Ich will jetzt zu Hause sein.
-gw-0022; haben; to have; ; A1; Grundwortschatz/Verben; We have two cats and a dog.; Wir haben zwei Katzen und einen Hund.
+gw-0022; haben (ein Auto haben); to have; ; A1; Grundwortschatz/Verben; We have two cats and a dog.; Wir haben zwei Katzen und einen Hund.
 gw-0023; machen; to do; to make; A1; Grundwortschatz/Verben; What do you do on the weekend?; Was machst du am Wochenende?
 gw-0024; gehen; to go; to walk; A1; Grundwortschatz/Verben; We go to school every morning.; Wir gehen jeden Morgen zur Schule.
 gw-0025; kommen; to come; ; A1; Grundwortschatz/Verben; Can you come to my party tomorrow?; Kannst du morgen zu meiner Party kommen?
@@ -30,7 +30,7 @@ gw-0028; sprechen; to speak; to talk; A1; Grundwortschatz/Verben; She can speak 
 gw-0029; sagen; to say; to tell; A1; Grundwortschatz/Verben; What did the teacher say to you?; Was hat der Lehrer zu dir gesagt?
 gw-0030; fragen; to ask; ; A1; Grundwortschatz/Verben; May I ask you something, please?; Darf ich dich bitte etwas fragen?
 gw-0031; antworten; to answer; to reply, to respond; A1; Grundwortschatz/Verben; Please answer in English, not in German.; Bitte antworte auf Englisch, nicht auf Deutsch.
-gw-0032; essen; to eat; ; A1; Grundwortschatz/Verben; We eat breakfast at seven o'clock.; Wir essen um sieben Uhr Frühstück.
+gw-0032; essen (einen Apfel essen); to eat; ; A1; Grundwortschatz/Verben; We eat breakfast at seven o'clock.; Wir essen um sieben Uhr Frühstück.
 gw-0033; trinken; to drink; ; A1; Grundwortschatz/Verben; I drink a glass of water every morning.; Ich trinke jeden Morgen ein Glas Wasser.
 gw-0034; schlafen; to sleep; ; A1; Grundwortschatz/Verben; The baby sleeps ten hours every night.; Das Baby schläft jede Nacht zehn Stunden.
 gw-0035; wohnen; to live; to reside; A1; Grundwortschatz/Verben; We live in a small flat in Frankfurt.; Wir wohnen in einer kleinen Wohnung in Frankfurt.
@@ -48,7 +48,7 @@ gw-0046; schwimmen; to swim; ; A1; Grundwortschatz/Verben; The children swim in 
 gw-0047; kochen; to cook; ; A1; Grundwortschatz/Verben; My brother cooks dinner for us tonight.; Mein Bruder kocht heute Abend für uns.
 gw-0048; helfen; to help; to assist; A1; Grundwortschatz/Verben; Can you help me with my homework?; Kannst du mir bei den Hausaufgaben helfen?
 gw-0049; verstehen; to understand; ; A1; Grundwortschatz/Verben; I do not understand this long sentence.; Ich verstehe diesen langen Satz nicht.
-gw-0050; wissen; to know; ; A1; Grundwortschatz/Verben; Do you know where my keys are?; Weißt du, wo meine Schlüssel sind?
+gw-0050; wissen (die Antwort wissen); to know; ; A1; Grundwortschatz/Verben; Do you know where my keys are?; Weißt du, wo meine Schlüssel sind?
 gw-0051; denken; to think; ; A1; Grundwortschatz/Verben; I think the film starts at eight.; Ich denke, der Film beginnt um acht.
 gw-0052; lieben; to love; ; A1; Grundwortschatz/Verben; I love my family very much.; Ich liebe meine Familie sehr.
 gw-0053; mögen; to like; ; A1; Grundwortschatz/Verben; Do you like coffee or tea more?; Magst du Kaffee oder Tee lieber?
@@ -63,7 +63,7 @@ gw-0061; öffnen; to open; ; A1; Grundwortschatz/Verben; Please open the window,
 gw-0062; schließen; to close; to shut; A1; Grundwortschatz/Verben; The shops close at eight in the evening.; Die Geschäfte schließen abends um acht.
 gw-0063; beginnen; to begin; to start, to begin something; A1; Grundwortschatz/Verben; The lesson begins at nine in the morning.; Der Unterricht beginnt morgens um neun.
 gw-0064; warten; to wait; ; A1; Grundwortschatz/Verben; We wait for the bus at the station.; Wir warten an der Haltestelle auf den Bus.
-gw-0065; treffen; to meet; to meet up; A1; Grundwortschatz/Verben; I meet my friends in the café today.; Ich treffe heute meine Freunde im Café.
+gw-0065; treffen (jemanden treffen); to meet; to meet up; A1; Grundwortschatz/Verben; I meet my friends in the café today.; Ich treffe heute meine Freunde im Café.
 gw-0066; besuchen; to visit; ; A1; Grundwortschatz/Verben; We visit our grandparents every Sunday afternoon.; Wir besuchen jeden Sonntagnachmittag unsere Großeltern.
 gw-0067; reisen; to travel; ; A1; Grundwortschatz/Verben; They travel to Spain every summer.; Sie reisen jeden Sommer nach Spanien.
 gw-0068; ankommen; to arrive; ; A1; Grundwortschatz/Verben; The train arrives at ten in the morning.; Der Zug kommt morgens um zehn an.
@@ -71,7 +71,7 @@ gw-0069; zeigen; to show; ; A1; Grundwortschatz/Verben; Can you show me the way 
 gw-0070; glauben; to believe; to think; A1; Grundwortschatz/Verben; I believe you, the story is true.; Ich glaube dir, die Geschichte ist wahr.
 gw-0071; hoffen; to hope; ; A1; Grundwortschatz/Verben; I hope the weather is nice tomorrow.; Ich hoffe, das Wetter ist morgen schön.
 gw-0072; tragen (eine Brille tragen); to wear; ; A1; Grundwortschatz/Verben; She wears a red dress to the party.; Sie trägt ein rotes Kleid auf der Party.
-gw-0073; kosten; to cost; ; A1; Grundwortschatz/Verben; How much does this ticket cost, please?; Wie viel kostet diese Fahrkarte, bitte?
+gw-0073; kosten (viel Geld kosten); to cost; ; A1; Grundwortschatz/Verben; How much does this ticket cost, please?; Wie viel kostet diese Fahrkarte, bitte?
 gw-0074; bekommen; to get; to receive; A1; Grundwortschatz/Verben; I get a letter from my aunt today.; Ich bekomme heute einen Brief von meiner Tante.
 gw-0075; vergessen; to forget; ; A1; Grundwortschatz/Verben; Do not forget your keys at home!; Vergiss deine Schlüssel nicht zu Hause!
 gw-0076; lachen; to laugh; ; A1; Grundwortschatz/Verben; The children laugh about the funny film.; Die Kinder lachen über den lustigen Film.
@@ -121,7 +121,7 @@ gw-0119; Stuhl; chair; ; A1; Grundwortschatz/Schule & Arbeit; Please sit down on
 gw-0120; Computer; computer; PC; A1; Grundwortschatz/Schule & Arbeit; I play games on my computer at home.; Ich spiele zu Hause Spiele am Computer.
 gw-0121; Tag; day; ; A1; Grundwortschatz/Zeit; Today is a beautiful day for a walk.; Heute ist ein schöner Tag für einen Spaziergang.
 gw-0122; Nacht; night; ; A1; Grundwortschatz/Zeit; The night is very quiet in the village.; Die Nacht ist im Dorf sehr ruhig.
-gw-0123; Morgen; morning; ; A1; Grundwortschatz/Zeit; I drink coffee every morning at seven.; Ich trinke jeden Morgen um sieben Kaffee.
+gw-0123; der Morgen; morning; ; A1; Grundwortschatz/Zeit; I drink coffee every morning at seven.; Ich trinke jeden Morgen um sieben Kaffee.
 gw-0124; Abend; evening; ; A1; Grundwortschatz/Zeit; We watch a film together this evening.; Wir schauen heute Abend zusammen einen Film.
 gw-0125; Woche; week; ; A1; Grundwortschatz/Zeit; Next week we visit our grandparents.; Nächste Woche besuchen wir unsere Großeltern.
 gw-0126; Monat; month; ; A1; Grundwortschatz/Zeit; July is my favourite month of the year.; Juli ist mein Lieblingsmonat im Jahr.
@@ -281,7 +281,7 @@ gw-0279; scheitern; to fail; ; A2; Grundwortschatz/Verben; The plan failed becau
 gw-0280; füttern; to feed; ; A2; Grundwortschatz/Verben; Every morning I feed our two cats.; Jeden Morgen füttere ich unsere zwei Katzen.
 gw-0281; ausfüllen; to fill in; to fill out; A2; Grundwortschatz/Verben; Please fill in the form with your name.; Bitte füllen Sie das Formular mit Ihrem Namen aus.
 gw-0282; reparieren; to repair; to fix; A2; Grundwortschatz/Verben; My father repaired the broken washing machine.; Mein Vater reparierte die kaputte Waschmaschine.
-gw-0283; folgen; to follow; ; A2; Grundwortschatz/Verben; Follow this street until you reach the church.; Folgen Sie dieser Straße bis zur Kirche.
+gw-0283; folgen (jemandem folgen); to follow; ; A2; Grundwortschatz/Verben; Follow this street until you reach the church.; Folgen Sie dieser Straße bis zur Kirche.
 gw-0284; wachsen; to grow; ; A2; Grundwortschatz/Verben; These flowers grow very fast in summer.; Diese Blumen wachsen im Sommer sehr schnell.
 gw-0285; raten (rate mal!); to guess; ; A2; Grundwortschatz/Verben; Can you guess how old my grandmother is?; Kannst du raten, wie alt meine Großmutter ist?
 gw-0286; hassen; to hate; ; A2; Grundwortschatz/Verben; I hate getting up early on Mondays.; Ich hasse es, montags früh aufzustehen.
@@ -303,7 +303,7 @@ gw-0301; malen; to paint; ; A2; Grundwortschatz/Verben; The children painted col
 gw-0302; üben; to practise; to practice; A2; Grundwortschatz/Verben; You should practise the piano every day.; Du solltest jeden Tag Klavier üben.
 gw-0303; bevorzugen; to prefer; ; A2; Grundwortschatz/Verben; I prefer tea in the morning, not coffee.; Ich bevorzuge morgens Tee, keinen Kaffee.
 gw-0304; vorbereiten; to prepare; ; A2; Grundwortschatz/Verben; We prepared everything for the birthday party.; Wir bereiteten alles für die Geburtstagsfeier vor.
-gw-0305; versprechen; to promise; ; A2; Grundwortschatz/Verben; He promised to call me in the evening.; Er versprach, mich am Abend anzurufen.
+gw-0305; versprechen (etwas fest versprechen); to promise; ; A2; Grundwortschatz/Verben; He promised to call me in the evening.; Er versprach, mich am Abend anzurufen.
 gw-0306; empfehlen; to recommend; ; A2; Grundwortschatz/Verben; Can you recommend a good restaurant near here?; Kannst du ein gutes Restaurant in der Nähe empfehlen?
 gw-0307; sich erinnern; to remember; ; A2; Grundwortschatz/Verben; I can't remember his phone number.; Ich kann mich nicht an seine Telefonnummer erinnern.
 gw-0308; teilen; to share; ; A2; Grundwortschatz/Verben; The two sisters share a room at home.; Die zwei Schwestern teilen sich zu Hause ein Zimmer.
@@ -400,11 +400,11 @@ gw-0398; schmal; narrow; ; A2; Grundwortschatz/Adjektive; The old town has many 
 gw-0399; nervös; nervous; jittery; A2; Grundwortschatz/Adjektive; I always get nervous before an exam.; Vor einer Prüfung werde ich immer nervös.
 gw-0400; perfekt; perfect; ; A2; Grundwortschatz/Adjektive; The weather was perfect for a picnic.; Das Wetter war perfekt für ein Picknick.
 gw-0401; höflich; polite; courteous; A2; Grundwortschatz/Adjektive; The young man was polite and helpful.; Der junge Mann war höflich und hilfsbereit.
-gw-0402; arm; poor; ; A2; Grundwortschatz/Adjektive; The family was poor but very happy.; Die Familie war arm, aber sehr glücklich.
+gw-0402; arm (arme Leute); poor; ; A2; Grundwortschatz/Adjektive; The family was poor but very happy.; Die Familie war arm, aber sehr glücklich.
 gw-0403; beliebt; popular; ; A2; Grundwortschatz/Adjektive; This song is very popular with young people.; Dieses Lied ist bei jungen Leuten sehr beliebt.
 gw-0404; möglich; possible; ; A2; Grundwortschatz/Adjektive; Is it possible to change my ticket?; Ist es möglich, mein Ticket zu ändern?
-gw-0405; stolz; proud; ; A2; Grundwortschatz/Adjektive; Her parents are very proud of her.; Ihre Eltern sind sehr stolz auf sie.
-gw-0406; reich; rich; wealthy; A2; Grundwortschatz/Adjektive; The rich man gave money to the school.; Der reiche Mann gab der Schule Geld.
+gw-0405; stolz (ein stolzer Vater); proud; ; A2; Grundwortschatz/Adjektive; Her parents are very proud of her.; Ihre Eltern sind sehr stolz auf sie.
+gw-0406; reich (reiche Leute); rich; wealthy; A2; Grundwortschatz/Adjektive; The rich man gave money to the school.; Der reiche Mann gab der Schule Geld.
 gw-0407; sicher; safe; secure; A2; Grundwortschatz/Adjektive; Keep your passport in a safe place.; Bewahre deinen Reisepass an einem sicheren Ort auf.
 gw-0408; schüchtern; shy; timid; A2; Grundwortschatz/Adjektive; The shy boy didn't say a word.; Der schüchterne Junge sagte kein Wort.
 gw-0409; ähnlich; similar; ; A2; Grundwortschatz/Adjektive; The two brothers look very similar.; Die beiden Brüder sehen sich sehr ähnlich.
@@ -556,7 +556,7 @@ gw-0554; beurteilen; to judge; ; B1; Grundwortschatz/Verben; You shouldn't judge
 gw-0555; erwähnen; to mention; ; B1; Grundwortschatz/Verben, Grundwortschatz/Kommunikation; He mentioned that he might change jobs soon.; Er erwähnte, dass er vielleicht bald die Stelle wechselt.
 gw-0556; seufzen; to sigh; ; B1; Grundwortschatz/Verben; She sighed deeply and closed the heavy book.; Sie seufzte tief und schloss das schwere Buch.
 gw-0557; vorkommen; to occur; to happen; B1; Grundwortschatz/Verben; Such accidents occur more often in winter.; Solche Unfälle kommen im Winter häufiger vor.
-gw-0558; schulden; to owe; ; B1; Grundwortschatz/Verben, Grundwortschatz/Alltag; I still owe my brother fifty euros.; Ich schulde meinem Bruder noch fünfzig Euro.
+gw-0558; schulden (jemandem Geld schulden); to owe; ; B1; Grundwortschatz/Verben, Grundwortschatz/Alltag; I still owe my brother fifty euros.; Ich schulde meinem Bruder noch fünfzig Euro.
 gw-0559; teilnehmen; to participate; to take part, to attend; B1; Grundwortschatz/Verben; About a hundred runners participated in the race.; Ungefähr hundert Läufer nahmen an dem Rennen teil.
 gw-0560; vorhersagen; to predict; to forecast; B1; Grundwortschatz/Verben; Nobody can predict what will happen next year.; Niemand kann vorhersagen, was nächstes Jahr passieren wird.
 gw-0561; vortäuschen; to pretend; to fake; B1; Grundwortschatz/Verben; He pretended to be ill to stay at home.; Er täuschte vor, krank zu sein, um zu Hause zu bleiben.
@@ -660,7 +660,7 @@ gw-0658; Einstellung (eine positive Einstellung); attitude; ; B1; Grundwortschat
 gw-0659; Publikum; audience; ; B1; Grundwortschatz/Gesellschaft; The audience clapped loudly at the end of the show.; Das Publikum klatschte am Ende der Vorstellung laut.
 gw-0660; Behörde; authority; agency, public office; B1; Grundwortschatz/Gesellschaft; You must report the accident to the local authority.; Du musst den Unfall der örtlichen Behörde melden.
 gw-0661; Durchschnitt; average; mean; B1; Grundwortschatz/Abstrakte Begriffe; His marks are above the average of the class.; Seine Noten liegen über dem Durchschnitt der Klasse.
-gw-0662; Verhalten; behaviour; behavior, conduct; B1; Grundwortschatz/Alltag; The teacher was not happy with his behaviour.; Die Lehrerin war mit seinem Verhalten nicht zufrieden.
+gw-0662; das Verhalten; behaviour; behavior, conduct; B1; Grundwortschatz/Alltag; The teacher was not happy with his behaviour.; Die Lehrerin war mit seinem Verhalten nicht zufrieden.
 gw-0663; Herausforderung; challenge; ; B1; Grundwortschatz/Abstrakte Begriffe; Learning Chinese is a real challenge for me.; Chinesisch zu lernen ist eine echte Herausforderung für mich.
 gw-0664; Bürger; citizen; ; B1; Grundwortschatz/Gesellschaft; Every citizen has the right to vote in elections.; Jeder Bürger hat das Recht, bei Wahlen zu wählen.
 gw-0665; Vergleich; comparison; ; B1; Grundwortschatz/Abstrakte Begriffe; In comparison with last year, prices have risen.; Im Vergleich zum letzten Jahr sind die Preise gestiegen.
@@ -864,7 +864,7 @@ gw-0862; holprig; bumpy; ; B2; Grundwortschatz/Adjektive; The bumpy road slowed 
 gw-0863; Nachfrage; demand; ; B2; Grundwortschatz/Abstrakte Begriffe; The demand for electric cars is growing steadily.; Die Nachfrage nach Elektroautos wächst stetig.
 gw-0864; Umstand; circumstance; ; B2; Grundwortschatz/Abstrakte Begriffe; Under these circumstances we cannot continue the match.; Unter diesen Umständen können wir das Spiel nicht fortsetzen.
 gw-0865; Ursprung; origin; source; B2; Grundwortschatz/Abstrakte Begriffe; The custom has its origin in the Middle Ages.; Der Brauch hat seinen Ursprung im Mittelalter.
-gw-0866; Verfahren; procedure; process, method; B2; Grundwortschatz/Abstrakte Begriffe; The whole procedure takes about six weeks.; Das ganze Verfahren dauert etwa sechs Wochen.
+gw-0866; das Verfahren; procedure; process, method; B2; Grundwortschatz/Abstrakte Begriffe; The whole procedure takes about six weeks.; Das ganze Verfahren dauert etwa sechs Wochen.
 gw-0867; Verdacht; suspicion; ; B2; Grundwortschatz/Abstrakte Begriffe; The police confirmed their suspicion after the search.; Die Polizei bestätigte ihren Verdacht nach der Durchsuchung.
 gw-0868; Vorurteil; prejudice; bias; B2; Grundwortschatz/Abstrakte Begriffe, Grundwortschatz/Gesellschaft; We should question our own prejudices more often.; Wir sollten unsere eigenen Vorurteile öfter hinterfragen.
 gw-0869; Widerspruch; contradiction; ; B2; Grundwortschatz/Abstrakte Begriffe; There is a contradiction between his words and actions.; Es besteht ein Widerspruch zwischen seinen Worten und Taten.

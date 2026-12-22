@@ -8,7 +8,7 @@ it-vh-0005; Frage; la domanda; il quesito; A1; Business/Verhandlung/Vorbereitung
 it-vh-0006; Angebot; l'offerta; il preventivo, la proposta; A2; Business/Verhandlung/Angebot; Grazie per la sua offerta, la verificheremo.; Vielen Dank für Ihr Angebot, wir prüfen es.
 it-vh-0007; Vertrag; il contratto; l'accordo, il trattato; A2; Business/Verhandlung/Abschluss; Possiamo firmare il contratto venerdì.; Wir können den Vertrag am Freitag unterschreiben.
 it-vh-0008; Kunde; il cliente; la cliente; A2; Business/Verhandlung/Positionen; Il cliente vuole un prezzo più basso.; Der Kunde möchte einen niedrigeren Preis.
-it-vh-0009; Treffen; l'incontro; la riunione; A2; Business/Verhandlung/Vorbereitung; Il nostro prossimo incontro è lunedì mattina.; Unser nächstes Treffen ist am Montagmorgen.
+it-vh-0009; das Treffen; l'incontro; la riunione; A2; Business/Verhandlung/Vorbereitung; Il nostro prossimo incontro è lunedì mattina.; Unser nächstes Treffen ist am Montagmorgen.
 it-vh-0010; Rabatt; lo sconto; la riduzione di prezzo; A2; Business/Verhandlung/Angebot; Può farci uno sconto del dieci per cento?; Können Sie uns zehn Prozent Rabatt geben?
 it-vh-0011; Bedingung; la condizione; il requisito; A2; Business/Verhandlung/Positionen; Accettiamo la sua offerta a una condizione.; Wir nehmen Ihr Angebot unter einer Bedingung an.
 it-vh-0012; unterschreiben; firmare; sottoscrivere; A2; Business/Verhandlung/Abschluss; Firmi il contratto sull'ultima pagina, per favore.; Bitte unterschreiben Sie den Vertrag auf der letzten Seite.
@@ -20,7 +20,7 @@ it-vh-0017; Lösung; la soluzione; ; A2; Business/Verhandlung/Zugeständnisse; T
 it-vh-0018; vorschlagen; proporre; suggerire; A2; Business/Verhandlung/Angebot; Propongo di parlare prima del prezzo.; Ich schlage vor, dass wir zuerst über den Preis sprechen.
 it-vh-0019; zustimmen; essere d'accordo; acconsentire, approvare, concordare, accettare; A2; Business/Verhandlung/Abschluss; Siamo d'accordo con la sua nuova proposta.; Wir stimmen Ihrem neuen Vorschlag zu.
 it-vh-0020; Lieferung; la consegna; la fornitura, la spedizione; A2; Business/Verhandlung/Positionen; La consegna arriverà tra due settimane.; Die Lieferung kommt in zwei Wochen an.
-it-vh-0021; Kosten; i costi; le spese, il costo; A2; Business/Verhandlung/Angebot; I costi sono più alti di quanto pensassimo.; Die Kosten sind höher als gedacht.
+it-vh-0021; die Kosten; i costi; le spese, il costo; A2; Business/Verhandlung/Angebot; I costi sono più alti di quanto pensassimo.; Die Kosten sind höher als gedacht.
 it-vh-0022; bezahlen; pagare; ; A2; Business/Verhandlung/Abschluss; Pagheremo la fattura entro trenta giorni.; Wir bezahlen die Rechnung innerhalb von dreißig Tagen.
 it-vh-0023; Termin; l'appuntamento; la data; A2; Business/Verhandlung/Vorbereitung; Possiamo fissare un appuntamento per martedì prossimo?; Können wir einen Termin für nächsten Dienstag vereinbaren?
 it-vh-0024; vorbereiten; preparare; prepararsi; A2; Business/Verhandlung/Vorbereitung; Dobbiamo preparare bene l'incontro.; Wir müssen uns gut auf das Treffen vorbereiten.
@@ -44,7 +44,7 @@ it-vh-0041; Interesse; l'interesse; ; B1; Business/Verhandlung/Positionen; Entra
 it-vh-0042; Position; la posizione; il punto di vista; B1; Business/Verhandlung/Positionen; Ci spieghi la sua posizione sul prezzo, per favore.; Bitte erklären Sie Ihre Position zum Preis.
 it-vh-0043; Strategie; la strategia; ; B1; Business/Verhandlung/Taktik; Ci serve una strategia chiara per i colloqui.; Wir brauchen eine klare Strategie für die Gespräche.
 it-vh-0044; Druck; la pressione; ; B1; Business/Verhandlung/Taktik; Esercitano molta pressione su di noi.; Sie üben großen Druck auf uns aus.
-it-vh-0045; Vertrauen; la fiducia; ; B1; Business/Verhandlung/Positionen; La fiducia è la base di buoni rapporti commerciali.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
+it-vh-0045; das Vertrauen; la fiducia; ; B1; Business/Verhandlung/Positionen; La fiducia è la base di buoni rapporti commerciali.; Vertrauen ist die Basis guter Geschäftsbeziehungen.
 it-vh-0046; Risiko; il rischio; ; B1; Business/Verhandlung/Positionen; Questo contratto comporta un alto rischio finanziario.; Dieser Vertrag birgt ein hohes finanzielles Risiko.
 it-vh-0047; Vorteil; il vantaggio; il beneficio; B1; Business/Verhandlung/Taktik; Questa soluzione ha un grande vantaggio per lei.; Diese Lösung hat einen großen Vorteil für Sie.
 it-vh-0048; Nachteil; lo svantaggio; l'inconveniente; B1; Business/Verhandlung/Einwände; Lo svantaggio principale sono i lunghi tempi di consegna.; Der größte Nachteil ist die lange Lieferzeit.
@@ -59,7 +59,7 @@ it-vh-0056; flexibel; flessibile; ; B1; Business/Verhandlung/Zugeständnisse; Su
 it-vh-0057; fair; equo; corretto, giusto; B1; Business/Verhandlung/Positionen; Vogliamo un affare equo per entrambe le parti.; Wir wollen ein faires Geschäft für beide Seiten.
 it-vh-0058; Abschluss (der Abschluss eines Geschäfts); la conclusione; la chiusura; B1; Business/Verhandlung/Abschluss; Siamo vicini alla conclusione dell'affare.; Wir stehen kurz vor dem Abschluss des Geschäfts.
 it-vh-0059; abschließen (einen Vertrag abschließen); concludere; chiudere, stipulare; B1; Business/Verhandlung/Abschluss; Abbiamo concluso il contratto dopo due incontri.; Wir schlossen den Vertrag nach zwei Treffen ab.
-it-vh-0060; Bedenken; i dubbi; le perplessità, le riserve; B1; Business/Verhandlung/Einwände; Abbiamo ancora alcuni dubbi sui costi.; Wir haben noch einige Bedenken wegen der Kosten.
+it-vh-0060; die Bedenken; i dubbi; le perplessità, le riserve; B1; Business/Verhandlung/Einwände; Abbiamo ancora alcuni dubbi sui costi.; Wir haben noch einige Bedenken wegen der Kosten.
 it-vh-0061; Hauptpunkt; il punto principale; il punto chiave; B1; Business/Verhandlung/Vorbereitung; Il punto principale di oggi è il nuovo prezzo.; Der Hauptpunkt heute ist der neue Preis.
 it-vh-0062; klären; chiarire; ; B1; Business/Verhandlung/Einwände; Dobbiamo ancora chiarire alcune domande aperte.; Wir müssen noch ein paar offene Fragen klären.
 it-vh-0063; bestätigen; confermare; ; B1; Business/Verhandlung/Abschluss; Confermi l'ordine per e-mail, per favore.; Bitte bestätigen Sie die Bestellung per E-Mail.

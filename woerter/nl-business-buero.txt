@@ -20,7 +20,7 @@ nl-bb-0017; Kunde; de klant; ; A1; Business/Büro/Geschäftspartner; De klant is
 nl-bb-0018; Frage; de vraag; ; A1; Business/Büro/Meetings; Hebt u een vraag over het plan?; Haben Sie eine Frage zum Plan?
 nl-bb-0019; Antwort; het antwoord; ; A1; Business/Büro/E-Mail & Telefon; Ik heb uw antwoord morgenvroeg nodig.; Ich brauche Ihre Antwort bis morgen früh.
 nl-bb-0020; Meeting; de vergadering; de meeting, de bespreking; A1; Business/Büro/Meetings; De vergadering begint om tien uur in zaal twee.; Das Meeting beginnt um zehn in Raum zwei.
-nl-bb-0021; Unternehmen; de onderneming; het bedrijf; A2; Business/Büro/Geschäftspartner; De onderneming opent een nieuw kantoor in Hamburg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
+nl-bb-0021; das Unternehmen; de onderneming; het bedrijf; A2; Business/Büro/Geschäftspartner; De onderneming opent een nieuw kantoor in Hamburg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
 nl-bb-0022; Besprechungsraum; de vergaderruimte; de vergaderzaal; A2; Business/Büro/Meetings; De vergaderruimte is na de lunch vrij.; Der Besprechungsraum ist nach dem Mittagessen frei.
 nl-bb-0023; Projekt; het project; het plan; A2; Business/Büro/Projekte; Ons project start begin mei.; Unser Projekt startet Anfang Mai.
 nl-bb-0024; Plan; het plan; ; A2; Business/Büro/Projekte; Het plan voor volgend jaar is bijna klaar.; Der Plan für nächstes Jahr ist fast fertig.
@@ -88,7 +88,7 @@ nl-bb-0085; Ziel; het doel; de doelstelling, de bedoeling; B1; Business/Büro/Pr
 nl-bb-0086; Ergebnis; het resultaat; de uitkomst, de uitslag; B1; Business/Büro/Projekte; Het resultaat van de test was zeer positief.; Das Ergebnis des Tests war sehr positiv.
 nl-bb-0087; Bericht; het verslag; het rapport, het bericht; B1; Business/Büro/Projekte; Het maandelijkse verslag moet op de eerste klaar zijn.; Der monatliche Bericht ist am Ersten fällig.
 nl-bb-0088; Budget; het budget; de begroting; B1; Business/Büro/Finanzen; Het budget voor marketing is dit jaar verhoogd.; Das Budget für Marketing wurde dieses Jahr erhöht.
-nl-bb-0089; Kosten; de kosten; ; B1; Business/Büro/Finanzen; De kosten voor het project stijgen snel.; Die Kosten für das Projekt steigen schnell.
+nl-bb-0089; die Kosten; de kosten; ; B1; Business/Büro/Finanzen; De kosten voor het project stijgen snel.; Die Kosten für das Projekt steigen schnell.
 nl-bb-0090; Gewinn; de winst; ; B1; Business/Büro/Finanzen; Het bedrijf maakte vorig jaar een mooie winst.; Das Unternehmen machte letztes Jahr einen guten Gewinn.
 nl-bb-0091; Verlust; het verlies; ; B2; Business/Büro/Finanzen; Het bedrijf meldde in het tweede kwartaal een verlies.; Die Firma meldete im zweiten Quartal einen Verlust.
 nl-bb-0092; Umsatz; de omzet; ; B2; Business/Büro/Finanzen; Onze omzet groeide dit jaar met tien procent.; Unser Umsatz wuchs dieses Jahr um zehn Prozent.

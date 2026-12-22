@@ -10,7 +10,7 @@ fr-xe-0007; drehen; tourner; ; A2; Allgemein/Verben; Tourne la clé deux fois po
 fr-xe-0008; enden; se terminer; finir; A2; Allgemein/Verben; L'histoire se termine par un grand mariage.; Die Geschichte endet mit einer großen Hochzeit.
 fr-xe-0009; drücken; appuyer; presser; A2; Allgemein/Verben; Appuie sur le bouton vert pour démarrer la machine.; Drück den grünen Knopf, um die Maschine zu starten.
 fr-xe-0010; stören; déranger; ; A2; Allgemein/Verben; Désolé de te déranger, mais j'ai une question.; Entschuldigung, dass ich störe, aber ich habe eine Frage.
-fr-xe-0011; verstecken; cacher; ; A2; Allgemein/Verben; Où as-tu caché les cadeaux d'anniversaire ?; Wo hast du die Geburtstagsgeschenke versteckt?
+fr-xe-0011; verstecken (den Schlüssel verstecken); cacher; ; A2; Allgemein/Verben; Où as-tu caché les cadeaux d'anniversaire ?; Wo hast du die Geburtstagsgeschenke versteckt?
 fr-xe-0012; wecken; réveiller; ; A2; Allgemein/Verben; Réveille-moi à sept heures demain matin, s'il te plaît.; Bitte weck mich morgen früh um sieben.
 fr-xe-0013; mischen; mélanger; ; A2; Allgemein/Verben; Mélange la peinture bleue et la peinture jaune.; Misch die blaue und die gelbe Farbe zusammen.
 fr-xe-0014; heben; soulever; lever; B1; Allgemein/Verben; Tu peux m'aider à soulever cette caisse lourde ?; Kannst du mir helfen, diese schwere Kiste zu heben?
@@ -24,7 +24,7 @@ fr-xe-0021; sich weigern; refuser; ; B1; Allgemein/Verben; Il a refusé de répo
 fr-xe-0022; begleiten; accompagner; ; B1; Allgemein/Verben; Tu peux m'accompagner chez le médecin demain ?; Kannst du mich morgen zum Arzt begleiten?
 fr-xe-0023; belohnen; récompenser; ; B1; Allgemein/Verben; Le chien a été récompensé par une friandise.; Der Hund wurde mit einem Leckerli belohnt.
 fr-xe-0024; verwenden; utiliser; employer; B1; Allgemein/Verben; Pour cette soupe, nous utilisons seulement des légumes frais.; Für diese Suppe verwenden wir nur frisches Gemüse.
-fr-xe-0025; nutzen; utiliser; profiter de; B1; Allgemein/Verben; Utilise ton temps libre pour te détendre un peu.; Nutze deine freie Zeit, um dich ein bisschen zu entspannen.
+fr-xe-0025; nutzen (das Internet nutzen); utiliser; profiter de; B1; Allgemein/Verben; Utilise ton temps libre pour te détendre un peu.; Nutze deine freie Zeit, um dich ein bisschen zu entspannen.
 fr-xe-0026; beobachten; observer; ; B1; Allgemein/Verben; Nous avons observé les oiseaux depuis la fenêtre de la cuisine.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
 fr-xe-0027; bestimmen; décider; déterminer, fixer; B1; Allgemein/Verben; Qui décide de ce qu'on fait ce week-end ?; Wer bestimmt, was wir am Wochenende machen?
 fr-xe-0028; bieten; offrir; proposer; B1; Allgemein/Verben; L'hôtel offre une vue magnifique sur la mer.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
@@ -73,7 +73,7 @@ fr-xe-0070; erzeugen; produire; générer; B2; Allgemein/Verben; Ce bruit consta
 fr-xe-0071; gelten; valoir; s'appliquer, être valable; B2; Allgemein/Verben; Cette règle vaut pour tout le monde dans la classe.; Diese Regel gilt für alle in der Klasse.
 fr-xe-0072; gleichen; ressembler; ; B2; Allgemein/Verben; Les deux sœurs se ressemblent vraiment beaucoup.; Die beiden Schwestern gleichen sich sehr.
 fr-xe-0073; senken; baisser; réduire; B2; Allgemein/Verben; Le magasin a baissé ses prix cette semaine.; Der Laden hat diese Woche seine Preise gesenkt.
-fr-xe-0074; wagen; oser; ; B2; Allgemein/Verben; Personne n'a osé dire un seul mot.; Niemand wagte es, ein einziges Wort zu sagen.
+fr-xe-0074; wagen (etwas Neues wagen); oser; ; B2; Allgemein/Verben; Personne n'a osé dire un seul mot.; Niemand wagte es, ein einziges Wort zu sagen.
 fr-xe-0075; sich eignen; convenir; être adapté; B2; Allgemein/Verben; Cette salle convient pour de petites réunions.; Dieser Raum eignet sich für kleine Treffen.
 fr-xe-0076; sich bemühen; s'efforcer; faire des efforts; B2; Allgemein/Verben; Elle s'est vraiment efforcée d'être aimable.; Sie hat sich wirklich bemüht, freundlich zu sein.
 fr-xe-0077; befestigen; fixer; attacher; B2; Allgemein/Verben; Fixe le panneau sur la porte avec du ruban adhésif.; Befestige das Schild mit Klebeband an der Tür.
@@ -194,7 +194,7 @@ fr-xe-0191; gemeinsam; ensemble; ; B1; Allgemein/Kleine Wörter; Hier soir, nous
 fr-xe-0192; da (da es spät ist); comme; puisque; B1; Allgemein/Kleine Wörter; Comme il pleuvait, nous sommes restés à la maison.; Da es regnete, blieben wir zu Hause.
 fr-xe-0193; wozu; pour quoi faire; ; B1; Allgemein/Kleine Wörter; Tu as besoin de tout cet argent pour quoi faire ?; Wozu brauchst du das ganze Geld?
 fr-xe-0194; gegenseitig; mutuellement; réciproquement; B2; Allgemein/Kleine Wörter; Nous nous aidons mutuellement pour les devoirs.; Wir helfen uns gegenseitig bei den Hausaufgaben.
-fr-xe-0195; dank; grâce à; ; B2; Allgemein/Kleine Wörter; Grâce à ton aide, nous avons fini à temps.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
+fr-xe-0195; dank (dank deiner Hilfe); grâce à; ; B2; Allgemein/Kleine Wörter; Grâce à ton aide, nous avons fini à temps.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
 fr-xe-0196; sodass; si bien que; de sorte que; B2; Allgemein/Kleine Wörter; Le brouillard était épais, si bien qu'on ne voyait rien.; Der Nebel war dicht, sodass wir nichts sehen konnten.
 fr-xe-0198; ebenfalls; également; aussi; B2; Allgemein/Kleine Wörter; Mon frère étudie également la médecine.; Mein Bruder studiert ebenfalls Medizin.
 fr-xe-0199; möglicherweise; peut-être; éventuellement; B2; Allgemein/Kleine Wörter; Le train aura peut-être un peu de retard.; Der Zug wird möglicherweise etwas Verspätung haben.

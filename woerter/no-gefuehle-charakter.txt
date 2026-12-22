@@ -9,7 +9,7 @@ no-gc-0006; Liebe; ei kjærlighet; en kjærlighet; A1; Mensch/Gefühle/Emotionen
 no-gc-0007; lieben; å elske; ; A1; Mensch/Gefühle/Emotionen; Jeg elsker familien min over alt annet.; Ich liebe meine Familie über alles.
 no-gc-0008; lachen; å le; ; A1; Mensch/Gefühle/Emotionen; Vi ler mye når vi er sammen.; Wir lachen viel, wenn wir zusammen sind.
 no-gc-0009; weinen; å gråte; ; A1; Mensch/Gefühle/Emotionen; Babyen gråter når den er sulten.; Das Baby weint, wenn es Hunger hat.
-no-gc-0010; lächeln; å smile; ; A1; Mensch/Gefühle/Emotionen; Hun smiler hver gang hun ser ham.; Sie lächelt jedes Mal, wenn sie ihn sieht.
+no-gc-0010; lächeln (freundlich lächeln); å smile; ; A1; Mensch/Gefühle/Emotionen; Hun smiler hver gang hun ser ham.; Sie lächelt jedes Mal, wenn sie ihn sieht.
 no-gc-0011; nett; hyggelig; vennlig, snill, grei; A1; Mensch/Gefühle/Charakter; Den nye naboen vår er veldig hyggelig.; Unser neuer Nachbar ist wirklich nett.
 no-gc-0012; freundlich; vennlig; snill, grei; A1; Mensch/Gefühle/Charakter; Personalet i denne butikken er veldig vennlig.; Das Personal in diesem Laden ist sehr freundlich.
 no-gc-0013; wütend; sint; ; A1; Mensch/Gefühle/Emotionen; Han blir sint når bussen kommer for sent.; Er wird wütend, wenn der Bus zu spät kommt.
@@ -57,7 +57,7 @@ no-gc-0054; geduldig; tålmodig; ; A2; Mensch/Gefühle/Charakter; En god lærer 
 no-gc-0055; ungeduldig; utålmodig; ; A2; Mensch/Gefühle/Charakter; Han blir utålmodig når han må vente.; Er wird ungeduldig, wenn er warten muss.
 no-gc-0056; Humor; en humor; ; A2; Mensch/Gefühle/Charakter; Den tørre humoren hennes får alle til å le.; Ihr trockener Humor bringt alle zum Lachen.
 no-gc-0057; Charakter; en karakter; ; A2; Mensch/Gefühle/Charakter; Et menneskes karakter viser seg i vanskelige øyeblikk.; Der Charakter eines Menschen zeigt sich in schwierigen Momenten.
-no-gc-0058; Verhalten; en oppførsel; en atferd; A2; Mensch/Gefühle/Verhalten; Oppførselen hans i møtet overrasket alle.; Sein Verhalten in der Besprechung überraschte alle.
+no-gc-0058; das Verhalten; en oppførsel; en atferd; A2; Mensch/Gefühle/Verhalten; Oppførselen hans i møtet overrasket alle.; Sein Verhalten in der Besprechung überraschte alle.
 no-gc-0059; streiten; å krangle; ; A2; Mensch/Gefühle/Verhalten, Mensch/Gefühle/Beziehungen; Brødrene krangler nesten daglig om små ting.; Die Brüder streiten täglich über Kleinigkeiten.
 no-gc-0060; lieb; snill; ; A2; Mensch/Gefühle/Charakter; Det var veldig snilt av henne å hjelpe.; Es war sehr lieb von ihr zu helfen.
 no-gc-0061; enttäuscht; skuffet; ; B1; Mensch/Gefühle/Emotionen; Han ble veldig skuffet over testresultatene.; Er war von den Testergebnissen enttäuscht.
@@ -66,11 +66,11 @@ no-gc-0063; eifersüchtig; sjalu; ; B1; Mensch/Gefühle/Beziehungen; Han blir sj
 no-gc-0064; Eifersucht; en sjalusi; ; B1; Mensch/Gefühle/Beziehungen; Sjalusi kan ødelegge selv sterke forhold.; Eifersucht kann selbst starke Beziehungen zerstören.
 no-gc-0065; neidisch; misunnelig; ; B1; Mensch/Gefühle/Emotionen; Hun er misunnelig på kollegaens suksess.; Sie ist neidisch auf den Erfolg ihrer Kollegin.
 no-gc-0066; Neid; en misunnelse; ; B1; Mensch/Gefühle/Emotionen; Den nye bilen hans vakte misunnelse blant naboene.; Sein neues Auto sorgte für Neid unter den Nachbarn.
-no-gc-0067; stolz; stolt; ; B1; Mensch/Gefühle/Emotionen; Foreldrene er stolte av datteren sin.; Die Eltern sind stolz auf ihre Tochter.
+no-gc-0067; stolz (ein stolzer Vater); stolt; ; B1; Mensch/Gefühle/Emotionen; Foreldrene er stolte av datteren sin.; Die Eltern sind stolz auf ihre Tochter.
 no-gc-0068; dankbar; takknemlig; ; B1; Mensch/Gefühle/Emotionen; Jeg er takknemlig for all støtten din.; Ich bin dankbar für all deine Unterstützung.
 no-gc-0069; sich schämen; å skamme seg; ; B1; Mensch/Gefühle/Emotionen; Han skammer seg over den uhøflige bemerkningen sin.; Er schämt sich für seine unhöfliche Bemerkung.
 no-gc-0070; Scham; en skam; ; B1; Mensch/Gefühle/Emotionen; Hun rødmet av skam da hun husket det.; Sie errötete vor Scham bei der Erinnerung.
-no-gc-0071; Schuld; en skyld; ; B1; Mensch/Gefühle/Emotionen; Han følte dyp skyld etter ulykken.; Er fühlte tiefe Schuld wegen des Unfalls.
+no-gc-0071; die Schuld; en skyld; ; B1; Mensch/Gefühle/Emotionen; Han følte dyp skyld etter ulykken.; Er fühlte tiefe Schuld wegen des Unfalls.
 no-gc-0072; schuldig; skyldig; ; B1; Mensch/Gefühle/Emotionen; Hun følte seg skyldig fordi hun hadde glemt avtalen.; Sie fühlte sich schuldig, weil sie den Termin vergessen hatte.
 no-gc-0073; erleichtert; lettet; ; B1; Mensch/Gefühle/Emotionen; Vi var lettet da stormen var over.; Wir waren erleichtert, als der Sturm vorüber war.
 no-gc-0074; Erleichterung; en lettelse; ; B1; Mensch/Gefühle/Emotionen; Etter prøven sukket hun av lettelse.; Nach der Prüfung seufzte sie vor Erleichterung.
@@ -78,7 +78,7 @@ no-gc-0075; besorgt; bekymret; ; B1; Mensch/Gefühle/Emotionen; Foreldrene hans 
 no-gc-0076; aufgeregt; spent; oppspilt; B1; Mensch/Gefühle/Stimmungen; Barna er spente på skoleturen i morgen.; Die Kinder sind wegen des Schulausflugs aufgeregt.
 no-gc-0077; Aufregung; et oppstyr; ; B1; Mensch/Gefühle/Stimmungen; I alt oppstyret glemte hun nøklene sine.; In der ganzen Aufregung vergaß sie ihre Schlüssel.
 no-gc-0078; verliebt; forelsket; ; B1; Mensch/Gefühle/Beziehungen; De to har vært forelsket i hverandre i mange år.; Die beiden sind seit Jahren ineinander verliebt.
-no-gc-0079; vertrauen; å stole på; å ha tillit til; B1; Mensch/Gefühle/Beziehungen; Du kan stole på henne, hun forteller aldri hemmeligheter videre.; Du kannst ihr vertrauen, sie erzählt nie Geheimnisse weiter.
+no-gc-0079; vertrauen (jemandem vertrauen); å stole på; å ha tillit til; B1; Mensch/Gefühle/Beziehungen; Du kan stole på henne, hun forteller aldri hemmeligheter videre.; Du kannst ihr vertrauen, sie erzählt nie Geheimnisse weiter.
 no-gc-0080; Dankbarkeit; en takknemlighet; ; B1; Mensch/Gefühle/Emotionen; Hun uttrykte takknemligheten sin med et langt brev.; Sie drückte ihre Dankbarkeit mit einem langen Brief aus.
 no-gc-0081; Mitleid; en medlidenhet; ; B1; Mensch/Gefühle/Emotionen; Han hadde medlidenhet med den frysende streifkatten.; Er hatte Mitleid mit der frierenden Streunerkatze.
 no-gc-0082; Mitgefühl; en medfølelse; ; B1; Mensch/Gefühle/Emotionen; Ekte medfølelse betyr å lytte uten å dømme.; Wahres Mitgefühl bedeutet zuzuhören, ohne andere zu verurteilen.

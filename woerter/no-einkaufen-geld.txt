@@ -10,7 +10,7 @@ no-eg-0007; Bäckerei; et bakeri; ; A1; Alltag/Einkaufen/Geschäfte; Bakeriet i 
 no-eg-0008; teuer; dyr; ; A1; Alltag/Einkaufen/Preise; Denne klokka er for dyr for meg.; Diese Uhr ist mir zu teuer.
 no-eg-0009; billig; billig; ; A1; Alltag/Einkaufen/Preise; Skoene var veldig billige, men gode.; Die Schuhe waren billig aber gut.
 no-eg-0010; bezahlen; å betale; ; A1; Alltag/Einkaufen/Bezahlen; Kan jeg betale med kort her?; Kann ich hier mit Karte bezahlen?
-no-eg-0011; kosten; å koste; ; A1; Alltag/Einkaufen/Preise; Hvor mye koster denne vesken egentlig?; Wie viel kostet diese Tasche?
+no-eg-0011; kosten (viel Geld kosten); å koste; ; A1; Alltag/Einkaufen/Preise; Hvor mye koster denne vesken egentlig?; Wie viel kostet diese Tasche?
 no-eg-0012; Euro; en euro; ; A1; Alltag/Einkaufen/Geld; Brødet koster to euro og femti cent.; Das Brot kostet zwei Euro fünfzig.
 no-eg-0013; Kasse; en kasse; ; A1; Alltag/Einkaufen/Bezahlen; Vent der borte ved kassen, takk.; Bitte warten Sie dort an der Kasse.
 no-eg-0014; Tasche (eine Tasche tragen); en pose; en handlepose; A1; Alltag/Einkaufen/Geschäfte; Trenger du en pose til det?; Brauchen Sie dafür eine Tasche?
@@ -93,7 +93,7 @@ no-eg-0090; Ausgaben; utgifter; ; B1; Alltag/Einkaufen/Geld; Vi noterer alle de 
 no-eg-0091; Einkommen; en inntekt; ; B1; Alltag/Einkaufen/Geld; Inntekten hennes strekker til en liten leilighet.; Ihr Einkommen reicht für eine kleine Wohnung.
 no-eg-0092; leihen (jemandem etwas); å låne ut; å låne bort; B1; Alltag/Einkaufen/Geld; Jeg kan låne ut sykkelen min til deg i morgen.; Ich kann dir morgen mein Fahrrad leihen.
 no-eg-0093; borgen; å låne; ; B1; Alltag/Einkaufen/Geld; Jeg måtte låne penger til billetten.; Ich musste mir Geld für das Ticket borgen.
-no-eg-0094; Schulden; ei gjeld; en gjeld, gjeld; B1; Alltag/Einkaufen/Geld; Han har betalt ned gjelda si på ett år.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
+no-eg-0094; die Schulden; ei gjeld; en gjeld, gjeld; B1; Alltag/Einkaufen/Geld; Han har betalt ned gjelda si på ett år.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
 no-eg-0095; Mehrwertsteuer; en merverdiavgift; en moms; B1; Alltag/Einkaufen/Preise; Merverdiavgiften er allerede inkludert i prisen.; Im Preis ist die Mehrwertsteuer bereits enthalten.
 no-eg-0096; Verbraucher; en forbruker; ; B2; Alltag/Einkaufen/Geschäfte; Alle forbrukere har rett til tydelig informasjon.; Jeder Verbraucher hat ein Recht auf klare Informationen.
 no-eg-0097; Einzelhandel; en detaljhandel; ; B2; Alltag/Einkaufen/Geschäfte; Mange stillinger ble kuttet i detaljhandelen i fjor.; Im Einzelhandel wurden letztes Jahr viele Stellen gestrichen.

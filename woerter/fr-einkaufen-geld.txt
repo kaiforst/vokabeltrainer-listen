@@ -10,7 +10,7 @@ fr-eg-0007; Bäckerei; la boulangerie; ; A1; Alltag/Einkaufen/Geschäfte; La bou
 fr-eg-0008; teuer; cher; coûteux; A1; Alltag/Einkaufen/Preise; Cette montre est trop chère pour moi.; Diese Uhr ist mir zu teuer.
 fr-eg-0009; billig; bon marché; pas cher; A1; Alltag/Einkaufen/Preise; Les chaussures étaient bon marché, mais de bonne qualité.; Die Schuhe waren billig aber gut.
 fr-eg-0010; bezahlen; payer; régler; A1; Alltag/Einkaufen/Bezahlen; Est-ce que je peux payer par carte ici ?; Kann ich hier mit Karte bezahlen?
-fr-eg-0011; kosten; coûter; ; A1; Alltag/Einkaufen/Preise; Combien coûte ce sac ?; Wie viel kostet diese Tasche?
+fr-eg-0011; kosten (viel Geld kosten); coûter; ; A1; Alltag/Einkaufen/Preise; Combien coûte ce sac ?; Wie viel kostet diese Tasche?
 fr-eg-0012; Euro; l'euro; ; A1; Alltag/Einkaufen/Geld; Le pain coûte deux euros cinquante.; Das Brot kostet zwei Euro fünfzig.
 fr-eg-0013; Kasse; la caisse; ; A1; Alltag/Einkaufen/Bezahlen; Veuillez attendre là-bas, à la caisse.; Bitte warten Sie dort an der Kasse.
 fr-eg-0014; Tasche (eine Tasche tragen); le sac; ; A1; Alltag/Einkaufen/Geschäfte; Vous avez besoin d'un sac pour ça ?; Brauchen Sie dafür eine Tasche?
@@ -93,7 +93,7 @@ fr-eg-0090; Ausgaben; les dépenses; ; B1; Alltag/Einkaufen/Geld; Nous notons to
 fr-eg-0091; Einkommen; le revenu; les revenus; B1; Alltag/Einkaufen/Geld; Leur revenu suffit pour un petit appartement.; Ihr Einkommen reicht für eine kleine Wohnung.
 fr-eg-0092; leihen (jemandem etwas); prêter; ; B1; Alltag/Einkaufen/Geld; Tu peux me prêter dix euros jusqu'à demain ?; Kannst du mir bis morgen zehn Euro leihen?
 fr-eg-0093; borgen; emprunter; ; B1; Alltag/Einkaufen/Geld; J'ai dû emprunter de l'argent pour le billet.; Ich musste mir Geld für das Ticket borgen.
-fr-eg-0094; Schulden; les dettes; la dette; B1; Alltag/Einkaufen/Geld; Il a remboursé ses dettes en un an.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
+fr-eg-0094; die Schulden; les dettes; la dette; B1; Alltag/Einkaufen/Geld; Il a remboursé ses dettes en un an.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
 fr-eg-0095; Mehrwertsteuer; la TVA; la taxe sur la valeur ajoutée; B1; Alltag/Einkaufen/Preise; Le prix comprend déjà la TVA.; Im Preis ist die Mehrwertsteuer bereits enthalten.
 fr-eg-0096; Verbraucher; le consommateur; la consommatrice; B2; Alltag/Einkaufen/Geschäfte; Chaque consommateur a droit à des informations claires.; Jeder Verbraucher hat ein Recht auf klare Informationen.
 fr-eg-0097; Einzelhandel; le commerce de détail; la vente au détail; B2; Alltag/Einkaufen/Geschäfte; L'année dernière, de nombreux emplois ont été supprimés dans le commerce de détail.; Im Einzelhandel wurden letztes Jahr viele Stellen gestrichen.

@@ -16,7 +16,7 @@ nl-vm-0013; rechts; rechts; ; A1; Reisen/Verkehr/Wegbeschreibung; Het postkantoo
 nl-vm-0014; geradeaus; rechtdoor; ; A1; Reisen/Verkehr/Wegbeschreibung; Ga rechtdoor tot u de kerk bereikt.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
 nl-vm-0015; Taxi; de taxi; ; A1; Reisen/Verkehr/Auto; We hebben gisteravond een taxi van het vliegveld genomen.; Wir haben gestern Abend vom Flughafen ein Taxi genommen.
 nl-vm-0016; U-Bahn; de metro; ; A1; Reisen/Verkehr/Bus & Bahn; De metro rijdt hier elke vijf minuten.; Die U-Bahn fährt hier alle fünf Minuten.
-nl-vm-0017; Weg; de weg; ; A1; Reisen/Verkehr/Wegbeschreibung; Kunt u mij de weg naar de haven wijzen?; Können Sie mir den Weg zum Hafen zeigen?
+nl-vm-0017; der Weg; de weg; ; A1; Reisen/Verkehr/Wegbeschreibung; Kunt u mij de weg naar de haven wijzen?; Können Sie mir den Weg zum Hafen zeigen?
 nl-vm-0018; Brücke; de brug; ; A1; Reisen/Verkehr/Straße & Regeln; De oude brug leidt over de brede rivier.; Die alte Brücke führt über den breiten Fluss.
 nl-vm-0019; Karte (auf der Karte nachsehen); de kaart; de landkaart; A1; Reisen/Verkehr/Wegbeschreibung; We hebben voor de rit de kaart bekeken.; Wir haben uns vor der Fahrt die Karte angesehen.
 nl-vm-0020; schnell; snel; vlug, hard; A1; Reisen/Verkehr/Straße & Regeln; Deze nieuwe trein is heel snel en comfortabel.; Dieser neue Zug ist sehr schnell und bequem.
@@ -39,11 +39,11 @@ nl-vm-0036; Gleis; het spoor; ; A2; Reisen/Verkehr/Bus & Bahn; Uw trein vertrekt
 nl-vm-0037; Bahnsteig; het perron; ; A2; Reisen/Verkehr/Bus & Bahn; Veel mensen wachtten op het perron.; Viele Menschen warteten auf dem Bahnsteig.
 nl-vm-0038; Fahrplan; de dienstregeling; het spoorboekje; A2; Reisen/Verkehr/Bus & Bahn; De nieuwe dienstregeling geldt vanaf december.; Der neue Fahrplan gilt ab Dezember.
 nl-vm-0039; umsteigen; overstappen; ; A2; Reisen/Verkehr/Bus & Bahn; U moet in Frankfurt overstappen.; Sie müssen in Frankfurt umsteigen.
-nl-vm-0040; einsteigen; instappen; ; A2; Reisen/Verkehr/Bus & Bahn; Stap alstublieft snel in, de deuren sluiten.; Bitte steigen Sie schnell ein, die Türen schließen.
+nl-vm-0040; einsteigen (in den Bus); instappen; ; A2; Reisen/Verkehr/Bus & Bahn; Stap alstublieft snel in, de deuren sluiten.; Bitte steigen Sie schnell ein, die Türen schließen.
 nl-vm-0041; aussteigen; uitstappen; ; A2; Reisen/Verkehr/Bus & Bahn; We stappen bij het volgende station uit.; Wir steigen an der nächsten Station aus.
 nl-vm-0042; Helm; de helm; ; A2; Reisen/Verkehr/Fahrrad; Draag altijd een helm als je fietst.; Trag immer einen Helm, wenn du Rad fährst.
 nl-vm-0043; Rad (am Fahrzeug); het wiel; ; A2; Reisen/Verkehr/Fahrrad; Het voorwiel van mijn fiets is kapot.; Das Vorderrad meines Fahrrads ist kaputt.
-nl-vm-0044; Reifen; de band; ; A2; Reisen/Verkehr/Auto; De linkerband verliest langzaam lucht.; Der linke Reifen verliert langsam Luft.
+nl-vm-0044; der Reifen; de band; ; A2; Reisen/Verkehr/Auto; De linkerband verliest langzaam lucht.; Der linke Reifen verliert langsam Luft.
 nl-vm-0045; Bremse; de rem; ; A2; Reisen/Verkehr/Fahrrad; Controleer de remmen voor elke lange tocht.; Prüfe die Bremsen vor jeder langen Tour.
 nl-vm-0046; bremsen; remmen; ; A2; Reisen/Verkehr/Auto; Hij moest vanwege een kat plotseling remmen.; Er musste wegen einer Katze plötzlich bremsen.
 nl-vm-0047; Motor; de motor; ; A2; Reisen/Verkehr/Auto; De motor maakt de laatste tijd een vreemd geluid.; Der Motor macht in letzter Zeit ein seltsames Geräusch.

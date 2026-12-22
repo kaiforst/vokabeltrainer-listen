@@ -10,7 +10,7 @@ it-xe-0007; drehen; girare; ruotare; A2; Allgemein/Verben; Gira la chiave due vo
 it-xe-0008; enden; finire; terminare; A2; Allgemein/Verben; La storia finisce con un grande matrimonio.; Die Geschichte endet mit einer großen Hochzeit.
 it-xe-0009; drücken; premere; spingere; A2; Allgemein/Verben; Premi il pulsante verde per avviare la macchina.; Drück den grünen Knopf, um die Maschine zu starten.
 it-xe-0010; stören; disturbare; dare fastidio; A2; Allgemein/Verben; Scusa se ti disturbo, ma ho una domanda.; Entschuldigung, dass ich störe, aber ich habe eine Frage.
-it-xe-0011; verstecken; nascondere; ; A2; Allgemein/Verben; Dove hai nascosto i regali di compleanno?; Wo hast du die Geburtstagsgeschenke versteckt?
+it-xe-0011; verstecken (den Schlüssel verstecken); nascondere; ; A2; Allgemein/Verben; Dove hai nascosto i regali di compleanno?; Wo hast du die Geburtstagsgeschenke versteckt?
 it-xe-0012; wecken; svegliare; ; A2; Allgemein/Verben; Per favore, svegliami domani mattina alle sette.; Bitte weck mich morgen früh um sieben.
 it-xe-0013; mischen; mescolare; mischiare; A2; Allgemein/Verben; Mescola insieme il colore blu e quello giallo.; Misch die blaue und die gelbe Farbe zusammen.
 it-xe-0014; heben; sollevare; alzare; B1; Allgemein/Verben; Puoi aiutarmi a sollevare questa scatola pesante?; Kannst du mir helfen, diese schwere Kiste zu heben?
@@ -24,7 +24,7 @@ it-xe-0021; sich weigern; rifiutarsi; ; B1; Allgemein/Verben; Si è rifiutato di
 it-xe-0022; begleiten; accompagnare; ; B1; Allgemein/Verben; Domani puoi accompagnarmi dal medico?; Kannst du mich morgen zum Arzt begleiten?
 it-xe-0023; belohnen; premiare; ricompensare; B1; Allgemein/Verben; Il cane è stato premiato con un biscottino.; Der Hund wurde mit einem Leckerli belohnt.
 it-xe-0024; verwenden; utilizzare; usare; B1; Allgemein/Verben; Per questa zuppa utilizziamo solo verdure fresche.; Für diese Suppe verwenden wir nur frisches Gemüse.
-it-xe-0025; nutzen; sfruttare; utilizzare; B1; Allgemein/Verben; Sfrutta il tempo libero per rilassarti un po'.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
+it-xe-0025; nutzen (das Internet nutzen); sfruttare; utilizzare; B1; Allgemein/Verben; Sfrutta il tempo libero per rilassarti un po'.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
 it-xe-0026; beobachten; osservare; ; B1; Allgemein/Verben; Abbiamo osservato gli uccelli dalla finestra della cucina.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
 it-xe-0027; bestimmen; decidere; stabilire, determinare; B1; Allgemein/Verben; Chi decide cosa facciamo questo fine settimana?; Wer bestimmt, was wir am Wochenende machen?
 it-xe-0028; bieten; offrire; ; B1; Allgemein/Verben; L'albergo offre una splendida vista sul mare.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
@@ -73,7 +73,7 @@ it-xe-0070; erzeugen; generare; produrre; B2; Allgemein/Verben; Questo rumore co
 it-xe-0071; gelten; valere; essere valido; B2; Allgemein/Verben; Questa regola vale per tutti in classe.; Diese Regel gilt für alle in der Klasse.
 it-xe-0072; gleichen; somigliare; assomigliare; B2; Allgemein/Verben; Le due sorelle si somigliano moltissimo.; Die beiden Schwestern gleichen sich sehr.
 it-xe-0073; senken; abbassare; ridurre; B2; Allgemein/Verben; Questa settimana il negozio ha abbassato i prezzi.; Der Laden hat diese Woche seine Preise gesenkt.
-it-xe-0074; wagen; osare; ; B2; Allgemein/Verben; Nessuno osò dire una sola parola.; Niemand wagte es, ein einziges Wort zu sagen.
+it-xe-0074; wagen (etwas Neues wagen); osare; ; B2; Allgemein/Verben; Nessuno osò dire una sola parola.; Niemand wagte es, ein einziges Wort zu sagen.
 it-xe-0075; sich eignen; essere adatto; prestarsi; B2; Allgemein/Verben; Questa stanza è adatta per piccole riunioni.; Dieser Raum eignet sich für kleine Treffen.
 it-xe-0076; sich bemühen; sforzarsi; impegnarsi; B2; Allgemein/Verben; Si è davvero sforzata di essere gentile.; Sie hat sich wirklich bemüht, freundlich zu sein.
 it-xe-0077; befestigen; fissare; attaccare; B2; Allgemein/Verben; Fissa il cartello alla porta con il nastro adesivo.; Befestige das Schild mit Klebeband an der Tür.
@@ -194,7 +194,7 @@ it-xe-0191; gemeinsam; insieme; ; B1; Allgemein/Kleine Wörter; Ieri sera abbiam
 it-xe-0192; da (da es spät ist); siccome; poiché, dato che; B1; Allgemein/Kleine Wörter; Siccome pioveva, siamo rimasti a casa.; Da es regnete, blieben wir zu Hause.
 it-xe-0193; wozu; a che cosa; a che scopo; B1; Allgemein/Kleine Wörter; A che cosa ti servono tutti quei soldi?; Wozu brauchst du das ganze Geld?
 it-xe-0194; gegenseitig; a vicenda; reciprocamente; B2; Allgemein/Kleine Wörter; Ci aiutiamo a vicenda con i compiti.; Wir helfen uns gegenseitig bei den Hausaufgaben.
-it-xe-0195; dank; grazie a; ; B2; Allgemein/Kleine Wörter; Grazie al tuo aiuto abbiamo finito in tempo.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
+it-xe-0195; dank (dank deiner Hilfe); grazie a; ; B2; Allgemein/Kleine Wörter; Grazie al tuo aiuto abbiamo finito in tempo.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
 it-xe-0196; sodass; cosicché; tanto che; B2; Allgemein/Kleine Wörter; C'era molta nebbia, cosicché non si vedeva quasi niente.; Es war sehr neblig, sodass wir kaum etwas sehen konnten.
 it-xe-0198; ebenfalls; anche; pure; B2; Allgemein/Kleine Wörter; Anche mio fratello studia medicina.; Mein Bruder studiert ebenfalls Medizin.
 it-xe-0199; möglicherweise; forse; magari; B2; Allgemein/Kleine Wörter; Forse il treno arriverà con un po' di ritardo.; Der Zug wird möglicherweise etwas Verspätung haben.

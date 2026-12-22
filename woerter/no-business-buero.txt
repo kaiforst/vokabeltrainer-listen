@@ -20,7 +20,7 @@ no-bb-0017; Kunde; en kunde; ; A1; Business/Büro/Geschäftspartner; Kunden er f
 no-bb-0018; Frage; et spørsmål; ; A1; Business/Büro/Meetings; Har dere et spørsmål om planen?; Haben Sie eine Frage zum Plan?
 no-bb-0019; Antwort; et svar; ; A1; Business/Büro/E-Mail & Telefon; Jeg trenger svaret deres innen i morgen tidlig.; Ich brauche Ihre Antwort bis morgen früh.
 no-bb-0020; Meeting; et møte; ; A1; Business/Büro/Meetings; Møtet begynner klokka ti i rom to.; Das Meeting beginnt um zehn in Raum zwei.
-no-bb-0021; Unternehmen; en bedrift; en virksomhet, et selskap, et foretak; A2; Business/Büro/Geschäftspartner; Bedriften åpner et nytt kontor i Hamburg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
+no-bb-0021; das Unternehmen; en bedrift; en virksomhet, et selskap, et foretak; A2; Business/Büro/Geschäftspartner; Bedriften åpner et nytt kontor i Hamburg.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
 no-bb-0022; Besprechungsraum; et møterom; ; A2; Business/Büro/Meetings; Møterommet blir ledig etter lunsj i dag.; Der Besprechungsraum wird heute nach dem Mittagessen frei.
 no-bb-0023; Projekt; et prosjekt; ; A2; Business/Büro/Projekte; Prosjektet vårt starter i begynnelsen av mai.; Unser Projekt startet Anfang Mai.
 no-bb-0024; Plan; en plan; ; A2; Business/Büro/Projekte; Planen for neste år er nesten ferdig.; Der Plan für nächstes Jahr ist fast fertig.
@@ -88,7 +88,7 @@ no-bb-0085; Ziel; et mål; en målsetting, et formål, en hensikt; B1; Business/
 no-bb-0086; Ergebnis; et resultat; ; B1; Business/Büro/Projekte; Resultatet av testen var veldig positivt.; Das Ergebnis des Tests war sehr positiv.
 no-bb-0087; Bericht; en rapport; en registrering; B1; Business/Büro/Projekte; Den månedlige rapporten skal leveres den første.; Der monatliche Bericht ist am Ersten fällig.
 no-bb-0088; Budget; et budsjett; ; B1; Business/Büro/Finanzen; Budsjettet for markedsføring ble økt i år.; Das Budget für Marketing wurde dieses Jahr erhöht.
-no-bb-0089; Kosten; kostnader; utgifter; B1; Business/Büro/Finanzen; Kostnadene for prosjektet stiger veldig raskt.; Die Kosten für das Projekt steigen schnell.
+no-bb-0089; die Kosten; kostnader; utgifter; B1; Business/Büro/Finanzen; Kostnadene for prosjektet stiger veldig raskt.; Die Kosten für das Projekt steigen schnell.
 no-bb-0090; Gewinn; en fortjeneste; en profitt; B1; Business/Büro/Finanzen; Selskapet hadde en god fortjeneste i fjor.; Das Unternehmen machte letztes Jahr einen guten Gewinn.
 no-bb-0091; Verlust; et tap; ; B2; Business/Büro/Finanzen; Firmaet meldte om tap i andre kvartal.; Die Firma meldete im zweiten Quartal einen Verlust.
 no-bb-0092; Umsatz; en omsetning; ; B2; Business/Büro/Finanzen; Omsetningen vår økte med ti prosent i år.; Unser Umsatz wuchs dieses Jahr um zehn Prozent.

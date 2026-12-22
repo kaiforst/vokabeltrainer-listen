@@ -100,7 +100,7 @@ no-ap-0097; Abschiebung; en utvisning; ; B2; Business/Airport/Grenze und Zoll; V
 no-ap-0098; Flugsteig; en gate; ; A1; Business/Airport/Boarding; Flyet ditt går fra gate B27.; Ihr Flug geht von Flugsteig B27 ab.
 no-ap-0099; Abflugbereich; et avgangsområde; ; A2; Business/Airport/Boarding; Du kan vente i avgangsområdet til ombordstigningen starter.; Sie können im Abflugbereich warten, bis das Einsteigen beginnt.
 no-ap-0100; Wartebereich am Gate; et venteområde ved gaten; ; A2; Business/Airport/Boarding; Bli i venteområdet ved gaten, for flyet kan gå tidligere.; Bitte bleiben Sie im Wartebereich am Gate, der Flug könnte früher starten.
-no-ap-0101; Einsteigen; en ombordstigning; ; A2; Business/Airport/Boarding; Ombordstigningen begynner 40 minutter før avgang.; Das Einsteigen beginnt 40 Minuten vor dem Abflug.
+no-ap-0101; das Einsteigen; en ombordstigning; ; A2; Business/Airport/Boarding; Ombordstigningen begynner 40 minutter før avgang.; Das Einsteigen beginnt 40 Minuten vor dem Abflug.
 no-ap-0102; Einsteigezeit; en boardingtid; et ombordstigningstidspunkt; A2; Business/Airport/Boarding; Boardingtiden står oppført på boardingkortet ditt.; Die Einsteigezeit steht auf Ihrer Bordkarte.
 no-ap-0103; Gate-Schluss; en gatestenging; ; B1; Business/Airport/Boarding; Gatestengingen er 15 minutter før avgang.; Der Gate-Schluss ist 15 Minuten vor dem Abflug.
 no-ap-0104; letzter Aufruf; siste opprop; ; A2; Business/Airport/Boarding; Dette er siste opprop for fly LH 412 til Chicago.; Dies ist der letzte Aufruf für Flug LH 412 nach Chicago.

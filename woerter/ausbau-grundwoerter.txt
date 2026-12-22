@@ -10,7 +10,7 @@ xe-0007; drehen; to turn; ; A2; Allgemein/Verben; Turn the key twice to open the
 xe-0008; enden; to end; ; A2; Allgemein/Verben; The story ends with a big wedding.; Die Geschichte endet mit einer großen Hochzeit.
 xe-0009; drücken; to press; to push; A2; Allgemein/Verben; Press the green button to start the machine.; Drück den grünen Knopf, um die Maschine zu starten.
 xe-0010; stören; to disturb; to bother; A2; Allgemein/Verben; Sorry to disturb you, but I have a question.; Entschuldigung, dass ich störe, aber ich habe eine Frage.
-xe-0011; verstecken; to hide; ; A2; Allgemein/Verben; Where did you hide the birthday presents?; Wo hast du die Geburtstagsgeschenke versteckt?
+xe-0011; verstecken (den Schlüssel verstecken); to hide; ; A2; Allgemein/Verben; Where did you hide the birthday presents?; Wo hast du die Geburtstagsgeschenke versteckt?
 xe-0012; wecken; to wake; to wake up; A2; Allgemein/Verben; Please wake me at seven tomorrow morning.; Bitte weck mich morgen früh um sieben.
 xe-0013; mischen; to mix; ; A2; Allgemein/Verben; Mix the blue and the yellow paint together.; Misch die blaue und die gelbe Farbe zusammen.
 xe-0014; heben; to lift; to raise; B1; Allgemein/Verben; Can you help me lift this heavy box?; Kannst du mir helfen, diese schwere Kiste zu heben?
@@ -24,7 +24,7 @@ xe-0021; sich weigern; to refuse; ; B1; Allgemein/Verben; He refused to answer m
 xe-0022; begleiten; to accompany; to go with; B1; Allgemein/Verben; Can you accompany me to the doctor tomorrow?; Kannst du mich morgen zum Arzt begleiten?
 xe-0023; belohnen; to reward; ; B1; Allgemein/Verben; The dog was rewarded with a treat.; Der Hund wurde mit einem Leckerli belohnt.
 xe-0024; verwenden; to use; ; B1; Allgemein/Verben; We only use fresh vegetables for this soup.; Für diese Suppe verwenden wir nur frisches Gemüse.
-xe-0025; nutzen; to use; to make use of; B1; Allgemein/Verben; Use the free time to relax a little.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
+xe-0025; nutzen (das Internet nutzen); to use; to make use of; B1; Allgemein/Verben; Use the free time to relax a little.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
 xe-0026; beobachten; to watch; to observe; B1; Allgemein/Verben; We watched the birds from the kitchen window.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
 xe-0027; bestimmen; to decide; to determine; B1; Allgemein/Verben; Who decides what we do this weekend?; Wer bestimmt, was wir am Wochenende machen?
 xe-0028; bieten; to offer; ; B1; Allgemein/Verben; The hotel offers a wonderful view of the sea.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
@@ -73,7 +73,7 @@ xe-0070; erzeugen; to produce; to generate; B2; Allgemein/Verben; This constant 
 xe-0071; gelten; to apply; to be valid; B2; Allgemein/Verben; This rule applies to everyone in the class.; Diese Regel gilt für alle in der Klasse.
 xe-0072; gleichen; to resemble; ; B2; Allgemein/Verben; The two sisters resemble each other very much.; Die beiden Schwestern gleichen sich sehr.
 xe-0073; senken; to lower; to reduce; B2; Allgemein/Verben; The shop has lowered its prices this week.; Der Laden hat diese Woche seine Preise gesenkt.
-xe-0074; wagen; to dare; ; B2; Allgemein/Verben; Nobody dared to say a single word.; Niemand wagte es, ein einziges Wort zu sagen.
+xe-0074; wagen (etwas Neues wagen); to dare; ; B2; Allgemein/Verben; Nobody dared to say a single word.; Niemand wagte es, ein einziges Wort zu sagen.
 xe-0075; sich eignen; to be suitable; ; B2; Allgemein/Verben; This room is suitable for small meetings.; Dieser Raum eignet sich für kleine Treffen.
 xe-0076; sich bemühen; to make an effort; to try; B2; Allgemein/Verben; She really made an effort to be friendly.; Sie hat sich wirklich bemüht, freundlich zu sein.
 xe-0077; befestigen; to fasten; to attach; B2; Allgemein/Verben; Fasten the sign to the door with tape.; Befestige das Schild mit Klebeband an der Tür.
@@ -194,7 +194,7 @@ xe-0191; gemeinsam; together; jointly; B1; Allgemein/Kleine Wörter; We cooked d
 xe-0192; da (da es spät ist); since; as; B1; Allgemein/Kleine Wörter; Since it was raining, we stayed at home.; Da es regnete, blieben wir zu Hause.
 xe-0193; wozu; what for; ; B1; Allgemein/Kleine Wörter; What do you need all that money for?; Wozu brauchst du das ganze Geld?
 xe-0194; gegenseitig; mutual; each other; B2; Allgemein/Kleine Wörter; We help each other with our homework.; Wir helfen uns gegenseitig bei den Hausaufgaben.
-xe-0195; dank; thanks to; ; B2; Allgemein/Kleine Wörter; Thanks to your help, we finished on time.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
+xe-0195; dank (dank deiner Hilfe); thanks to; ; B2; Allgemein/Kleine Wörter; Thanks to your help, we finished on time.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
 xe-0196; sodass; so that; ; B2; Allgemein/Kleine Wörter; It was very foggy, so that we could hardly see.; Es war sehr neblig, sodass wir kaum etwas sehen konnten.
 xe-0197; indem; by; ; B2; Allgemein/Kleine Wörter; You can save money by cooking at home.; Du kannst Geld sparen, indem du zu Hause kochst.
 xe-0198; ebenfalls; also; likewise; B2; Allgemein/Kleine Wörter; My brother is also studying medicine.; Mein Bruder studiert ebenfalls Medizin.

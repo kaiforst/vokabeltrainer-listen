@@ -22,14 +22,14 @@ et-0020; Bier; beer; ; A1; Alltag/Essen/Getränke; He ordered a cold beer at the
 et-0021; Wein; wine; ; A1; Alltag/Essen/Getränke; We drank a bottle of red wine together.; Wir haben zusammen eine Flasche Rotwein getrunken.
 et-0022; Frühstück; breakfast; ; A1; Alltag/Essen/Mahlzeiten; Breakfast is my favourite meal of the day.; Das Frühstück ist meine Lieblingsmahlzeit des Tages.
 et-0023; Mittagessen; lunch; ; A1; Alltag/Essen/Mahlzeiten; We have lunch together at twelve.; Wir essen um zwölf zusammen zu Mittag.
-et-0024; essen; to eat; ; A1; Alltag/Essen/Mahlzeiten; What do you want to eat tonight?; Was möchtest du heute Abend essen?
+et-0024; essen (einen Apfel essen); to eat; ; A1; Alltag/Essen/Mahlzeiten; What do you want to eat tonight?; Was möchtest du heute Abend essen?
 et-0025; trinken; to drink; ; A1; Alltag/Essen/Getränke; You should drink more water in summer.; Du solltest im Sommer mehr Wasser trinken.
 et-0026; Abendessen; dinner; supper; A2; Alltag/Essen/Mahlzeiten; Dinner is ready at seven tonight.; Das Abendessen ist heute um sieben fertig.
 et-0027; Kartoffel; potato; ; A2; Alltag/Essen/Lebensmittel; Peel one potato for the salad please.; Schäl bitte eine Kartoffel für den Salat.
 et-0028; Tomate; tomato; ; A2; Alltag/Essen/Lebensmittel; Cut the tomato into small pieces.; Schneide die Tomate in kleine Stücke.
 et-0029; Zwiebel; onion; ; A2; Alltag/Essen/Lebensmittel; The onion makes my eyes water.; Die Zwiebel bringt meine Augen zum Tränen.
 et-0030; Banane; banana; ; A2; Alltag/Essen/Lebensmittel; A banana is a good snack before sport.; Eine Banane ist ein guter Snack vor dem Sport.
-et-0031; Orange; orange; ; A2; Alltag/Essen/Lebensmittel; This orange is sweet and very juicy.; Diese Orange ist süß und sehr saftig.
+et-0031; die Orange; orange; ; A2; Alltag/Essen/Lebensmittel; This orange is sweet and very juicy.; Diese Orange ist süß und sehr saftig.
 et-0032; Erdbeere; strawberry; ; A2; Alltag/Essen/Lebensmittel; Each strawberry in this basket looks perfect.; Jede Erdbeere in diesem Korb sieht perfekt aus.
 et-0033; Huhn (Huhn mit Reis); chicken; ; A2; Alltag/Essen/Lebensmittel; We are having chicken with rice today.; Es gibt heute Huhn mit Reis.
 et-0034; Wurst; sausage; ; A2; Alltag/Essen/Lebensmittel; He bought a sausage at the market.; Er hat auf dem Markt eine Wurst gekauft.
@@ -44,7 +44,7 @@ et-0042; Öl; oil; ; A2; Alltag/Essen/Kochen; Heat some oil in the pan first.; E
 et-0043; Pfeffer; pepper; ; A2; Alltag/Essen/Kochen; Add salt and pepper to the sauce.; Gib Salz und Pfeffer in die Soße.
 et-0044; kochen; to cook; ; A2; Alltag/Essen/Kochen; I love to cook for my friends.; Ich liebe es für meine Freunde zu kochen.
 et-0045; backen; to bake; ; A2; Alltag/Essen/Kochen; We want to bake bread this weekend.; Wir wollen am Wochenende Brot backen.
-et-0046; braten; to fry; to roast; A2; Alltag/Essen/Kochen; Please fry the onions until they are golden.; Brate die Zwiebeln bitte goldbraun an.
+et-0046; braten (in der Pfanne braten); to fry; to roast; A2; Alltag/Essen/Kochen; Please fry the onions until they are golden.; Brate die Zwiebeln bitte goldbraun an.
 et-0047; schneiden; to cut; to slice; A2; Alltag/Essen/Kochen; Can you cut the bread for me?; Kannst du das Brot für mich schneiden?
 et-0048; Pfanne; pan; frying pan; A2; Alltag/Essen/Kochen; The eggs are still in the pan.; Die Eier sind noch in der Pfanne.
 et-0049; Topf; pot; saucepan; A2; Alltag/Essen/Kochen; Put the potatoes into a big pot.; Gib die Kartoffeln in einen großen Topf.

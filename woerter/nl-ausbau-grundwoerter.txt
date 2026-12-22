@@ -10,7 +10,7 @@ nl-xe-0007; drehen; draaien; ; A2; Allgemein/Verben; Draai de sleutel twee keer 
 nl-xe-0008; enden; eindigen; aflopen; A2; Allgemein/Verben; Het verhaal eindigt met een grote bruiloft.; Die Geschichte endet mit einer großen Hochzeit.
 nl-xe-0009; drücken; drukken; duwen; A2; Allgemein/Verben; Druk op de groene knop om de machine te starten.; Drück den grünen Knopf, um die Maschine zu starten.
 nl-xe-0010; stören; storen; ; A2; Allgemein/Verben; Sorry dat ik stoor, maar ik heb een vraag.; Entschuldigung, dass ich störe, aber ich habe eine Frage.
-nl-xe-0011; verstecken; verstoppen; verbergen; A2; Allgemein/Verben; Waar heb je de verjaardagscadeaus verstopt?; Wo hast du die Geburtstagsgeschenke versteckt?
+nl-xe-0011; verstecken (den Schlüssel verstecken); verstoppen; verbergen; A2; Allgemein/Verben; Waar heb je de verjaardagscadeaus verstopt?; Wo hast du die Geburtstagsgeschenke versteckt?
 nl-xe-0012; wecken; wekken; wakker maken; A2; Allgemein/Verben; Wek me morgen alsjeblieft om zeven uur.; Bitte weck mich morgen früh um sieben.
 nl-xe-0013; mischen; mengen; mixen; A2; Allgemein/Verben; Meng de blauwe en de gele verf door elkaar.; Misch die blaue und die gelbe Farbe zusammen.
 nl-xe-0014; heben; optillen; heffen; B1; Allgemein/Verben; Kun je me helpen deze zware kist op te tillen?; Kannst du mir helfen, diese schwere Kiste zu heben?
@@ -24,7 +24,7 @@ nl-xe-0021; sich weigern; weigeren; ; B1; Allgemein/Verben; Hij weigerde mijn vr
 nl-xe-0022; begleiten; begeleiden; meegaan; B1; Allgemein/Verben; Kun je me morgen naar de dokter begeleiden?; Kannst du mich morgen zum Arzt begleiten?
 nl-xe-0023; belohnen; belonen; ; B1; Allgemein/Verben; De hond werd beloond met een snoepje.; Der Hund wurde mit einem Leckerli belohnt.
 nl-xe-0024; verwenden; gebruiken; ; B1; Allgemein/Verben; Voor deze soep gebruiken we alleen verse groente.; Für diese Suppe verwenden wir nur frisches Gemüse.
-nl-xe-0025; nutzen; benutten; gebruiken; B1; Allgemein/Verben; Benut de vrije tijd om een beetje te ontspannen.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
+nl-xe-0025; nutzen (das Internet nutzen); benutten; gebruiken; B1; Allgemein/Verben; Benut de vrije tijd om een beetje te ontspannen.; Nutze die freie Zeit, um dich ein bisschen zu entspannen.
 nl-xe-0026; beobachten; observeren; bekijken; B1; Allgemein/Verben; We hebben de vogels vanuit het keukenraam geobserveerd.; Wir haben die Vögel vom Küchenfenster aus beobachtet.
 nl-xe-0027; bestimmen; bepalen; beslissen, vaststellen; B1; Allgemein/Verben; Wie bepaalt wat we in het weekend doen?; Wer bestimmt, was wir am Wochenende machen?
 nl-xe-0028; bieten; bieden; ; B1; Allgemein/Verben; Het hotel biedt een prachtig uitzicht op zee.; Das Hotel bietet einen wunderbaren Blick aufs Meer.
@@ -73,7 +73,7 @@ nl-xe-0070; erzeugen; veroorzaken; opwekken, produceren, voortbrengen; B2; Allge
 nl-xe-0071; gelten; gelden; ; B2; Allgemein/Verben; Deze regel geldt voor iedereen in de klas.; Diese Regel gilt für alle in der Klasse.
 nl-xe-0072; gleichen; lijken op; ; B2; Allgemein/Verben; De twee zussen lijken erg op elkaar.; Die beiden Schwestern gleichen sich sehr.
 nl-xe-0073; senken; verlagen; laten dalen; B2; Allgemein/Verben; De winkel heeft deze week zijn prijzen verlaagd.; Der Laden hat diese Woche seine Preise gesenkt.
-nl-xe-0074; wagen; wagen; durven; B2; Allgemein/Verben; Niemand waagde het om één woord te zeggen.; Niemand wagte es, ein einziges Wort zu sagen.
+nl-xe-0074; wagen (etwas Neues wagen); wagen; durven; B2; Allgemein/Verben; Niemand waagde het om één woord te zeggen.; Niemand wagte es, ein einziges Wort zu sagen.
 nl-xe-0075; sich eignen; geschikt zijn; zich lenen; B2; Allgemein/Verben; Deze ruimte is geschikt voor kleine bijeenkomsten.; Dieser Raum eignet sich für kleine Treffen.
 nl-xe-0076; sich bemühen; moeite doen; zich inspannen, zijn best doen; B2; Allgemein/Verben; Ze heeft echt moeite gedaan om vriendelijk te zijn.; Sie hat sich wirklich bemüht, freundlich zu sein.
 nl-xe-0077; befestigen; bevestigen; vastmaken; B2; Allgemein/Verben; Bevestig het bordje met plakband aan de deur.; Befestige das Schild mit Klebeband an der Tür.
@@ -194,7 +194,7 @@ nl-xe-0191; gemeinsam; samen; gezamenlijk; B1; Allgemein/Kleine Wörter; We hebb
 nl-xe-0192; da (da es spät ist); aangezien; omdat, daar; B1; Allgemein/Kleine Wörter; Aangezien het regende, bleven we thuis.; Da es regnete, blieben wir zu Hause.
 nl-xe-0193; wozu; waarvoor; waartoe; B1; Allgemein/Kleine Wörter; Waarvoor heb je al dat geld nodig?; Wozu brauchst du das ganze Geld?
 nl-xe-0194; gegenseitig; wederzijds; onderling; B2; Allgemein/Kleine Wörter; Het vertrouwen tussen ons is wederzijds.; Das Vertrauen zwischen uns ist gegenseitig.
-nl-xe-0195; dank; dankzij; ; B2; Allgemein/Kleine Wörter; Dankzij jouw hulp waren we op tijd klaar.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
+nl-xe-0195; dank (dank deiner Hilfe); dankzij; ; B2; Allgemein/Kleine Wörter; Dankzij jouw hulp waren we op tijd klaar.; Dank deiner Hilfe sind wir rechtzeitig fertig geworden.
 nl-xe-0196; sodass; zodat; ; B2; Allgemein/Kleine Wörter; Het was erg mistig, zodat we bijna niets konden zien.; Es war sehr neblig, sodass wir kaum etwas sehen konnten.
 nl-xe-0197; indem; door; door te; B2; Allgemein/Kleine Wörter; Je kunt geld besparen door thuis te koken.; Du kannst Geld sparen, indem du zu Hause kochst.
 nl-xe-0198; ebenfalls; eveneens; ook; B2; Allgemein/Kleine Wörter; Mijn broer studeert eveneens geneeskunde.; Mein Bruder studiert ebenfalls Medizin.

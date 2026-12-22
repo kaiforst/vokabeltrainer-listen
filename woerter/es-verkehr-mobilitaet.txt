@@ -16,7 +16,7 @@ es-vm-0013; rechts; a la derecha; derecha; A1; Reisen/Verkehr/Wegbeschreibung; C
 es-vm-0014; geradeaus; todo recto; recto, derecho; A1; Reisen/Verkehr/Wegbeschreibung; Siga todo recto hasta llegar a la iglesia.; Gehen Sie geradeaus, bis Sie die Kirche erreichen.
 es-vm-0015; Taxi; el taxi; ; A1; Reisen/Verkehr/Auto; Anoche cogimos un taxi desde el aeropuerto.; Wir haben gestern Abend vom Flughafen ein Taxi genommen.
 es-vm-0016; U-Bahn; el metro; el subte; A1; Reisen/Verkehr/Bus & Bahn; Aquí el metro pasa cada cinco minutos.; Die U-Bahn fährt hier alle fünf Minuten.
-es-vm-0017; Weg; el camino; ; A1; Reisen/Verkehr/Wegbeschreibung; ¿Me puede indicar el camino al puerto?; Können Sie mir den Weg zum Hafen zeigen?
+es-vm-0017; der Weg; el camino; ; A1; Reisen/Verkehr/Wegbeschreibung; ¿Me puede indicar el camino al puerto?; Können Sie mir den Weg zum Hafen zeigen?
 es-vm-0018; Brücke; el puente; ; A1; Reisen/Verkehr/Straße & Regeln; El viejo puente cruza el ancho río.; Die alte Brücke führt über den breiten Fluss.
 es-vm-0019; Karte (auf der Karte nachsehen); el mapa; ; A1; Reisen/Verkehr/Wegbeschreibung; Antes del viaje miramos el mapa.; Wir haben uns vor der Fahrt die Karte angesehen.
 es-vm-0020; schnell; rápido; veloz, rápidamente, deprisa; A1; Reisen/Verkehr/Straße & Regeln; Este tren nuevo es muy rápido y cómodo.; Dieser neue Zug ist sehr schnell und bequem.
@@ -39,11 +39,11 @@ es-vm-0036; Gleis; la vía; ; A2; Reisen/Verkehr/Bus & Bahn; Hoy su tren sale de
 es-vm-0037; Bahnsteig; el andén; ; A2; Reisen/Verkehr/Bus & Bahn; Mucha gente esperaba en el andén.; Viele Menschen warteten auf dem Bahnsteig.
 es-vm-0038; Fahrplan; el horario; ; A2; Reisen/Verkehr/Bus & Bahn; El nuevo horario entra en vigor en diciembre.; Der neue Fahrplan gilt ab Dezember.
 es-vm-0039; umsteigen; hacer transbordo; cambiar de tren; A2; Reisen/Verkehr/Bus & Bahn; Tiene que hacer transbordo en Fráncfort.; Sie müssen in Frankfurt umsteigen.
-es-vm-0040; einsteigen; subir; subirse, montarse; A2; Reisen/Verkehr/Bus & Bahn; Suba rápido, por favor, que se cierran las puertas.; Bitte steigen Sie schnell ein, die Türen schließen.
+es-vm-0040; einsteigen (in den Bus); subir; subirse, montarse; A2; Reisen/Verkehr/Bus & Bahn; Suba rápido, por favor, que se cierran las puertas.; Bitte steigen Sie schnell ein, die Türen schließen.
 es-vm-0041; aussteigen; bajar; bajarse; A2; Reisen/Verkehr/Bus & Bahn; Bajamos en la próxima estación.; Wir steigen an der nächsten Station aus.
 es-vm-0042; Helm; el casco; ; A2; Reisen/Verkehr/Fahrrad; Ponte siempre el casco cuando vayas en bici.; Trag immer einen Helm, wenn du Rad fährst.
 es-vm-0043; Rad (am Fahrzeug); la rueda; ; A2; Reisen/Verkehr/Fahrrad; La rueda delantera de mi bici está rota.; Das Vorderrad meines Fahrrads ist kaputt.
-es-vm-0044; Reifen; el neumático; la llanta, la goma; A2; Reisen/Verkehr/Auto; El neumático izquierdo pierde aire poco a poco.; Der linke Reifen verliert langsam Luft.
+es-vm-0044; der Reifen; el neumático; la llanta, la goma; A2; Reisen/Verkehr/Auto; El neumático izquierdo pierde aire poco a poco.; Der linke Reifen verliert langsam Luft.
 es-vm-0045; Bremse; el freno; ; A2; Reisen/Verkehr/Fahrrad; Revisa los frenos antes de cada salida larga.; Prüfe die Bremsen vor jeder langen Tour.
 es-vm-0046; bremsen; frenar; ; A2; Reisen/Verkehr/Auto; Tuvo que frenar de golpe por un gato.; Er musste wegen einer Katze plötzlich bremsen.
 es-vm-0047; Motor; el motor; ; A2; Reisen/Verkehr/Auto; Últimamente el motor hace un ruido extraño.; Der Motor macht in letzter Zeit ein seltsames Geräusch.

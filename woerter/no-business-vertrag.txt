@@ -45,12 +45,12 @@ no-vt-0042; Auftragnehmer; en oppdragstaker; ; B1; Business/Vertrag/Parteien; Op
 no-vt-0043; Auftraggeber; en oppdragsgiver; ; B1; Business/Vertrag/Parteien; Oppdragsgiveren betaler etter den siste kontrollen.; Der Auftraggeber zahlt nach der letzten Prüfung.
 no-vt-0044; Zeuge; et vitne; ; B1; Business/Vertrag/Abschluss & Unterschrift; Et vitne var til stede da kontrakten ble signert.; Ein Zeuge war bei der Unterzeichnung des Vertrags anwesend.
 no-vt-0045; Pflicht; en plikt; ; B1; Business/Vertrag/Rechtsbegriffe; Det er vår plikt å informere oppdragsgiveren raskt.; Es ist unsere Pflicht, den Auftraggeber schnell zu informieren.
-no-vt-0046; Recht; en rett; en rettighet; B1; Business/Vertrag/Rechtsbegriffe; Du har rett til å si opp innen fjorten dager.; Sie haben das Recht, innerhalb von vierzehn Tagen zu kündigen.
+no-vt-0046; das Recht; en rett; en rettighet; B1; Business/Vertrag/Rechtsbegriffe; Du har rett til å si opp innen fjorten dager.; Sie haben das Recht, innerhalb von vierzehn Tagen zu kündigen.
 no-vt-0047; Regelung; en ordning; en regel; B1; Business/Vertrag/Rechtsbegriffe; Den nye ordningen gjelder for alle kontraktene våre.; Die neue Regelung gilt für alle unsere Verträge.
 no-vt-0048; Zahlung; en betaling; ; B1; Business/Vertrag/Klauseln; Den første betalingen forfaller etter signeringen.; Die erste Zahlung ist nach der Unterzeichnung fällig.
 no-vt-0049; Rabatt; en rabatt; ; B1; Business/Vertrag/Klauseln; Vi tilbyr rabatt ved tidlig betaling.; Wir bieten einen Rabatt für frühzeitige Zahlung an.
 no-vt-0050; Garantie; en garanti; ; B1; Business/Vertrag/Haftung & Gewährleistung; Maskinen har en garanti på tre år.; Die Maschine hat eine Garantie von drei Jahren.
-no-vt-0051; Schaden; en skade; ; B1; Business/Vertrag/Haftung & Gewährleistung; Skaden på varene oppsto under transporten.; Der Schaden entstand während des Transports.
+no-vt-0051; der Schaden; en skade; ; B1; Business/Vertrag/Haftung & Gewährleistung; Skaden på varene oppsto under transporten.; Der Schaden entstand während des Transports.
 no-vt-0052; Versicherung; en forsikring; ; B1; Business/Vertrag/Haftung & Gewährleistung; Forsikringen dekker skader under transporten av varene.; Die Versicherung deckt Schäden während der Lieferung ab.
 no-vt-0053; Risiko; en risiko; ; B1; Business/Vertrag/Haftung & Gewährleistung; Leverandøren bærer risikoen fram til leveringen.; Der Lieferant trägt das Risiko bis zur Lieferung.
 no-vt-0054; verhandeln; å forhandle; ; B1; Business/Vertrag/Abschluss & Unterschrift; Vi forhandler om prisen neste uke.; Wir verhandeln den Preis nächste Woche.

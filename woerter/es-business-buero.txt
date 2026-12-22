@@ -20,7 +20,7 @@ es-bb-0017; Kunde; el cliente; la clienta; A1; Business/Büro/Geschäftspartner;
 es-bb-0018; Frage; la pregunta; la cuestión; A1; Business/Büro/Meetings; ¿Tiene alguna pregunta sobre el plan?; Haben Sie eine Frage zum Plan?
 es-bb-0019; Antwort; la respuesta; la contestación; A1; Business/Büro/E-Mail & Telefon; Necesito su respuesta antes de mañana por la mañana.; Ich brauche Ihre Antwort bis morgen früh.
 es-bb-0020; Meeting; la reunión; el meeting; A1; Business/Büro/Meetings; La reunión empieza a las diez en la sala dos.; Das Meeting beginnt um zehn in Raum zwei.
-es-bb-0021; Unternehmen; la empresa; la compañía, la sociedad; A2; Business/Büro/Geschäftspartner; La empresa abre una nueva oficina en Hamburgo.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
+es-bb-0021; das Unternehmen; la empresa; la compañía, la sociedad; A2; Business/Büro/Geschäftspartner; La empresa abre una nueva oficina en Hamburgo.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
 es-bb-0022; Besprechungsraum; la sala de reuniones; la sala de juntas; A2; Business/Büro/Meetings; La sala de reuniones está libre después de comer.; Der Besprechungsraum ist nach dem Mittagessen frei.
 es-bb-0023; Projekt; el proyecto; ; A2; Business/Büro/Projekte; Nuestro proyecto empieza a principios de mayo.; Unser Projekt startet Anfang Mai.
 es-bb-0024; Plan; el plan; ; A2; Business/Büro/Projekte; El plan para el año que viene está casi listo.; Der Plan für nächstes Jahr ist fast fertig.
@@ -88,7 +88,7 @@ es-bb-0085; Ziel; el objetivo; la meta, el fin, el propósito, la finalidad, la 
 es-bb-0086; Ergebnis; el resultado; ; B1; Business/Büro/Projekte; El resultado de la prueba fue muy positivo.; Das Ergebnis des Tests war sehr positiv.
 es-bb-0087; Bericht; el informe; el reporte, el registro, el reportaje; B1; Business/Büro/Projekte; El informe mensual hay que entregarlo el día uno.; Der monatliche Bericht ist am Ersten fällig.
 es-bb-0088; Budget; el presupuesto; ; B1; Business/Büro/Finanzen; Este año se ha aumentado el presupuesto de marketing.; Das Budget für Marketing wurde dieses Jahr erhöht.
-es-bb-0089; Kosten; los costes; los costos, los gastos, el coste, el costo; B1; Business/Büro/Finanzen; Los costes del proyecto aumentan rápidamente.; Die Kosten für das Projekt steigen schnell.
+es-bb-0089; die Kosten; los costes; los costos, los gastos, el coste, el costo; B1; Business/Büro/Finanzen; Los costes del proyecto aumentan rápidamente.; Die Kosten für das Projekt steigen schnell.
 es-bb-0090; Gewinn; el beneficio; la ganancia, las ganancias, la utilidad; B1; Business/Büro/Finanzen; La empresa obtuvo un buen beneficio el año pasado.; Das Unternehmen machte letztes Jahr einen guten Gewinn.
 es-bb-0091; Verlust; la pérdida; las pérdidas; B2; Business/Büro/Finanzen; La empresa registró una pérdida en el segundo trimestre.; Die Firma meldete im zweiten Quartal einen Verlust.
 es-bb-0092; Umsatz; la facturación; el volumen de ventas, las ventas, los ingresos; B2; Business/Büro/Finanzen; Nuestra facturación creció un diez por ciento este año.; Unser Umsatz wuchs dieses Jahr um zehn Prozent.

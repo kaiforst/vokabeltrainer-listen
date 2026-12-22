@@ -5,7 +5,7 @@ rc-0003; Preis (ein günstiger Preis); price; cost; A1; Business/Rechnungswesen/
 rc-0004; kaufen; to buy; to purchase; A1; Business/Rechnungswesen/Rechnung & Zahlung; We want to buy new computers for the office.; Wir wollen neue Computer für das Büro kaufen.
 rc-0005; Konto; account; bank account; A1; Business/Rechnungswesen/Buchhaltung; The money arrived in our account on Monday.; Das Geld kam am Montag auf unserem Konto an.
 rc-0006; Rechnung; invoice; bill; A2; Business/Rechnungswesen/Rechnung & Zahlung; We send the invoice right after the delivery.; Wir senden die Rechnung direkt nach der Lieferung.
-rc-0007; Kosten; costs; cost, expenses, expenditure; A2; Business/Rechnungswesen/Budget; The costs for the project are too high.; Die Kosten für das Projekt sind zu hoch.
+rc-0007; die Kosten; costs; cost, expenses, expenditure; A2; Business/Rechnungswesen/Budget; The costs for the project are too high.; Die Kosten für das Projekt sind zu hoch.
 rc-0008; Steuer; tax; ; A2; Business/Rechnungswesen/Steuern; Every company must pay tax on its profit.; Jedes Unternehmen muss Steuern auf seinen Gewinn zahlen.
 rc-0009; Gehalt; salary; wage, pay, wages; A2; Business/Rechnungswesen/Buchhaltung; Her salary is paid on the last working day.; Ihr Gehalt wird am letzten Arbeitstag gezahlt.
 rc-0010; Betrag; amount; sum of money, sum; A2; Business/Rechnungswesen/Rechnung & Zahlung; Please check the amount on the invoice carefully.; Bitte prüfen Sie den Betrag auf der Rechnung genau.
@@ -34,7 +34,7 @@ rc-0032; Umsatz; turnover; revenue, sales; B1; Business/Rechnungswesen/Controlli
 rc-0033; Einnahmen; income; receipts, revenue, earnings, takings; B1; Business/Rechnungswesen/Buchhaltung; The income from online sales is rising every month.; Die Einnahmen aus dem Onlineverkauf steigen jeden Monat.
 rc-0034; Ausgaben; expenses; expenditure, spending; B1; Business/Rechnungswesen/Budget; We must reduce our expenses in the next year.; Wir müssen unsere Ausgaben im nächsten Jahr reduzieren.
 rc-0035; Bilanz; balance sheet; ; B1; Business/Rechnungswesen/Bilanz & GuV; The balance sheet shows assets and liabilities of a company.; Die Bilanz zeigt Vermögen und Schulden eines Unternehmens.
-rc-0036; Schulden; debts; debt; B1; Business/Rechnungswesen/Bilanz & GuV; The firm paid back its debts within three years.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
+rc-0036; die Schulden; debts; debt; B1; Business/Rechnungswesen/Bilanz & GuV; The firm paid back its debts within three years.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
 rc-0037; Kredit; loan; bank loan, credit; B1; Business/Rechnungswesen/Buchhaltung; The company took out a loan for new machines.; Das Unternehmen nahm einen Kredit für neue Maschinen auf.
 rc-0038; Zinsen; interest; ; B1; Business/Rechnungswesen/Buchhaltung; The bank charges five percent interest on the loan.; Die Bank verlangt fünf Prozent Zinsen auf den Kredit.
 rc-0039; Anzahlung; down payment; deposit, advance payment; B1; Business/Rechnungswesen/Rechnung & Zahlung; We ask for a down payment of twenty percent.; Wir verlangen eine Anzahlung von zwanzig Prozent.
@@ -81,8 +81,8 @@ rc-0079; Quartalsbericht; quarterly report; ; B2; Business/Rechnungswesen/Contro
 rc-0080; Buchführung; bookkeeping; ; B2; Business/Rechnungswesen/Buchhaltung; Accurate bookkeeping is the basis of every financial statement.; Eine genaue Buchführung ist die Grundlage jedes Abschlusses.
 rc-0081; doppelte Buchführung; double-entry bookkeeping; ; B2; Business/Rechnungswesen/Buchhaltung; Double-entry bookkeeping records every transaction on two accounts.; Die doppelte Buchführung erfasst jede Transaktion auf zwei Konten.
 rc-0082; Hauptbuch; general ledger; ledger; B2; Business/Rechnungswesen/Buchhaltung; All accounts are brought together in the general ledger.; Alle Konten werden im Hauptbuch zusammengeführt.
-rc-0083; Soll; debit; debit side; B2; Business/Rechnungswesen/Buchhaltung; The amount was posted on the debit side.; Der Betrag wurde im Soll gebucht.
-rc-0084; Haben; credit; credit side; B2; Business/Rechnungswesen/Buchhaltung; The payment appears on the credit side of the account.; Die Zahlung erscheint im Haben des Kontos.
+rc-0083; das Soll; debit; debit side; B2; Business/Rechnungswesen/Buchhaltung; The amount was posted on the debit side.; Der Betrag wurde im Soll gebucht.
+rc-0084; das Haben; credit; credit side; B2; Business/Rechnungswesen/Buchhaltung; The payment appears on the credit side of the account.; Die Zahlung erscheint im Haben des Kontos.
 rc-0085; Inventur; stocktaking; physical inventory; B2; Business/Rechnungswesen/Buchhaltung; We do a complete stocktaking at the end of the year.; Wir machen am Jahresende eine komplette Inventur.
 rc-0086; Lagerbestand; inventory; stock, stock level, inventory level; B2; Business/Rechnungswesen/Bilanz & GuV; A high inventory ties up a lot of capital.; Ein hoher Lagerbestand bindet viel Kapital.
 rc-0087; Rückstellung; provision; accrued liability; B2; Business/Rechnungswesen/Bilanz & GuV; We made a provision for possible legal costs.; Wir bildeten eine Rückstellung für mögliche Prozesskosten.

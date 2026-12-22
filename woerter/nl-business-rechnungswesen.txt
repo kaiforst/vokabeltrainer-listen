@@ -6,7 +6,7 @@ nl-rc-0003; Preis (ein günstiger Preis); de prijs; ; A1; Business/Rechnungswese
 nl-rc-0004; kaufen; kopen; aanschaffen; A1; Business/Rechnungswesen/Rechnung & Zahlung; We willen nieuwe computers voor het kantoor kopen.; Wir wollen neue Computer für das Büro kaufen.
 nl-rc-0005; Konto; de rekening; de bankrekening; A1; Business/Rechnungswesen/Buchhaltung; Het geld kwam maandag op onze rekening binnen.; Das Geld kam am Montag auf unserem Konto an.
 nl-rc-0006; Rechnung; de factuur; de rekening; A2; Business/Rechnungswesen/Rechnung & Zahlung; We sturen de factuur direct na de levering.; Wir senden die Rechnung direkt nach der Lieferung.
-nl-rc-0007; Kosten; de kosten; ; A2; Business/Rechnungswesen/Budget; De kosten voor het project zijn te hoog.; Die Kosten für das Projekt sind zu hoch.
+nl-rc-0007; die Kosten; de kosten; ; A2; Business/Rechnungswesen/Budget; De kosten voor het project zijn te hoog.; Die Kosten für das Projekt sind zu hoch.
 nl-rc-0008; Steuer; de belasting; ; A2; Business/Rechnungswesen/Steuern; Elk bedrijf moet belasting betalen over zijn winst.; Jedes Unternehmen muss Steuern auf seinen Gewinn zahlen.
 nl-rc-0009; Gehalt; het salaris; het loon; A2; Business/Rechnungswesen/Buchhaltung; Uw salaris wordt op de laatste werkdag betaald.; Ihr Gehalt wird am letzten Arbeitstag gezahlt.
 nl-rc-0010; Betrag; het bedrag; de hoeveelheid, de omvang; A2; Business/Rechnungswesen/Rechnung & Zahlung; Controleer het bedrag op de factuur alstublieft zorgvuldig.; Bitte prüfen Sie den Betrag auf der Rechnung genau.
@@ -35,7 +35,7 @@ nl-rc-0032; Umsatz; de omzet; ; B1; Business/Rechnungswesen/Controlling & Kennza
 nl-rc-0033; Einnahmen; de inkomsten; de ontvangsten, de opbrengsten; B1; Business/Rechnungswesen/Buchhaltung; De inkomsten uit de onlineverkoop stijgen elke maand.; Die Einnahmen aus dem Onlineverkauf steigen jeden Monat.
 nl-rc-0034; Ausgaben; de uitgaven; ; B1; Business/Rechnungswesen/Budget; We moeten onze uitgaven volgend jaar verminderen.; Wir müssen unsere Ausgaben im nächsten Jahr reduzieren.
 nl-rc-0035; Bilanz; de balans; ; B1; Business/Rechnungswesen/Bilanz & GuV; De balans toont de bezittingen en schulden van een bedrijf.; Die Bilanz zeigt Vermögen und Schulden eines Unternehmens.
-nl-rc-0036; Schulden; de schulden; ; B1; Business/Rechnungswesen/Bilanz & GuV; Het bedrijf betaalde zijn schulden binnen drie jaar terug.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
+nl-rc-0036; die Schulden; de schulden; ; B1; Business/Rechnungswesen/Bilanz & GuV; Het bedrijf betaalde zijn schulden binnen drie jaar terug.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
 nl-rc-0037; Kredit; de lening; het krediet; B1; Business/Rechnungswesen/Buchhaltung; Het bedrijf nam een lening voor nieuwe machines.; Das Unternehmen nahm einen Kredit für neue Maschinen auf.
 nl-rc-0038; Zinsen; de rente; ; B1; Business/Rechnungswesen/Buchhaltung; De bank vraagt vijf procent rente op de lening.; Die Bank verlangt fünf Prozent Zinsen auf den Kredit.
 nl-rc-0039; Anzahlung; de aanbetaling; het voorschot; B1; Business/Rechnungswesen/Rechnung & Zahlung; We vragen een aanbetaling van twintig procent.; Wir verlangen eine Anzahlung von zwanzig Prozent.
@@ -82,8 +82,8 @@ nl-rc-0079; Quartalsbericht; het kwartaalrapport; het kwartaalverslag, het kwart
 nl-rc-0080; Buchführung; de boekhouding; de administratie; B2; Business/Rechnungswesen/Buchhaltung; Een nauwkeurige boekhouding is de basis van elke jaarrekening.; Eine genaue Buchführung ist die Grundlage jedes Abschlusses.
 nl-rc-0081; doppelte Buchführung; het dubbel boekhouden; de dubbele boekhouding; B2; Business/Rechnungswesen/Buchhaltung; Het dubbel boekhouden registreert elke transactie op twee rekeningen.; Die doppelte Buchführung erfasst jede Transaktion auf zwei Konten.
 nl-rc-0082; Hauptbuch; het grootboek; ; B2; Business/Rechnungswesen/Buchhaltung; Alle rekeningen worden in het grootboek samengebracht.; Alle Konten werden im Hauptbuch zusammengeführt.
-nl-rc-0083; Soll; het debet; de debetzijde; B2; Business/Rechnungswesen/Buchhaltung; Het bedrag werd aan de debetzijde geboekt.; Der Betrag wurde im Soll gebucht.
-nl-rc-0084; Haben; het credit; de creditzijde; B2; Business/Rechnungswesen/Buchhaltung; De betaling verschijnt aan de creditzijde van de rekening.; Die Zahlung erscheint im Haben des Kontos.
+nl-rc-0083; das Soll; het debet; de debetzijde; B2; Business/Rechnungswesen/Buchhaltung; Het bedrag werd aan de debetzijde geboekt.; Der Betrag wurde im Soll gebucht.
+nl-rc-0084; das Haben; het credit; de creditzijde; B2; Business/Rechnungswesen/Buchhaltung; De betaling verschijnt aan de creditzijde van de rekening.; Die Zahlung erscheint im Haben des Kontos.
 nl-rc-0085; Inventur; de inventarisatie; de voorraadtelling; B2; Business/Rechnungswesen/Buchhaltung; We doen aan het einde van het jaar een volledige inventarisatie.; Wir machen am Jahresende eine komplette Inventur.
 nl-rc-0086; Lagerbestand; de voorraad; de magazijnvoorraad, het voorraadniveau; B2; Business/Rechnungswesen/Bilanz & GuV; Een grote voorraad legt veel kapitaal vast.; Ein hoher Lagerbestand bindet viel Kapital.
 nl-rc-0087; Rückstellung; de voorziening; ; B2; Business/Rechnungswesen/Bilanz & GuV; We vormden een voorziening voor mogelijke proceskosten.; Wir bildeten eine Rückstellung für mögliche Prozesskosten.

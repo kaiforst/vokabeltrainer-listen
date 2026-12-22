@@ -10,7 +10,7 @@ fr-xb-0007; Schuljahr; l'année scolaire; ; A2; Bildung/Schule/Unterricht; La no
 fr-xb-0008; Schulweg; le chemin de l'école; le trajet de l'école; A2; Bildung/Schule/Unterricht; Le chemin de l'école me prend environ vingt minutes.; Mein Schulweg dauert etwa zwanzig Minuten.
 fr-xb-0009; Schulbus; le bus scolaire; le car scolaire; A1; Bildung/Schule/Unterricht; Le bus scolaire part à sept heures et demie.; Der Schulbus fährt um halb acht ab.
 fr-xb-0010; Diktat; la dictée; ; A2; Bildung/Schule/Unterricht; Demain, nous faisons une dictée en anglais.; Morgen schreiben wir ein Diktat in Englisch.
-fr-xb-0011; Nachsitzen; la retenue; la colle; B1; Bildung/Schule/Unterricht; Après les cours, il a dû rester en retenue.; Nach dem Unterricht musste er zum Nachsitzen bleiben.
+fr-xb-0011; das Nachsitzen; la retenue; la colle; B1; Bildung/Schule/Unterricht; Après les cours, il a dû rester en retenue.; Nach dem Unterricht musste er zum Nachsitzen bleiben.
 fr-xb-0012; Schulordnung; le règlement intérieur; le règlement de l'école, le règlement scolaire; B1; Bildung/Schule/Unterricht; Le règlement intérieur interdit les portables pendant les cours.; Die Schulordnung verbietet Handys im Unterricht.
 fr-xb-0013; Anwesenheit; la présence; ; B2; Bildung/Schule/Unterricht; Le professeur contrôle la présence des élèves à chaque cours.; Der Lehrer kontrolliert in jeder Stunde die Anwesenheit der Schüler.
 fr-xb-0014; anwesend; présent; ; B1; Bildung/Schule/Unterricht; Aujourd'hui, tous les élèves de ma classe sont présents.; Heute sind alle Schüler meiner Klasse anwesend.
@@ -117,8 +117,8 @@ fr-xb-0114; Infinitiv; l'infinitif; ; B2; Bildung/Sprache/Grammatik; Cherche l'i
 fr-xb-0115; Nebensatz; la proposition subordonnée; la subordonnée; C1; Bildung/Sprache/Grammatik; En allemand, le verbe termine la proposition subordonnée.; Im Deutschen steht das Verb am Ende des Nebensatzes.
 fr-xb-0116; Hauptsatz; la proposition principale; la principale; C1; Bildung/Sprache/Grammatik; Chaque phrase contient au moins une proposition principale.; Jeder Satz hat mindestens einen Hauptsatz.
 fr-xb-0117; Subjekt; le sujet; ; B1; Bildung/Sprache/Grammatik; Dans cette phrase, le sujet est mon frère.; In diesem Satz ist mein Bruder das Subjekt.
-fr-xb-0118; Aktiv; la voix active; l'actif; B2; Bildung/Sprache/Grammatik; Réécris la phrase à la voix active.; Schreib den Satz im Aktiv neu.
-fr-xb-0119; Passiv; la voix passive; le passif; B2; Bildung/Sprache/Grammatik; Les journaux utilisent souvent la voix passive.; Zeitungen verwenden oft das Passiv.
+fr-xb-0118; das Aktiv; la voix active; l'actif; B2; Bildung/Sprache/Grammatik; Réécris la phrase à la voix active.; Schreib den Satz im Aktiv neu.
+fr-xb-0119; das Passiv; la voix passive; le passif; B2; Bildung/Sprache/Grammatik; Les journaux utilisent souvent la voix passive.; Zeitungen verwenden oft das Passiv.
 fr-xb-0120; Gegenwartsform; le présent; ; B1; Bildung/Sprache/Grammatik; Mets tous les verbes au présent.; Setz alle Verben in die Gegenwartsform.
 fr-xb-0121; Vergangenheitsform; le passé; le temps du passé; B1; Bildung/Sprache/Grammatik; Toute l'histoire est racontée au passé.; Die ganze Geschichte wird in der Vergangenheitsform erzählt.
 fr-xb-0122; Zukunftsform; le futur; ; B1; Bildung/Sprache/Grammatik; On forme le futur simple avec l'infinitif et des terminaisons.; Die Zukunftsform bildet man mit dem Infinitiv und Endungen.
@@ -259,7 +259,7 @@ fr-xb-0256; Webcam; la webcam; ; A2; Technik/Computer/Geräte; Ma webcam ne marc
 fr-xb-0257; Scanner; le scanner; le scanneur; B1; Technik/Computer/Geräte; Pose le document face contre la vitre du scanner.; Leg das Dokument mit der Schrift nach unten auf den Scanner.
 fr-xb-0258; Fernbedienung; la télécommande; ; A2; Technik/Computer/Geräte; Où est la télécommande de la télévision ?; Wo ist die Fernbedienung für den Fernseher?
 fr-xb-0259; Digitalkamera; l'appareil photo numérique; ; A2; Technik/Computer/Geräte; Aujourd'hui, on remplace souvent l'appareil photo numérique par le portable.; Heute ersetzt man die Digitalkamera oft durch das Handy.
-fr-xb-0260; Objektiv; l'objectif; ; B2; Technik/Computer/Geräte; Il s'est acheté un nouvel objectif pour son appareil photo.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
+fr-xb-0260; das Objektiv; l'objectif; ; B2; Technik/Computer/Geräte; Il s'est acheté un nouvel objectif pour son appareil photo.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
 fr-xb-0261; Stativ; le trépied; ; C1; Technik/Computer/Geräte; Pour les photos de nuit, utilise un trépied.; Für Nachtaufnahmen solltest du ein Stativ benutzen.
 fr-xb-0262; Smartwatch; la montre connectée; la smartwatch; B1; Technik/Computer/Geräte; Ma montre connectée compte mes pas chaque jour.; Meine Smartwatch zählt jeden Tag meine Schritte.
 fr-xb-0263; Drohne; le drone; ; B1; Technik/Computer/Geräte; Le drone a filmé tout le village d'en haut.; Die Drohne filmte das ganze Dorf von oben.
@@ -439,4 +439,4 @@ fr-xb-0436; Postleitzahl; le code postal; ; A1; Medien/Kommunikation/Telefon & P
 fr-xb-0437; Briefumschlag; l'enveloppe; ; A2; Medien/Kommunikation/Telefon & Post; Mets la lettre dans une enveloppe et colle un timbre.; Steck den Brief in einen Briefumschlag und kleb eine Marke drauf.
 fr-xb-0438; Briefkasten; la boîte aux lettres; ; A2; Medien/Kommunikation/Telefon & Post; Il y avait une carte postale d'Espagne dans la boîte aux lettres.; Im Briefkasten war eine Postkarte aus Spanien.
 fr-xb-0439; Päckchen; le petit colis; le paquet; B1; Medien/Kommunikation/Telefon & Post; Ma grand-mère m'a envoyé un petit colis avec des biscuits.; Meine Oma hat mir ein Päckchen mit Keksen geschickt.
-fr-xb-0440; Einschreiben; la lettre recommandée; le recommandé, l'envoi recommandé; B2; Medien/Kommunikation/Telefon & Post; Il vaut mieux envoyer ce document par lettre recommandée.; Dieses Dokument schickt man besser per Einschreiben.
+fr-xb-0440; das Einschreiben; la lettre recommandée; le recommandé, l'envoi recommandé; B2; Medien/Kommunikation/Telefon & Post; Il vaut mieux envoyer ce document par lettre recommandée.; Dieses Dokument schickt man besser per Einschreiben.

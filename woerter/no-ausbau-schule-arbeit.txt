@@ -10,7 +10,7 @@ no-xb-0007; Schuljahr; et skoleår; ; A2; Bildung/Schule/Unterricht; Det nye sko
 no-xb-0008; Schulweg; en skolevei; ; A2; Bildung/Schule/Unterricht; Skoleveien min tar omtrent tjue minutter.; Mein Schulweg dauert etwa zwanzig Minuten.
 no-xb-0009; Schulbus; en skolebuss; ; A1; Bildung/Schule/Unterricht; Skolebussen kjører klokka halv åtte hver morgen.; Der Schulbus fährt jeden Morgen um halb acht ab.
 no-xb-0010; Diktat; et diktat; ; A2; Bildung/Schule/Unterricht; I morgen skriver vi et diktat i engelsk.; Morgen schreiben wir ein Diktat in Englisch.
-no-xb-0011; Nachsitzen; en gjensitting; ; B1; Bildung/Schule/Unterricht; Han måtte bli igjen etter skolen til gjensitting.; Er musste nach der Schule zum Nachsitzen bleiben.
+no-xb-0011; das Nachsitzen; en gjensitting; ; B1; Bildung/Schule/Unterricht; Han måtte bli igjen etter skolen til gjensitting.; Er musste nach der Schule zum Nachsitzen bleiben.
 no-xb-0012; Schulordnung; et ordensreglement; ; B1; Bildung/Schule/Unterricht; Ifølge ordensreglementet er mobiltelefoner ikke tillatt.; Laut Schulordnung sind Handys nicht erlaubt.
 no-xb-0013; Anwesenheit; et fremmøte; en tilstedeværelse; B2; Bildung/Schule/Unterricht; Læreren sjekker fremmøtet i begynnelsen av hver time.; Der Lehrer prüft zu Beginn jeder Stunde die Anwesenheit.
 no-xb-0014; anwesend; til stede; ; B1; Bildung/Schule/Unterricht; I dag er alle elevene i klassen min til stede.; Heute sind alle Schüler meiner Klasse anwesend.
@@ -117,8 +117,8 @@ no-xb-0114; Infinitiv; en infinitiv; ; B2; Bildung/Sprache/Grammatik; Slå opp i
 no-xb-0115; Nebensatz; en leddsetning; ; C1; Bildung/Sprache/Grammatik; På tysk står verbet sist i leddsetningen.; Im Deutschen steht das Verb am Ende des Nebensatzes.
 no-xb-0116; Hauptsatz; en hovedsetning; ; C1; Bildung/Sprache/Grammatik; Hver setning har minst én hovedsetning.; Jeder Satz hat mindestens einen Hauptsatz.
 no-xb-0117; Subjekt; et subjekt; ; B1; Bildung/Sprache/Grammatik; I denne setningen er broren min subjektet.; In diesem Satz ist mein Bruder das Subjekt.
-no-xb-0118; Aktiv; aktiv; ; B2; Bildung/Sprache/Grammatik; Skriv om denne setningen slik at den står i aktiv.; Schreib den Satz im Aktiv neu.
-no-xb-0119; Passiv; passiv; ; B2; Bildung/Sprache/Grammatik; Aviser og nyhetsartikler bruker ofte passiv.; Zeitungen verwenden oft das Passiv.
+no-xb-0118; das Aktiv; aktiv; ; B2; Bildung/Sprache/Grammatik; Skriv om denne setningen slik at den står i aktiv.; Schreib den Satz im Aktiv neu.
+no-xb-0119; das Passiv; passiv; ; B2; Bildung/Sprache/Grammatik; Aviser og nyhetsartikler bruker ofte passiv.; Zeitungen verwenden oft das Passiv.
 no-xb-0120; Gegenwartsform; et presens; en nåtid; B1; Bildung/Sprache/Grammatik; Sett alle verbene i teksten i presens.; Setz alle Verben in die Gegenwartsform.
 no-xb-0121; Vergangenheitsform; et preteritum; en fortid; B1; Bildung/Sprache/Grammatik; Hele historien er fortalt i preteritum.; Die ganze Geschichte ist im Präteritum erzählt.
 no-xb-0122; Zukunftsform; et futurum; en framtidsform; B1; Bildung/Sprache/Grammatik; Med will danner vi futurum på engelsk.; Mit will bilden wir die Zukunftsform.
@@ -259,7 +259,7 @@ no-xb-0256; Webcam; et webkamera; en webcam; A2; Technik/Computer/Geräte; Webka
 no-xb-0257; Scanner; en skanner; ; B1; Technik/Computer/Geräte; Legg dokumentet med skriften ned på skanneren.; Leg das Dokument mit der Schrift nach unten auf den Scanner.
 no-xb-0258; Fernbedienung; en fjernkontroll; ; A2; Technik/Computer/Geräte; Vet du hvor fjernkontrollen til TV-en er?; Wo ist die Fernbedienung für den Fernseher?
 no-xb-0259; Digitalkamera; et digitalkamera; ; A2; Technik/Computer/Geräte; I dag bruker de fleste mobilen i stedet for digitalkamera.; Heute benutzen die meisten ihr Handy statt einer Digitalkamera.
-no-xb-0260; Objektiv; et objektiv; ; B2; Technik/Computer/Geräte; Han kjøpte et nytt objektiv til kameraet sitt.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
+no-xb-0260; das Objektiv; et objektiv; ; B2; Technik/Computer/Geräte; Han kjøpte et nytt objektiv til kameraet sitt.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
 no-xb-0261; Stativ; et stativ; ; C1; Technik/Computer/Geräte; Du bør bruke et stativ til nattbilder.; Für Nachtaufnahmen solltest du ein Stativ benutzen.
 no-xb-0262; Smartwatch; ei smartklokke; en smartklokke; B1; Technik/Computer/Geräte; Smartklokka mi teller skrittene mine hver dag.; Meine Smartwatch zählt jeden Tag meine Schritte.
 no-xb-0263; Drohne; en drone; ; B1; Technik/Computer/Geräte; Dronen filmet hele den lille bygda ovenfra.; Die Drohne filmte das ganze Dorf von oben.
@@ -439,4 +439,4 @@ no-xb-0436; Postleitzahl; et postnummer; ; A1; Medien/Kommunikation/Telefon & Po
 no-xb-0437; Briefumschlag; en konvolutt; ; A2; Medien/Kommunikation/Telefon & Post; Legg brevet i en konvolutt og sett på et frimerke.; Steck den Brief in einen Briefumschlag und kleb eine Marke drauf.
 no-xb-0438; Briefkasten; ei postkasse; en postkasse; A2; Medien/Kommunikation/Telefon & Post; Det lå et postkort fra Spania i postkassa.; Im Briefkasten war eine Postkarte aus Spanien.
 no-xb-0439; Päckchen; ei småpakke; en småpakke; B1; Medien/Kommunikation/Telefon & Post; Bestemor sendte meg ei småpakke med kjeks.; Meine Oma hat mir ein Päckchen mit Keksen geschickt.
-no-xb-0440; Einschreiben; et rekommandert brev; en rekommandert forsendelse; B2; Medien/Kommunikation/Telefon & Post; Viktige dokumenter bør sendes som rekommandert brev.; Wichtige Dokumente sollte man per Einschreiben schicken.
+no-xb-0440; das Einschreiben; et rekommandert brev; en rekommandert forsendelse; B2; Medien/Kommunikation/Telefon & Post; Viktige dokumenter bør sendes som rekommandert brev.; Wichtige Dokumente sollte man per Einschreiben schicken.

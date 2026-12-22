@@ -10,7 +10,7 @@ nl-xb-0007; Schuljahr; het schooljaar; ; A2; Bildung/Schule/Unterricht; Het nieu
 nl-xb-0008; Schulweg; de weg naar school; de schoolroute; A2; Bildung/Schule/Unterricht; Mijn weg naar school duurt ongeveer twintig minuten.; Mein Schulweg dauert etwa zwanzig Minuten.
 nl-xb-0009; Schulbus; de schoolbus; ; A1; Bildung/Schule/Unterricht; De schoolbus vertrekt om half acht.; Der Schulbus fährt um halb acht ab.
 nl-xb-0010; Diktat; het dictee; ; A2; Bildung/Schule/Unterricht; Morgen maken we een dictee in het Engels.; Morgen schreiben wir ein Diktat in Englisch.
-nl-xb-0011; Nachsitzen; het nablijven; ; B1; Bildung/Schule/Unterricht; Hij moest na school nablijven.; Er musste nach der Schule zum Nachsitzen bleiben.
+nl-xb-0011; das Nachsitzen; het nablijven; ; B1; Bildung/Schule/Unterricht; Hij moest na school nablijven.; Er musste nach der Schule zum Nachsitzen bleiben.
 nl-xb-0012; Schulordnung; het schoolreglement; de schoolregels; B1; Bildung/Schule/Unterricht; Volgens het schoolreglement zijn mobieltjes niet toegestaan.; Laut Schulordnung sind Handys nicht erlaubt.
 nl-xb-0013; Anwesenheit; de aanwezigheid; ; B2; Bildung/Schule/Unterricht; De leraar controleert aan het begin van elke les de aanwezigheid.; Der Lehrer prüft zu Beginn jeder Stunde die Anwesenheit.
 nl-xb-0014; anwesend; aanwezig; ; B1; Bildung/Schule/Unterricht; Vandaag zijn alle leerlingen van mijn klas aanwezig.; Heute sind alle Schüler meiner Klasse anwesend.
@@ -117,8 +117,8 @@ nl-xb-0114; Infinitiv; de infinitief; het hele werkwoord; B2; Bildung/Sprache/Gr
 nl-xb-0115; Nebensatz; de bijzin; ; C1; Bildung/Sprache/Grammatik; In het Duits staat het werkwoord aan het einde van de bijzin.; Im Deutschen steht das Verb am Ende des Nebensatzes.
 nl-xb-0116; Hauptsatz; de hoofdzin; ; C1; Bildung/Sprache/Grammatik; Elke zin heeft minstens één hoofdzin.; Jeder Satz hat mindestens einen Hauptsatz.
 nl-xb-0117; Subjekt; het onderwerp; het subject; B1; Bildung/Sprache/Grammatik; In deze zin is mijn broer het onderwerp.; In diesem Satz ist mein Bruder das Subjekt.
-nl-xb-0118; Aktiv; de bedrijvende vorm; het actief; B2; Bildung/Sprache/Grammatik; Schrijf de zin opnieuw in de bedrijvende vorm.; Schreib den Satz im Aktiv neu.
-nl-xb-0119; Passiv; de lijdende vorm; het passief; B2; Bildung/Sprache/Grammatik; Kranten gebruiken vaak de lijdende vorm.; Zeitungen verwenden oft das Passiv.
+nl-xb-0118; das Aktiv; de bedrijvende vorm; het actief; B2; Bildung/Sprache/Grammatik; Schrijf de zin opnieuw in de bedrijvende vorm.; Schreib den Satz im Aktiv neu.
+nl-xb-0119; das Passiv; de lijdende vorm; het passief; B2; Bildung/Sprache/Grammatik; Kranten gebruiken vaak de lijdende vorm.; Zeitungen verwenden oft das Passiv.
 nl-xb-0120; Gegenwartsform; de tegenwoordige tijd; ; B1; Bildung/Sprache/Grammatik; Zet alle werkwoorden in de tegenwoordige tijd.; Setz alle Verben in die Gegenwartsform.
 nl-xb-0121; Vergangenheitsform; de verleden tijd; ; B1; Bildung/Sprache/Grammatik; Het verhaal wordt in de verleden tijd verteld.; Die Geschichte wird in der Vergangenheitsform erzählt.
 nl-xb-0122; Zukunftsform; de toekomende tijd; ; B1; Bildung/Sprache/Grammatik; Met will vormen we de toekomende tijd.; Mit will bilden wir die Zukunftsform.
@@ -259,7 +259,7 @@ nl-xb-0256; Webcam; de webcam; ; A2; Technik/Computer/Geräte; Mijn webcam werkt
 nl-xb-0257; Scanner; de scanner; ; B1; Technik/Computer/Geräte; Leg het document met de tekst naar beneden op de scanner.; Leg das Dokument mit der Schrift nach unten auf den Scanner.
 nl-xb-0258; Fernbedienung; de afstandsbediening; ; A2; Technik/Computer/Geräte; Waar is de afstandsbediening van de televisie?; Wo ist die Fernbedienung für den Fernseher?
 nl-xb-0259; Digitalkamera; de digitale camera; ; A2; Technik/Computer/Geräte; Tegenwoordig gebruiken de meesten hun mobiel in plaats van een digitale camera.; Heute benutzen die meisten ihr Handy statt einer Digitalkamera.
-nl-xb-0260; Objektiv; het objectief; de lens; B2; Technik/Computer/Geräte; Hij heeft een nieuw objectief voor zijn camera gekocht.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
+nl-xb-0260; das Objektiv; het objectief; de lens; B2; Technik/Computer/Geräte; Hij heeft een nieuw objectief voor zijn camera gekocht.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
 nl-xb-0261; Stativ; het statief; ; C1; Technik/Computer/Geräte; Voor nachtopnames zou je een statief moeten gebruiken.; Für Nachtaufnahmen solltest du ein Stativ benutzen.
 nl-xb-0262; Smartwatch; de smartwatch; ; B1; Technik/Computer/Geräte; Mijn smartwatch telt elke dag mijn stappen.; Meine Smartwatch zählt jeden Tag meine Schritte.
 nl-xb-0263; Drohne; de drone; ; B1; Technik/Computer/Geräte; De drone filmde het hele dorp van bovenaf.; Die Drohne filmte das ganze Dorf von oben.
@@ -439,4 +439,4 @@ nl-xb-0436; Postleitzahl; de postcode; ; A1; Medien/Kommunikation/Telefon & Post
 nl-xb-0437; Briefumschlag; de envelop; de enveloppe; A2; Medien/Kommunikation/Telefon & Post; Stop de brief in een envelop en plak er een postzegel op.; Steck den Brief in einen Briefumschlag und kleb eine Marke drauf.
 nl-xb-0438; Briefkasten; de brievenbus; ; A2; Medien/Kommunikation/Telefon & Post; In de brievenbus lag een ansichtkaart uit Spanje.; Im Briefkasten war eine Postkarte aus Spanien.
 nl-xb-0439; Päckchen; het pakje; het pakketje; B1; Medien/Kommunikation/Telefon & Post; Mijn oma heeft me een pakje met koekjes gestuurd.; Meine Oma hat mir ein Päckchen mit Keksen geschickt.
-nl-xb-0440; Einschreiben; de aangetekende brief; ; B2; Medien/Kommunikation/Telefon & Post; Belangrijke documenten stuur je het best als aangetekende brief.; Wichtige Dokumente sollte man per Einschreiben schicken.
+nl-xb-0440; das Einschreiben; de aangetekende brief; ; B2; Medien/Kommunikation/Telefon & Post; Belangrijke documenten stuur je het best als aangetekende brief.; Wichtige Dokumente sollte man per Einschreiben schicken.

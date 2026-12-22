@@ -6,7 +6,7 @@ it-rc-0003; Preis (ein günstiger Preis); il prezzo; il costo; A1; Business/Rech
 it-rc-0004; kaufen; comprare; acquistare; A1; Business/Rechnungswesen/Rechnung & Zahlung; Vogliamo comprare computer nuovi per l'ufficio.; Wir wollen neue Computer für das Büro kaufen.
 it-rc-0005; Konto; il conto; il conto bancario, il conto corrente; A1; Business/Rechnungswesen/Buchhaltung; Il denaro è arrivato sul nostro conto lunedì.; Das Geld kam am Montag auf unserem Konto an.
 it-rc-0006; Rechnung; la fattura; il conto; A2; Business/Rechnungswesen/Rechnung & Zahlung; Inviamo la fattura subito dopo la consegna.; Wir senden die Rechnung direkt nach der Lieferung.
-it-rc-0007; Kosten; i costi; le spese, il costo; A2; Business/Rechnungswesen/Budget; I costi del progetto sono troppo alti.; Die Kosten für das Projekt sind zu hoch.
+it-rc-0007; die Kosten; i costi; le spese, il costo; A2; Business/Rechnungswesen/Budget; I costi del progetto sono troppo alti.; Die Kosten für das Projekt sind zu hoch.
 it-rc-0008; Steuer; l'imposta; la tassa; A2; Business/Rechnungswesen/Steuern; Ogni azienda deve pagare le imposte sul proprio utile.; Jedes Unternehmen muss Steuern auf seinen Gewinn zahlen.
 it-rc-0009; Gehalt; lo stipendio; la retribuzione, il salario; A2; Business/Rechnungswesen/Buchhaltung; Il suo stipendio viene pagato l'ultimo giorno lavorativo.; Ihr Gehalt wird am letzten Arbeitstag gezahlt.
 it-rc-0010; Betrag; l'importo; la somma, la quantità, l'entità; A2; Business/Rechnungswesen/Rechnung & Zahlung; Controlli attentamente l'importo sulla fattura.; Bitte prüfen Sie den Betrag auf der Rechnung genau.
@@ -35,7 +35,7 @@ it-rc-0032; Umsatz; il fatturato; ; B1; Business/Rechnungswesen/Controlling & Ke
 it-rc-0033; Einnahmen; le entrate; gli incassi, i ricavi; B1; Business/Rechnungswesen/Buchhaltung; Le entrate delle vendite online aumentano ogni mese.; Die Einnahmen aus dem Onlineverkauf steigen jeden Monat.
 it-rc-0034; Ausgaben; le spese; le uscite; B1; Business/Rechnungswesen/Budget; L'anno prossimo dobbiamo ridurre le nostre spese.; Wir müssen unsere Ausgaben im nächsten Jahr reduzieren.
 it-rc-0035; Bilanz; il bilancio; lo stato patrimoniale; B1; Business/Rechnungswesen/Bilanz & GuV; Il bilancio mostra le attività e le passività di un'azienda.; Die Bilanz zeigt Vermögen und Schulden eines Unternehmens.
-it-rc-0036; Schulden; i debiti; il debito; B1; Business/Rechnungswesen/Bilanz & GuV; La ditta ha restituito i suoi debiti entro tre anni.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
+it-rc-0036; die Schulden; i debiti; il debito; B1; Business/Rechnungswesen/Bilanz & GuV; La ditta ha restituito i suoi debiti entro tre anni.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
 it-rc-0037; Kredit; il prestito; il finanziamento, il credito; B1; Business/Rechnungswesen/Buchhaltung; L'azienda ha chiesto un prestito per nuove macchine.; Das Unternehmen nahm einen Kredit für neue Maschinen auf.
 it-rc-0038; Zinsen; gli interessi; ; B1; Business/Rechnungswesen/Buchhaltung; La banca applica il cinque per cento di interessi sul prestito.; Die Bank verlangt fünf Prozent Zinsen auf den Kredit.
 it-rc-0039; Anzahlung; l'acconto; l'anticipo, la caparra; B1; Business/Rechnungswesen/Rechnung & Zahlung; Chiediamo un acconto del venti per cento.; Wir verlangen eine Anzahlung von zwanzig Prozent.
@@ -82,8 +82,8 @@ it-rc-0079; Quartalsbericht; la relazione trimestrale; il rapporto trimestrale; 
 it-rc-0080; Buchführung; la tenuta della contabilità; la contabilità generale; B2; Business/Rechnungswesen/Buchhaltung; Una tenuta della contabilità precisa è la base di ogni bilancio.; Eine genaue Buchführung ist die Grundlage jedes Abschlusses.
 it-rc-0081; doppelte Buchführung; la partita doppia; la contabilità in partita doppia; B2; Business/Rechnungswesen/Buchhaltung; La partita doppia registra ogni operazione su due conti.; Die doppelte Buchführung erfasst jede Transaktion auf zwei Konten.
 it-rc-0082; Hauptbuch; il libro mastro; il mastro; B2; Business/Rechnungswesen/Buchhaltung; Tutti i conti confluiscono nel libro mastro.; Alle Konten werden im Hauptbuch zusammengeführt.
-it-rc-0083; Soll; il dare; ; B2; Business/Rechnungswesen/Buchhaltung; L'importo è stato registrato in dare.; Der Betrag wurde im Soll gebucht.
-it-rc-0084; Haben; l'avere; ; B2; Business/Rechnungswesen/Buchhaltung; Il pagamento compare nell'avere del conto.; Die Zahlung erscheint im Haben des Kontos.
+it-rc-0083; das Soll; il dare; ; B2; Business/Rechnungswesen/Buchhaltung; L'importo è stato registrato in dare.; Der Betrag wurde im Soll gebucht.
+it-rc-0084; das Haben; l'avere; ; B2; Business/Rechnungswesen/Buchhaltung; Il pagamento compare nell'avere del conto.; Die Zahlung erscheint im Haben des Kontos.
 it-rc-0085; Inventur; l'inventario; l'inventario fisico; B2; Business/Rechnungswesen/Buchhaltung; A fine anno facciamo un inventario completo.; Wir machen am Jahresende eine komplette Inventur.
 it-rc-0086; Lagerbestand; le giacenze di magazzino; le scorte, il magazzino, il livello delle scorte, la giacenza di magazzino; B2; Business/Rechnungswesen/Bilanz & GuV; Giacenze di magazzino elevate immobilizzano molto capitale.; Ein hoher Lagerbestand bindet viel Kapital.
 it-rc-0087; Rückstellung; l'accantonamento; il fondo rischi; B2; Business/Rechnungswesen/Bilanz & GuV; Abbiamo fatto un accantonamento per eventuali spese legali.; Wir bildeten eine Rückstellung für mögliche Prozesskosten.

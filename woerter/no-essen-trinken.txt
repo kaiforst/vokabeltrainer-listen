@@ -23,14 +23,14 @@ no-et-0020; Bier; et øl; ; A1; Alltag/Essen/Getränke; Han bestilte et kaldt ø
 no-et-0021; Wein; en vin; ; A1; Alltag/Essen/Getränke; Vi drakk en flaske rød vin sammen.; Wir haben zusammen eine Flasche Rotwein getrunken.
 no-et-0022; Frühstück; en frokost; ; A1; Alltag/Essen/Mahlzeiten; Frokost er favorittmåltidet mitt på dagen.; Das Frühstück ist meine Lieblingsmahlzeit des Tages.
 no-et-0023; Mittagessen; en lunsj; ; A1; Alltag/Essen/Mahlzeiten; Vi spiser lunsj sammen klokka tolv.; Wir essen um zwölf zusammen zu Mittag.
-no-et-0024; essen; å spise; ; A1; Alltag/Essen/Mahlzeiten; Hva har du lyst til å spise i kveld?; Was möchtest du heute Abend essen?
+no-et-0024; essen (einen Apfel essen); å spise; ; A1; Alltag/Essen/Mahlzeiten; Hva har du lyst til å spise i kveld?; Was möchtest du heute Abend essen?
 no-et-0025; trinken; å drikke; ; A1; Alltag/Essen/Getränke; Du bør drikke mer vann om sommeren.; Du solltest im Sommer mehr Wasser trinken.
 no-et-0026; Abendessen; en middag; ; A2; Alltag/Essen/Mahlzeiten; Middagen er ferdig klokka sju i dag.; Das Abendessen ist heute um sieben fertig.
 no-et-0027; Kartoffel; ei potet; en potet; A2; Alltag/Essen/Lebensmittel; Vær så snill å skrelle ei potet til salaten.; Schäl bitte eine Kartoffel für den Salat.
 no-et-0028; Tomate; en tomat; ; A2; Alltag/Essen/Lebensmittel; Skjær tomaten opp i små biter.; Schneide die Tomate in kleine Stücke.
 no-et-0029; Zwiebel; en løk; ; A2; Alltag/Essen/Lebensmittel; Når jeg skjærer løk, begynner øynene mine å renne.; Die Zwiebel bringt meine Augen zum Tränen.
 no-et-0030; Banane; en banan; ; A2; Alltag/Essen/Lebensmittel; En banan er en god matbit før trening.; Eine Banane ist ein guter Snack vor dem Sport.
-no-et-0031; Orange; en appelsin; ; A2; Alltag/Essen/Lebensmittel; Denne appelsinen er søt og veldig saftig.; Diese Orange ist süß und sehr saftig.
+no-et-0031; die Orange; en appelsin; ; A2; Alltag/Essen/Lebensmittel; Denne appelsinen er søt og veldig saftig.; Diese Orange ist süß und sehr saftig.
 no-et-0032; Erdbeere; et jordbær; ; A2; Alltag/Essen/Lebensmittel; Hvert eneste jordbær i denne kurven ser perfekt ut.; Jede Erdbeere in diesem Korb sieht perfekt aus.
 no-et-0033; Huhn (Huhn mit Reis); en kylling; ; A2; Alltag/Essen/Lebensmittel; Det blir kylling med ris til middag i dag.; Es gibt heute Huhn mit Reis.
 no-et-0034; Wurst; en pølse; ; A2; Alltag/Essen/Lebensmittel; Han kjøpte en pølse på torget.; Er hat auf dem Markt eine Wurst gekauft.
@@ -45,7 +45,7 @@ no-et-0042; Öl; ei olje; en olje; A2; Alltag/Essen/Kochen; Varm først opp litt
 no-et-0043; Pfeffer; en pepper; ; A2; Alltag/Essen/Kochen; Ha salt og pepper i sausen.; Gib Salz und Pfeffer in die Soße.
 no-et-0044; kochen; å lage mat; ; A2; Alltag/Essen/Kochen; Jeg elsker å lage mat til vennene mine.; Ich liebe es für meine Freunde zu kochen.
 no-et-0045; backen; å bake; ; A2; Alltag/Essen/Kochen; Vi vil bake brød i helgen.; Wir wollen am Wochenende Brot backen.
-no-et-0046; braten; å steke; ; A2; Alltag/Essen/Kochen; Stek løken til den er gyllenbrun, takk.; Brate die Zwiebeln bitte goldbraun an.
+no-et-0046; braten (in der Pfanne braten); å steke; ; A2; Alltag/Essen/Kochen; Stek løken til den er gyllenbrun, takk.; Brate die Zwiebeln bitte goldbraun an.
 no-et-0047; schneiden; å skjære; å kutte; A2; Alltag/Essen/Kochen; Kan du skjære brødet for meg?; Kannst du das Brot für mich schneiden?
 no-et-0048; Pfanne; ei steikepanne; en steikepanne; A2; Alltag/Essen/Kochen; Eggene ligger fortsatt igjen i steikepanna.; Die Eier sind noch in der Pfanne.
 no-et-0049; Topf; ei gryte; en gryte; A2; Alltag/Essen/Kochen; Legg potetene i en stor gryte.; Gib die Kartoffeln in einen großen Topf.

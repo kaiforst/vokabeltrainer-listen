@@ -20,7 +20,7 @@ it-bb-0017; Kunde; il cliente; la cliente; A1; Business/Büro/Geschäftspartner;
 it-bb-0018; Frage; la domanda; il quesito; A1; Business/Büro/Meetings; Ha una domanda sul piano?; Haben Sie eine Frage zum Plan?
 it-bb-0019; Antwort; la risposta; ; A1; Business/Büro/E-Mail & Telefon; Ho bisogno della sua risposta entro domani mattina.; Ich brauche Ihre Antwort bis morgen früh.
 it-bb-0020; Meeting; il meeting; la riunione; A1; Business/Büro/Meetings; Il meeting inizia alle dieci nella sala due.; Das Meeting beginnt um zehn in Raum zwei.
-it-bb-0021; Unternehmen; l'azienda; l'impresa, la società; A2; Business/Büro/Geschäftspartner; L'azienda apre un nuovo ufficio ad Amburgo.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
+it-bb-0021; das Unternehmen; l'azienda; l'impresa, la società; A2; Business/Büro/Geschäftspartner; L'azienda apre un nuovo ufficio ad Amburgo.; Das Unternehmen eröffnet ein neues Büro in Hamburg.
 it-bb-0022; Besprechungsraum; la sala riunioni; la sala conferenze; A2; Business/Büro/Meetings; La sala riunioni è libera dopo pranzo.; Der Besprechungsraum ist nach dem Mittagessen frei.
 it-bb-0023; Projekt; il progetto; ; A2; Business/Büro/Projekte; Il nostro progetto parte all'inizio di maggio.; Unser Projekt startet Anfang Mai.
 it-bb-0024; Plan; il piano; il programma; A2; Business/Büro/Projekte; Il piano per l'anno prossimo è quasi pronto.; Der Plan für nächstes Jahr ist fast fertig.
@@ -88,7 +88,7 @@ it-bb-0085; Ziel; l'obiettivo; lo scopo, il traguardo, la meta, il fine, l'inten
 it-bb-0086; Ergebnis; il risultato; l'esito; B1; Business/Büro/Projekte; Il risultato del test è stato molto positivo.; Das Ergebnis des Tests war sehr positiv.
 it-bb-0087; Bericht; il rapporto; la relazione, il report, il resoconto, la registrazione, il verbale; B1; Business/Büro/Projekte; Il rapporto mensile va consegnato il primo del mese.; Der monatliche Bericht ist am Ersten fällig.
 it-bb-0088; Budget; il budget; il bilancio preventivo, il bilancio, il preventivo; B1; Business/Büro/Finanzen; Quest'anno il budget per il marketing è stato aumentato.; Das Budget für Marketing wurde dieses Jahr erhöht.
-it-bb-0089; Kosten; i costi; le spese, il costo; B1; Business/Büro/Finanzen; I costi del progetto aumentano rapidamente.; Die Kosten für das Projekt steigen schnell.
+it-bb-0089; die Kosten; i costi; le spese, il costo; B1; Business/Büro/Finanzen; I costi del progetto aumentano rapidamente.; Die Kosten für das Projekt steigen schnell.
 it-bb-0090; Gewinn; l'utile; il profitto, il guadagno; B1; Business/Büro/Finanzen; L'anno scorso l'azienda ha realizzato un buon utile.; Das Unternehmen machte letztes Jahr einen guten Gewinn.
 it-bb-0091; Verlust; la perdita; ; B2; Business/Büro/Finanzen; Nel secondo trimestre la ditta ha registrato una perdita.; Die Firma meldete im zweiten Quartal einen Verlust.
 it-bb-0092; Umsatz; il fatturato; ; B2; Business/Büro/Finanzen; Quest'anno il nostro fatturato è cresciuto del dieci per cento.; Unser Umsatz wuchs dieses Jahr um zehn Prozent.

@@ -6,7 +6,7 @@ fr-rc-0003; Preis (ein günstiger Preis); le prix; ; A1; Business/Rechnungswesen
 fr-rc-0004; kaufen; acheter; ; A1; Business/Rechnungswesen/Rechnung & Zahlung; Nous voulons acheter de nouveaux ordinateurs pour le bureau.; Wir wollen neue Computer für das Büro kaufen.
 fr-rc-0005; Konto; le compte; le compte bancaire; A1; Business/Rechnungswesen/Buchhaltung; L'argent est arrivé sur notre compte lundi.; Das Geld kam am Montag auf unserem Konto an.
 fr-rc-0006; Rechnung; la facture; ; A2; Business/Rechnungswesen/Rechnung & Zahlung; Nous envoyons la facture juste après la livraison.; Wir senden die Rechnung direkt nach der Lieferung.
-fr-rc-0007; Kosten; les coûts; le coût, les frais; A2; Business/Rechnungswesen/Budget; Les coûts du projet sont trop élevés.; Die Kosten für das Projekt sind zu hoch.
+fr-rc-0007; die Kosten; les coûts; le coût, les frais; A2; Business/Rechnungswesen/Budget; Les coûts du projet sont trop élevés.; Die Kosten für das Projekt sind zu hoch.
 fr-rc-0008; Steuer; l'impôt; la taxe; A2; Business/Rechnungswesen/Steuern; Toute entreprise doit payer des impôts sur ses bénéfices.; Jedes Unternehmen muss Steuern auf seinen Gewinn zahlen.
 fr-rc-0009; Gehalt; le salaire; la paie; A2; Business/Rechnungswesen/Buchhaltung; Son salaire est versé le dernier jour ouvré.; Ihr Gehalt wird am letzten Arbeitstag gezahlt.
 fr-rc-0010; Betrag; le montant; la somme, la quantité, le volume; A2; Business/Rechnungswesen/Rechnung & Zahlung; Veuillez vérifier attentivement le montant de la facture.; Bitte prüfen Sie den Betrag auf der Rechnung genau.
@@ -35,7 +35,7 @@ fr-rc-0032; Umsatz; le chiffre d'affaires; le CA; B1; Business/Rechnungswesen/Co
 fr-rc-0033; Einnahmen; les recettes; les rentrées d'argent, les revenus; B1; Business/Rechnungswesen/Buchhaltung; Les recettes des ventes en ligne augmentent chaque mois.; Die Einnahmen aus dem Onlineverkauf steigen jeden Monat.
 fr-rc-0034; Ausgaben; les dépenses; ; B1; Business/Rechnungswesen/Budget; Nous devons réduire nos dépenses l'année prochaine.; Wir müssen unsere Ausgaben im nächsten Jahr reduzieren.
 fr-rc-0035; Bilanz; le bilan; ; B1; Business/Rechnungswesen/Bilanz & GuV; Le bilan présente l'actif et le passif d'une entreprise.; Die Bilanz zeigt Vermögen und Schulden eines Unternehmens.
-fr-rc-0036; Schulden; les dettes; la dette; B1; Business/Rechnungswesen/Bilanz & GuV; L'entreprise a remboursé ses dettes en trois ans.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
+fr-rc-0036; die Schulden; les dettes; la dette; B1; Business/Rechnungswesen/Bilanz & GuV; L'entreprise a remboursé ses dettes en trois ans.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
 fr-rc-0037; Kredit; le prêt; le crédit, l'emprunt; B1; Business/Rechnungswesen/Buchhaltung; L'entreprise a contracté un prêt pour acheter de nouvelles machines.; Das Unternehmen nahm einen Kredit für neue Maschinen auf.
 fr-rc-0038; Zinsen; les intérêts; ; B1; Business/Rechnungswesen/Buchhaltung; La banque facture cinq pour cent d'intérêts sur le prêt.; Die Bank verlangt fünf Prozent Zinsen auf den Kredit.
 fr-rc-0039; Anzahlung; l'acompte; les arrhes; B1; Business/Rechnungswesen/Rechnung & Zahlung; Nous demandons un acompte de vingt pour cent.; Wir verlangen eine Anzahlung von zwanzig Prozent.
@@ -82,8 +82,8 @@ fr-rc-0079; Quartalsbericht; le rapport trimestriel; ; B2; Business/Rechnungswes
 fr-rc-0080; Buchführung; la tenue des comptes; la tenue de la comptabilité, la comptabilité; B2; Business/Rechnungswesen/Buchhaltung; Une tenue des comptes rigoureuse est la base de tout état financier.; Eine genaue Buchführung ist die Grundlage jedes Abschlusses.
 fr-rc-0081; doppelte Buchführung; la comptabilité en partie double; la partie double; B2; Business/Rechnungswesen/Buchhaltung; La comptabilité en partie double enregistre chaque transaction sur deux comptes.; Die doppelte Buchführung erfasst jede Transaktion auf zwei Konten.
 fr-rc-0082; Hauptbuch; le grand livre; ; B2; Business/Rechnungswesen/Buchhaltung; Tous les comptes sont regroupés dans le grand livre.; Alle Konten werden im Hauptbuch zusammengeführt.
-fr-rc-0083; Soll; le débit; ; B2; Business/Rechnungswesen/Buchhaltung; Le montant a été comptabilisé au débit.; Der Betrag wurde im Soll gebucht.
-fr-rc-0084; Haben; le crédit; ; B2; Business/Rechnungswesen/Buchhaltung; Le paiement apparaît au crédit du compte.; Die Zahlung erscheint im Haben des Kontos.
+fr-rc-0083; das Soll; le débit; ; B2; Business/Rechnungswesen/Buchhaltung; Le montant a été comptabilisé au débit.; Der Betrag wurde im Soll gebucht.
+fr-rc-0084; das Haben; le crédit; ; B2; Business/Rechnungswesen/Buchhaltung; Le paiement apparaît au crédit du compte.; Die Zahlung erscheint im Haben des Kontos.
 fr-rc-0085; Inventur; l'inventaire; ; B2; Business/Rechnungswesen/Buchhaltung; Nous faisons un inventaire complet en fin d'année.; Wir machen am Jahresende eine komplette Inventur.
 fr-rc-0086; Lagerbestand; les stocks; le stock, le niveau des stocks, le niveau de stock; B2; Business/Rechnungswesen/Bilanz & GuV; Des stocks élevés immobilisent beaucoup de capital.; Ein hoher Lagerbestand bindet viel Kapital.
 fr-rc-0087; Rückstellung; la provision; ; B2; Business/Rechnungswesen/Bilanz & GuV; Nous avons constitué une provision pour d'éventuels frais de procès.; Wir bildeten eine Rückstellung für mögliche Prozesskosten.

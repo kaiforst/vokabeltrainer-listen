@@ -10,7 +10,7 @@ es-xb-0007; Schuljahr; el curso escolar; el año escolar, el curso; A2; Bildung/
 es-xb-0008; Schulweg; el camino al colegio; el camino a la escuela; A2; Bildung/Schule/Unterricht; El camino al colegio me lleva unos veinte minutos.; Mein Schulweg dauert etwa zwanzig Minuten.
 es-xb-0009; Schulbus; el autobús escolar; ; A1; Bildung/Schule/Unterricht; El autobús escolar sale a las siete y media.; Der Schulbus fährt um halb acht ab.
 es-xb-0010; Diktat; el dictado; ; A2; Bildung/Schule/Unterricht; Mañana hacemos un dictado en clase de inglés.; Morgen schreiben wir ein Diktat in Englisch.
-es-xb-0011; Nachsitzen; el castigo; quedarse castigado; B1; Bildung/Schule/Unterricht; Tuvo que quedarse de castigo después de clase.; Er musste nach der Schule zum Nachsitzen bleiben.
+es-xb-0011; das Nachsitzen; el castigo; quedarse castigado; B1; Bildung/Schule/Unterricht; Tuvo que quedarse de castigo después de clase.; Er musste nach der Schule zum Nachsitzen bleiben.
 es-xb-0012; Schulordnung; el reglamento escolar; las normas del colegio, el reglamento del colegio; B1; Bildung/Schule/Unterricht; Según el reglamento escolar, los móviles están prohibidos.; Laut Schulordnung sind Handys nicht erlaubt.
 es-xb-0013; Anwesenheit; la asistencia; la presencia; B2; Bildung/Schule/Unterricht; El profesor controla la asistencia al principio de cada clase.; Der Lehrer prüft zu Beginn jeder Stunde die Anwesenheit.
 es-xb-0014; anwesend; presente; ; B1; Bildung/Schule/Unterricht; Hoy todos los alumnos de mi clase están presentes.; Heute sind alle Schüler meiner Klasse anwesend.
@@ -117,8 +117,8 @@ es-xb-0114; Infinitiv; el infinitivo; ; B2; Bildung/Sprache/Grammatik; Busca el 
 es-xb-0115; Nebensatz; la oración subordinada; la subordinada; C1; Bildung/Sprache/Grammatik; En alemán el verbo va al final de la oración subordinada.; Im Deutschen steht das Verb am Ende des Nebensatzes.
 es-xb-0116; Hauptsatz; la oración principal; ; C1; Bildung/Sprache/Grammatik; Cada frase tiene al menos una oración principal.; Jeder Satz hat mindestens einen Hauptsatz.
 es-xb-0117; Subjekt; el sujeto; ; B1; Bildung/Sprache/Grammatik; En esta oración el sujeto es mi hermano.; In diesem Satz ist mein Bruder das Subjekt.
-es-xb-0118; Aktiv; la voz activa; la activa; B2; Bildung/Sprache/Grammatik; Vuelve a escribir la frase en voz activa.; Schreib den Satz im Aktiv neu.
-es-xb-0119; Passiv; la voz pasiva; la pasiva; B2; Bildung/Sprache/Grammatik; Los periódicos usan a menudo la voz pasiva.; Zeitungen verwenden oft das Passiv.
+es-xb-0118; das Aktiv; la voz activa; la activa; B2; Bildung/Sprache/Grammatik; Vuelve a escribir la frase en voz activa.; Schreib den Satz im Aktiv neu.
+es-xb-0119; das Passiv; la voz pasiva; la pasiva; B2; Bildung/Sprache/Grammatik; Los periódicos usan a menudo la voz pasiva.; Zeitungen verwenden oft das Passiv.
 es-xb-0120; Gegenwartsform; el presente; ; B1; Bildung/Sprache/Grammatik; Pon todos los verbos en presente, por favor.; Setz bitte alle Verben in die Gegenwartsform.
 es-xb-0121; Vergangenheitsform; el pasado; el pretérito; B1; Bildung/Sprache/Grammatik; La historia está contada en pasado.; Die Geschichte wird in der Vergangenheitsform erzählt.
 es-xb-0122; Zukunftsform; el futuro; ; B1; Bildung/Sprache/Grammatik; La forma de futuro de tener es tendré.; Die Zukunftsform von tener ist tendré.
@@ -259,7 +259,7 @@ es-xb-0256; Webcam; la webcam; la cámara web; A2; Technik/Computer/Geräte; Mi 
 es-xb-0257; Scanner; el escáner; ; B1; Technik/Computer/Geräte; Pon el documento boca abajo en el escáner.; Leg das Dokument mit der Schrift nach unten auf den Scanner.
 es-xb-0258; Fernbedienung; el mando a distancia; el mando; A2; Technik/Computer/Geräte; ¿Dónde está el mando a distancia de la tele?; Wo ist die Fernbedienung für den Fernseher?
 es-xb-0259; Digitalkamera; la cámara digital; ; A2; Technik/Computer/Geräte; Hoy casi todos usan el móvil en lugar de una cámara digital.; Heute benutzen die meisten ihr Handy statt einer Digitalkamera.
-es-xb-0260; Objektiv; el objetivo; ; B2; Technik/Computer/Geräte; Se ha comprado un objetivo nuevo para su cámara.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
+es-xb-0260; das Objektiv; el objetivo; ; B2; Technik/Computer/Geräte; Se ha comprado un objetivo nuevo para su cámara.; Er hat sich ein neues Objektiv für seine Kamera gekauft.
 es-xb-0261; Stativ; el trípode; ; C1; Technik/Computer/Geräte; Para las fotos nocturnas deberías usar un trípode.; Für Nachtaufnahmen solltest du ein Stativ benutzen.
 es-xb-0262; Smartwatch; el reloj inteligente; el smartwatch; B1; Technik/Computer/Geräte; Mi reloj inteligente cuenta mis pasos todos los días.; Meine Smartwatch zählt jeden Tag meine Schritte.
 es-xb-0263; Drohne; el dron; ; B1; Technik/Computer/Geräte; El dron grabó todo el pueblo desde arriba.; Die Drohne filmte das ganze Dorf von oben.
@@ -439,4 +439,4 @@ es-xb-0436; Postleitzahl; el código postal; ; A1; Medien/Kommunikation/Telefon 
 es-xb-0437; Briefumschlag; el sobre; ; A2; Medien/Kommunikation/Telefon & Post; Mete la carta en un sobre y pégale un sello.; Steck den Brief in einen Briefumschlag und kleb eine Marke drauf.
 es-xb-0438; Briefkasten; el buzón; ; A2; Medien/Kommunikation/Telefon & Post; Había una postal de Italia en el buzón.; Im Briefkasten war eine Postkarte aus Italien.
 es-xb-0439; Päckchen; el paquete pequeño; el paquetito; B1; Medien/Kommunikation/Telefon & Post; Mi abuela me mandó un paquete pequeño con galletas.; Meine Oma hat mir ein Päckchen mit Keksen geschickt.
-es-xb-0440; Einschreiben; la carta certificada; el correo certificado; B2; Medien/Kommunikation/Telefon & Post; Esta mañana me ha llegado una carta certificada de Hacienda.; Heute Morgen ist ein Einschreiben vom Finanzamt gekommen.
+es-xb-0440; das Einschreiben; la carta certificada; el correo certificado; B2; Medien/Kommunikation/Telefon & Post; Esta mañana me ha llegado una carta certificada de Hacienda.; Heute Morgen ist ein Einschreiben vom Finanzamt gekommen.

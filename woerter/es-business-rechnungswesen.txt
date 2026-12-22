@@ -6,7 +6,7 @@ es-rc-0003; Preis (ein günstiger Preis); el precio; el coste; A1; Business/Rech
 es-rc-0004; kaufen; comprar; adquirir; A1; Business/Rechnungswesen/Rechnung & Zahlung; Queremos comprar ordenadores nuevos para la oficina.; Wir wollen neue Computer für das Büro kaufen.
 es-rc-0005; Konto; la cuenta; la cuenta bancaria; A1; Business/Rechnungswesen/Buchhaltung; El dinero llegó a nuestra cuenta el lunes.; Das Geld kam am Montag auf unserem Konto an.
 es-rc-0006; Rechnung; la factura; ; A2; Business/Rechnungswesen/Rechnung & Zahlung; Enviamos la factura justo después de la entrega.; Wir senden die Rechnung direkt nach der Lieferung.
-es-rc-0007; Kosten; los costes; los costos, los gastos, el coste, el costo; A2; Business/Rechnungswesen/Budget; Los costes del proyecto son demasiado altos.; Die Kosten für das Projekt sind zu hoch.
+es-rc-0007; die Kosten; los costes; los costos, los gastos, el coste, el costo; A2; Business/Rechnungswesen/Budget; Los costes del proyecto son demasiado altos.; Die Kosten für das Projekt sind zu hoch.
 es-rc-0008; Steuer; el impuesto; ; A2; Business/Rechnungswesen/Steuern; Todas las empresas deben pagar impuestos sobre sus beneficios.; Jedes Unternehmen muss Steuern auf seinen Gewinn zahlen.
 es-rc-0009; Gehalt; el sueldo; el salario; A2; Business/Rechnungswesen/Buchhaltung; Su sueldo se paga el último día laborable.; Ihr Gehalt wird am letzten Arbeitstag gezahlt.
 es-rc-0010; Betrag; el importe; la cantidad, la suma, el volumen; A2; Business/Rechnungswesen/Rechnung & Zahlung; Por favor, compruebe con atención el importe de la factura.; Bitte prüfen Sie den Betrag auf der Rechnung genau.
@@ -35,7 +35,7 @@ es-rc-0032; Umsatz; la facturación; las ventas, el volumen de ventas, los ingre
 es-rc-0033; Einnahmen; los ingresos; las entradas, la recaudación; B1; Business/Rechnungswesen/Buchhaltung; Los ingresos por ventas en línea aumentan cada mes.; Die Einnahmen aus dem Onlineverkauf steigen jeden Monat.
 es-rc-0034; Ausgaben; los gastos; el gasto; B1; Business/Rechnungswesen/Budget; Tenemos que reducir nuestros gastos el año que viene.; Wir müssen unsere Ausgaben im nächsten Jahr reduzieren.
 es-rc-0035; Bilanz; el balance; ; B1; Business/Rechnungswesen/Bilanz & GuV; El balance muestra el patrimonio y las deudas de una empresa.; Die Bilanz zeigt Vermögen und Schulden eines Unternehmens.
-es-rc-0036; Schulden; las deudas; la deuda; B1; Business/Rechnungswesen/Bilanz & GuV; La empresa devolvió sus deudas en tres años.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
+es-rc-0036; die Schulden; las deudas; la deuda; B1; Business/Rechnungswesen/Bilanz & GuV; La empresa devolvió sus deudas en tres años.; Die Firma zahlte ihre Schulden innerhalb von drei Jahren zurück.
 es-rc-0037; Kredit; el préstamo; el crédito; B1; Business/Rechnungswesen/Buchhaltung; La empresa pidió un préstamo para máquinas nuevas.; Das Unternehmen nahm einen Kredit für neue Maschinen auf.
 es-rc-0038; Zinsen; los intereses; el interés; B1; Business/Rechnungswesen/Buchhaltung; El banco cobra un cinco por ciento de intereses por el préstamo.; Die Bank verlangt fünf Prozent Zinsen auf den Kredit.
 es-rc-0039; Anzahlung; el anticipo; la entrada, la señal, el pago inicial; B1; Business/Rechnungswesen/Rechnung & Zahlung; Pedimos un anticipo del veinte por ciento.; Wir verlangen eine Anzahlung von zwanzig Prozent.
@@ -82,8 +82,8 @@ es-rc-0079; Quartalsbericht; el informe trimestral; ; B2; Business/Rechnungswese
 es-rc-0080; Buchführung; la teneduría de libros; la llevanza de la contabilidad; B2; Business/Rechnungswesen/Buchhaltung; Una teneduría de libros precisa es la base de todo cierre contable.; Eine genaue Buchführung ist die Grundlage jedes Abschlusses.
 es-rc-0081; doppelte Buchführung; la contabilidad por partida doble; la partida doble; B2; Business/Rechnungswesen/Buchhaltung; La contabilidad por partida doble registra cada transacción en dos cuentas.; Die doppelte Buchführung erfasst jede Transaktion auf zwei Konten.
 es-rc-0082; Hauptbuch; el libro mayor; el mayor; B2; Business/Rechnungswesen/Buchhaltung; Todas las cuentas se reúnen en el libro mayor.; Alle Konten werden im Hauptbuch zusammengeführt.
-es-rc-0083; Soll; el debe; ; B2; Business/Rechnungswesen/Buchhaltung; El importe se contabilizó en el debe.; Der Betrag wurde im Soll gebucht.
-es-rc-0084; Haben; el haber; ; B2; Business/Rechnungswesen/Buchhaltung; El pago aparece en el haber de la cuenta.; Die Zahlung erscheint im Haben des Kontos.
+es-rc-0083; das Soll; el debe; ; B2; Business/Rechnungswesen/Buchhaltung; El importe se contabilizó en el debe.; Der Betrag wurde im Soll gebucht.
+es-rc-0084; das Haben; el haber; ; B2; Business/Rechnungswesen/Buchhaltung; El pago aparece en el haber de la cuenta.; Die Zahlung erscheint im Haben des Kontos.
 es-rc-0085; Inventur; el inventario; el recuento de existencias, el inventario físico; B2; Business/Rechnungswesen/Buchhaltung; A final de año hacemos un inventario completo.; Wir machen am Jahresende eine komplette Inventur.
 es-rc-0086; Lagerbestand; las existencias; el stock, el nivel de existencias, el nivel de stock; B2; Business/Rechnungswesen/Bilanz & GuV; Unas existencias elevadas inmovilizan mucho capital.; Ein hoher Lagerbestand bindet viel Kapital.
 es-rc-0087; Rückstellung; la provisión; ; B2; Business/Rechnungswesen/Bilanz & GuV; Dotamos una provisión para posibles costes judiciales.; Wir bildeten eine Rückstellung für mögliche Prozesskosten.

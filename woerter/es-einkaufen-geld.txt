@@ -10,7 +10,7 @@ es-eg-0007; Bäckerei; la panadería; ; A1; Alltag/Einkaufen/Geschäfte; La pana
 es-eg-0008; teuer; caro; costoso; A1; Alltag/Einkaufen/Preise; Este reloj es demasiado caro para mí.; Diese Uhr ist mir zu teuer.
 es-eg-0009; billig; barato; económico; A1; Alltag/Einkaufen/Preise; Los zapatos eran baratos, pero buenos.; Die Schuhe waren billig aber gut.
 es-eg-0010; bezahlen; pagar; abonar; A1; Alltag/Einkaufen/Bezahlen; ¿Puedo pagar con tarjeta aquí?; Kann ich hier mit Karte bezahlen?
-es-eg-0011; kosten; costar; valer; A1; Alltag/Einkaufen/Preise; ¿Cuánto cuesta este bolso?; Wie viel kostet diese Tasche?
+es-eg-0011; kosten (viel Geld kosten); costar; valer; A1; Alltag/Einkaufen/Preise; ¿Cuánto cuesta este bolso?; Wie viel kostet diese Tasche?
 es-eg-0012; Euro; el euro; ; A1; Alltag/Einkaufen/Geld; El pan cuesta dos euros con cincuenta.; Das Brot kostet zwei Euro fünfzig.
 es-eg-0013; Kasse; la caja; ; A1; Alltag/Einkaufen/Bezahlen; Por favor, espere allí en la caja.; Bitte warten Sie dort an der Kasse.
 es-eg-0014; Tasche (eine Tasche tragen); la bolsa; el bolso; A1; Alltag/Einkaufen/Geschäfte; ¿Necesita una bolsa para eso?; Brauchen Sie dafür eine Tasche?
@@ -93,7 +93,7 @@ es-eg-0090; Ausgaben; los gastos; el gasto; B1; Alltag/Einkaufen/Geld; Anotamos 
 es-eg-0091; Einkommen; los ingresos; la renta, el ingreso; B1; Alltag/Einkaufen/Geld; Sus ingresos alcanzan para un piso pequeño.; Ihr Einkommen reicht für eine kleine Wohnung.
 es-eg-0092; leihen (jemandem etwas); prestar; ; B1; Alltag/Einkaufen/Geld; ¿Me puedes prestar diez euros hasta mañana?; Kannst du mir bis morgen zehn Euro leihen?
 es-eg-0093; borgen; pedir prestado; tomar prestado; B1; Alltag/Einkaufen/Geld; Tuve que pedir prestado dinero para el billete.; Ich musste mir Geld für das Ticket borgen.
-es-eg-0094; Schulden; las deudas; la deuda; B1; Alltag/Einkaufen/Geld; Pagó sus deudas en menos de un año.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
+es-eg-0094; die Schulden; las deudas; la deuda; B1; Alltag/Einkaufen/Geld; Pagó sus deudas en menos de un año.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
 es-eg-0095; Mehrwertsteuer; el IVA; el impuesto sobre el valor añadido; B1; Alltag/Einkaufen/Preise; El precio ya incluye el IVA.; Im Preis ist die Mehrwertsteuer bereits enthalten.
 es-eg-0096; Verbraucher; el consumidor; la consumidora; B2; Alltag/Einkaufen/Geschäfte; Todo consumidor tiene derecho a una información clara.; Jeder Verbraucher hat ein Recht auf klare Informationen.
 es-eg-0097; Einzelhandel; el comercio minorista; el comercio al por menor, la venta al por menor, el pequeño comercio, el retail; B2; Alltag/Einkaufen/Geschäfte; El año pasado se recortaron muchos empleos en el comercio minorista.; Im Einzelhandel wurden letztes Jahr viele Stellen gestrichen.

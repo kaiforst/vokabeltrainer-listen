@@ -100,7 +100,7 @@ nl-ap-0097; Abschiebung; de uitzetting; de deportatie; B2; Business/Airport/Gren
 nl-ap-0098; Flugsteig; de gate; de vertrekgate; A1; Business/Airport/Boarding; Uw vlucht vertrekt van gate B27.; Ihr Flug geht von Flugsteig B27 ab.
 nl-ap-0099; Abflugbereich; de vertreklounge; het vertrekgebied; A2; Business/Airport/Boarding; U kunt in de vertreklounge wachten tot het instappen begint.; Sie können im Abflugbereich warten, bis das Einsteigen beginnt.
 nl-ap-0100; Wartebereich am Gate; de wachtruimte bij de gate; het wachtgebied bij de gate; A2; Business/Airport/Boarding; Blijf in de wachtruimte bij de gate, de vlucht kan eerder vertrekken.; Bitte bleiben Sie im Wartebereich am Gate, der Flug könnte früher starten.
-nl-ap-0101; Einsteigen; het instappen; het boarden, de boarding; A2; Business/Airport/Boarding; Het instappen begint 40 minuten voor vertrek.; Das Einsteigen beginnt 40 Minuten vor dem Abflug.
+nl-ap-0101; das Einsteigen; het instappen; het boarden, de boarding; A2; Business/Airport/Boarding; Het instappen begint 40 minuten voor vertrek.; Das Einsteigen beginnt 40 Minuten vor dem Abflug.
 nl-ap-0102; Einsteigezeit; de instaptijd; de boardingtijd; A2; Business/Airport/Boarding; De instaptijd staat op uw instapkaart.; Die Einsteigezeit steht auf Ihrer Bordkarte.
 nl-ap-0103; Gate-Schluss; de sluitingstijd van de gate; het sluiten van de gate; B1; Business/Airport/Boarding; De sluitingstijd van de gate is 15 minuten voor vertrek.; Der Gate-Schluss ist 15 Minuten vor dem Abflug.
 nl-ap-0104; letzter Aufruf; de laatste oproep; ; A2; Business/Airport/Boarding; Dit is de laatste oproep voor vlucht LH 412 naar Chicago.; Dies ist der letzte Aufruf für Flug LH 412 nach Chicago.

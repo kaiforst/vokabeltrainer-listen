@@ -10,7 +10,7 @@ nl-eg-0007; Bäckerei; de bakkerij; de bakker; A1; Alltag/Einkaufen/Geschäfte; 
 nl-eg-0008; teuer; duur; ; A1; Alltag/Einkaufen/Preise; Dit horloge is mij te duur.; Diese Uhr ist mir zu teuer.
 nl-eg-0009; billig; goedkoop; ; A1; Alltag/Einkaufen/Preise; De schoenen waren goedkoop maar goed.; Die Schuhe waren billig aber gut.
 nl-eg-0010; bezahlen; betalen; ; A1; Alltag/Einkaufen/Bezahlen; Kan ik hier met de kaart betalen?; Kann ich hier mit Karte bezahlen?
-nl-eg-0011; kosten; kosten; ; A1; Alltag/Einkaufen/Preise; Hoeveel kost deze tas eigenlijk?; Wie viel kostet diese Tasche?
+nl-eg-0011; kosten (viel Geld kosten); kosten; ; A1; Alltag/Einkaufen/Preise; Hoeveel kost deze tas eigenlijk?; Wie viel kostet diese Tasche?
 nl-eg-0012; Euro; de euro; ; A1; Alltag/Einkaufen/Geld; Het brood kost twee euro vijftig.; Das Brot kostet zwei Euro fünfzig.
 nl-eg-0013; Kasse; de kassa; ; A1; Alltag/Einkaufen/Bezahlen; Wacht daar alstublieft bij de kassa.; Bitte warten Sie dort an der Kasse.
 nl-eg-0014; Tasche (eine Tasche tragen); de tas; het tasje; A1; Alltag/Einkaufen/Geschäfte; Heeft u daar een tas voor nodig?; Brauchen Sie dafür eine Tasche?
@@ -93,7 +93,7 @@ nl-eg-0090; Ausgaben; de uitgaven; ; B1; Alltag/Einkaufen/Geld; We noteren al on
 nl-eg-0091; Einkommen; het inkomen; ; B1; Alltag/Einkaufen/Geld; Haar inkomen is genoeg voor een kleine woning.; Ihr Einkommen reicht für eine kleine Wohnung.
 nl-eg-0092; leihen (jemandem etwas); lenen; uitlenen; B1; Alltag/Einkaufen/Geld; Kun je me tot morgen tien euro lenen?; Kannst du mir bis morgen zehn Euro leihen?
 nl-eg-0093; borgen; lenen; ; B1; Alltag/Einkaufen/Geld; Ik moest geld lenen voor het ticket.; Ich musste mir Geld für das Ticket borgen.
-nl-eg-0094; Schulden; de schulden; ; B1; Alltag/Einkaufen/Geld; Hij heeft zijn schulden binnen een jaar afbetaald.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
+nl-eg-0094; die Schulden; de schulden; ; B1; Alltag/Einkaufen/Geld; Hij heeft zijn schulden binnen een jaar afbetaald.; Er hat seine Schulden innerhalb eines Jahres abbezahlt.
 nl-eg-0095; Mehrwertsteuer; de btw; de omzetbelasting, de belasting over de toegevoegde waarde; B1; Alltag/Einkaufen/Preise; In de prijs is de btw al inbegrepen.; Im Preis ist die Mehrwertsteuer bereits enthalten.
 nl-eg-0096; Verbraucher; de consument; de verbruiker; B2; Alltag/Einkaufen/Geschäfte; Elke consument heeft recht op duidelijke informatie.; Jeder Verbraucher hat ein Recht auf klare Informationen.
 nl-eg-0097; Einzelhandel; de detailhandel; de kleinhandel, de retail; B2; Alltag/Einkaufen/Geschäfte; In de detailhandel zijn vorig jaar veel banen geschrapt.; Im Einzelhandel wurden letztes Jahr viele Stellen gestrichen.
